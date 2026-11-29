@@ -1,0 +1,1007 @@
+{
+  "schema_version": 1,
+  "algorithm": "SHA-256",
+  "paths": {
+    "output_files": "relative to this audit directory",
+    "source_files": "absolute or relative to the lyx-msa workspace root",
+    "pinned_upstream_objects": "complete object bytes unless a verified byte range or ZIP member is explicitly named"
+  },
+  "self_hash": "Omitted from the file itself to avoid self-reference.",
+  "scope_notes": [
+    "Media paths were checked for existence only. No raw WAV or video bytes were opened for extraction.",
+    "Public feature download endpoint checked by HTTP headers. The original archive on local disk and each of the four PKL members were fully hashed.",
+    "Only read-only temporary inspection code was used. No weights, media, or generated feature arrays are part of the nine deliverables."
+  ],
+  "output_files": {
+    "AUDIO_EXTRACTOR_AUDIT.md": {
+      "bytes": 17512,
+      "sha256": "8cda819542502bbf341e93ef84cd948e0a4d7aa55f25b47e6a622c250e6be6e1"
+    },
+    "CLEAN_FEATURE_RECONSTRUCTION_REPORT.md": {
+      "bytes": 4514,
+      "sha256": "cc2b193c2a9b9efd2940da9afab91ddabfa02c9fe6b4606f388db83b5060d799"
+    },
+    "FEATURE_DIMENSION_SUMMARY.csv": {
+      "bytes": 5825,
+      "sha256": "1baf941f3b237316ece6517d7993001d5e01a17f5f062b28e1c47ee1fd6f86d5"
+    },
+    "FEATURE_EXTRACTOR_SOURCE_AUDIT.md": {
+      "bytes": 5445,
+      "sha256": "0cbad4a0cdfdcb2dfa7e2b9a7201f86ce435587b7218dffee324f84c695e5878"
+    },
+    "FEATURE_PROVENANCE.json": {
+      "bytes": 23310,
+      "sha256": "42887741510e6ffc1f5a4eb7926160303545929133852b33085011c3ae60667a"
+    },
+    "FINAL_READINESS_DECISION.md": {
+      "bytes": 2242,
+      "sha256": "dc2ec4bf57cf1cef600474d475a0ca775eeaaf514b0b5a0df87b7572a744d365"
+    },
+    "TEXT_EXTRACTOR_AUDIT.md": {
+      "bytes": 11989,
+      "sha256": "c48ed08ea16388f2bd78e63e1ae805d2ded7d206302a451075f9e49cfde6e668"
+    },
+    "VISUAL_EXTRACTOR_AUDIT.md": {
+      "bytes": 11015,
+      "sha256": "e2933cb07bbddd9b8d29e3fecadc65e1e5454d37c87879e58261ddb46226a5b0"
+    }
+  },
+  "source_files": {
+    "/data2/yb/OpenDataLab___MELD/raw/MELD/MELD.Features.Models.tar.gz": {
+      "bytes": 922694594,
+      "sha256": "59131c6904ab1272912c6ebec7873524e6f90bce842b333bc27f02411718b2c3"
+    },
+    "/data2/yb/OpenDataLab___MELD/raw/MELD/MELD.Features.Models/features/audio_embeddings_feature_selection_emotion.pkl": {
+      "bytes": 177669409,
+      "sha256": "0cda206983988ab61de5b30ec32b8ac652e133f84cda4d3d8105a2db8fea363e"
+    },
+    "/data2/yb/OpenDataLab___MELD/raw/MELD/MELD.Features.Models/features/audio_emotion.pkl": {
+      "bytes": 56810678,
+      "sha256": "1507cb7a8b78d58ece92d5e31fba85fddd219efd490407a8e566985be6eeca73"
+    },
+    "/data2/yb/OpenDataLab___MELD/raw/MELD/MELD.Features.Models/models/audio_weights_emotion.hdf5": {
+      "bytes": 19622496,
+      "sha256": "2f5a006d853ea6b2e2a7b40750005963e6dd59f16b1072c468e702c84632b2da"
+    },
+    "/data2/yb/OpenDataLab___MELD/raw/MELD/MELD.Raw/dev_sent_emo.csv": {
+      "sha256": "7e306369c2d1625b063132310aa30bc6979fcf0f51c783e903edfcaa1c98b15c",
+      "bytes": 120071
+    },
+    "/data2/yb/OpenDataLab___MELD/raw/MELD/MELD.Raw/train_sent_emo.csv": {
+      "sha256": "4e3907e95e7ad4fd413a5a58d807dee79ebdb0c16b050cd33c3a3ac35ddb9ebf",
+      "bytes": 1105502
+    },
+    "/data2/yb/paper/05_reproduction/external_repos/CMERC/ERC_features.zip": {
+      "sha256": "716e24a9852d2babfcd7bab977b94fe0a59b78aa3f8a9ab568215e1236f8b627",
+      "bytes": 514504220
+    },
+    "/data2/yb/paper/05_reproduction/external_repos/code_references/erc_task_modules/conv-emotion/COSMIC/feature-extraction/README.md": {
+      "bytes": 1518,
+      "sha256": "89592b4b96d1816ead58a94785327e82c96d9fe6f58d0ac783172abe3a8f7de5"
+    },
+    "/data2/yb/paper/05_reproduction/external_repos/code_references/erc_task_modules/conv-emotion/COSMIC/feature-extraction/dict.txt": {
+      "bytes": 603290,
+      "sha256": "2c31c5b236661067fe8626775eb995ef5fe808ac87d2ad4a6ddbef68550f5cc6"
+    },
+    "/data2/yb/paper/05_reproduction/external_repos/code_references/erc_task_modules/conv-emotion/COSMIC/feature-extraction/encoder.json": {
+      "bytes": 1042301,
+      "sha256": "196139668be63f3b5d6574427317ae82f612a97c5d1cdaf36ed2256dbf636783"
+    },
+    "/data2/yb/paper/05_reproduction/external_repos/code_references/erc_task_modules/conv-emotion/COSMIC/feature-extraction/iemocap/iemocap.pkl": {
+      "bytes": 512358,
+      "sha256": "85f15be1fbd8678e0dd443a11ac609615f0e990cc0ca1551fdf86f98b9e6067f"
+    },
+    "/data2/yb/paper/05_reproduction/external_repos/code_references/erc_task_modules/conv-emotion/COSMIC/feature-extraction/meld/meld.pkl": {
+      "bytes": 999031,
+      "sha256": "3713dab8c0b1d3ae4bb40251599fc6aff687cad1c2468e2f4b50554705a260f8"
+    },
+    "/data2/yb/paper/05_reproduction/external_repos/code_references/erc_task_modules/conv-emotion/COSMIC/feature-extraction/roberta_feature_extract_iemocap.py": {
+      "bytes": 1204,
+      "sha256": "f995e79b32182416330903056354a9a73ece111cd2c88c285800abda33d08481"
+    },
+    "/data2/yb/paper/05_reproduction/external_repos/code_references/erc_task_modules/conv-emotion/COSMIC/feature-extraction/roberta_feature_extract_meld.py": {
+      "bytes": 1317,
+      "sha256": "733e109e72ed22b7ca34a8ca488b30229c8e17d6c3f95b3828646f2469f5f5d4"
+    },
+    "/data2/yb/paper/05_reproduction/external_repos/code_references/erc_task_modules/conv-emotion/COSMIC/feature-extraction/roberta_preprocess_iemocap.sh": {
+      "bytes": 952,
+      "sha256": "c59402f0282665da34793dfca41cc24e4908fea1b3eede7bf27549eebe5021f7"
+    },
+    "/data2/yb/paper/05_reproduction/external_repos/code_references/erc_task_modules/conv-emotion/COSMIC/feature-extraction/roberta_preprocess_meld.sh": {
+      "bytes": 650,
+      "sha256": "df5cadbf97dfb9447413f7f92038a2530c80d6bc9fe5bdaf862d369b3717c673"
+    },
+    "/data2/yb/paper/05_reproduction/external_repos/code_references/erc_task_modules/conv-emotion/COSMIC/feature-extraction/roberta_train_iemocap.sh": {
+      "bytes": 1404,
+      "sha256": "6f818931875b96904aea9822d58123ed99411cceb0ee5eadaf8a3e7d96ac74bc"
+    },
+    "/data2/yb/paper/05_reproduction/external_repos/code_references/erc_task_modules/conv-emotion/COSMIC/feature-extraction/roberta_train_meld.sh": {
+      "bytes": 1388,
+      "sha256": "a0224f410d31365a85be59ef672aee7b4486b1a28dd19d9904faa407db40a6dc"
+    },
+    "/data2/yb/paper/05_reproduction/external_repos/code_references/erc_task_modules/conv-emotion/COSMIC/feature-extraction/vocab.bpe": {
+      "bytes": 456318,
+      "sha256": "1ce1664773c50f3e0cc8842619a93edc4624525b728b188a9e0be33b7726adc5"
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session1/dialog/transcriptions/Ses01F_impro01.txt": {
+      "sha256": "3e121636a2898e2804f4a33eb34fc02d3d8c707aafddcb22389157858dcbe6e2",
+      "bytes": 2916
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session1/dialog/transcriptions/Ses01F_impro02.txt": {
+      "sha256": "15d22d962cef8e6f227682bf9a2aa7b27ab15521209e22fc7471fb7826402c54",
+      "bytes": 3253
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session1/dialog/transcriptions/Ses01F_impro03.txt": {
+      "sha256": "c6f73fa806fbc6922d03c5dc9ef7e1a00bf793e1a806b3c439c13a8ffb1a8abc",
+      "bytes": 4251
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session1/dialog/transcriptions/Ses01F_impro04.txt": {
+      "sha256": "abccb8992ef8471a4f21369a2a25b59a36d97bf14e0e91e37dc445a0402a18e6",
+      "bytes": 6273
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session1/dialog/transcriptions/Ses01F_impro05.txt": {
+      "sha256": "95c53d72aa5abcd5eee9939f2746feaf732ca10573e58ecb8e52c463afb1c2a8",
+      "bytes": 6697
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session1/dialog/transcriptions/Ses01F_impro06.txt": {
+      "sha256": "ced1804727ac2c741461be4d563175e7f36940b740557f45400f69a2f09c54be",
+      "bytes": 5100
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session1/dialog/transcriptions/Ses01F_impro07.txt": {
+      "sha256": "4908f698a40f1756252d9ad332c1287694eedd8b9868e73a73fa18d9518726d1",
+      "bytes": 4143
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session1/dialog/transcriptions/Ses01F_script01_1.txt": {
+      "sha256": "50d6bbb4f2ae1e6faa97531635fb866ceb8ad1a9d3931a36137cff77f0520e49",
+      "bytes": 9413
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session1/dialog/transcriptions/Ses01F_script01_2.txt": {
+      "sha256": "df234570ff04cd4ec32ab01cd6fd43fdb73d7c456e408f5c75e9d7a7efb54276",
+      "bytes": 3489
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session1/dialog/transcriptions/Ses01F_script01_3.txt": {
+      "sha256": "b1397dd97f30096dc7e0635cb4e560980ce318e378b118f9963d65fa14cd5a36",
+      "bytes": 7613
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session1/dialog/transcriptions/Ses01F_script02_1.txt": {
+      "sha256": "55d36e408c584ea99f4f5d26d302145a0c77f567c5eb2833bdfb465f9d961d2e",
+      "bytes": 8041
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session1/dialog/transcriptions/Ses01F_script02_2.txt": {
+      "sha256": "4911fa4f3e19881005f5254355d115b81917b86cf776a56938c5bc0c1bf913c9",
+      "bytes": 9985
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session1/dialog/transcriptions/Ses01F_script03_1.txt": {
+      "sha256": "a771e16dc30d6b7210c789ca356a9d453a842132c50d7c9999d29744d8ff2ff5",
+      "bytes": 6851
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session1/dialog/transcriptions/Ses01F_script03_2.txt": {
+      "sha256": "c4cd7166fc4149de430e046ef7b61121fab7b4f2ce109b179797e2c2f6de6f4f",
+      "bytes": 8106
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session1/dialog/transcriptions/Ses01M_impro01.txt": {
+      "sha256": "7d17b01981b515e68a5f429bfeb34d39735cf6aa1a48b2dd8869c9ff491f2045",
+      "bytes": 5755
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session1/dialog/transcriptions/Ses01M_impro02.txt": {
+      "sha256": "e241b709779e2dda760d9a7ff74fd566c7e94ad79614d293e3d5b0a8d781914c",
+      "bytes": 3456
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session1/dialog/transcriptions/Ses01M_impro03.txt": {
+      "sha256": "a53f11cf4aa01cf3d189834366d451c3d5501cebac9f4a92983e1613b370a597",
+      "bytes": 5518
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session1/dialog/transcriptions/Ses01M_impro04.txt": {
+      "sha256": "b210e9ff1cb91dcf73e59207de28e76a2a905e8219988be2ec7f69f193c6da47",
+      "bytes": 5215
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session1/dialog/transcriptions/Ses01M_impro05.txt": {
+      "sha256": "b4dcae6891bc49a9744fc7ce7239cdd6ffdba179b613fe55e65acf2231a99c77",
+      "bytes": 6554
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session1/dialog/transcriptions/Ses01M_impro06.txt": {
+      "sha256": "8bdedcbc5a76372ab81751730bf90ff0b341855c3afbdb7179cd07d11a493235",
+      "bytes": 4705
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session1/dialog/transcriptions/Ses01M_impro07.txt": {
+      "sha256": "82b39852e2800cb0be2512ba28f1ef7a79ec65647ce0da00efa4e699e07aed19",
+      "bytes": 7453
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session1/dialog/transcriptions/Ses01M_script01_1.txt": {
+      "sha256": "a65785897a030d6dd651f2adac4bb1fd3d7f534950f23db033ff4273f98cbfa6",
+      "bytes": 8934
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session1/dialog/transcriptions/Ses01M_script01_2.txt": {
+      "sha256": "ec519562d5948d0cc8e78491bef6eb8048731f21963aa4ce7051cde084d4655c",
+      "bytes": 3354
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session1/dialog/transcriptions/Ses01M_script01_3.txt": {
+      "sha256": "2d11dfc99051e919db632e7a134ee645f7ab05abaf2379437a10616ccdb3d70a",
+      "bytes": 7465
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session1/dialog/transcriptions/Ses01M_script02_1.txt": {
+      "sha256": "7948ac81f788ce75907d7fd4ac11a3f1818e4aa01807a93f828cd83dfa0709c5",
+      "bytes": 8107
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session1/dialog/transcriptions/Ses01M_script02_2.txt": {
+      "sha256": "ef12b827558818323f26a0e78e957690e0c0bf4a5b8b1cfbe4cf254293c11001",
+      "bytes": 10439
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session1/dialog/transcriptions/Ses01M_script03_1.txt": {
+      "sha256": "d7d58754c12786fc9d237653d0d728d64ca42a7a6dc5db5b12d3343abff52297",
+      "bytes": 7449
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session1/dialog/transcriptions/Ses01M_script03_2.txt": {
+      "sha256": "d1caba916ae037dada7cdd2c82e6dbbf87ea6bc393bbf2b23b56a82afd725c51",
+      "bytes": 8298
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session2/dialog/transcriptions/Ses02F_impro01.txt": {
+      "sha256": "6d1dfd8dbd9504632f8b2683e84f56f953642b0f04860d71d8640b510c342c89",
+      "bytes": 6045
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session2/dialog/transcriptions/Ses02F_impro02.txt": {
+      "sha256": "3508e3155f0f97ed36f29e15d3f2d0913b566b6ae21ff88de2f7de726cc036cf",
+      "bytes": 3498
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session2/dialog/transcriptions/Ses02F_impro03.txt": {
+      "sha256": "8e2f74aa2309959d4f5e85e7e2e5e640842fd54a96bbbd5cbede46e5dc4a0120",
+      "bytes": 7107
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session2/dialog/transcriptions/Ses02F_impro04.txt": {
+      "sha256": "b9029a62edb29993a8064bea9030d609f35adee41bf0d9b23e09e63ad7472303",
+      "bytes": 6570
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session2/dialog/transcriptions/Ses02F_impro05.txt": {
+      "sha256": "ecf78ad9da3d7bc059b1b3c0d08029c6f1dc6b185e7ca238436a8895cc1be75f",
+      "bytes": 6291
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session2/dialog/transcriptions/Ses02F_impro06.txt": {
+      "sha256": "a4dde74a38ce39f087072f726df3b4d4bee254e81e17ab620982fdc7e8c30f76",
+      "bytes": 3569
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session2/dialog/transcriptions/Ses02F_impro07.txt": {
+      "sha256": "c52c045d011fd2dda1d0cd28b0e0aff2592c541fc5e5abca43fae54a87ab6b95",
+      "bytes": 7381
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session2/dialog/transcriptions/Ses02F_impro08.txt": {
+      "sha256": "1b0897f20b9890dd9442412e1212dc0e19d2e6cd3175545571f696c77328b928",
+      "bytes": 6169
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session2/dialog/transcriptions/Ses02F_script01_1.txt": {
+      "sha256": "7ed62d5f2d15b7f6b6391668bf8647d74017cc6207f03ea6652909909c9d2d91",
+      "bytes": 9544
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session2/dialog/transcriptions/Ses02F_script01_2.txt": {
+      "sha256": "0fb07e8c4709d93a43a619ec273201c19703d4dea923ba5fe8b4d8c84b281d9d",
+      "bytes": 3720
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session2/dialog/transcriptions/Ses02F_script01_3.txt": {
+      "sha256": "7f0dcf6b35b71173d1efd7fff692f4eed1da9b20aeac633df027db3b06418d3c",
+      "bytes": 7477
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session2/dialog/transcriptions/Ses02F_script02_1.txt": {
+      "sha256": "f4753d3461ffc3f1969581abe6d30a4dd7177a69a6800aaf5be964f3081fe11f",
+      "bytes": 7733
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session2/dialog/transcriptions/Ses02F_script02_2.txt": {
+      "sha256": "1038bf82878cdc4f6a092dd675f7ebc10f069940124eefb8459ed7357a07c2e0",
+      "bytes": 10197
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session2/dialog/transcriptions/Ses02F_script03_1.txt": {
+      "sha256": "4459d8a2a1524d76371d4e5a22608f37e5af6f17c4177139d38398bf33d04240",
+      "bytes": 6558
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session2/dialog/transcriptions/Ses02F_script03_2.txt": {
+      "sha256": "bf95643557c23e748d2bb14750ebc4ca010d26ff6069b1167463f307ca510d89",
+      "bytes": 8524
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session2/dialog/transcriptions/Ses02M_impro01.txt": {
+      "sha256": "f30d1e87a846ba4a18aabac0265fab4551028ef5754dc9a5ff2dae658043a384",
+      "bytes": 5016
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session2/dialog/transcriptions/Ses02M_impro02.txt": {
+      "sha256": "8c00db3a7bf5eb77629b66b25818ee58467d9a18f617947d8d085a584ddae522",
+      "bytes": 3644
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session2/dialog/transcriptions/Ses02M_impro03.txt": {
+      "sha256": "2211917f4d65c77f38df634c4001ae0b12d79ac2bd393d0235be1f6550adacd3",
+      "bytes": 5798
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session2/dialog/transcriptions/Ses02M_impro04.txt": {
+      "sha256": "574b2cae8e367cc2d2312527016286258be2ff710ded56833d54e011f05fa51d",
+      "bytes": 5544
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session2/dialog/transcriptions/Ses02M_impro05.txt": {
+      "sha256": "1b556426de7060d7ad5a66e8b7ba93ac12853dba1e988a99783baba22070fd8e",
+      "bytes": 7074
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session2/dialog/transcriptions/Ses02M_impro06.txt": {
+      "sha256": "51193821e6bc76ef2d1ce81599864ca0ff49811af223d030b0a9382f0fb463a6",
+      "bytes": 3898
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session2/dialog/transcriptions/Ses02M_impro07.txt": {
+      "sha256": "c4a4b0eb3b329d78d887ef46eb5f73d540a3e2f80dd44f2d2a075f12c095e501",
+      "bytes": 6256
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session2/dialog/transcriptions/Ses02M_impro08.txt": {
+      "sha256": "982cb4de03bce9d9efe34caaf29edc5e67ea9625a8d858faebb524237c96a807",
+      "bytes": 7270
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session2/dialog/transcriptions/Ses02M_script01_1.txt": {
+      "sha256": "6bc9c0568fdb1f2ab5f22f2436b506490f66b6ae6b6d3b420b6a681d0b4078e1",
+      "bytes": 9294
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session2/dialog/transcriptions/Ses02M_script01_2.txt": {
+      "sha256": "6b2a2499a652f2e73825e7b7959d28c057a5be1cbd96e5278a92aaff15e7421a",
+      "bytes": 3637
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session2/dialog/transcriptions/Ses02M_script01_3.txt": {
+      "sha256": "35ae2684daffba3395e2f8673e72da903571441f79d285a5d76bf6b080087d3d",
+      "bytes": 7455
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session2/dialog/transcriptions/Ses02M_script02_1.txt": {
+      "sha256": "679553b776a7d69761ab1202dafd5e44d3efb842ee28700e4260214f440f73c4",
+      "bytes": 7840
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session2/dialog/transcriptions/Ses02M_script02_2.txt": {
+      "sha256": "777dddfb40840ad9a2031650bb5bebefa0634e0ee2a0b4839840d16611b67387",
+      "bytes": 10173
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session2/dialog/transcriptions/Ses02M_script03_1.txt": {
+      "sha256": "fdb4b27d90dd4bad9306a42efa5bb5cdf4355ecb891a441b30335821d94588b3",
+      "bytes": 6332
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session2/dialog/transcriptions/Ses02M_script03_2.txt": {
+      "sha256": "2498c84db1f64db97f980ba1204c37f294b8e29fa9c97d4d3781b0de3924c439",
+      "bytes": 8364
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session3/dialog/transcriptions/Ses03F_impro01.txt": {
+      "sha256": "57b93ca2f88b4e5c036bd117e8e2fa537471eca0820eb0fe049c74ab048c9387",
+      "bytes": 2445
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session3/dialog/transcriptions/Ses03F_impro02.txt": {
+      "sha256": "997995e3ced0ca14fe4115db420db9db30ad98e16a64ed162e5054f482813714",
+      "bytes": 6707
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session3/dialog/transcriptions/Ses03F_impro03.txt": {
+      "sha256": "5a1aa2ede8c1e3dbb9ec48a80d4d44dec41cb93c271b7be1d6f1a23acfdd547c",
+      "bytes": 4809
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session3/dialog/transcriptions/Ses03F_impro04.txt": {
+      "sha256": "56fb7c539cd96a41a73ac558bca1d4e70689fc68b0e357f0257b96ec9e717679",
+      "bytes": 4667
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session3/dialog/transcriptions/Ses03F_impro05.txt": {
+      "sha256": "f90912db737e663898786118bd36b6c53274cc3d37901f08e7bb67f6dc58c52e",
+      "bytes": 4339
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session3/dialog/transcriptions/Ses03F_impro06.txt": {
+      "sha256": "f72b2e46fddc977faf75c30ae11ea37ee66ad86bc95031e5cc0471186c7fad9c",
+      "bytes": 4478
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session3/dialog/transcriptions/Ses03F_impro07.txt": {
+      "sha256": "bf9e6a37b461dd8059a6eddd4a818df6f5abaea7f7cae09b65ec6ac60e130d1d",
+      "bytes": 6194
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session3/dialog/transcriptions/Ses03F_impro08.txt": {
+      "sha256": "0b702f407a90ae2a497571dfcf8b6df7fbf766af7d4bb2646589fe6615621eb6",
+      "bytes": 5810
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session3/dialog/transcriptions/Ses03F_script01_1.txt": {
+      "sha256": "637ef4383c199de0c5bfb8f0d7bf9733126c76249949ac35599f5fff32902641",
+      "bytes": 10374
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session3/dialog/transcriptions/Ses03F_script01_2.txt": {
+      "sha256": "b76ca4029566bc3ae1e1dc0ffd99411f85c8bd192b59a63f3c0d6ec3e3ce2d97",
+      "bytes": 3731
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session3/dialog/transcriptions/Ses03F_script01_3.txt": {
+      "sha256": "9d06abc2d68143b5319e803da0a00b7c7e70ae81582f3b4117f9c3ae1eeb224c",
+      "bytes": 8290
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session3/dialog/transcriptions/Ses03F_script02_1.txt": {
+      "sha256": "5fbde464feca00f3f1f1391fe7b57d7621d418e3512e9c24f40c7b403e334572",
+      "bytes": 8358
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session3/dialog/transcriptions/Ses03F_script02_2.txt": {
+      "sha256": "59032135549c8131f9a98e6a60dfbeb7cdbe8839b54f4e22e6eaf0adc6daaf31",
+      "bytes": 10015
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session3/dialog/transcriptions/Ses03F_script03_1.txt": {
+      "sha256": "7f8f5d650c776c3439224e4ed746e8dc4608ba258f9998b0594b31faae715e8b",
+      "bytes": 6247
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session3/dialog/transcriptions/Ses03F_script03_2.txt": {
+      "sha256": "85ad8191402829d34de140dae33cdf9b7e6442dff5c2142367e65808f4d0972f",
+      "bytes": 8479
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session3/dialog/transcriptions/Ses03M_impro01.txt": {
+      "sha256": "34c003d93e901bd0624ff5a0581ebd5d6866599d049a1e4b572afde4d9afe523",
+      "bytes": 5614
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session3/dialog/transcriptions/Ses03M_impro02.txt": {
+      "sha256": "9e4487e0e2699f7d715f3c74424c519a550dba97f35b50ddbc2f29a67877a31e",
+      "bytes": 6190
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session3/dialog/transcriptions/Ses03M_impro03.txt": {
+      "sha256": "f218b58f4df4eab5efd53e02228efc5446b7352f4a5b0d932cbe012390cd8b8d",
+      "bytes": 7829
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session3/dialog/transcriptions/Ses03M_impro04.txt": {
+      "sha256": "e0463a3c9f844da2c6509561f5df5d627ba08f5637629f6d1b12054c6c5c1baa",
+      "bytes": 8160
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session3/dialog/transcriptions/Ses03M_impro05a.txt": {
+      "sha256": "bacc7daf68b28375c2653702483443e0017c8c95d4d485e22b68dfd1eef625ce",
+      "bytes": 5391
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session3/dialog/transcriptions/Ses03M_impro05b.txt": {
+      "sha256": "6e53cdb39bb4719cdc9e481147e6a8521660607490c1264140dce39756eeadfe",
+      "bytes": 7099
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session3/dialog/transcriptions/Ses03M_impro06.txt": {
+      "sha256": "b69f5a9d37161c36b269a0280b5ce32371805e28817bb5d1f9093178c9b81233",
+      "bytes": 4178
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session3/dialog/transcriptions/Ses03M_impro07.txt": {
+      "sha256": "aac24968009c8be59af49c49bfa175bfefe491162250d8bbf6e382840f0cd29c",
+      "bytes": 4695
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session3/dialog/transcriptions/Ses03M_impro08a.txt": {
+      "sha256": "9c99e26e1268fa58de5b1612ca1d32b3ac68b0e1563d1d57ba25adacb20b740d",
+      "bytes": 8132
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session3/dialog/transcriptions/Ses03M_impro08b.txt": {
+      "sha256": "063194ed98c3617644387bfe98bb2d3059c1dc5fa3cd28ba34d35e020aeae211",
+      "bytes": 5442
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session3/dialog/transcriptions/Ses03M_script01_1.txt": {
+      "sha256": "f9fd9f9e6e27e1feebc06b42d6a500bc6d72b51fab1154c045558961e01ceee8",
+      "bytes": 10177
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session3/dialog/transcriptions/Ses03M_script01_2.txt": {
+      "sha256": "6c5f00949412a1540bf00053430f963e05f12d29e56579be2437ae318a79cabd",
+      "bytes": 4026
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session3/dialog/transcriptions/Ses03M_script01_3.txt": {
+      "sha256": "ea385e79fd3e4cdba4a391622baa86cbea0004cfb31ce6adeefe54740ad1f281",
+      "bytes": 8296
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session3/dialog/transcriptions/Ses03M_script02_1.txt": {
+      "sha256": "ff7292cfe1caa8f73d313c7e7cf0b29e93b8dabae6e15d3baec5ffcbf7d31647",
+      "bytes": 8037
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session3/dialog/transcriptions/Ses03M_script02_2.txt": {
+      "sha256": "cd35e19e354230d981bd1f667ef91488afafa8a070707a9f7c47ce7675487cb6",
+      "bytes": 9867
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session3/dialog/transcriptions/Ses03M_script03_1.txt": {
+      "sha256": "2e7f9958860194822eef02beb8cf3c30f3aefe25111d6a7db5ac678147d2dd79",
+      "bytes": 6896
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session3/dialog/transcriptions/Ses03M_script03_2.txt": {
+      "sha256": "1c5986d25cbc9af92737cf12477343599c169c20039293d49543974150861a29",
+      "bytes": 8735
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session4/dialog/transcriptions/Ses04F_impro01.txt": {
+      "sha256": "ff954c9330b2d86b588f61ef6f96843f68b6f485826a78328b00bc185e905c00",
+      "bytes": 5708
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session4/dialog/transcriptions/Ses04F_impro02.txt": {
+      "sha256": "6a930932d3fca80614df21913e2c54053dea88a7ff30635bc885b791b4466b56",
+      "bytes": 5570
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session4/dialog/transcriptions/Ses04F_impro03.txt": {
+      "sha256": "30454d4fc6e0d35ff69f9092681ff04bbbc291301998a084e89315542e55022a",
+      "bytes": 9439
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session4/dialog/transcriptions/Ses04F_impro04.txt": {
+      "sha256": "9d47fcdff8cdfc33568bbc84d408ba3fcc481ed6c5517a9720fdc0ba8a48fed7",
+      "bytes": 7411
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session4/dialog/transcriptions/Ses04F_impro05.txt": {
+      "sha256": "43a416787983226b88f139f4d29828a1d6650816d7688d9ee013f0803cd6183a",
+      "bytes": 5705
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session4/dialog/transcriptions/Ses04F_impro06.txt": {
+      "sha256": "ad8f6e0a26105c2110baba32fd9fc3cd9cf72abfc5284067bbe1dfbe6c157f03",
+      "bytes": 3345
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session4/dialog/transcriptions/Ses04F_impro07.txt": {
+      "sha256": "9d6d8355fbabe4e54b952e0d1de2bc4fee1429a2799b11e15ae5ca136e57114e",
+      "bytes": 14405
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session4/dialog/transcriptions/Ses04F_impro08.txt": {
+      "sha256": "6bfa0fa2f74f14d7280544a7f5b1e5ac13320b545e12fc7be23bf7cc1e230fc1",
+      "bytes": 6807
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session4/dialog/transcriptions/Ses04F_script01_1.txt": {
+      "sha256": "b5e0850c151c35b76134d3444608b122b44a364004f428241fe4004ba5d17286",
+      "bytes": 9445
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session4/dialog/transcriptions/Ses04F_script01_2.txt": {
+      "sha256": "3ddb6d8c27965a0524457f2bf9d5dcdb9f46e23bcff96fe695235cbe7db1b5bd",
+      "bytes": 3821
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session4/dialog/transcriptions/Ses04F_script01_3.txt": {
+      "sha256": "3822d5029c6a70d7f0550de75a64d78947ded2bd68985e6dccc5c74cbffaf4b2",
+      "bytes": 7718
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session4/dialog/transcriptions/Ses04F_script02_1.txt": {
+      "sha256": "3e95374e3e43943e6e5e614f886861bff72134772141e121b12fb8474c7c183a",
+      "bytes": 7743
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session4/dialog/transcriptions/Ses04F_script02_2.txt": {
+      "sha256": "f7d180f0fca099d6068991ae8a39b7592373d0616ecd2d2a4bdbf97eefa00678",
+      "bytes": 10755
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session4/dialog/transcriptions/Ses04F_script03_1.txt": {
+      "sha256": "4e12efeb5f3ccf53579e38223d06acf903706a72f79c0f3413fc8c56ef1891f6",
+      "bytes": 6658
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session4/dialog/transcriptions/Ses04F_script03_2.txt": {
+      "sha256": "f0871052416beff429acf0d83687d7777231812921cbd3c09cd5106ec07a0290",
+      "bytes": 8358
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session4/dialog/transcriptions/Ses04M_impro01.txt": {
+      "sha256": "7bc1fe6530fd46416d2e9471691bc81c5fbe108d2a64cbfe7ce1c5cc7e4e607b",
+      "bytes": 5409
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session4/dialog/transcriptions/Ses04M_impro02.txt": {
+      "sha256": "0a8f0cc89867cb7d8bc2f70d46868eccbcc8c0665543f9911227d40e235c81ee",
+      "bytes": 7722
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session4/dialog/transcriptions/Ses04M_impro03.txt": {
+      "sha256": "5e36eadeb3fdae691a09fc2779960fb81b1b42542c1931ef9a3d9e3115cd06b7",
+      "bytes": 7023
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session4/dialog/transcriptions/Ses04M_impro04.txt": {
+      "sha256": "c8d72a55e2b54746c68f5d32cc389880a3179e5477d80ebb2a75355fcc44b233",
+      "bytes": 5575
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session4/dialog/transcriptions/Ses04M_impro05.txt": {
+      "sha256": "13ee63c997d575267bc817f8ab08209f51b018795ba0607c95b60100d7c246cc",
+      "bytes": 9715
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session4/dialog/transcriptions/Ses04M_impro06.txt": {
+      "sha256": "48ded1d53754ed4a785586d34bf54758fa53038b7c7c8bfb5710295d456b0cac",
+      "bytes": 4137
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session4/dialog/transcriptions/Ses04M_impro07.txt": {
+      "sha256": "1d7de3c02644b7a1fa87b6813281925a9f8117d93ae0c92dc15bba544132742d",
+      "bytes": 8455
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session4/dialog/transcriptions/Ses04M_impro08.txt": {
+      "sha256": "ad7f718618a0b3362b3595c6b8ba9569ca4f295f558395a8bb92611bbf67bb35",
+      "bytes": 6625
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session4/dialog/transcriptions/Ses04M_script01_1.txt": {
+      "sha256": "85b59d49cb5c04b172aab97c5cc50b0f7c4abc409a358ad985dc36f480dfb165",
+      "bytes": 9295
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session4/dialog/transcriptions/Ses04M_script01_2.txt": {
+      "sha256": "8132abf9b3fb3ec20a99b8cdc5b66600c77949a8ba3358383ac3b468f8e6f4f5",
+      "bytes": 3944
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session4/dialog/transcriptions/Ses04M_script01_3.txt": {
+      "sha256": "8a055739fc3a1eaf332b1b3a94070b5ebf73b5097eb55db785b21c3f06e6a4df",
+      "bytes": 7166
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session4/dialog/transcriptions/Ses04M_script02_1.txt": {
+      "sha256": "5b07228f9a8c136a4f951902d9aeb931f36eb13d461555ee4e04ad6e35e3e12d",
+      "bytes": 7396
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session4/dialog/transcriptions/Ses04M_script02_2.txt": {
+      "sha256": "e3311c9a4674d2ced05d67a48e74fe401382ebbb4d59f1dab3b439b58ad6f063",
+      "bytes": 9289
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session4/dialog/transcriptions/Ses04M_script03_1.txt": {
+      "sha256": "842a103899aa77266a3cd46918df19d6e67e09e74176f6de180db15f266ca94c",
+      "bytes": 6537
+    },
+    "/data2/yb/paper/IEMOCAP_extract/IEMOCAP_full_release/Session4/dialog/transcriptions/Ses04M_script03_2.txt": {
+      "sha256": "9b2a294905730f1275f771279320d290d7641c26ab229c829449855b0f6a6b15",
+      "bytes": 9713
+    },
+    "/data2/yb/paper/M3NET/ERC_features.zip": {
+      "bytes": 514504220,
+      "sha256": "716e24a9852d2babfcd7bab977b94fe0a59b78aa3f8a9ab568215e1236f8b627"
+    },
+    "/data2/yb/paper/feature_sources/mmalign_20261017/dev_sent_emo.csv": {
+      "sha256": "2e89c6f8aa182d6f62f8c6331aece905ac7273ca4999660bfb5213e1d0370c1c",
+      "bytes": 121640
+    },
+    "/data2/yb/paper/feature_sources/mmalign_20261017/train_sent_emo.csv": {
+      "sha256": "d2fa2d6529cf03cac2989efec05c9b27d8fd2f4c8fc5974c7ae88aa537fa02db",
+      "bytes": 1119290
+    },
+    "CMERC/canonical_split/canonical_split_manifest.json": {
+      "sha256": "f691929b5daf2ddce560ce7533dfdea4f005725a5b5427a113100024a0a867e2",
+      "bytes": 60625
+    },
+    "CMERC/canonical_split/split_verification.json": {
+      "sha256": "e48d48276a184366f98abb660bf4ab20827621335405160f29bfe9e5202ac9ff",
+      "bytes": 4631
+    },
+    "CMERC/data/IEMOCAP_features.pkl": {
+      "sha256": "ceb5cc9a45d1792998438e27f86a12642320aa6315546e4425316140ea503fb3",
+      "bytes": 72216498,
+      "resolved_path": "/data2/yb/paper/05_reproduction/external_repos/CMERC/data/IEMOCAP_features.pkl"
+    },
+    "CMERC/data/MELD_features_raw1.pkl": {
+      "sha256": "d043b3ec1813c8917e2067af01e933ff0892d33d19d93595098aaf88c4b200b0",
+      "bytes": 88193675,
+      "resolved_path": "/data2/yb/paper/05_reproduction/external_repos/CMERC/data/MELD_features_raw1.pkl"
+    },
+    "CMERC/data/iemocap_features_roberta.pkl": {
+      "sha256": "4bd60c581a5b7c70e217e18439f741b191605fbd6f2cf4dc1a6dcb7fcaa18f06",
+      "bytes": 124438886,
+      "resolved_path": "/data2/yb/paper/05_reproduction/external_repos/CMERC/data/iemocap_features_roberta.pkl"
+    },
+    "CMERC/data/meld_features_roberta.pkl": {
+      "sha256": "58b2bdadc2eaec6abb40ac0cb3ffa3f31e929d636ece8197aecf1ca373a92951",
+      "bytes": 229654413,
+      "resolved_path": "/data2/yb/paper/05_reproduction/external_repos/CMERC/data/meld_features_roberta.pkl"
+    },
+    "CMERC/experiments/xp_caldist_behavioral_calibration/xp04_random_feature_behavior_calibration/raw_data_pilot/20261117T010744Z/AUDIO_300D_PARITY_REPORT.md": {
+      "bytes": 7912,
+      "sha256": "293d96ba916bc5300d4627341430124b6e526514ef3ff6287b0c3938307de2d3"
+    },
+    "CMERC/experiments/xp_caldist_behavioral_calibration/xp04_random_feature_behavior_calibration/raw_data_pilot/20261117T010744Z/BC_LSTM_RECOVERY_REPORT.md": {
+      "bytes": 9592,
+      "sha256": "3e3e7ea8eea82eaa757c6f6b99a76920cfd329aa3220c93d4801356cfa2e4b3d"
+    },
+    "CMERC/experiments/xp_caldist_behavioral_calibration/xp04_random_feature_behavior_calibration/raw_data_pilot/20261117T010744Z/MELD_OFFICIAL_PACKAGE_AUDIT.md": {
+      "bytes": 5132,
+      "sha256": "4f049fd99118e57479d0176bfaac97faca2d761197be132ec5b7e848625b9880"
+    },
+    "CMERC/experiments/xp_caldist_behavioral_calibration/xp04_random_feature_behavior_calibration/raw_data_pilot/20261117T010744Z/README.md": {
+      "bytes": 1996,
+      "sha256": "8d6941ef31cf1bce128b9c45e09a71b094d3c4d53a9971a180f70e76bd68b122"
+    },
+    "CMERC/experiments/xp_caldist_behavioral_calibration/xp04_random_feature_behavior_calibration/raw_data_pilot/20261117T014409Z/FINAL_AUDIO_RECOVERY_DECISION.md": {
+      "bytes": 3172,
+      "sha256": "c5f43b17ec9739ae4d2f04a17b951bd6354cf9b874fdf43c302f2eb18fd5e2cb"
+    },
+    "CMERC/experiments/xp_caldist_behavioral_calibration/xp04_random_feature_behavior_calibration/raw_data_pilot/20261117T014409Z/IEMOCAP_IS10_RECOVERY.md": {
+      "bytes": 10763,
+      "sha256": "3731362df5726f76b373cafab6c3c99303917a8ae31e78cb00ab8af9e8df628c"
+    },
+    "CMERC/experiments/xp_caldist_behavioral_calibration/xp04_random_feature_behavior_calibration/raw_data_pilot/20261117T014409Z/MELD_AUDIO_SELECTOR_RECOVERY.md": {
+      "bytes": 11697,
+      "sha256": "a62045a0d88cff718e13ff6e3d1dc63fed873d15ac2092295294c57174593b88"
+    },
+    "CMERC/experiments/xp_caldist_behavioral_calibration/xp04_random_feature_behavior_calibration/raw_data_pilot/20261117T014409Z/OPENSMILE_CONFIG_VERSION_COMPARISON.md": {
+      "bytes": 11163,
+      "sha256": "619630da7573211c3da3cea91a9ec982e0e9329d7a449a957ff1f07cec8fd59c"
+    },
+    "CMERC/experiments/xp_caldist_behavioral_calibration/xp04_random_feature_behavior_calibration/raw_data_pilot/20261117T053929Z/FINAL_TEXT_RECOVERY_DECISION.md": {
+      "bytes": 3204,
+      "sha256": "82bfe4c3d9e58769c3ad1a62112d91ea683f41db7843d8570d40c3f00e645bdd"
+    },
+    "CMERC/experiments/xp_caldist_behavioral_calibration/xp04_random_feature_behavior_calibration/raw_data_pilot/20261117T053929Z/ROBERTA_SOURCE_RECOVERY.md": {
+      "bytes": 7690,
+      "sha256": "0b03a7638cd722ad9962f8c7659b1ddcf6da220208bdec310909f550316b9e8b"
+    },
+    "experiments/xp_caldist_behavioral_calibration/xp04_random_feature_behavior_calibration/raw_data_pilot/20261117T010744Z/provenance/audio_300d_comparison.json": {
+      "bytes": 23082,
+      "sha256": "ac4a3af1129b92b97c1c562c2e8fef0eda44e0057c99f38bf56a1b9b5ad709f5"
+    },
+    "experiments/xp_caldist_behavioral_calibration/xp04_random_feature_behavior_calibration/raw_data_pilot/20261117T010744Z/provenance/bclstm_recovery.json": {
+      "bytes": 47564,
+      "sha256": "523367bd64006bb2c2d656e549ef0fc29b2e2d841c7e205c60affaaa8ef2b649"
+    },
+    "experiments/xp_caldist_behavioral_calibration/xp04_random_feature_behavior_calibration/raw_data_pilot/20261117T014409Z/provenance/opensmile_source_manifest.json": {
+      "bytes": 48187,
+      "sha256": "15cf5a7605a1426e05108e99978cce5828116cf3170632646d709abdc2161e81"
+    },
+    "experiments/xp_caldist_behavioral_calibration/xp04_random_feature_behavior_calibration/raw_data_pilot/20261117T014409Z/sources/iemocap/iemocap_original.pdf": {
+      "bytes": 1538161,
+      "sha256": "c9301ff323a269e05c03f488751fa0c1140440fcb41b0266c268d88dc1f6ee4a"
+    },
+    "experiments/xp_caldist_behavioral_calibration/xp04_random_feature_behavior_calibration/raw_data_pilot/20261117T014409Z/sources/iemocap/m3net_issue4_comments.json": {
+      "bytes": 1746,
+      "sha256": "c300c8adafd8c38a66efcf7f458cd54267f2cfd4b88627a3ca6329122e0cddd7"
+    },
+    "experiments/xp_caldist_behavioral_calibration/xp04_random_feature_behavior_calibration/raw_data_pilot/20261117T014409Z/sources/iemocap/m3net_main.pdf": {
+      "bytes": 786454,
+      "sha256": "2fb2972c46e24e6010b97b92768d095937ece557bd9fa804ec027a028f2c623d"
+    },
+    "experiments/xp_caldist_behavioral_calibration/xp04_random_feature_behavior_calibration/raw_data_pilot/20261117T014409Z/sources/iemocap/m3net_supp.pdf": {
+      "bytes": 189958,
+      "sha256": "088844e1d0d255fb40a5525c28aef4fad9f3b9fb1e713a3c601c7dfce180b02b"
+    },
+    "experiments/xp_caldist_behavioral_calibration/xp04_random_feature_behavior_calibration/raw_data_pilot/20261117T014409Z/sources/iemocap/mmgcn_main.pdf": {
+      "bytes": 854422,
+      "sha256": "a5fdf9b0a784a8d8cee58ed91e4c029de0a7b4644d8bed503bda93caf3113ac6"
+    },
+    "experiments/xp_caldist_behavioral_calibration/xp04_random_feature_behavior_calibration/raw_data_pilot/20261117T014409Z/sources/meld/meld_arxiv_v1.pdf": {
+      "bytes": 2427259,
+      "sha256": "e372d580e19e053a4da50205b12fa120dd0222b59e795e6cd2ef19d8b4b2c541"
+    },
+    "experiments/xp_caldist_behavioral_calibration/xp04_random_feature_behavior_calibration/raw_data_pilot/20261117T014409Z/sources/meld/meld_arxiv_v5.pdf": {
+      "bytes": 2981335,
+      "sha256": "f17bc6e342c6ea8a1b3d6607cf096b4a753dcbc21122c3de134035d332312def"
+    },
+    "experiments/xp_caldist_behavioral_calibration/xp04_random_feature_behavior_calibration/raw_data_pilot/20261117T014409Z/sources/meld/relevant_issue_evidence.json": {
+      "bytes": 5962,
+      "sha256": "abc58ccca06f7a6dcd67f5ae0dafaaf7e0c910376c1261099d55a30824b731b4"
+    },
+    "sources/CMERC_ACMMM2024.pdf": {
+      "sha256": "8b4133721eb6020eadc470ad15b6337ee2c06772404dd34f29dc4364351905e0",
+      "bytes": 3917529
+    }
+  },
+  "pinned_upstream_objects": {
+    "AIM3-RUC/MEmoBert:preprocess/MELD/baseline/make_torch_denseface.py": {
+      "url": "https://raw.githubusercontent.com/AIM3-RUC/MEmoBert/424af0bd9851ea831d0625df8010a8c931d8d26f/preprocess/MELD/baseline/make_torch_denseface.py",
+      "sha256": "692e2d966a8118c2a261e321fa3208a5605d78ca663751d78fb93350140c87e1",
+      "git_commit": "424af0bd9851ea831d0625df8010a8c931d8d26f",
+      "git_path": "preprocess/MELD/baseline/make_torch_denseface.py"
+    },
+    "AIM3-RUC/MEmoBert:preprocess/MELD/extract_denseface_comparE.py": {
+      "url": "https://raw.githubusercontent.com/AIM3-RUC/MEmoBert/424af0bd9851ea831d0625df8010a8c931d8d26f/preprocess/MELD/extract_denseface_comparE.py",
+      "sha256": "cea9e9d8f52bcc16b90e781f8043ce0a5e842c383f57f582755a49c5413ca082",
+      "git_commit": "424af0bd9851ea831d0625df8010a8c931d8d26f",
+      "git_path": "preprocess/MELD/extract_denseface_comparE.py"
+    },
+    "AIM3-RUC/MEmoBert:preprocess/iemocap/extract_feats.py": {
+      "url": "https://raw.githubusercontent.com/AIM3-RUC/MEmoBert/424af0bd9851ea831d0625df8010a8c931d8d26f/preprocess/iemocap/extract_feats.py",
+      "sha256": "7a8a85204d595527527672bf3112f063ac61f213a3e5820e26496e94365b820b",
+      "git_commit": "424af0bd9851ea831d0625df8010a8c931d8d26f",
+      "git_path": "preprocess/iemocap/extract_feats.py"
+    },
+    "AIM3-RUC/MMIN:README.md": {
+      "url": "https://raw.githubusercontent.com/AIM3-RUC/MMIN/69a45fedff66fa0da74205ad425440c1ee8f6d1f/README.md",
+      "sha256": "b8ae1ff14d598f3ec431eff1f46ed714e23919c2dc95af498bb96107eef7db9b",
+      "git_commit": "69a45fedff66fa0da74205ad425440c1ee8f6d1f",
+      "git_path": "README.md"
+    },
+    "AIM3-RUC/MMIN:preprocess/tools/denseface/vision_network/models/dense_net.py": {
+      "url": "https://raw.githubusercontent.com/AIM3-RUC/MMIN/69a45fedff66fa0da74205ad425440c1ee8f6d1f/preprocess/tools/denseface/vision_network/models/dense_net.py",
+      "sha256": "f96622b442db26a1528cb99358c68abe08aa509e575120fdb725b607912624c8",
+      "git_commit": "69a45fedff66fa0da74205ad425440c1ee8f6d1f",
+      "git_path": "preprocess/tools/denseface/vision_network/models/dense_net.py"
+    },
+    "AIM3-RUC/MMIN:preprocess/tools/denseface_extractor.py": {
+      "url": "https://raw.githubusercontent.com/AIM3-RUC/MMIN/69a45fedff66fa0da74205ad425440c1ee8f6d1f/preprocess/tools/denseface_extractor.py",
+      "sha256": "38974f267311725908ade67be3aa5ea2f4908c4989523c2365565e04bd4ecd7c",
+      "git_commit": "69a45fedff66fa0da74205ad425440c1ee8f6d1f",
+      "git_path": "preprocess/tools/denseface_extractor.py"
+    },
+    "CMERC:README.md": {
+      "git_commit": "815c7c060914f5b55db816c0ba3662b11d08552f",
+      "git_path": "README.md",
+      "url": "https://raw.githubusercontent.com/HITSZ-HLT/CMERC/815c7c060914f5b55db816c0ba3662b11d08552f/README.md",
+      "sha256": "5b02de406be3b0ec68f2ea3de65f3fc2a1b059cb091c98b1b02f15d9a8f4000b",
+      "bytes": 6438
+    },
+    "CMERC:dataloader.py": {
+      "git_commit": "815c7c060914f5b55db816c0ba3662b11d08552f",
+      "git_path": "dataloader.py",
+      "url": "https://raw.githubusercontent.com/HITSZ-HLT/CMERC/815c7c060914f5b55db816c0ba3662b11d08552f/dataloader.py",
+      "sha256": "7ff80e8e2de73aa228effb4df56a5168c05068e8fa585a06d2e8b813e2aa4f95",
+      "bytes": 5343
+    },
+    "CMERC:model_cm.py": {
+      "git_commit": "815c7c060914f5b55db816c0ba3662b11d08552f",
+      "git_path": "model_cm.py",
+      "url": "https://raw.githubusercontent.com/HITSZ-HLT/CMERC/815c7c060914f5b55db816c0ba3662b11d08552f/model_cm.py",
+      "sha256": "f08a6673649029ca0889b89dcc1ce47cb8a88126e023d46ee1cb874f6945a216",
+      "bytes": 71833
+    },
+    "CMERC:train_cm.py": {
+      "git_commit": "815c7c060914f5b55db816c0ba3662b11d08552f",
+      "git_path": "train_cm.py",
+      "url": "https://raw.githubusercontent.com/HITSZ-HLT/CMERC/815c7c060914f5b55db816c0ba3662b11d08552f/train_cm.py",
+      "sha256": "fd3dbe7dc5e6c50ee5e884ce34e6f434aeb765059b9760c9b5cc8fb17a439717",
+      "bytes": 38906
+    },
+    "COSMIC official release:ZIP64 metadata tail": {
+      "url": "https://drive.usercontent.google.com/download?id=1TQYQYCoPtdXN2rQ1mR2jisjUztmOzfZr&export=download&confirm=t",
+      "sha256": "548623e44abfddfd0204fd130cb4538950d9c92fe5b6a75ee086d5456b14e97e",
+      "verified_bytes": "last 131072 bytes only",
+      "bytes": 131072,
+      "archive_total_bytes": 5488532347
+    },
+    "COSMIC official release:erc-training/iemocap/iemocap_features_roberta.pkl": {
+      "url": "https://drive.usercontent.google.com/download?id=1TQYQYCoPtdXN2rQ1mR2jisjUztmOzfZr&export=download&confirm=t",
+      "sha256": "4bd60c581a5b7c70e217e18439f741b191605fbd6f2cf4dc1a6dcb7fcaa18f06",
+      "verified_bytes": "uncompressed ZIP member",
+      "bytes": 124438886,
+      "zip_member": "erc-training/iemocap/iemocap_features_roberta.pkl",
+      "crc32": "c5e7cb82",
+      "method": "bounded HTTP Range plus streaming DEFLATE"
+    },
+    "COSMIC official release:erc-training/meld/meld_features_roberta.pkl": {
+      "url": "https://drive.usercontent.google.com/download?id=1TQYQYCoPtdXN2rQ1mR2jisjUztmOzfZr&export=download&confirm=t",
+      "sha256": "58b2bdadc2eaec6abb40ac0cb3ffa3f31e929d636ece8197aecf1ca373a92951",
+      "verified_bytes": "uncompressed ZIP member",
+      "bytes": 229654413,
+      "zip_member": "erc-training/meld/meld_features_roberta.pkl",
+      "crc32": "6e6c53de",
+      "method": "bounded HTTP Range plus streaming DEFLATE"
+    },
+    "COSMIC paper": {
+      "url": "https://aclanthology.org/2020.findings-emnlp.224.pdf",
+      "sha256": "54298527d3d85183b8df2245c820989c2ecfb5c2fb6744c27935d5b3d71e19ab"
+    },
+    "DIMMN paper": {
+      "url": "https://www.sentic.net/dynamic-interactive-multiview-memory-network-for-emotion-recognition-in-conversation.pdf",
+      "sha256": "65dda1b985e8aab11eb473ed4ab545989a2634f80034f9c16a34eceb6b91a13c"
+    },
+    "IEMOCAP original paper": {
+      "url": "https://sail.usc.edu/iemocap/Busso_2008_iemocap.pdf",
+      "bytes": 1538161,
+      "sha256": "c9301ff323a269e05c03f488751fa0c1140440fcb41b0266c268d88dc1f6ee4a"
+    },
+    "M3NET paper": {
+      "url": "https://openaccess.thecvf.com/content/CVPR2023/papers/Chen_Multivariate_Multi-Frequency_and_Multimodal_Rethinking_Graph_Neural_Networks_for_Emotion_CVPR_2023_paper.pdf",
+      "bytes": 786454,
+      "sha256": "2fb2972c46e24e6010b97b92768d095937ece557bd9fa804ec027a028f2c623d"
+    },
+    "M3NET supplement": {
+      "url": "https://openaccess.thecvf.com/content/CVPR2023/supplemental/Chen_Multivariate_Multi-Frequency_and_CVPR_2023_supplemental.pdf",
+      "sha256": "088844e1d0d255fb40a5525c28aef4fad9f3b9fb1e713a3c601c7dfce180b02b"
+    },
+    "M3NET:train.py": {
+      "url": "https://raw.githubusercontent.com/feiyuchen7/M3NET/4d0fa88cd4f92c72b053527e877763f54e29ccb2/train.py",
+      "bytes": 24367,
+      "sha256": "0f18208e30b61b52cb0c850c02258e32d0c0f799670e623ed852e3ea17fa9e65"
+    },
+    "MELD arXiv v1": {
+      "url": "https://arxiv.org/pdf/1810.02508v1",
+      "bytes": 2427259,
+      "sha256": "e372d580e19e053a4da50205b12fa120dd0222b59e795e6cd2ef19d8b4b2c541"
+    },
+    "MELD arXiv v5": {
+      "url": "https://arxiv.org/pdf/1810.02508v5",
+      "bytes": 2981335,
+      "sha256": "f17bc6e342c6ea8a1b3d6607cf096b4a753dcbc21122c3de134035d332312def"
+    },
+    "MELD final paper": {
+      "url": "https://aclanthology.org/P19-1050.pdf",
+      "bytes": 2950595,
+      "sha256": "5cff32bd32322dcbbc614062e46b3c07b5c325b5269ba9981858a7206d41777d"
+    },
+    "MELD:README.md": {
+      "url": "https://raw.githubusercontent.com/declare-lab/MELD/e8cedf27b5d2877e198332c957127e16eb214afe/README.md",
+      "bytes": 33255,
+      "sha256": "8f660c8aaf0491230050be74863a6b704ff569e913460f0e7250aa5186f85a00"
+    },
+    "MMGCN paper": {
+      "url": "https://aclanthology.org/2021.acl-long.440.pdf",
+      "sha256": "a5fdf9b0a784a8d8cee58ed91e4c029de0a7b4644d8bed503bda93caf3113ac6"
+    },
+    "MMIN paper": {
+      "url": "https://aclanthology.org/2021.acl-long.203.pdf",
+      "sha256": "24f442709546cfe82573ac833923afd57672a223bcb4f047b18823105a59a154"
+    },
+    "declare-lab/conv-emotion:COSMIC/feature-extraction/README.md": {
+      "url": "https://raw.githubusercontent.com/declare-lab/conv-emotion/6128ca20e9c736605cce7e99d5d95db0356c35f5/COSMIC/feature-extraction/README.md",
+      "sha256": "89592b4b96d1816ead58a94785327e82c96d9fe6f58d0ac783172abe3a8f7de5",
+      "git_commit": "6128ca20e9c736605cce7e99d5d95db0356c35f5",
+      "git_path": "COSMIC/feature-extraction/README.md"
+    },
+    "declare-lab/conv-emotion:COSMIC/feature-extraction/dict.txt": {
+      "url": "https://raw.githubusercontent.com/declare-lab/conv-emotion/6128ca20e9c736605cce7e99d5d95db0356c35f5/COSMIC/feature-extraction/dict.txt",
+      "sha256": "2c31c5b236661067fe8626775eb995ef5fe808ac87d2ad4a6ddbef68550f5cc6",
+      "git_commit": "6128ca20e9c736605cce7e99d5d95db0356c35f5",
+      "git_path": "COSMIC/feature-extraction/dict.txt"
+    },
+    "declare-lab/conv-emotion:COSMIC/feature-extraction/encoder.json": {
+      "url": "https://raw.githubusercontent.com/declare-lab/conv-emotion/6128ca20e9c736605cce7e99d5d95db0356c35f5/COSMIC/feature-extraction/encoder.json",
+      "sha256": "196139668be63f3b5d6574427317ae82f612a97c5d1cdaf36ed2256dbf636783",
+      "git_commit": "6128ca20e9c736605cce7e99d5d95db0356c35f5",
+      "git_path": "COSMIC/feature-extraction/encoder.json"
+    },
+    "declare-lab/conv-emotion:COSMIC/feature-extraction/iemocap/iemocap.pkl": {
+      "url": "https://raw.githubusercontent.com/declare-lab/conv-emotion/6128ca20e9c736605cce7e99d5d95db0356c35f5/COSMIC/feature-extraction/iemocap/iemocap.pkl",
+      "sha256": "85f15be1fbd8678e0dd443a11ac609615f0e990cc0ca1551fdf86f98b9e6067f",
+      "git_commit": "6128ca20e9c736605cce7e99d5d95db0356c35f5",
+      "git_path": "COSMIC/feature-extraction/iemocap/iemocap.pkl"
+    },
+    "declare-lab/conv-emotion:COSMIC/feature-extraction/meld/meld.pkl": {
+      "url": "https://raw.githubusercontent.com/declare-lab/conv-emotion/6128ca20e9c736605cce7e99d5d95db0356c35f5/COSMIC/feature-extraction/meld/meld.pkl",
+      "sha256": "3713dab8c0b1d3ae4bb40251599fc6aff687cad1c2468e2f4b50554705a260f8",
+      "git_commit": "6128ca20e9c736605cce7e99d5d95db0356c35f5",
+      "git_path": "COSMIC/feature-extraction/meld/meld.pkl"
+    },
+    "declare-lab/conv-emotion:COSMIC/feature-extraction/roberta_feature_extract_iemocap.py": {
+      "url": "https://raw.githubusercontent.com/declare-lab/conv-emotion/6128ca20e9c736605cce7e99d5d95db0356c35f5/COSMIC/feature-extraction/roberta_feature_extract_iemocap.py",
+      "sha256": "f995e79b32182416330903056354a9a73ece111cd2c88c285800abda33d08481",
+      "git_commit": "6128ca20e9c736605cce7e99d5d95db0356c35f5",
+      "git_path": "COSMIC/feature-extraction/roberta_feature_extract_iemocap.py"
+    },
+    "declare-lab/conv-emotion:COSMIC/feature-extraction/roberta_feature_extract_meld.py": {
+      "url": "https://raw.githubusercontent.com/declare-lab/conv-emotion/6128ca20e9c736605cce7e99d5d95db0356c35f5/COSMIC/feature-extraction/roberta_feature_extract_meld.py",
+      "sha256": "733e109e72ed22b7ca34a8ca488b30229c8e17d6c3f95b3828646f2469f5f5d4",
+      "git_commit": "6128ca20e9c736605cce7e99d5d95db0356c35f5",
+      "git_path": "COSMIC/feature-extraction/roberta_feature_extract_meld.py"
+    },
+    "declare-lab/conv-emotion:COSMIC/feature-extraction/roberta_preprocess_iemocap.sh": {
+      "url": "https://raw.githubusercontent.com/declare-lab/conv-emotion/6128ca20e9c736605cce7e99d5d95db0356c35f5/COSMIC/feature-extraction/roberta_preprocess_iemocap.sh",
+      "sha256": "c59402f0282665da34793dfca41cc24e4908fea1b3eede7bf27549eebe5021f7",
+      "git_commit": "6128ca20e9c736605cce7e99d5d95db0356c35f5",
+      "git_path": "COSMIC/feature-extraction/roberta_preprocess_iemocap.sh"
+    },
+    "declare-lab/conv-emotion:COSMIC/feature-extraction/roberta_preprocess_meld.sh": {
+      "url": "https://raw.githubusercontent.com/declare-lab/conv-emotion/6128ca20e9c736605cce7e99d5d95db0356c35f5/COSMIC/feature-extraction/roberta_preprocess_meld.sh",
+      "sha256": "df5cadbf97dfb9447413f7f92038a2530c80d6bc9fe5bdaf862d369b3717c673",
+      "git_commit": "6128ca20e9c736605cce7e99d5d95db0356c35f5",
+      "git_path": "COSMIC/feature-extraction/roberta_preprocess_meld.sh"
+    },
+    "declare-lab/conv-emotion:COSMIC/feature-extraction/roberta_train_iemocap.sh": {
+      "url": "https://raw.githubusercontent.com/declare-lab/conv-emotion/6128ca20e9c736605cce7e99d5d95db0356c35f5/COSMIC/feature-extraction/roberta_train_iemocap.sh",
+      "sha256": "6f818931875b96904aea9822d58123ed99411cceb0ee5eadaf8a3e7d96ac74bc",
+      "git_commit": "6128ca20e9c736605cce7e99d5d95db0356c35f5",
+      "git_path": "COSMIC/feature-extraction/roberta_train_iemocap.sh"
+    },
+    "declare-lab/conv-emotion:COSMIC/feature-extraction/roberta_train_meld.sh": {
+      "url": "https://raw.githubusercontent.com/declare-lab/conv-emotion/6128ca20e9c736605cce7e99d5d95db0356c35f5/COSMIC/feature-extraction/roberta_train_meld.sh",
+      "sha256": "a0224f410d31365a85be59ef672aee7b4486b1a28dd19d9904faa407db40a6dc",
+      "git_commit": "6128ca20e9c736605cce7e99d5d95db0356c35f5",
+      "git_path": "COSMIC/feature-extraction/roberta_train_meld.sh"
+    },
+    "declare-lab/conv-emotion:COSMIC/feature-extraction/vocab.bpe": {
+      "url": "https://raw.githubusercontent.com/declare-lab/conv-emotion/6128ca20e9c736605cce7e99d5d95db0356c35f5/COSMIC/feature-extraction/vocab.bpe",
+      "sha256": "1ce1664773c50f3e0cc8842619a93edc4624525b728b188a9e0be33b7726adc5",
+      "git_commit": "6128ca20e9c736605cce7e99d5d95db0356c35f5",
+      "git_path": "COSMIC/feature-extraction/vocab.bpe"
+    },
+    "feiyuchen7/M3NET:README.md": {
+      "url": "https://raw.githubusercontent.com/feiyuchen7/M3NET/4d0fa88cd4f92c72b053527e877763f54e29ccb2/README.md",
+      "sha256": "a72a0fdcd79dd7a437c36811da34061f392382074ebaebb05d8ef87488311a43",
+      "git_commit": "4d0fa88cd4f92c72b053527e877763f54e29ccb2",
+      "git_path": "README.md"
+    },
+    "feiyuchen7/M3NET:dataloader.py": {
+      "url": "https://raw.githubusercontent.com/feiyuchen7/M3NET/4d0fa88cd4f92c72b053527e877763f54e29ccb2/dataloader.py",
+      "sha256": "e5781a021982fee81fa85a52bc12a2f76267cff4d7f2d8290caffde668431129",
+      "git_commit": "4d0fa88cd4f92c72b053527e877763f54e29ccb2",
+      "git_path": "dataloader.py"
+    },
+    "feiyuchen7/M3NET:model.py": {
+      "url": "https://raw.githubusercontent.com/feiyuchen7/M3NET/4d0fa88cd4f92c72b053527e877763f54e29ccb2/model.py",
+      "sha256": "ee84329b800e37a8ac652b58aa6f0fc3dee47cb2cf38feda14f5c0de26ec9a82",
+      "git_commit": "4d0fa88cd4f92c72b053527e877763f54e29ccb2",
+      "git_path": "model.py"
+    },
+    "hujingwen6666/MMGCN:IEMOCAP_features/IEMOCAP_features.pkl": {
+      "url": "https://raw.githubusercontent.com/hujingwen6666/MMGCN/85732d984f70c1c84dd47c81aa97f1271397b899/IEMOCAP_features/IEMOCAP_features.pkl",
+      "sha256": "ceb5cc9a45d1792998438e27f86a12642320aa6315546e4425316140ea503fb3",
+      "git_commit": "85732d984f70c1c84dd47c81aa97f1271397b899",
+      "git_path": "IEMOCAP_features/IEMOCAP_features.pkl",
+      "bytes": 72216498
+    },
+    "hujingwen6666/MMGCN:MELD_features/MELD_features_raw1.pkl": {
+      "url": "https://raw.githubusercontent.com/hujingwen6666/MMGCN/85732d984f70c1c84dd47c81aa97f1271397b899/MELD_features/MELD_features_raw1.pkl",
+      "sha256": "d043b3ec1813c8917e2067af01e933ff0892d33d19d93595098aaf88c4b200b0",
+      "git_commit": "85732d984f70c1c84dd47c81aa97f1271397b899",
+      "git_path": "MELD_features/MELD_features_raw1.pkl",
+      "bytes": 88193675
+    },
+    "keras-team/keras:keras/backend/tensorflow_backend.py": {
+      "url": "https://raw.githubusercontent.com/keras-team/keras/2.2.0/keras/backend/tensorflow_backend.py",
+      "sha256": "6e8e78ed6246a6704f9c0ccb7198ba37a458b9dbab2a59f8f08115eeb7c461d2",
+      "git_commit": "2.2.0",
+      "git_path": "keras/backend/tensorflow_backend.py"
+    },
+    "keras-team/keras:keras/layers/wrappers.py": {
+      "url": "https://raw.githubusercontent.com/keras-team/keras/2.2.0/keras/layers/wrappers.py",
+      "sha256": "8490c72a07ac2d9d3c3a419739b8da98f1da323d254e27646e0c5c0f0eb4c2b9",
+      "git_commit": "2.2.0",
+      "git_path": "keras/layers/wrappers.py"
+    },
+    "openSMILE v3.0.2 compat config": {
+      "url": "https://raw.githubusercontent.com/audeering/opensmile/v3.0.2/config/is09-13/IS10_paraling_compat.conf",
+      "bytes": 13766,
+      "sha256": "75e28f7ad5de545fa68b9e392aa3def37f10aa8e8c4e736883ab8a14dd107973"
+    },
+    "openSMILE v3.0.2 feature instructions": {
+      "url": "https://raw.githubusercontent.com/audeering/opensmile/v3.0.2/doc/sphinx/get-started.rst",
+      "bytes": 69704,
+      "sha256": "dfbda4d0e816810ae5c6d0fe9c61b22e003fe59f6d2b893c4de0bb2d8bbf1a7e"
+    }
+  }
+}

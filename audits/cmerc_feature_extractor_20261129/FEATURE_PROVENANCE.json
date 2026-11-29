@@ -1,0 +1,697 @@
+{
+  "schema_version": 1,
+  "audit_date": "2026-11-29",
+  "status": "RAW_INPUT_RECONSTRUCTION_BLOCKED_WITH_MELD_AUDIO_SUBCHAIN_PASS",
+  "canonical_split": {
+    "protocol_id": "lyx-canonical-dialogue-split-v1",
+    "manifest_sha256": "f691929b5daf2ddce560ce7533dfdea4f005725a5b5427a113100024a0a867e2",
+    "scope": [
+      "train",
+      "validation"
+    ],
+    "test_label_access": false,
+    "test_metrics": false
+  },
+  "scope": {
+    "trained_extractor_or_cmerc": false,
+    "perturbation_executed": false,
+    "reliability_scoring_executed": false,
+    "original_sources_or_canonical_split_modified": false
+  },
+  "release": {
+    "official_cmerc_git_commit": "815c7c060914f5b55db816c0ba3662b11d08552f",
+    "official_download_uri": "https://www.dropbox.com/scl/fo/veblbniqjrp3iv3fs3z6p/AEzkNgWqPHHzldBZ0zEzr2Y?rlkey=yhlr653c0vnvaf1krpdkla36u&e=1&dl=1",
+    "http_check": {
+      "status": 200,
+      "content_length": 514504220,
+      "attachment_name": "ERC features.zip",
+      "range_supported": false,
+      "remote_full_archive_downloaded_this_audit": false
+    },
+    "local": {
+      "path": "/data2/yb/paper/05_reproduction/external_repos/CMERC/ERC_features.zip",
+      "sha256": "716e24a9852d2babfcd7bab977b94fe0a59b78aa3f8a9ab568215e1236f8b627",
+      "bytes": 514504220,
+      "all_four_members_exact_match_local": true,
+      "members": {
+        "IEMOCAP_features.pkl": {
+          "sha256": "ceb5cc9a45d1792998438e27f86a12642320aa6315546e4425316140ea503fb3",
+          "bytes": 72216498,
+          "resolved_path": "/data2/yb/paper/05_reproduction/external_repos/CMERC/data/IEMOCAP_features.pkl",
+          "archive_member": "IEMOCAP_features.pkl",
+          "local_path": "CMERC/data/IEMOCAP_features.pkl",
+          "upstream_byte_identical": {
+            "url": "https://raw.githubusercontent.com/hujingwen6666/MMGCN/85732d984f70c1c84dd47c81aa97f1271397b899/IEMOCAP_features/IEMOCAP_features.pkl",
+            "sha256": "ceb5cc9a45d1792998438e27f86a12642320aa6315546e4425316140ea503fb3",
+            "git_commit": "85732d984f70c1c84dd47c81aa97f1271397b899",
+            "git_path": "IEMOCAP_features/IEMOCAP_features.pkl",
+            "bytes": 72216498
+          }
+        },
+        "MELD_features_raw1.pkl": {
+          "sha256": "d043b3ec1813c8917e2067af01e933ff0892d33d19d93595098aaf88c4b200b0",
+          "bytes": 88193675,
+          "resolved_path": "/data2/yb/paper/05_reproduction/external_repos/CMERC/data/MELD_features_raw1.pkl",
+          "archive_member": "MELD_features_raw1.pkl",
+          "local_path": "CMERC/data/MELD_features_raw1.pkl",
+          "upstream_byte_identical": {
+            "url": "https://raw.githubusercontent.com/hujingwen6666/MMGCN/85732d984f70c1c84dd47c81aa97f1271397b899/MELD_features/MELD_features_raw1.pkl",
+            "sha256": "d043b3ec1813c8917e2067af01e933ff0892d33d19d93595098aaf88c4b200b0",
+            "git_commit": "85732d984f70c1c84dd47c81aa97f1271397b899",
+            "git_path": "MELD_features/MELD_features_raw1.pkl",
+            "bytes": 88193675
+          }
+        },
+        "meld_features_roberta.pkl": {
+          "sha256": "58b2bdadc2eaec6abb40ac0cb3ffa3f31e929d636ece8197aecf1ca373a92951",
+          "bytes": 229654413,
+          "resolved_path": "/data2/yb/paper/05_reproduction/external_repos/CMERC/data/meld_features_roberta.pkl",
+          "archive_member": "meld_features_roberta.pkl",
+          "local_path": "CMERC/data/meld_features_roberta.pkl",
+          "upstream_byte_identical": {
+            "url": "https://drive.usercontent.google.com/download?id=1TQYQYCoPtdXN2rQ1mR2jisjUztmOzfZr&export=download&confirm=t",
+            "sha256": "58b2bdadc2eaec6abb40ac0cb3ffa3f31e929d636ece8197aecf1ca373a92951",
+            "verified_bytes": "uncompressed ZIP member",
+            "bytes": 229654413,
+            "zip_member": "erc-training/meld/meld_features_roberta.pkl",
+            "crc32": "6e6c53de",
+            "method": "bounded HTTP Range plus streaming DEFLATE"
+          }
+        },
+        "iemocap_features_roberta.pkl": {
+          "sha256": "4bd60c581a5b7c70e217e18439f741b191605fbd6f2cf4dc1a6dcb7fcaa18f06",
+          "bytes": 124438886,
+          "resolved_path": "/data2/yb/paper/05_reproduction/external_repos/CMERC/data/iemocap_features_roberta.pkl",
+          "archive_member": "iemocap_features_roberta.pkl",
+          "local_path": "CMERC/data/iemocap_features_roberta.pkl",
+          "upstream_byte_identical": {
+            "url": "https://drive.usercontent.google.com/download?id=1TQYQYCoPtdXN2rQ1mR2jisjUztmOzfZr&export=download&confirm=t",
+            "sha256": "4bd60c581a5b7c70e217e18439f741b191605fbd6f2cf4dc1a6dcb7fcaa18f06",
+            "verified_bytes": "uncompressed ZIP member",
+            "bytes": 124438886,
+            "zip_member": "erc-training/iemocap/iemocap_features_roberta.pkl",
+            "crc32": "c5e7cb82",
+            "method": "bounded HTTP Range plus streaming DEFLATE"
+          }
+        }
+      }
+    }
+  },
+  "reference_feature_inspection": {
+    "environment": {
+      "python": "3.10.13",
+      "numpy": "1.26.4",
+      "device": "cpu"
+    },
+    "rows": {
+      "IEMOCAP": {
+        "train": {
+          "T1": {
+            "dimension": 1024,
+            "utterances": 5163,
+            "storage_dtype_counts": {
+              "float32": 5163
+            },
+            "loader_dtype": "torch.float32",
+            "all_zero_rows": 0
+          },
+          "T2": {
+            "dimension": 1024,
+            "utterances": 5163,
+            "storage_dtype_counts": {
+              "float32": 5163
+            },
+            "loader_dtype": "torch.float32",
+            "all_zero_rows": 0
+          },
+          "T3": {
+            "dimension": 1024,
+            "utterances": 5163,
+            "storage_dtype_counts": {
+              "float32": 5163
+            },
+            "loader_dtype": "torch.float32",
+            "all_zero_rows": 0
+          },
+          "T4": {
+            "dimension": 1024,
+            "utterances": 5163,
+            "storage_dtype_counts": {
+              "float32": 5163
+            },
+            "loader_dtype": "torch.float32",
+            "all_zero_rows": 0
+          },
+          "audio": {
+            "dimension": 1582,
+            "utterances": 5163,
+            "storage_dtype_counts": {
+              "float32": 5163
+            },
+            "loader_dtype": "torch.float32",
+            "all_zero_rows": 0
+          },
+          "visual": {
+            "dimension": 342,
+            "utterances": 5163,
+            "storage_dtype_counts": {
+              "float64": 5163
+            },
+            "loader_dtype": "torch.float32",
+            "all_zero_rows": 19
+          }
+        },
+        "validation": {
+          "T1": {
+            "dimension": 1024,
+            "utterances": 647,
+            "storage_dtype_counts": {
+              "float32": 647
+            },
+            "loader_dtype": "torch.float32",
+            "all_zero_rows": 0
+          },
+          "T2": {
+            "dimension": 1024,
+            "utterances": 647,
+            "storage_dtype_counts": {
+              "float32": 647
+            },
+            "loader_dtype": "torch.float32",
+            "all_zero_rows": 0
+          },
+          "T3": {
+            "dimension": 1024,
+            "utterances": 647,
+            "storage_dtype_counts": {
+              "float32": 647
+            },
+            "loader_dtype": "torch.float32",
+            "all_zero_rows": 0
+          },
+          "T4": {
+            "dimension": 1024,
+            "utterances": 647,
+            "storage_dtype_counts": {
+              "float32": 647
+            },
+            "loader_dtype": "torch.float32",
+            "all_zero_rows": 0
+          },
+          "audio": {
+            "dimension": 1582,
+            "utterances": 647,
+            "storage_dtype_counts": {
+              "float32": 647
+            },
+            "loader_dtype": "torch.float32",
+            "all_zero_rows": 0
+          },
+          "visual": {
+            "dimension": 342,
+            "utterances": 647,
+            "storage_dtype_counts": {
+              "float64": 647
+            },
+            "loader_dtype": "torch.float32",
+            "all_zero_rows": 2
+          }
+        }
+      },
+      "MELD": {
+        "train": {
+          "T1": {
+            "dimension": 1024,
+            "utterances": 9989,
+            "storage_dtype_counts": {
+              "float32": 9989
+            },
+            "loader_dtype": "torch.float32",
+            "all_zero_rows": 0
+          },
+          "T2": {
+            "dimension": 1024,
+            "utterances": 9989,
+            "storage_dtype_counts": {
+              "float32": 9989
+            },
+            "loader_dtype": "torch.float32",
+            "all_zero_rows": 0
+          },
+          "T3": {
+            "dimension": 1024,
+            "utterances": 9989,
+            "storage_dtype_counts": {
+              "float32": 9989
+            },
+            "loader_dtype": "torch.float32",
+            "all_zero_rows": 0
+          },
+          "T4": {
+            "dimension": 1024,
+            "utterances": 9989,
+            "storage_dtype_counts": {
+              "float32": 9989
+            },
+            "loader_dtype": "torch.float32",
+            "all_zero_rows": 0
+          },
+          "audio": {
+            "dimension": 300,
+            "utterances": 9989,
+            "storage_dtype_counts": {
+              "float32": 9989
+            },
+            "loader_dtype": "torch.float32",
+            "all_zero_rows": 1
+          },
+          "visual": {
+            "dimension": 342,
+            "utterances": 9989,
+            "storage_dtype_counts": {
+              "float64": 9918,
+              "float32": 71
+            },
+            "loader_dtype": "torch.float32",
+            "all_zero_rows": 3407
+          }
+        },
+        "validation": {
+          "T1": {
+            "dimension": 1024,
+            "utterances": 1109,
+            "storage_dtype_counts": {
+              "float32": 1109
+            },
+            "loader_dtype": "torch.float32",
+            "all_zero_rows": 0
+          },
+          "T2": {
+            "dimension": 1024,
+            "utterances": 1109,
+            "storage_dtype_counts": {
+              "float32": 1109
+            },
+            "loader_dtype": "torch.float32",
+            "all_zero_rows": 0
+          },
+          "T3": {
+            "dimension": 1024,
+            "utterances": 1109,
+            "storage_dtype_counts": {
+              "float32": 1109
+            },
+            "loader_dtype": "torch.float32",
+            "all_zero_rows": 0
+          },
+          "T4": {
+            "dimension": 1024,
+            "utterances": 1109,
+            "storage_dtype_counts": {
+              "float32": 1109
+            },
+            "loader_dtype": "torch.float32",
+            "all_zero_rows": 0
+          },
+          "audio": {
+            "dimension": 300,
+            "utterances": 1109,
+            "storage_dtype_counts": {
+              "float32": 1109
+            },
+            "loader_dtype": "torch.float32",
+            "all_zero_rows": 0
+          },
+          "visual": {
+            "dimension": 342,
+            "utterances": 1109,
+            "storage_dtype_counts": {
+              "float64": 1104,
+              "float32": 5
+            },
+            "loader_dtype": "torch.float32",
+            "all_zero_rows": 95
+          }
+        }
+      }
+    }
+  },
+  "raw_input_identity": {
+    "IEMOCAP": {
+      "train": {
+        "dialogues": 108,
+        "utterances": 5163,
+        "public_raw_text_ids_align": 5163,
+        "raw_text_exact_match_count": 5163,
+        "raw_text_mismatch_ids": [],
+        "local_candidate_media_presence_only": {
+          "candidate_sentence_wavs_exist": 5163,
+          "candidate_sentence_wavs_total": 5163,
+          "candidate_dialogue_avis_exist": 108,
+          "candidate_dialogue_avis_total": 108
+        }
+      },
+      "validation": {
+        "dialogues": 12,
+        "utterances": 647,
+        "public_raw_text_ids_align": 647,
+        "raw_text_exact_match_count": 647,
+        "raw_text_mismatch_ids": [],
+        "local_candidate_media_presence_only": {
+          "candidate_sentence_wavs_exist": 647,
+          "candidate_sentence_wavs_total": 647,
+          "candidate_dialogue_avis_exist": 12,
+          "candidate_dialogue_avis_total": 12
+        }
+      }
+    },
+    "MELD": {
+      "train": {
+        "dialogues": 1038,
+        "utterances": 9989,
+        "public_raw_text_ids_align": 9989,
+        "raw_text_exact_match_count": 7295,
+        "local_candidate_media_presence_only": {
+          "candidate_mp4_with_embedded_audio_exist": 9988,
+          "candidate_mp4_total": 9989,
+          "candidate_missing_global_dialogue_and_utterance_ids": [
+            [
+              125,
+              3
+            ]
+          ]
+        },
+        "text_comparisons": {
+          "github_raw_plain": {
+            "mismatches": 2694,
+            "matches": 7295,
+            "mismatch_ids_if_at_most_10": null
+          },
+          "github_raw_ascii_ignore": {
+            "mismatches": 3,
+            "matches": 9986,
+            "mismatch_ids_if_at_most_10": [
+              [
+                473,
+                3
+              ],
+              [
+                761,
+                2
+              ],
+              [
+                761,
+                3
+              ]
+            ]
+          },
+          "mirror_raw_plain": {
+            "mismatches": 1,
+            "matches": 9988,
+            "mismatch_ids_if_at_most_10": [
+              [
+                556,
+                6
+              ]
+            ]
+          },
+          "mirror_raw_ascii_ignore": {
+            "mismatches": 1,
+            "matches": 9988,
+            "mismatch_ids_if_at_most_10": [
+              [
+                556,
+                6
+              ]
+            ]
+          }
+        }
+      },
+      "validation": {
+        "dialogues": 114,
+        "utterances": 1109,
+        "public_raw_text_ids_align": 1109,
+        "raw_text_exact_match_count": 800,
+        "local_candidate_media_presence_only": {
+          "candidate_mp4_with_embedded_audio_exist": 1108,
+          "candidate_mp4_total": 1109,
+          "candidate_missing_global_dialogue_and_utterance_ids": [
+            [
+              1149,
+              7
+            ]
+          ]
+        },
+        "text_comparisons": {
+          "github_raw_plain": {
+            "mismatches": 309,
+            "matches": 800,
+            "mismatch_ids_if_at_most_10": null
+          },
+          "github_raw_ascii_ignore": {
+            "mismatches": 1,
+            "matches": 1108,
+            "mismatch_ids_if_at_most_10": [
+              [
+                1065,
+                8
+              ]
+            ]
+          },
+          "mirror_raw_plain": {
+            "mismatches": 0,
+            "matches": 1109,
+            "mismatch_ids_if_at_most_10": []
+          },
+          "mirror_raw_ascii_ignore": {
+            "mismatches": 0,
+            "matches": 1109,
+            "mismatch_ids_if_at_most_10": []
+          }
+        }
+      }
+    }
+  },
+  "extractor_evidence": {
+    "text": {
+      "family": "Meta/Facebook AI RoBERTa-Large",
+      "upstream_code": "COSMIC/Fairseq",
+      "separate_dataset_finetuning_scripts": true,
+      "source_checkpoint_found": false,
+      "published_files_match_cosmic_zip_members": true,
+      "layers_by_stream": [
+        24,
+        23,
+        22,
+        21
+      ],
+      "position": "BOS at token index 0",
+      "per_layer_dimension": 1024,
+      "bpe": "GPT-2 byte BPE",
+      "additional_save_time_layer_normalization_or_averaging": false,
+      "cmerc_downstream": "per-stream LN, BN or LN2, followed by average; README examples BN"
+    },
+    "audio": {
+      "IEMOCAP": {
+        "family_evidence": "MMGCN IS10 OpenSMILE, M3Net supplement IS13 discrepancy",
+        "dimension": 1582,
+        "exact_producer_verified": false
+      },
+      "MELD": {
+        "frontend_evidence": "MELD arXiv v5 IS13-ComParE 6373 plus feature selection; exact implementation unresolved",
+        "post_selector_dimension": 1611,
+        "official_frozen_output_dimension": 300,
+        "exact_frontend_verified": false
+      }
+    },
+    "visual": {
+      "family_evidence": "FER+ pretrained DenseNet in MMGCN paper and exact MMGCN pickle identity",
+      "both_dimensions": 342,
+      "consumer_name": "denseface",
+      "m3net_paper_iemocap_3d_cnn_conflicts_with_released_consumer": true,
+      "mmin_and_memobert": "related source code with no released-pickle production binding",
+      "exact_checkpoint_version_and_preprocessing_verified": false
+    }
+  },
+  "from_original_input": {
+    "IEMOCAP": {
+      "text": {
+        "status": "BLOCKED_ORIGINAL_INPUT",
+        "missing_or_unverified": [
+          "task-specific checkpoint_best.pt",
+          "actual Fairseq version and tokenizer/runtime provenance"
+        ],
+        "reconstructed_utterances": 0,
+        "mae": null,
+        "rmse": null,
+        "max_absolute_error": null,
+        "mean_cosine_similarity": null,
+        "per_utterance_agreement_rate": null,
+        "raw_perturbation_ready": false
+      },
+      "audio": {
+        "status": "BLOCKED_ORIGINAL_INPUT",
+        "missing_or_unverified": [
+          "original OpenSMILE executable, recursive configs, feature order and standardization",
+          "exact wave segmentation and decode"
+        ],
+        "reconstructed_utterances": 0,
+        "mae": null,
+        "rmse": null,
+        "max_absolute_error": null,
+        "mean_cosine_similarity": null,
+        "per_utterance_agreement_rate": null,
+        "raw_perturbation_ready": false
+      },
+      "visual": {
+        "status": "BLOCKED_ORIGINAL_INPUT",
+        "missing_or_unverified": [
+          "original FER+ DenseFace checkpoint attached to release",
+          "frame/face preprocessing and utterance pooling/missing handling"
+        ],
+        "reconstructed_utterances": 0,
+        "mae": null,
+        "rmse": null,
+        "max_absolute_error": null,
+        "mean_cosine_similarity": null,
+        "per_utterance_agreement_rate": null,
+        "raw_perturbation_ready": false
+      }
+    },
+    "MELD": {
+      "text": {
+        "status": "BLOCKED_ORIGINAL_INPUT",
+        "missing_or_unverified": [
+          "task-specific checkpoint_best.pt",
+          "actual Fairseq version and tokenizer/runtime provenance",
+          "exact source utterance revision"
+        ],
+        "reconstructed_utterances": 0,
+        "mae": null,
+        "rmse": null,
+        "max_absolute_error": null,
+        "mean_cosine_similarity": null,
+        "per_utterance_agreement_rate": null,
+        "raw_perturbation_ready": false
+      },
+      "audio": {
+        "status": "BLOCKED_ORIGINAL_INPUT",
+        "missing_or_unverified": [
+          "producer WAV extraction/decode/segment/resample",
+          "OpenSMILE original config and ordered 6373 fields",
+          "exact selector/scaler and scaling/missing policy for 1611"
+        ],
+        "reconstructed_utterances": 0,
+        "mae": null,
+        "rmse": null,
+        "max_absolute_error": null,
+        "mean_cosine_similarity": null,
+        "per_utterance_agreement_rate": null,
+        "raw_perturbation_ready": false
+      },
+      "visual": {
+        "status": "BLOCKED_ORIGINAL_INPUT",
+        "missing_or_unverified": [
+          "original FER+ DenseFace checkpoint attached to release",
+          "frame/face preprocessing and utterance pooling/missing handling"
+        ],
+        "reconstructed_utterances": 0,
+        "mae": null,
+        "rmse": null,
+        "max_absolute_error": null,
+        "mean_cosine_similarity": null,
+        "per_utterance_agreement_rate": null,
+        "raw_perturbation_ready": false
+      }
+    }
+  },
+  "audio_post_selector_reconstruction": {
+    "status": "post_selector_cache_stage_historical_mask_semantics_pass",
+    "dataset": "MELD",
+    "canonical_role": "validation",
+    "dialogues": 114,
+    "real_utterances": 1109,
+    "padded_positions": 2653,
+    "source": "MELD released post-selector emotion cache, never WAV or MP4",
+    "input_cache_dtype": "float64",
+    "model_input_shape": [
+      114,
+      33,
+      1611
+    ],
+    "model_input_dtype": "float32",
+    "feature_output_shape": [
+      1109,
+      300
+    ],
+    "feature_output_dtype": "float32",
+    "reference_dtype": "float32",
+    "runtime": {
+      "device": "CPU",
+      "tensorflow": "2.14.0",
+      "keras": "2.14.0",
+      "checkpoint_keras_metadata": "2.2.0",
+      "training": false
+    },
+    "checkpoint_tensor_transform": "None. The compatibility replay uses each original GRU direction with masked output carry-over, then reverses the backward outputs and concatenates.",
+    "metric_tolerance": {
+      "atol": 1e-05,
+      "rtol": 1e-05
+    },
+    "modern_default_mask": {
+      "mae": 0.0004138385955955105,
+      "rmse": 0.019467931227510574,
+      "max_absolute_error": 0.9999994039535522,
+      "mean_cosine_similarity": 0.999999999999991,
+      "min_cosine_similarity": 0.9999999999999781,
+      "cosine_undefined_rows": 1,
+      "tolerance_match_rows": 1108,
+      "strict_match_rows": 0,
+      "nonmatching_raw_dev_ids": [
+        [
+          110,
+          7
+        ]
+      ],
+      "padded_positions_max_absolute_error": 0.9999999403953552
+    },
+    "historical_mask_semantics_replayed_on_tf_2_14": {
+      "mae": 4.1257987756422124e-08,
+      "rmse": 8.637565848372418e-08,
+      "max_absolute_error": 1.5348196029663086e-06,
+      "mean_cosine_similarity": 0.9999999999999908,
+      "min_cosine_similarity": 0.9999999999999781,
+      "cosine_undefined_rows": 0,
+      "tolerance_match_rows": 1109,
+      "strict_match_rows": 0,
+      "padded_positions_tolerance_match_rows": 2653,
+      "padded_positions_max_absolute_error": 1.0747462511062622e-06
+    },
+    "input_and_weight_assets": {
+      "selected_emotion_input": {
+        "path": "/data2/yb/OpenDataLab___MELD/raw/MELD/MELD.Features.Models/features/audio_embeddings_feature_selection_emotion.pkl",
+        "bytes": 177669409,
+        "sha256": "0cda206983988ab61de5b30ec32b8ac652e133f84cda4d3d8105a2db8fea363e"
+      },
+      "official_300d_reference": {
+        "path": "/data2/yb/OpenDataLab___MELD/raw/MELD/MELD.Features.Models/features/audio_emotion.pkl",
+        "bytes": 56810678,
+        "sha256": "1507cb7a8b78d58ece92d5e31fba85fddd219efd490407a8e566985be6eeca73"
+      },
+      "frozen_hdf5_weights": {
+        "path": "/data2/yb/OpenDataLab___MELD/raw/MELD/MELD.Features.Models/models/audio_weights_emotion.hdf5",
+        "bytes": 19622496,
+        "sha256": "2f5a006d853ea6b2e2a7b40750005963e6dd59f16b1072c468e702c84632b2da"
+      },
+      "local_official_release_archive": {
+        "path": "/data2/yb/OpenDataLab___MELD/raw/MELD/MELD.Features.Models.tar.gz",
+        "url": "http://web.eecs.umich.edu/~mihalcea/downloads/MELD.Features.Models.tar.gz",
+        "bytes": 922694594,
+        "sha256": "59131c6904ab1272912c6ebec7873524e6f90bce842b333bc27f02411718b2c3"
+      }
+    },
+    "reference_equals_cmerc_for_all_1109_utterances": true,
+    "independent_reference_comparison": "matched each observed canonical validation utterance; np.array_equal float32 rows"
+  },
+  "source_inventory": "SHA256_MANIFEST.json"
+}
