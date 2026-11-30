@@ -1,0 +1,36 @@
+{
+  "schema_id": "lyx-reconstructed-utterance-features-v1",
+  "split_protocol": "lyx-canonical-dialogue-split-v1",
+  "canonical_manifest": "../canonical_split/canonical_split_manifest.json",
+  "canonical_manifest_sha256": "f691929b5daf2ddce560ce7533dfdea4f005725a5b5427a113100024a0a867e2",
+  "layout": "features_reconstructed/<dataset>/<modality>/<split>.npz",
+  "format": "NumPy NPZ, allow_pickle=False",
+  "identity_fields": {
+    "dialogue_id": "IEMOCAP Unicode session dialogue; MELD int64 CMERC feature dialogue ID",
+    "utterance_id": "IEMOCAP Unicode source turn ID; MELD int64 CSV Utterance_ID",
+    "utterance_index": "int64, zero-based in start-time order within the canonical dialogue",
+    "source_utterance_index": "Published within-dialogue row position, retained in raw input metadata",
+    "join_key": ["dataset", "split", "dialogue_id", "utterance_id"],
+    "ordering": "Canonical dialogue-list order, ascending source utterance start time, then published position for ties"
+  },
+  "reference_shapes": {
+    "IEMOCAP": {"text": ["N", 4, 1024], "audio": ["N", 1582], "visual": ["N", 342]},
+    "MELD": {"text": ["N", 4, 1024], "audio": ["N", 300], "visual": ["N", 342]}
+  },
+  "features_dtype": "float32",
+  "text_stream_order": [24, 23, 22, 21],
+  "text_pooling": "BOS position per layer; no 4-layer mean in the store",
+  "valid": "bool [N]",
+  "missing_reason": "Unicode [N], nonempty exactly when invalid",
+  "missing_feature_representation": "All-zero finite placeholder only when an invalid row has a recorded reason",
+  "utterance_provenance": "raw_input_manifest.jsonl records input text/label source hashes, media hashes and time bounds. Test labels are absent.",
+  "shard_provenance": "feature_manifest.json records NPZ SHA-256, source hashes, corresponding extractor_config.json and asset_hash_manifest.json checksums",
+  "runtime_loader": "feature_store.py load_dialogues returns four text streams, audio, visual, temporal IDs, one-hot speaker arrays and validity metadata",
+  "speaker_onehot_width": {"IEMOCAP": 2, "MELD": 9},
+  "supervision": {
+    "IEMOCAP": ["hap", "sad", "neu", "ang", "exc", "fru"],
+    "MELD": ["neutral", "surprise", "fear", "sadness", "joy", "disgust", "anger"],
+    "unknown_iemocap": "Retain canonical feature row; label null in inputs and -1 in loader, excluded from supervised loss",
+    "test": "Label keys absent. No Test feature output until the shared freeze is verified."
+  }
+}
