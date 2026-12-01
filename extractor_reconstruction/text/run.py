@@ -256,6 +256,7 @@ def authorize_full_generation(args, receipt, asset_manifest_sha256):
 
 
 def extract(args):
+    import fairseq
     import numpy as np
     import torch
     from fairseq.data.data_utils import collate_tokens
@@ -274,6 +275,9 @@ def extract(args):
         checkpoint, data_bin = args.checkpoint, args.data_bin
         if are_frozen_task_weights:
             asset_manifest_sha256 = verify_bundle(args, receipt)
+            runtime = (sys.version_info[:3], torch.__version__, fairseq.__version__, np.__version__)
+            if runtime != ((3, 10, 13), "1.13.1+cu117", "0.12.2", "1.26.4"):
+                raise ValueError(f"Frozen text extraction runtime does not match the verified environment: {runtime!r}")
     else:
         checkpoint = args.assets / "roberta.large/model.pt"
         data_bin = checkpoint.parent
@@ -284,6 +288,8 @@ def extract(args):
     if args.split == "test" or not args.limit:
         if not are_frozen_task_weights:
             raise ValueError("Only frozen formal task weights may generate a complete split")
+        if args.device != "cpu" or args.batch_size != 8:
+            raise ValueError("Full extraction uses the verified CPU runtime and frozen batch size 8")
         shared_approval = authorize_full_generation(args, receipt, asset_manifest_sha256)
 
     chosen = records(args, args.split, complete=not args.limit)
@@ -343,7 +349,10 @@ def extract(args):
         "extractor_code_sha256": file_sha256(Path(__file__)),
         "text_transform": "linebreak→space, strip; MELD adds ASCII(ignore)",
         "layers": [24, 23, 22, 21], "pool": "BOS position 0, before any downstream normalization",
-        "torch": torch.__version__, "device": args.device, **shared_approval,
+        "max_positions": 512, "batch_size": args.batch_size,
+        "torch": torch.__version__, "device": args.device, "torch_threads": torch.get_num_threads(),
+        "fairseq": fairseq.__version__, "numpy": np.__version__,
+        **shared_approval,
     })
 
 

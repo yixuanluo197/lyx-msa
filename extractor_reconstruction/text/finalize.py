@@ -75,6 +75,8 @@ def finalize(root):
             if (evidence["feature_sha256"] != file_sha256(output)
                     or evidence["source_manifest_sha256"] != file_sha256(smoke)
                     or evidence["checkpoint_sha256"] != checkpoint["sha256"]
+                    or evidence["device"] != "cpu" or evidence["batch_size"] != 8
+                    or evidence["torch_threads"] != 4
                     or not evidence["repeated_array_equal"]):
                 raise ValueError(f"{dataset}/{role}: final smoke checksums or repeat evidence do not match")
             for path in (output, metadata):

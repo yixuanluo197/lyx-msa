@@ -46,6 +46,8 @@ biggpu 的隔离目录为 `/home/qinjinghui/lyx_extractor_reconstruction_2026113
 
 两套正式拟合于 2026-11-30 16:12 UTC 在 `biggpu` 启动，`lyx_text_iemocap_formal` 使用宿主 GPU 0，`lyx_text_meld_formal` 使用 GPU 1。以完整轮次内的 1.53–1.55 和 1.64–1.65 updates/s 及实际检查点写入估算，IEMOCAP 约 65–75 分钟，MELD 约 105–120 分钟。训练时的完整 best/last 文件各约 5.3 GiB。断点恢复只使用兼容的完整 `checkpoint_last.pt`，包括优化器、调度器和迭代器状态。 [训练入口](text/run.py) · [运行包装](text/remote_training.sh)
 
+IEMOCAP 已完成 30 轮、4,800 次更新，进程耗时 4,268 秒。Validation Accuracy 为 50.6% 的第 26 轮、第 4,160 次更新被选中。MELD 已完成 30 轮、9,390 次更新，进程耗时 6,827 秒。Validation Accuracy 为 63.9% 的第 3 轮、第 939 次更新被选中。两项均正常退出。原始 best/last 位于 biggpu，紧凑推理包及全部正式分片已经复核。 [正式冻结与完整权重摘要](EXTRACTOR_FINAL_FREEZE_REPORT.md) · [30 轮训练和验证收据](FEATURE_MANIFEST.json)
+
 拟合完成后，`bundle.py` 从通过 SHA-256 收据验证的 `checkpoint_best.pt` 导出独立推理包。它保留训练得到的 Float32 权重、原分类头、模型配置、训练选模收据、两个字典及 tokenizer，并移除优化器张量和 Fairseq 0.12.2 在载入时自动重建的派生投影副本。单包实际约 1.52 GiB。两个数据集均用实际拟合的 smoke checkpoint 验证过，从完整和紧凑检查点提取的数组逐元素相等。正式续训仍使用原拟合目录。 [推理打包](text/bundle.py) · [Fairseq 派生投影加载源码](https://github.com/facebookresearch/fairseq/blob/v0.12.2/fairseq/modules/transformer_layer.py)
 
 远端 `lyx_text_finalize` 在两个正式选模收据生成后分别冻结推理包，再用 227 条共有 Train/Validation 话语按同样接口复测。通过后本机 `lyx_text_sync_frozen` 下载两个紧凑包和小样本并复核 SHA-256。正式推理包位于 `features_reconstructed/assets/text/frozen/<数据集>`，正式权重的小样本复测位于 `features_reconstructed/assets/text/final_smoke/<数据集>/text`。 [冻结复测](text/finalize.py) · [本机同步](text/sync_frozen.sh)

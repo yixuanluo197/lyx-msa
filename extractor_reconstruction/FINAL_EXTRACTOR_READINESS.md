@@ -1,10 +1,12 @@
 # 正式特征生成就绪决定
 
-当前状态为 **六个组合的联合工程 smoke 已完成，正式生成仍受冻结门控**。两库的正式 Fairseq 任务权重和 MELD 新上下文音频链须完成、核验并锁定后才能生成完整划分。 [联合验收](CLEAN_FEATURE_SMOKE_TEST.md) · [资源估算](COMPUTE_RESOURCE_ESTIMATE.md)
+本报告保留 `b365cd0` 发布时的预备验收记录。正式权重已冻结，18 个完整分片于 2026-11-30 20:03:27 UTC 产出并完成复核。 [最终训练就绪结论](FINAL_TRAINING_READINESS.md) · [全量生成报告](FEATURE_GENERATION_REPORT.md)
+
+当时六个组合的联合工程 smoke 已完成。两库的正式 Fairseq 权重和 MELD 新上下文音频链需通过共同样本复验，随后才可生成完整划分。 [联合验收](CLEAN_FEATURE_SMOKE_TEST.md) · [资源估算](COMPUTE_RESOURCE_ESTIMATE.md)
 
 2026-11-30 17:09 UTC 上传前核验时，IEMOCAP RoBERTa 完成 3,840/4,800 次更新，MELD RoBERTa 完成 4,680/9,390 次更新，MELD 音频仍在拟合 Train-only 选择器。正式生成队列处于等待最终小样本收据阶段。仓库提供实现、环境入口和 SHA-256 清单。数据、权重、运行日志及生成的 NPZ 由实验环境保存。
 
-| 数据集 | 模态 | 使用方案 | 正式准备状态 |
+| 数据集 | 模态 | 使用方案 | `b365cd0` 发布时的状态 |
 | --- | --- | --- | --- |
 | IEMOCAP | 文本 | Meta Fairseq RoBERTa-Large + COSMIC GPT-2 BPE，Canonical 六类微调，24–21 层 BOS | 正式任务拟合进行中 |
 | MELD | 文本 | 同架构和上游预处理，Canonical 七类独立微调，24–21 层 BOS | 正式任务拟合进行中 |
@@ -21,4 +23,4 @@ MELD 原 `audio_weights_emotion.hdf5` 只能随原 1,611 维坐标复用。正�
 
 生成门控要求同一套正式权重通过 Train/Validation 前向、重复性、完整 ID、维度和时间对齐核验。正式特征按六条链发布，由联合登记器验证 18 份分片。Canonical Split 和公开缓存保持原状态。本轮没有执行 Test 标签驱动的工作、输入干扰、M³Net 或 CMERC 训练。
 
-全量生成入口会等待两套文本权重、本地 MELD 音频最终验收和视觉验收，并校验六条链的权重、输入与最终小样本收据。当前监督会话为本机 `lyx_feature_generation`，运行阶段写入 `features_reconstructed/logs/formal/generation_state.log`，文本、音频和视觉各有日志。此前的 NPZ 是独立工程预览，正式集合只有在 `feature_manifest.json` 同时报告 `mode=full`、`status=complete` 和 18 个分片时才发布。 [全量运行入口](run_full_generation.sh)
+全量生成入口等待两套文本权重、本地 MELD 音频最终验收和视觉验收，并校验六条链的权重、输入与最终小样本收据。监督会话 `lyx_feature_generation` 的运行阶段写入 `features_reconstructed/logs/formal/generation_state.log`。正式集合的 `feature_manifest.json` 已报告 `mode=full`、`status=complete` 和 18 个分片。 [全量运行入口](run_full_generation.sh) · [正式特征清单](FEATURE_MANIFEST.json)

@@ -349,6 +349,29 @@ def sequence(batch, coordinates, mean, scale):
     return x, valid, y, groups
 
 
+def load_prefit_selector(path, train_meta, n_train):
+    receipt = json.loads(path.with_suffix(".json").read_text(encoding="utf-8"))
+    if (train_meta["smoke"] or receipt["kind"] != "vectorized_same_objective_train_only_selector_standby"
+            or receipt["role"] != "train" or receipt["n_train_fit"] != n_train
+            or receipt["canonical_sha256"] != CANONICAL_HASH
+            or receipt["train_cache_sha256"] != train_meta["cache_sha256"]
+            or receipt["feature_fields_sha256"] != train_meta["feature_fields_sha256"]
+            or receipt["selector_sha256"] != sha256(path) or not receipt["success"]
+            or not np.isfinite(receipt["objective"]) or not 0 <= receipt["max_abs_gradient"] <= 1e-3):
+        raise ValueError("prefit selector has incompatible scope, inputs, or convergence evidence")
+    with np.load(path, allow_pickle=False) as saved:
+        coordinates = saved["coordinates"]
+        mean = saved["train_mean"]
+        scale = saved["train_scale"]
+    if (coordinates.shape != (1611,) or not np.issubdtype(coordinates.dtype, np.integer)
+            or not np.all(np.diff(coordinates) > 0) or not (0 <= coordinates[0] < coordinates[-1] < 6373)
+            or mean.shape != coordinates.shape or scale.shape != coordinates.shape
+            or mean.dtype != np.float32 or scale.dtype != np.float32
+            or not np.isfinite(mean).all() or not np.isfinite(scale).all() or np.any(scale <= 0)):
+        raise ValueError("prefit selector arrays are invalid")
+    return coordinates, mean, scale, receipt
+
+
 def train_meld(args):
     # Import the framework only when fitting or applying the small MELD model.
     import sklearn
@@ -381,18 +404,26 @@ def train_meld(args):
     gpus = tf.config.list_physical_devices("GPU")
     for gpu in gpus:
         tf.config.experimental.set_memory_growth(gpu, True)
-    scaler = StandardScaler().fit(train["features"][train["valid"]])
-    # Solve the same squared-hinge objective using the primal when samples outnumber fields.
-    dual = int(supervised.sum()) < train["features"].shape[1]
-    ranker = LinearSVC(C=0.01, penalty="l2", loss="squared_hinge", dual=dual, random_state=SEED, max_iter=5000)
-    print(f"fit LinearSVC (dual={dual}) on {supervised.sum()} Train utterances", flush=True)
-    ranker.fit(scaler.transform(train["features"][supervised]), train["label"][supervised])
-    strength = np.linalg.norm(ranker.coef_, axis=0)
-    ranked = np.lexsort((np.arange(len(strength)), -strength))
-    coordinates = np.sort(ranked[:1611])
-    mean = scaler.mean_[coordinates].astype(np.float32)
-    scale = scaler.scale_[coordinates].astype(np.float32)
-    print(f"fit selected 1611 fields from {len(strength)} in {time.monotonic()-started:.2f}s", flush=True)
+    prefit = None
+    if args.selector:
+        coordinates, mean, scale, prefit = load_prefit_selector(args.selector, train_meta, int(supervised.sum()))
+        dual, n_iter = False, prefit["iterations"]
+        print(f"verified prefit primal selector {prefit['selector_sha256']}", flush=True)
+    else:
+        scaler = StandardScaler().fit(train["features"][train["valid"]])
+        # Solve the same squared-hinge objective using the primal when samples outnumber fields.
+        dual = int(supervised.sum()) < train["features"].shape[1]
+        ranker = LinearSVC(C=0.01, penalty="l2", loss="squared_hinge", dual=dual, random_state=SEED, max_iter=5000)
+        print(f"fit LinearSVC (dual={dual}) on {supervised.sum()} Train utterances", flush=True)
+        ranker.fit(scaler.transform(train["features"][supervised]), train["label"][supervised])
+        strength = np.linalg.norm(ranker.coef_, axis=0)
+        ranked = np.lexsort((np.arange(len(strength)), -strength))
+        coordinates = np.sort(ranked[:1611])
+        mean = scaler.mean_[coordinates].astype(np.float32)
+        scale = scaler.scale_[coordinates].astype(np.float32)
+        n_iter = int(ranker.n_iter_)
+    n_fields = train["features"].shape[1]
+    print(f"selected 1611 fields from {n_fields} in {time.monotonic()-started:.2f}s", flush=True)
     x, m, y, _ = sequence(train, coordinates, mean, scale)
     xv, mv, yv, _ = sequence(dev, coordinates, mean, scale)
     train_weights = m & (y >= 0)
@@ -434,7 +465,9 @@ def train_meld(args):
         "feature_fields_sha256": fields_hash, "used_official_hdf5_weights": False,
         "smoke": args.smoke, "standard_scaler_fit_role": "train",
         "svm_fit_role": "train", "selector_rank": "L2 norm across one-vs-rest LinearSVC coefficients",
-        "C": 0.01, "svm_dual": dual, "svm_n_iter": int(ranker.n_iter_),
+        "C": 0.01, "svm_dual": dual, "svm_n_iter": n_iter,
+        "prefit_selector": prefit,
+        "prefit_selector_receipt_sha256": sha256(args.selector.with_suffix(".json")) if args.selector else None,
         "selected": 1611, "output": 300, "seed": SEED,
         "batch_size": args.batch_size, "epoch_limit": args.epochs, "selected_epoch": best_epoch,
         "selection": "Validation weighted F1 with earliest tie", "history": history,
@@ -596,6 +629,7 @@ def main():
     fit.add_argument("--epochs", type=int, default=10)
     fit.add_argument("--batch-size", type=int, default=16)
     fit.add_argument("--smoke", action="store_true")
+    fit.add_argument("--selector", type=Path, help="reuse a converged train-only primal selector checkpoint")
     lock = commands.add_parser("freeze")
     lock.add_argument("--iemocap", type=Path, required=True)
     lock.add_argument("--engine", type=Path, required=True)

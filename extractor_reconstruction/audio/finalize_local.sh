@@ -10,7 +10,7 @@ final="$assets/final_smoke"
 frozen="$assets/audio_frozen.json"
 weights="$assets/meld_fit/meld_bigru_frozen.npz"
 python_bin=${AUDIO_PYTHON:-python}
-remote=/home/qinjinghui/lyx_extractor_reconstruction_20261130/audio/formal/primal
+remote=${AUDIO_REMOTE_DIR:-/home/qinjinghui/lyx_extractor_reconstruction_20261130/audio/formal/vectorized_fit}
 wait_seconds=${AUDIO_WAIT_SECONDS:-30}
 workers=${AUDIO_WORKERS:-4}
 

@@ -1,0 +1,3241 @@
+{
+  "schema_id": "lyx-formal-clean-feature-release-v1",
+  "base_commit": "b365cd0f3616a9c80335ea15ed6a0c77bb5132e3",
+  "state": "READY_FOR_M3NET_CMERC_TRAINING",
+  "mode": "full",
+  "status": "complete",
+  "verified_on_utc": "2026-12-01",
+  "frozen_at_utc": "2026-11-30T18:12:24Z",
+  "generation_completed_at_utc": "2026-11-30T20:03:27Z",
+  "generation_elapsed_seconds": 6663,
+  "utterances": 21141,
+  "dialogues": 1583,
+  "shard_count": 18,
+  "missing_shards": [],
+  "canonical_manifest_sha256": "f691929b5daf2ddce560ce7533dfdea4f005725a5b5427a113100024a0a867e2",
+  "input_manifest_sha256": "b5d71e7652d71b16726a2889315271cc3873dba4b768609a00b60f064ae1f12a",
+  "extractor_config_sha256": "378599eff96a23e31895b72833c14d60908baeb9968bf441c6999b66dbe6d9ff",
+  "asset_hash_manifest_sha256": "c58b72c6c6019b153ffea5374bae891b63385bff1556063e117aff40d255fd2b",
+  "private_runtime_manifest_sha256": "d9f1ce4aea30bfb52a2f6e098763c38bd8f6cc80388bed00c9f88da25c56ca96",
+  "canonical_verification_receipt_sha256": "0e8a1222689d3dc33be4f203820b98e01428d4f0762a92a700c810c23b868376",
+  "input_files_verified": 21564,
+  "input_bytes_verified": 19631200284,
+  "input_inventory_receipt_sha256": "676a795d56c740fb3f6b109fee1cf757e272573515e79a40fdaa719c412839d0",
+  "test_label_use": "none",
+  "inputs_fingerprint_method": "SHA-256 of UTF-8 canonical JSON for the private shard source-path-to-SHA-256 mapping, sorted keys and compact separators",
+  "row_identity_fingerprint_method": "SHA-256 of the compact UTF-8 JSON array of [dialogue_id,utterance_id,utterance_index] in stored order",
+  "training_receipts": {
+    "text": {
+      "IEMOCAP": {
+        "completed_epochs": 30,
+        "completed_updates": 4800,
+        "selected_epoch": 26,
+        "selected_update": 4160,
+        "selection_metric": "canonical_validation_accuracy_percent",
+        "validation_best_accuracy_percent": 50.6,
+        "history": {
+          "1": {
+            "valid": {
+              "valid_accuracy": "21.8",
+              "valid_num_updates": "160",
+              "valid_loss": "2.566"
+            },
+            "train": {
+              "train_loss": "2.572",
+              "train_accuracy": "24.3",
+              "train_num_updates": "160"
+            }
+          },
+          "2": {
+            "valid": {
+              "valid_accuracy": "24.8",
+              "valid_num_updates": "320",
+              "valid_loss": "2.547"
+            },
+            "train": {
+              "train_loss": "2.512",
+              "train_accuracy": "26.8",
+              "train_num_updates": "320"
+            }
+          },
+          "3": {
+            "valid": {
+              "valid_accuracy": "24.8",
+              "valid_num_updates": "480",
+              "valid_loss": "2.551"
+            },
+            "train": {
+              "train_loss": "2.498",
+              "train_accuracy": "26.6",
+              "train_num_updates": "480"
+            }
+          },
+          "4": {
+            "valid": {
+              "valid_accuracy": "25.4",
+              "valid_num_updates": "640",
+              "valid_loss": "2.517"
+            },
+            "train": {
+              "train_loss": "2.472",
+              "train_accuracy": "28.1",
+              "train_num_updates": "640"
+            }
+          },
+          "5": {
+            "valid": {
+              "valid_accuracy": "24.9",
+              "valid_num_updates": "800",
+              "valid_loss": "2.489"
+            },
+            "train": {
+              "train_loss": "2.45",
+              "train_accuracy": "28",
+              "train_num_updates": "800"
+            }
+          },
+          "6": {
+            "valid": {
+              "valid_accuracy": "27.6",
+              "valid_num_updates": "960",
+              "valid_loss": "2.432"
+            },
+            "train": {
+              "train_loss": "2.42",
+              "train_accuracy": "29.3",
+              "train_num_updates": "960"
+            }
+          },
+          "7": {
+            "valid": {
+              "valid_accuracy": "31.1",
+              "valid_num_updates": "1120",
+              "valid_loss": "2.334"
+            },
+            "train": {
+              "train_loss": "2.35",
+              "train_accuracy": "32.3",
+              "train_num_updates": "1120"
+            }
+          },
+          "8": {
+            "valid": {
+              "valid_accuracy": "37.6",
+              "valid_num_updates": "1280",
+              "valid_loss": "2.224"
+            },
+            "train": {
+              "train_loss": "2.275",
+              "train_accuracy": "35.6",
+              "train_num_updates": "1280"
+            }
+          },
+          "9": {
+            "valid": {
+              "valid_accuracy": "40.6",
+              "valid_num_updates": "1440",
+              "valid_loss": "2.11"
+            },
+            "train": {
+              "train_loss": "2.18",
+              "train_accuracy": "40",
+              "train_num_updates": "1440"
+            }
+          },
+          "10": {
+            "valid": {
+              "valid_accuracy": "43.2",
+              "valid_num_updates": "1600",
+              "valid_loss": "2.07"
+            },
+            "train": {
+              "train_loss": "2.099",
+              "train_accuracy": "42.7",
+              "train_num_updates": "1600"
+            }
+          },
+          "11": {
+            "valid": {
+              "valid_accuracy": "46.1",
+              "valid_num_updates": "1760",
+              "valid_loss": "2.009"
+            },
+            "train": {
+              "train_loss": "2.038",
+              "train_accuracy": "45.2",
+              "train_num_updates": "1760"
+            }
+          },
+          "12": {
+            "valid": {
+              "valid_accuracy": "45.5",
+              "valid_num_updates": "1920",
+              "valid_loss": "1.983"
+            },
+            "train": {
+              "train_loss": "1.984",
+              "train_accuracy": "46.1",
+              "train_num_updates": "1920"
+            }
+          },
+          "13": {
+            "valid": {
+              "valid_accuracy": "46.6",
+              "valid_num_updates": "2080",
+              "valid_loss": "1.977"
+            },
+            "train": {
+              "train_loss": "1.943",
+              "train_accuracy": "47.3",
+              "train_num_updates": "2080"
+            }
+          },
+          "14": {
+            "valid": {
+              "valid_accuracy": "46.4",
+              "valid_num_updates": "2240",
+              "valid_loss": "1.952"
+            },
+            "train": {
+              "train_loss": "1.901",
+              "train_accuracy": "48.7",
+              "train_num_updates": "2240"
+            }
+          },
+          "15": {
+            "valid": {
+              "valid_accuracy": "47.5",
+              "valid_num_updates": "2400",
+              "valid_loss": "1.92"
+            },
+            "train": {
+              "train_loss": "1.868",
+              "train_accuracy": "49.2",
+              "train_num_updates": "2400"
+            }
+          },
+          "16": {
+            "valid": {
+              "valid_accuracy": "48.1",
+              "valid_num_updates": "2560",
+              "valid_loss": "1.935"
+            },
+            "train": {
+              "train_loss": "1.835",
+              "train_accuracy": "50.3",
+              "train_num_updates": "2560"
+            }
+          },
+          "17": {
+            "valid": {
+              "valid_accuracy": "48.6",
+              "valid_num_updates": "2720",
+              "valid_loss": "1.911"
+            },
+            "train": {
+              "train_loss": "1.807",
+              "train_accuracy": "50.8",
+              "train_num_updates": "2720"
+            }
+          },
+          "18": {
+            "valid": {
+              "valid_accuracy": "48.9",
+              "valid_num_updates": "2880",
+              "valid_loss": "1.897"
+            },
+            "train": {
+              "train_loss": "1.798",
+              "train_accuracy": "51.3",
+              "train_num_updates": "2880"
+            }
+          },
+          "19": {
+            "valid": {
+              "valid_accuracy": "48.9",
+              "valid_num_updates": "3040",
+              "valid_loss": "1.898"
+            },
+            "train": {
+              "train_loss": "1.778",
+              "train_accuracy": "52.1",
+              "train_num_updates": "3040"
+            }
+          },
+          "20": {
+            "valid": {
+              "valid_accuracy": "49.1",
+              "valid_num_updates": "3200",
+              "valid_loss": "1.897"
+            },
+            "train": {
+              "train_loss": "1.76",
+              "train_accuracy": "51.8",
+              "train_num_updates": "3200"
+            }
+          },
+          "21": {
+            "valid": {
+              "valid_accuracy": "49.2",
+              "valid_num_updates": "3360",
+              "valid_loss": "1.897"
+            },
+            "train": {
+              "train_loss": "1.753",
+              "train_accuracy": "52.6",
+              "train_num_updates": "3360"
+            }
+          },
+          "22": {
+            "valid": {
+              "valid_accuracy": "49.5",
+              "valid_num_updates": "3520",
+              "valid_loss": "1.874"
+            },
+            "train": {
+              "train_loss": "1.733",
+              "train_accuracy": "52.7",
+              "train_num_updates": "3520"
+            }
+          },
+          "23": {
+            "valid": {
+              "valid_accuracy": "50",
+              "valid_num_updates": "3680",
+              "valid_loss": "1.867"
+            },
+            "train": {
+              "train_loss": "1.715",
+              "train_accuracy": "53.9",
+              "train_num_updates": "3680"
+            }
+          },
+          "24": {
+            "valid": {
+              "valid_accuracy": "49.7",
+              "valid_num_updates": "3840",
+              "valid_loss": "1.872"
+            },
+            "train": {
+              "train_loss": "1.708",
+              "train_accuracy": "54.2",
+              "train_num_updates": "3840"
+            }
+          },
+          "25": {
+            "valid": {
+              "valid_accuracy": "50.2",
+              "valid_num_updates": "4000",
+              "valid_loss": "1.873"
+            },
+            "train": {
+              "train_loss": "1.704",
+              "train_accuracy": "53.6",
+              "train_num_updates": "4000"
+            }
+          },
+          "26": {
+            "valid": {
+              "valid_accuracy": "50.6",
+              "valid_num_updates": "4160",
+              "valid_loss": "1.867"
+            },
+            "train": {
+              "train_loss": "1.685",
+              "train_accuracy": "54.7",
+              "train_num_updates": "4160"
+            }
+          },
+          "27": {
+            "valid": {
+              "valid_accuracy": "50.2",
+              "valid_num_updates": "4320",
+              "valid_loss": "1.871"
+            },
+            "train": {
+              "train_loss": "1.691",
+              "train_accuracy": "54.4",
+              "train_num_updates": "4320"
+            }
+          },
+          "28": {
+            "valid": {
+              "valid_accuracy": "50",
+              "valid_num_updates": "4480",
+              "valid_loss": "1.87"
+            },
+            "train": {
+              "train_loss": "1.677",
+              "train_accuracy": "54.7",
+              "train_num_updates": "4480"
+            }
+          },
+          "29": {
+            "valid": {
+              "valid_accuracy": "50.3",
+              "valid_num_updates": "4640",
+              "valid_loss": "1.871"
+            },
+            "train": {
+              "train_loss": "1.671",
+              "train_accuracy": "54.9",
+              "train_num_updates": "4640"
+            }
+          },
+          "30": {
+            "valid": {
+              "valid_accuracy": "50.3",
+              "valid_num_updates": "4800",
+              "valid_loss": "1.87"
+            },
+            "train": {
+              "train_loss": "1.668",
+              "train_accuracy": "55.1",
+              "train_num_updates": "4800"
+            }
+          }
+        },
+        "evidence_sha256": {
+          "training_log": "e8f61f3c490fd584c1d370ca8b1cf8a02e2b22ca125576b24ed1c15aa259cc29",
+          "exit_receipt": "31ea5dc385acf8305c9c5f7be2d9f755dc639f34b9e3f7fcbdafbb48f44c7287",
+          "training_config": "8fbe62355990741df61e7926eda7bd1c5afa5925bb118ead0af3a11e6522b394",
+          "native_best_receipt": "a74f6124a79119cdb7323a47701a90396a1028b681f62d695bcd74fc83ea5400"
+        },
+        "exit_receipt": {
+          "returncode": 0,
+          "elapsed_wall_seconds": 4268
+        },
+        "native_best_sha256": "2ab0eca8c6aa99890b45ba3ab77a08874693c73b0b4367070cca4e126fee01af",
+        "native_last_sha256": "04e24be6eb0ae84c38163cf888cb3611d8c714c3fc03316f6f1debef6d516532",
+        "inference_bundle_model_sha256": "dbaaed147376439ae4e60ee4c93c0ee4567f00dc9a68b98df61e9681a58fe8bf",
+        "inference_bundle_receipt_sha256": "aff2e991dd141c9e925762db5acaaf73d1e69c51a3a82c7aae800fd58154b36c"
+      },
+      "MELD": {
+        "completed_epochs": 30,
+        "completed_updates": 9390,
+        "selected_epoch": 3,
+        "selected_update": 939,
+        "selection_metric": "canonical_validation_accuracy_percent",
+        "validation_best_accuracy_percent": 63.9,
+        "history": {
+          "1": {
+            "valid": {
+              "valid_accuracy": "50.5",
+              "valid_num_updates": "313",
+              "valid_loss": "2.055"
+            },
+            "train": {
+              "train_loss": "2.28",
+              "train_accuracy": "42.4",
+              "train_num_updates": "313"
+            }
+          },
+          "2": {
+            "valid": {
+              "valid_accuracy": "60.8",
+              "valid_num_updates": "626",
+              "valid_loss": "1.687"
+            },
+            "train": {
+              "train_loss": "1.653",
+              "train_accuracy": "62",
+              "train_num_updates": "626"
+            }
+          },
+          "3": {
+            "valid": {
+              "valid_accuracy": "63.9",
+              "valid_num_updates": "939",
+              "valid_loss": "1.533"
+            },
+            "train": {
+              "train_loss": "1.416",
+              "train_accuracy": "67.8",
+              "train_num_updates": "939"
+            }
+          },
+          "4": {
+            "valid": {
+              "valid_accuracy": "63.3",
+              "valid_num_updates": "1252",
+              "valid_loss": "1.527"
+            },
+            "train": {
+              "train_loss": "1.217",
+              "train_accuracy": "72.1",
+              "train_num_updates": "1252"
+            }
+          },
+          "5": {
+            "valid": {
+              "valid_accuracy": "63.2",
+              "valid_num_updates": "1565",
+              "valid_loss": "1.606"
+            },
+            "train": {
+              "train_loss": "1.008",
+              "train_accuracy": "77.5",
+              "train_num_updates": "1565"
+            }
+          },
+          "6": {
+            "valid": {
+              "valid_accuracy": "62.3",
+              "valid_num_updates": "1878",
+              "valid_loss": "1.758"
+            },
+            "train": {
+              "train_loss": "0.823",
+              "train_accuracy": "81.5",
+              "train_num_updates": "1878"
+            }
+          },
+          "7": {
+            "valid": {
+              "valid_accuracy": "61.3",
+              "valid_num_updates": "2191",
+              "valid_loss": "1.917"
+            },
+            "train": {
+              "train_loss": "0.662",
+              "train_accuracy": "85.4",
+              "train_num_updates": "2191"
+            }
+          },
+          "8": {
+            "valid": {
+              "valid_accuracy": "61",
+              "valid_num_updates": "2504",
+              "valid_loss": "2.101"
+            },
+            "train": {
+              "train_loss": "0.533",
+              "train_accuracy": "88.1",
+              "train_num_updates": "2504"
+            }
+          },
+          "9": {
+            "valid": {
+              "valid_accuracy": "59.6",
+              "valid_num_updates": "2817",
+              "valid_loss": "2.174"
+            },
+            "train": {
+              "train_loss": "0.437",
+              "train_accuracy": "90.4",
+              "train_num_updates": "2817"
+            }
+          },
+          "10": {
+            "valid": {
+              "valid_accuracy": "62.7",
+              "valid_num_updates": "3130",
+              "valid_loss": "2.343"
+            },
+            "train": {
+              "train_loss": "0.357",
+              "train_accuracy": "92",
+              "train_num_updates": "3130"
+            }
+          },
+          "11": {
+            "valid": {
+              "valid_accuracy": "60.3",
+              "valid_num_updates": "3443",
+              "valid_loss": "2.498"
+            },
+            "train": {
+              "train_loss": "0.313",
+              "train_accuracy": "92.6",
+              "train_num_updates": "3443"
+            }
+          },
+          "12": {
+            "valid": {
+              "valid_accuracy": "59.4",
+              "valid_num_updates": "3756",
+              "valid_loss": "2.678"
+            },
+            "train": {
+              "train_loss": "0.268",
+              "train_accuracy": "93.9",
+              "train_num_updates": "3756"
+            }
+          },
+          "13": {
+            "valid": {
+              "valid_accuracy": "59.1",
+              "valid_num_updates": "4069",
+              "valid_loss": "2.771"
+            },
+            "train": {
+              "train_loss": "0.245",
+              "train_accuracy": "94.3",
+              "train_num_updates": "4069"
+            }
+          },
+          "14": {
+            "valid": {
+              "valid_accuracy": "60.1",
+              "valid_num_updates": "4382",
+              "valid_loss": "2.765"
+            },
+            "train": {
+              "train_loss": "0.217",
+              "train_accuracy": "94.8",
+              "train_num_updates": "4382"
+            }
+          },
+          "15": {
+            "valid": {
+              "valid_accuracy": "60.7",
+              "valid_num_updates": "4695",
+              "valid_loss": "2.848"
+            },
+            "train": {
+              "train_loss": "0.201",
+              "train_accuracy": "95.4",
+              "train_num_updates": "4695"
+            }
+          },
+          "16": {
+            "valid": {
+              "valid_accuracy": "59.8",
+              "valid_num_updates": "5008",
+              "valid_loss": "2.987"
+            },
+            "train": {
+              "train_loss": "0.182",
+              "train_accuracy": "95.7",
+              "train_num_updates": "5008"
+            }
+          },
+          "17": {
+            "valid": {
+              "valid_accuracy": "60.7",
+              "valid_num_updates": "5321",
+              "valid_loss": "2.968"
+            },
+            "train": {
+              "train_loss": "0.176",
+              "train_accuracy": "95.8",
+              "train_num_updates": "5321"
+            }
+          },
+          "18": {
+            "valid": {
+              "valid_accuracy": "61.7",
+              "valid_num_updates": "5634",
+              "valid_loss": "3.128"
+            },
+            "train": {
+              "train_loss": "0.17",
+              "train_accuracy": "96",
+              "train_num_updates": "5634"
+            }
+          },
+          "19": {
+            "valid": {
+              "valid_accuracy": "61.6",
+              "valid_num_updates": "5947",
+              "valid_loss": "3.369"
+            },
+            "train": {
+              "train_loss": "0.156",
+              "train_accuracy": "96.2",
+              "train_num_updates": "5947"
+            }
+          },
+          "20": {
+            "valid": {
+              "valid_accuracy": "60.1",
+              "valid_num_updates": "6260",
+              "valid_loss": "3.257"
+            },
+            "train": {
+              "train_loss": "0.152",
+              "train_accuracy": "96.4",
+              "train_num_updates": "6260"
+            }
+          },
+          "21": {
+            "valid": {
+              "valid_accuracy": "60",
+              "valid_num_updates": "6573",
+              "valid_loss": "3.248"
+            },
+            "train": {
+              "train_loss": "0.144",
+              "train_accuracy": "96.7",
+              "train_num_updates": "6573"
+            }
+          },
+          "22": {
+            "valid": {
+              "valid_accuracy": "59.7",
+              "valid_num_updates": "6886",
+              "valid_loss": "3.339"
+            },
+            "train": {
+              "train_loss": "0.137",
+              "train_accuracy": "96.7",
+              "train_num_updates": "6886"
+            }
+          },
+          "23": {
+            "valid": {
+              "valid_accuracy": "60.8",
+              "valid_num_updates": "7199",
+              "valid_loss": "3.309"
+            },
+            "train": {
+              "train_loss": "0.131",
+              "train_accuracy": "96.8",
+              "train_num_updates": "7199"
+            }
+          },
+          "24": {
+            "valid": {
+              "valid_accuracy": "59.3",
+              "valid_num_updates": "7512",
+              "valid_loss": "3.385"
+            },
+            "train": {
+              "train_loss": "0.125",
+              "train_accuracy": "96.9",
+              "train_num_updates": "7512"
+            }
+          },
+          "25": {
+            "valid": {
+              "valid_accuracy": "61.2",
+              "valid_num_updates": "7825",
+              "valid_loss": "3.376"
+            },
+            "train": {
+              "train_loss": "0.118",
+              "train_accuracy": "97.2",
+              "train_num_updates": "7825"
+            }
+          },
+          "26": {
+            "valid": {
+              "valid_accuracy": "61.1",
+              "valid_num_updates": "8138",
+              "valid_loss": "3.472"
+            },
+            "train": {
+              "train_loss": "0.117",
+              "train_accuracy": "97.1",
+              "train_num_updates": "8138"
+            }
+          },
+          "27": {
+            "valid": {
+              "valid_accuracy": "60.7",
+              "valid_num_updates": "8451",
+              "valid_loss": "3.413"
+            },
+            "train": {
+              "train_loss": "0.115",
+              "train_accuracy": "97.2",
+              "train_num_updates": "8451"
+            }
+          },
+          "28": {
+            "valid": {
+              "valid_accuracy": "59.6",
+              "valid_num_updates": "8764",
+              "valid_loss": "3.514"
+            },
+            "train": {
+              "train_loss": "0.111",
+              "train_accuracy": "97.2",
+              "train_num_updates": "8764"
+            }
+          },
+          "29": {
+            "valid": {
+              "valid_accuracy": "60.1",
+              "valid_num_updates": "9077",
+              "valid_loss": "3.512"
+            },
+            "train": {
+              "train_loss": "0.108",
+              "train_accuracy": "97.3",
+              "train_num_updates": "9077"
+            }
+          },
+          "30": {
+            "valid": {
+              "valid_accuracy": "59.8",
+              "valid_num_updates": "9390",
+              "valid_loss": "3.506"
+            },
+            "train": {
+              "train_loss": "0.105",
+              "train_accuracy": "97.4",
+              "train_num_updates": "9390"
+            }
+          }
+        },
+        "evidence_sha256": {
+          "training_log": "e3cdeb147ccc534e82e9be56e34554d620fcd37893e1068106426fb7b1f80a03",
+          "exit_receipt": "527d97a146f16a5ca2f66935c1eb0cfa2ae422458628314a6bc55eac5ed1f49a",
+          "training_config": "096de4a6694f4a9296155d40b45b1630d2bfa27d8d4cdd0e0cd741ef501072d5",
+          "native_best_receipt": "ef215fbcfb8832961e237d5ba47a70912b8a645793e6810da83c315c88101cf3"
+        },
+        "exit_receipt": {
+          "returncode": 0,
+          "elapsed_wall_seconds": 6827
+        },
+        "native_best_sha256": "8d980819a952dbce91ef12d9555afbc4b066d4f9b4fa2c15dbf95aab291709be",
+        "native_last_sha256": "6a712623ff9ebd5020ed29dc80a869d0901f9e32718acbb583e2e5af7786d73d",
+        "inference_bundle_model_sha256": "3b71c63d0e15e40d2fc4b813958928868d50e1201e802fc8d98a4d810db83349",
+        "inference_bundle_receipt_sha256": "7a77cb68e29cb5199116b99459696d9d025cf2ab18403784b4fb600be6397b09"
+      }
+    },
+    "MELD_audio": {
+      "kind": "new_train_only_selector_and_meld_bigru",
+      "canonical_sha256": "f691929b5daf2ddce560ce7533dfdea4f005725a5b5427a113100024a0a867e2",
+      "weight_sha256": "f5e5537fe396443b649efa7da7461910ff40a57c976a99370c92c566bb627d9e",
+      "train_cache_sha256": "198c3c3deef3350d0daa23ec0b536de087b2d498849a6d3528e379a84ee1ae0d",
+      "validation_cache_sha256": "cea0761357d0cad5c34bfe2d2930b4befcff4df29738bfcb5505675cd9b66163",
+      "feature_fields_sha256": "a34ab231ba418263fe385d9cf18aa2d5ef2227a4a55a3e8e761debe319a9c3bb",
+      "used_official_hdf5_weights": false,
+      "standard_scaler_fit_role": "train",
+      "svm_fit_role": "train",
+      "selector_rank": "L2 norm across one-vs-rest LinearSVC coefficients",
+      "C": 0.01,
+      "svm_dual": false,
+      "svm_n_iter": 2149,
+      "selected": 1611,
+      "output": 300,
+      "seed": 67137,
+      "batch_size": 16,
+      "epoch_limit": 10,
+      "selected_epoch": 4,
+      "selection": "Validation weighted F1 with earliest tie",
+      "history": [
+        {
+          "epoch": 1,
+          "training_loss": 0.6710818932606624,
+          "validation_weighted_f1": 0.37151687736363975,
+          "wall_seconds": 25.604648535954766
+        },
+        {
+          "epoch": 2,
+          "training_loss": 0.5936168212157029,
+          "validation_weighted_f1": 0.36579154364956606,
+          "wall_seconds": 34.23615227302071
+        },
+        {
+          "epoch": 3,
+          "training_loss": 0.5098702403215262,
+          "validation_weighted_f1": 0.3721306815334116,
+          "wall_seconds": 42.81508456799202
+        },
+        {
+          "epoch": 4,
+          "training_loss": 0.44031412463921765,
+          "validation_weighted_f1": 0.3874129896073235,
+          "wall_seconds": 51.40438607195392
+        },
+        {
+          "epoch": 5,
+          "training_loss": 0.37951744290498585,
+          "validation_weighted_f1": 0.3699164797091467,
+          "wall_seconds": 60.09680339600891
+        },
+        {
+          "epoch": 6,
+          "training_loss": 0.3293671250343323,
+          "validation_weighted_f1": 0.3576932217939969,
+          "wall_seconds": 68.71572481305338
+        },
+        {
+          "epoch": 7,
+          "training_loss": 0.2879589837331038,
+          "validation_weighted_f1": 0.35856946666911177,
+          "wall_seconds": 77.30758364906069
+        },
+        {
+          "epoch": 8,
+          "training_loss": 0.2543083310127258,
+          "validation_weighted_f1": 0.36055170357723176,
+          "wall_seconds": 85.90282825694885
+        },
+        {
+          "epoch": 9,
+          "training_loss": 0.22705826323765974,
+          "validation_weighted_f1": 0.3635136120345146,
+          "wall_seconds": 94.4808741559973
+        },
+        {
+          "epoch": 10,
+          "training_loss": 0.20458195920173938,
+          "validation_weighted_f1": 0.36169136498357496,
+          "wall_seconds": 103.05935392098036
+        }
+      ],
+      "tensorflow": "2.20.0",
+      "keras": "3.12.0",
+      "numpy": "2.2.6",
+      "scikit_learn": "1.7.2",
+      "masked_policy": "directional carry with reverse to original time",
+      "recurrent_activation": "clip(0.2*x + 0.5, 0, 1)",
+      "pipeline_sha256": "b676f71a7f2d3ee5998b188e17c283536664565fa10132225367a779b34ad834",
+      "n_train_fit": 9988,
+      "n_validation_selection": 1108,
+      "fit_receipt_sha256": "1b8c471cb5937d1b50ce6ffe7ef2174041b79d94fad1125ab1c3d9312f29f362",
+      "freeze_receipt_sha256": "0b597b942ecce9c8539c287834e2ef3d9aa89c316e07720f4b0ccab4dc985992",
+      "selected_validation_weighted_f1": 0.3874129896073235,
+      "selector_receipt": {
+        "kind": "vectorized_same_objective_train_only_selector_standby",
+        "role": "train",
+        "n_train_fit": 9988,
+        "canonical_sha256": "f691929b5daf2ddce560ce7533dfdea4f005725a5b5427a113100024a0a867e2",
+        "train_cache_sha256": "198c3c3deef3350d0daa23ec0b536de087b2d498849a6d3528e379a84ee1ae0d",
+        "feature_fields_sha256": "a34ab231ba418263fe385d9cf18aa2d5ef2227a4a55a3e8e761debe319a9c3bb",
+        "selector_sha256": "23f95604a7794c035c02daa77c6e93dbf7ee5ea3b93e66a12ed5c4f1acf69af9",
+        "success": true,
+        "iterations": 2149,
+        "evaluations": 2202,
+        "objective": 106.87071305571818,
+        "max_abs_gradient": 2.6413694009149932e-05,
+        "termination": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "solver": "SciPy L-BFGS-B, same seven primal LinearSVC C=.01 L2 squared-hinge objectives with penalized bias",
+        "scikit_learn": "1.7.2",
+        "scipy": "1.15.3",
+        "numpy": "2.2.6",
+        "seconds": 150.4598167249933,
+        "script_sha256": "bdd155b361fd5a85bb7943f639ec3579b19d63647117b309b0f5e6c8607b433b",
+        "receipt_sha256": "c4541532666711e8569100ff3ab2bbd203ea857ab6807d1c4b62f148560d0478"
+      },
+      "exit_code": 0
+    }
+  },
+  "clean_smoke": {
+    "canonical_train_validation_utterances": 227,
+    "manifest_sha256": "132de4c5cbca15e36243326e2cf117b0d6cebc52334dd91cd1b2267f48312453",
+    "text_ready_receipt_sha256": "ee3f32d96770e03f5d1b50055290b682d2245a519f2903f85f22c5a01ee6fa6c",
+    "audio_repeat_receipt_sha256": "509c39b74c600ae043ba763cbbcc970682422a1f4d34106fbb4c0b998d7b89c5",
+    "visual_repeat_receipt_sha256": "4351688b0229b23cd8ea41b19daf67079d58c02bea0beb150a111027b7a77228",
+    "repeat_scope": "Text and audio full shared sample; visual 12 independently extracted rows and all 227 matched to full extraction.",
+    "shards": {
+      "IEMOCAP/text/train": {
+        "sha256": "6d9cee4e63f717e365f2510e06dd2038118cf6afca9c66bbde720407e1397c44",
+        "shape": [
+          80,
+          4,
+          1024
+        ],
+        "valid_count": 80,
+        "receipt_sha256": "6b00cb7092ec9793df8b90f52616529cf34c74b952b049184b16aa0b25d2c872"
+      },
+      "IEMOCAP/audio/train": {
+        "sha256": "5d91ed1c55cf35a85e14cc0de89f5a81a0fcbd4b733e64c924347ad3c01067dc",
+        "shape": [
+          80,
+          1582
+        ],
+        "valid_count": 80,
+        "receipt_sha256": "706da8203e07ae0aae494c034ea1bc97cc812012116aaf4c0dcbf7a114a755db"
+      },
+      "IEMOCAP/visual/train": {
+        "sha256": "e193eb44951247d9255b7ba9b269859ac49d900123fc4911df8fb49069ac2cab",
+        "shape": [
+          80,
+          342
+        ],
+        "valid_count": 63,
+        "receipt_sha256": "bf4e426f260415dcaee850a5411719aa4b3205530b8833935416113062ed981d"
+      },
+      "IEMOCAP/text/validation": {
+        "sha256": "54a968fccc9784ea21e4b3251bb59e028b4ad829a69dbb177598a72afceba66c",
+        "shape": [
+          108,
+          4,
+          1024
+        ],
+        "valid_count": 108,
+        "receipt_sha256": "db2da9808357a8997a3912db417b08d2b585c2529e9f7691e7668d7fc2b8a40f"
+      },
+      "IEMOCAP/audio/validation": {
+        "sha256": "ce0b4289f9cb32a9b9ba0d527a56a384b628a6dbff090180b2839618f0e121c9",
+        "shape": [
+          108,
+          1582
+        ],
+        "valid_count": 108,
+        "receipt_sha256": "f5c99aa9e9401bb168a96ba0c6f98648ae4e31e757da0d31eeeff51d0a061ead"
+      },
+      "IEMOCAP/visual/validation": {
+        "sha256": "0e79bc81dcda756d69cc38699bead700e43fb592608e2b4e55fbbab620cbeda7",
+        "shape": [
+          108,
+          342
+        ],
+        "valid_count": 92,
+        "receipt_sha256": "ff4ab34fe4fc30e71b4d1db4a10d53edd6c561551e0bb58367bcb14697dab317"
+      },
+      "MELD/text/train": {
+        "sha256": "7664581013fd4432d26ac4606248db496dc73ef7e926c63510c76b5431faee1a",
+        "shape": [
+          21,
+          4,
+          1024
+        ],
+        "valid_count": 21,
+        "receipt_sha256": "306878d6edfdeb4087b47cc9a14f5b4ec1593638f70abd5374fa9edd14830dea"
+      },
+      "MELD/audio/train": {
+        "sha256": "011d7b876e0755e0dc35fb76354bf80e53538492bcc0f557c8cd7114f24b55ac",
+        "shape": [
+          21,
+          300
+        ],
+        "valid_count": 21,
+        "receipt_sha256": "b20cf9521ec251e84acab5c121988b6ce9c37c504cb96bf5bac1eeb6c8fad03d"
+      },
+      "MELD/visual/train": {
+        "sha256": "5c5d3504113d42ac276c9e1a73dd5a0199ad8e8940d4046b319bdebbf16a3e26",
+        "shape": [
+          21,
+          342
+        ],
+        "valid_count": 19,
+        "receipt_sha256": "a55ec6de03a0e28429fc1093ec44cf222b8179a35eea226e18a9a48f298c1492"
+      },
+      "MELD/text/validation": {
+        "sha256": "6fe7a9f1b635cd42cf2735e57807eb83ab423752d7c809abfa3cb0ce4752b139",
+        "shape": [
+          18,
+          4,
+          1024
+        ],
+        "valid_count": 18,
+        "receipt_sha256": "a13af6534383f845688bfec8d9b97bdd7d8f18ba5f03473609f9a6c8212fc15e"
+      },
+      "MELD/audio/validation": {
+        "sha256": "a15aaa8b281641ee57110fd931a5ea3ee36fdb6bb681a81051ee86629083bd97",
+        "shape": [
+          18,
+          300
+        ],
+        "valid_count": 18,
+        "receipt_sha256": "d4e36cbc64c913b0b9657b732e5682e21bf361b936188184ad07c801c17adfe5"
+      },
+      "MELD/visual/validation": {
+        "sha256": "7a364d46bc4fa3a15538128d43a2238c04a78d5e2f081f90328b87b7b2d1b652",
+        "shape": [
+          18,
+          342
+        ],
+        "valid_count": 11,
+        "receipt_sha256": "10b5fdabfa1b0b0ef81f3a6e308beca6578f3d45d8a721f49d90275e22938592"
+      }
+    }
+  },
+  "fixed_batch_and_cache_replay": {
+    "IEMOCAP/text/train": {
+      "rows": 16,
+      "bitwise_equal": true,
+      "replay_sha256": "a36b36ec22fe25b3a379ecbaa27170f1d6f18dd3fba12e30aad05859caac768d"
+    },
+    "IEMOCAP/audio/train": {
+      "rows": 5163,
+      "bitwise_equal": true,
+      "replay_sha256": "ebc41708265d6c81d0869b2628448be923666f6138457bce4e37106c80fe3883"
+    },
+    "IEMOCAP/text/validation": {
+      "rows": 16,
+      "bitwise_equal": true,
+      "replay_sha256": "6d4df275597b01f4fb094a18a59d0f11137cc6752c48660d82b5b9c60c632022"
+    },
+    "IEMOCAP/audio/validation": {
+      "rows": 647,
+      "bitwise_equal": true,
+      "replay_sha256": "9340a3a184142841c4d3a7100f759f70ebea81944ff3e948714a58c379b320aa"
+    },
+    "MELD/text/train": {
+      "rows": 16,
+      "bitwise_equal": true,
+      "replay_sha256": "52107e4d2d424e9cec006e4e0c1c6ac19e1a03ce9c5d44085221631d1f641421"
+    },
+    "MELD/audio/train": {
+      "rows": 9989,
+      "bitwise_equal": true,
+      "replay_sha256": "1a2d4de5c0b213e33e697e296c34adeedf1247a8e8056271a89a8181d99f1e2c"
+    },
+    "MELD/text/validation": {
+      "rows": 16,
+      "bitwise_equal": true,
+      "replay_sha256": "3abffe501dd535979d16473cf0298d924532af6de48d290651ea0bc71c0a749d"
+    },
+    "MELD/audio/validation": {
+      "rows": 1109,
+      "bitwise_equal": true,
+      "replay_sha256": "ccd6119c3637927168eda1e46245d69c0dc432915c24010e12365665c30ee346"
+    }
+  },
+  "split_checks": {
+    "IEMOCAP/train": {
+      "dialogue_count": 108,
+      "utterance_count": 5163,
+      "ordered_utterance_keys_sha256": "70b01fabf0b618ab81df60279c319b492e7c7774300cddbe844a1b0bcceec124",
+      "timestamp_order_verified": true,
+      "zero_rows": {
+        "text": 0,
+        "audio": 0,
+        "visual": 594
+      },
+      "formal_vs_smoke": {
+        "text": {
+          "rows": 80,
+          "max_abs_error": 0.0,
+          "bitwise_equal": true
+        },
+        "audio": {
+          "rows": 80,
+          "max_abs_error": 0.0,
+          "bitwise_equal": true
+        },
+        "visual": {
+          "rows": 80,
+          "max_abs_error": 0.0,
+          "bitwise_equal": true
+        }
+      },
+      "adapter": {
+        "dialogues": 108,
+        "utterances": 5163,
+        "text_missing": 0,
+        "audio_missing": 0,
+        "visual_missing": 594,
+        "supervised": 5112
+      }
+    },
+    "IEMOCAP/validation": {
+      "dialogue_count": 12,
+      "utterance_count": 647,
+      "ordered_utterance_keys_sha256": "48efd49475e409bdb8dba57237d1005ac6ce3a971cb1505e662af1c46340ec2c",
+      "timestamp_order_verified": true,
+      "zero_rows": {
+        "text": 0,
+        "audio": 0,
+        "visual": 113
+      },
+      "formal_vs_smoke": {
+        "text": {
+          "rows": 108,
+          "max_abs_error": 3.6716461181640625e-05,
+          "bitwise_equal": false
+        },
+        "audio": {
+          "rows": 108,
+          "max_abs_error": 0.0,
+          "bitwise_equal": true
+        },
+        "visual": {
+          "rows": 108,
+          "max_abs_error": 0.0,
+          "bitwise_equal": true
+        }
+      },
+      "adapter": {
+        "dialogues": 12,
+        "utterances": 647,
+        "text_missing": 0,
+        "audio_missing": 0,
+        "visual_missing": 113,
+        "supervised": 646
+      }
+    },
+    "IEMOCAP/test": {
+      "dialogue_count": 31,
+      "utterance_count": 1623,
+      "ordered_utterance_keys_sha256": "3de62fa65ccb86bd6decb1bb940fb2fc135ac7c215dfbd036fa3af1a61f83a07",
+      "timestamp_order_verified": true,
+      "zero_rows": {
+        "text": 0,
+        "audio": 0,
+        "visual": 248
+      },
+      "formal_vs_smoke": {},
+      "adapter": {
+        "dialogues": 31,
+        "utterances": 1623,
+        "text_missing": 0,
+        "audio_missing": 0,
+        "visual_missing": 248
+      }
+    },
+    "MELD/train": {
+      "dialogue_count": 1038,
+      "utterance_count": 9989,
+      "ordered_utterance_keys_sha256": "c32f77f7448fe80df73909e608dcd9f8e19121a24219b39eb32617c9c8a83f8d",
+      "timestamp_order_verified": true,
+      "zero_rows": {
+        "text": 0,
+        "audio": 1,
+        "visual": 3044
+      },
+      "formal_vs_smoke": {
+        "text": {
+          "rows": 21,
+          "max_abs_error": 2.2172927856445312e-05,
+          "bitwise_equal": false
+        },
+        "audio": {
+          "rows": 21,
+          "max_abs_error": 1.3113021850585938e-06,
+          "bitwise_equal": false
+        },
+        "visual": {
+          "rows": 21,
+          "max_abs_error": 0.0,
+          "bitwise_equal": true
+        }
+      },
+      "adapter": {
+        "dialogues": 1038,
+        "utterances": 9989,
+        "text_missing": 0,
+        "audio_missing": 1,
+        "visual_missing": 3044,
+        "supervised": 9989
+      }
+    },
+    "MELD/validation": {
+      "dialogue_count": 114,
+      "utterance_count": 1109,
+      "ordered_utterance_keys_sha256": "aaabb29d491cf287a42bfc226ae1028e1fc6b89a87e4f2b4ee7686e38c3238ee",
+      "timestamp_order_verified": true,
+      "zero_rows": {
+        "text": 0,
+        "audio": 1,
+        "visual": 348
+      },
+      "formal_vs_smoke": {
+        "text": {
+          "rows": 18,
+          "max_abs_error": 1.430511474609375e-05,
+          "bitwise_equal": false
+        },
+        "audio": {
+          "rows": 18,
+          "max_abs_error": 1.0132789611816406e-06,
+          "bitwise_equal": false
+        },
+        "visual": {
+          "rows": 18,
+          "max_abs_error": 0.0,
+          "bitwise_equal": true
+        }
+      },
+      "adapter": {
+        "dialogues": 114,
+        "utterances": 1109,
+        "text_missing": 0,
+        "audio_missing": 1,
+        "visual_missing": 348,
+        "supervised": 1109
+      }
+    },
+    "MELD/test": {
+      "dialogue_count": 280,
+      "utterance_count": 2610,
+      "ordered_utterance_keys_sha256": "32f27237f3643cb381025ce406490563a6ea789e894bac13a478a035fc182caf",
+      "timestamp_order_verified": true,
+      "zero_rows": {
+        "text": 0,
+        "audio": 0,
+        "visual": 785
+      },
+      "formal_vs_smoke": {},
+      "adapter": {
+        "dialogues": 280,
+        "utterances": 2610,
+        "text_missing": 0,
+        "audio_missing": 0,
+        "visual_missing": 785
+      }
+    }
+  },
+  "assets": {
+    "shared/prepare_inputs.py": {
+      "kind": "implementation",
+      "stage": "shared",
+      "source": null,
+      "sha256": "ab300b1422d27c87653c2d0ca1944ec27ce5911b3663ebe698e26401a5f4ec30",
+      "bytes": 12904
+    },
+    "shared/feature_store.py": {
+      "kind": "implementation",
+      "stage": "shared",
+      "source": null,
+      "sha256": "631491479e7f092d45b3a8f3e70e07037038a9400a0ec0a4c4f4b1ff91967587",
+      "bytes": 8109
+    },
+    "shared/collect_features.py": {
+      "kind": "implementation",
+      "stage": "shared",
+      "source": null,
+      "sha256": "ba33dbef81fa286c8608620138c8ae35f9828d1744bc0bc057cbd8cbae90769c",
+      "bytes": 5355
+    },
+    "shared/register_assets.py": {
+      "kind": "implementation",
+      "stage": "shared",
+      "source": null,
+      "sha256": "1d9ae1eca422274295dd3f7315c884322ec5ff696e54bbf26b972f9514821c83",
+      "bytes": 16598
+    },
+    "shared/run_full_generation.sh": {
+      "kind": "implementation",
+      "stage": "shared",
+      "source": null,
+      "sha256": "add26e24406e47883d815a61b1bf226e0bd52b397df0bcce6585ae2886beb722",
+      "bytes": 2690
+    },
+    "shared/FEATURE_INTERFACE_SPEC.json": {
+      "kind": "implementation",
+      "stage": "shared",
+      "source": null,
+      "sha256": "e67566d427bc19a8cab500d414511273efc831e0cd5326965c84077b76e59c12",
+      "bytes": 2441
+    },
+    "shared/canonical": {
+      "kind": "canonical_manifest",
+      "stage": "shared",
+      "source": null,
+      "sha256": "f691929b5daf2ddce560ce7533dfdea4f005725a5b5427a113100024a0a867e2",
+      "bytes": 60625
+    },
+    "text/asset_manifest": {
+      "kind": "asset_manifest",
+      "stage": "shared",
+      "source": null,
+      "sha256": "335149dd1a078ef4808faac3819754781fa99a85b597d15628570a37bff0df90",
+      "bytes": 3812
+    },
+    "text/runtime": {
+      "kind": "runtime_configuration",
+      "stage": "shared",
+      "source": null,
+      "sha256": "89cb3dd829b6e8eb55a34de4c559bbcad8d4958e7aee5408f33792a0b8f4670b",
+      "bytes": 2742
+    },
+    "text/roberta.large/dict.txt": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://dl.fbaipublicfiles.com/fairseq/models/roberta.large.tar.gz#roberta.large/dict.txt",
+      "sha256": "2c31c5b236661067fe8626775eb995ef5fe808ac87d2ad4a6ddbef68550f5cc6",
+      "bytes": 603290
+    },
+    "text/roberta.large/model.pt": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://dl.fbaipublicfiles.com/fairseq/models/roberta.large.tar.gz#roberta.large/model.pt",
+      "sha256": "cd20a511b2f1ad1efc68b6e0d47c7a9bd611becf26b24f04f3378848e3c03801",
+      "bytes": 710895042
+    },
+    "text/roberta.large/NOTE": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://dl.fbaipublicfiles.com/fairseq/models/roberta.large.tar.gz#roberta.large/NOTE",
+      "sha256": "b97f72403ea49a3d3878801e6bbfc7690dcdf0d1a2e694d16f61fcc1fe6bc6c4",
+      "bytes": 81
+    },
+    "text/roberta.large.tar.gz": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://dl.fbaipublicfiles.com/fairseq/models/roberta.large.tar.gz",
+      "sha256": "df81bda888a7ecaad29daec091e4c2bc034a21af558a5c341a96c8d2b04c7235",
+      "bytes": 655283069
+    },
+    "text/cosmic/dict.txt": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://raw.githubusercontent.com/declare-lab/conv-emotion/6128ca20e9c736605cce7e99d5d95db0356c35f5/COSMIC/feature-extraction/dict.txt",
+      "sha256": "2c31c5b236661067fe8626775eb995ef5fe808ac87d2ad4a6ddbef68550f5cc6",
+      "bytes": 603290
+    },
+    "text/cosmic/vocab.bpe": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://raw.githubusercontent.com/declare-lab/conv-emotion/6128ca20e9c736605cce7e99d5d95db0356c35f5/COSMIC/feature-extraction/vocab.bpe",
+      "sha256": "1ce1664773c50f3e0cc8842619a93edc4624525b728b188a9e0be33b7726adc5",
+      "bytes": 456318
+    },
+    "text/cosmic/encoder.json": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://raw.githubusercontent.com/declare-lab/conv-emotion/6128ca20e9c736605cce7e99d5d95db0356c35f5/COSMIC/feature-extraction/encoder.json",
+      "sha256": "196139668be63f3b5d6574427317ae82f612a97c5d1cdaf36ed2256dbf636783",
+      "bytes": 1042301
+    },
+    "text/cosmic/multiprocessing_bpe_encoder.py": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://raw.githubusercontent.com/declare-lab/conv-emotion/6128ca20e9c736605cce7e99d5d95db0356c35f5/COSMIC/feature-extraction/multiprocessing_bpe_encoder.py",
+      "sha256": "f5ab4e88436726981f191a45a5b862ea05ec8788efa3050cf3680189f338059d",
+      "bytes": 3756
+    },
+    "text/cosmic/roberta_train_iemocap.sh": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://raw.githubusercontent.com/declare-lab/conv-emotion/6128ca20e9c736605cce7e99d5d95db0356c35f5/COSMIC/feature-extraction/roberta_train_iemocap.sh",
+      "sha256": "6f818931875b96904aea9822d58123ed99411cceb0ee5eadaf8a3e7d96ac74bc",
+      "bytes": 1404
+    },
+    "text/cosmic/roberta_train_meld.sh": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://raw.githubusercontent.com/declare-lab/conv-emotion/6128ca20e9c736605cce7e99d5d95db0356c35f5/COSMIC/feature-extraction/roberta_train_meld.sh",
+      "sha256": "a0224f410d31365a85be59ef672aee7b4486b1a28dd19d9904faa407db40a6dc",
+      "bytes": 1388
+    },
+    "text/cosmic/roberta_feature_extract_iemocap.py": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://raw.githubusercontent.com/declare-lab/conv-emotion/6128ca20e9c736605cce7e99d5d95db0356c35f5/COSMIC/feature-extraction/roberta_feature_extract_iemocap.py",
+      "sha256": "f995e79b32182416330903056354a9a73ece111cd2c88c285800abda33d08481",
+      "bytes": 1204
+    },
+    "text/cosmic/roberta_feature_extract_meld.py": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://raw.githubusercontent.com/declare-lab/conv-emotion/6128ca20e9c736605cce7e99d5d95db0356c35f5/COSMIC/feature-extraction/roberta_feature_extract_meld.py",
+      "sha256": "733e109e72ed22b7ca34a8ca488b30229c8e17d6c3f95b3828646f2469f5f5d4",
+      "bytes": 1317
+    },
+    "text/code/run.py": {
+      "kind": "implementation",
+      "stage": "shared",
+      "source": null,
+      "sha256": "a85b58379c8eaca881007a2d980207b6962caa3f496cbe63a8f265d6e52b6e28",
+      "bytes": 22052
+    },
+    "text/code/bootstrap_assets.py": {
+      "kind": "implementation",
+      "stage": "shared",
+      "source": null,
+      "sha256": "693901377169a1e1c2a041cef0660cd0931df2f599944b9b1fd9097a87274e0e",
+      "bytes": 4620
+    },
+    "text/code/bootstrap_env.sh": {
+      "kind": "implementation",
+      "stage": "shared",
+      "source": null,
+      "sha256": "5a349584f14c94c1a00e6178e4b9dc36dc833ab67a455b7f5db557a71fa276b3",
+      "bytes": 1688
+    },
+    "text/code/bundle.py": {
+      "kind": "implementation",
+      "stage": "shared",
+      "source": null,
+      "sha256": "80744662406f6d05dd7017d5e78e267e7f83d757140126eff387367d2a93e3bb",
+      "bytes": 4799
+    },
+    "text/code/remote_training.sh": {
+      "kind": "implementation",
+      "stage": "shared",
+      "source": null,
+      "sha256": "a09e0b1b7b52359dd85fb97a706a91276c36470bd21d737c96275e742ef0c8e1",
+      "bytes": 2836
+    },
+    "text/code/finalize.py": {
+      "kind": "implementation",
+      "stage": "shared",
+      "source": null,
+      "sha256": "544e18e66326f360d57e5f6c4fab37722fb4b24ac5b924aba11385dd593424eb",
+      "bytes": 5685
+    },
+    "text/code/sync_frozen.sh": {
+      "kind": "implementation",
+      "stage": "shared",
+      "source": null,
+      "sha256": "2575a89d360f92c122b30607be51568b00c59cf66df929c16050f305ea1f09d0",
+      "bytes": 2614
+    },
+    "text/code/run_full_remote.py": {
+      "kind": "implementation",
+      "stage": "shared",
+      "source": null,
+      "sha256": "41be641f5a929a873e17241567ed656cd3fa98edd48c636e5c7bb5a1da046b4a",
+      "bytes": 7123
+    },
+    "text/code/export_full.py": {
+      "kind": "implementation",
+      "stage": "shared",
+      "source": null,
+      "sha256": "e0a5b0ff083e045763bb561c9c1216cb2de0780839949946a5e8b054f706a3c1",
+      "bytes": 5585
+    },
+    "audio/asset_manifest": {
+      "kind": "asset_manifest",
+      "stage": "shared",
+      "source": null,
+      "sha256": "5c04b073964ce8e81a0af9a72cf9146924ad4a41c1eec70c933a4555cf24affa",
+      "bytes": 22519
+    },
+    "audio/code/pipeline.py": {
+      "kind": "implementation",
+      "stage": "shared",
+      "source": null,
+      "sha256": "b676f71a7f2d3ee5998b188e17c283536664565fa10132225367a779b34ad834",
+      "bytes": 35158
+    },
+    "audio/code/finalize_local.sh": {
+      "kind": "implementation",
+      "stage": "shared",
+      "source": null,
+      "sha256": "c41496b4b81ce0b7c63ee48b6678748a3ce77e77960058033162f158c6b25b43",
+      "bytes": 6386
+    },
+    "audio/code/run_full.sh": {
+      "kind": "implementation",
+      "stage": "shared",
+      "source": null,
+      "sha256": "5a388a0b529826a1818e56321911be44ceaaf8fa9ac05bedee1998aab339e76e",
+      "bytes": 4376
+    },
+    "audio/opensmile-3.0.2-linux-x86_64.zip": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://github.com/audeering/opensmile/releases/download/v3.0.2/opensmile-3.0.2-linux-x86_64.zip",
+      "sha256": "416da04a28fde4c7a3fc624bc7aa49901870e39b365b4c64e04e9923564938b9",
+      "bytes": 10146186
+    },
+    "audio/opensmile-3.0.2-linux-x86_64/bin/SMILExtract": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://github.com/audeering/opensmile/releases/download/v3.0.2/opensmile-3.0.2-linux-x86_64.zip",
+      "sha256": "17518da14793554b3a524f06340d4d7b79914d60d6aac261ea0d7175fe862b4e",
+      "bytes": 1974448
+    },
+    "audio/opensmile-3.0.2-linux-x86_64/config/audiovisual/arff_targets_age.conf": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://github.com/audeering/opensmile/releases/download/v3.0.2/opensmile-3.0.2-linux-x86_64.zip",
+      "sha256": "cf2dd6232a6da854e96946ecaf2ba5e2606af81f947b728d5292da7bd81ff1be",
+      "bytes": 1092
+    },
+    "audio/opensmile-3.0.2-linux-x86_64/config/audiovisual/audio.conf": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://github.com/audeering/opensmile/releases/download/v3.0.2/opensmile-3.0.2-linux-x86_64.zip",
+      "sha256": "8bae1979bc5173e276885d496d75da4335a634d4bd337c49c3d67a6a35050edf",
+      "bytes": 10677
+    },
+    "audio/opensmile-3.0.2-linux-x86_64/config/audiovisual/audiovideo.conf": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://github.com/audeering/opensmile/releases/download/v3.0.2/opensmile-3.0.2-linux-x86_64.zip",
+      "sha256": "d334b62e0ce5ca78bda9f07531d8f3180a305a1179bae78c5d51a8a62f808067",
+      "bytes": 12210
+    },
+    "audio/opensmile-3.0.2-linux-x86_64/config/audiovisual/video.conf": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://github.com/audeering/opensmile/releases/download/v3.0.2/opensmile-3.0.2-linux-x86_64.zip",
+      "sha256": "2db21ac8dee62fa6daee6f21bb97e6edea80867bdf439c09497bbd012167c02a",
+      "bytes": 2628
+    },
+    "audio/opensmile-3.0.2-linux-x86_64/config/audspec/audspec.conf": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://github.com/audeering/opensmile/releases/download/v3.0.2/opensmile-3.0.2-linux-x86_64.zip",
+      "sha256": "c4900e5078b95d56895e9cdfd878238fa7938963ce08e3af558d357c86e8aa3d",
+      "bytes": 4882
+    },
+    "audio/opensmile-3.0.2-linux-x86_64/config/audspec/audspec_compat.conf": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://github.com/audeering/opensmile/releases/download/v3.0.2/opensmile-3.0.2-linux-x86_64.zip",
+      "sha256": "c1aa6112f505d6f640cef572478cf390dafce5b146fff0365baf25f21e9365cc",
+      "bytes": 5501
+    },
+    "audio/opensmile-3.0.2-linux-x86_64/config/avec11-14/avec2011.conf": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://github.com/audeering/opensmile/releases/download/v3.0.2/opensmile-3.0.2-linux-x86_64.zip",
+      "sha256": "f569a7da48f76ec1443ce51c24b1fe23319ea729f52706ebc22344c61071bdd1",
+      "bytes": 19380
+    },
+    "audio/opensmile-3.0.2-linux-x86_64/config/avec11-14/avec2012.readme": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://github.com/audeering/opensmile/releases/download/v3.0.2/opensmile-3.0.2-linux-x86_64.zip",
+      "sha256": "7a1a3ccdf2e6adb88d66835b493c9d645daa6a398fb2e646819249b06b41c1ac",
+      "bytes": 329
+    },
+    "audio/opensmile-3.0.2-linux-x86_64/config/avec11-14/avec2013.conf": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://github.com/audeering/opensmile/releases/download/v3.0.2/opensmile-3.0.2-linux-x86_64.zip",
+      "sha256": "cb00d2ae7faed3b2a6c487956a0c13a360bdf9a5d885eca8cc9d996a40e27196",
+      "bytes": 1623
+    },
+    "audio/opensmile-3.0.2-linux-x86_64/config/avec11-14/avec2013_functionals_core.conf.inc": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://github.com/audeering/opensmile/releases/download/v3.0.2/opensmile-3.0.2-linux-x86_64.zip",
+      "sha256": "32644e1af70542a83ad6293f80555c582281ec6b8807cd8eba537e454f749e0e",
+      "bytes": 10947
+    },
+    "audio/opensmile-3.0.2-linux-x86_64/config/avec11-14/avec2013_functionals_frame_mode.conf.inc": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://github.com/audeering/opensmile/releases/download/v3.0.2/opensmile-3.0.2-linux-x86_64.zip",
+      "sha256": "b02feb9e636de87a83f60b16144d6b29cc60fb980f31a55c0c09f9fb00f33fac",
+      "bytes": 865
+    },
+    "audio/opensmile-3.0.2-linux-x86_64/config/avec11-14/avec2013_lld_core.conf.inc": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://github.com/audeering/opensmile/releases/download/v3.0.2/opensmile-3.0.2-linux-x86_64.zip",
+      "sha256": "f938615e73d9074eb408f3defff6867cfe3f1f28506af3a5a10ca40605256fd4",
+      "bytes": 8628
+    },
+    "audio/opensmile-3.0.2-linux-x86_64/config/avec11-14/avec2014.readme": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://github.com/audeering/opensmile/releases/download/v3.0.2/opensmile-3.0.2-linux-x86_64.zip",
+      "sha256": "ce9f144f9f82887cb8efd5756e0d95f54afc94086a2a0fb3ce9d28bc6e561f38",
+      "bytes": 103
+    },
+    "audio/opensmile-3.0.2-linux-x86_64/config/chroma/chroma_fft.conf": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://github.com/audeering/opensmile/releases/download/v3.0.2/opensmile-3.0.2-linux-x86_64.zip",
+      "sha256": "863f1021c0757e320004214d84f84698040a259530cb8e921ef48771c459614e",
+      "bytes": 3109
+    },
+    "audio/opensmile-3.0.2-linux-x86_64/config/chroma/chroma_filt.conf": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://github.com/audeering/opensmile/releases/download/v3.0.2/opensmile-3.0.2-linux-x86_64.zip",
+      "sha256": "23d782419aca8065384b4d801d16c0652efd2ac5aa801775afbcb9d78e02cd5b",
+      "bytes": 2198
+    },
+    "audio/opensmile-3.0.2-linux-x86_64/config/compare16/ComParE_2016.conf": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://github.com/audeering/opensmile/releases/download/v3.0.2/opensmile-3.0.2-linux-x86_64.zip",
+      "sha256": "4baf8b75324db30e632a2935ab469058d54cd1c7b1806d5cc220dc7b124c454c",
+      "bytes": 1756
+    },
+    "audio/opensmile-3.0.2-linux-x86_64/config/compare16/ComParE_2016_core.func.conf.inc": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://github.com/audeering/opensmile/releases/download/v3.0.2/opensmile-3.0.2-linux-x86_64.zip",
+      "sha256": "c0dc62f1285ee0e7cd055571cc722634877958a702e8f40450283289c0b1d468",
+      "bytes": 9819
+    },
+    "audio/opensmile-3.0.2-linux-x86_64/config/compare16/ComParE_2016_core.lld.conf.inc": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://github.com/audeering/opensmile/releases/download/v3.0.2/opensmile-3.0.2-linux-x86_64.zip",
+      "sha256": "aa58f4733990ea9ede4508f76cf38fe00d9bfd5b99e2bd9c0b5139a1cbee5b34",
+      "bytes": 9548
+    },
+    "audio/opensmile-3.0.2-linux-x86_64/config/demo/audioplayer.conf": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://github.com/audeering/opensmile/releases/download/v3.0.2/opensmile-3.0.2-linux-x86_64.zip",
+      "sha256": "da5872a3f55f62aa4565493afea9e4f6266adb4a38ee19455ce3ed5cf884f62e",
+      "bytes": 1435
+    },
+    "audio/opensmile-3.0.2-linux-x86_64/config/demo/audiorecorder-android.conf": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://github.com/audeering/opensmile/releases/download/v3.0.2/opensmile-3.0.2-linux-x86_64.zip",
+      "sha256": "b59e3d3f1087b49c2b3ace5f7c48589aec87c5c5f486995bcb74cb1fa082d91d",
+      "bytes": 1503
+    },
+    "audio/opensmile-3.0.2-linux-x86_64/config/demo/audiorecorder.conf": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://github.com/audeering/opensmile/releases/download/v3.0.2/opensmile-3.0.2-linux-x86_64.zip",
+      "sha256": "ddf2c80c6f712ca2918fda30abde7b924e83ea95dcace6501e3884b6eee9b5a3",
+      "bytes": 1758
+    },
+    "audio/opensmile-3.0.2-linux-x86_64/config/demo/demo1_energy.conf": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://github.com/audeering/opensmile/releases/download/v3.0.2/opensmile-3.0.2-linux-x86_64.zip",
+      "sha256": "0feb0a956a29c6ec1469b653b672fdd3b02c53125b2239a55e1b0378447e94c6",
+      "bytes": 2013
+    },
+    "audio/opensmile-3.0.2-linux-x86_64/config/demo/signalGenerator.conf": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://github.com/audeering/opensmile/releases/download/v3.0.2/opensmile-3.0.2-linux-x86_64.zip",
+      "sha256": "5bac17c11422f09b145baa9740238520000196d2e6adfb8d0860aad0d67d5852",
+      "bytes": 1521
+    },
+    "audio/opensmile-3.0.2-linux-x86_64/config/egemaps/CHANGES.txt": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://github.com/audeering/opensmile/releases/download/v3.0.2/opensmile-3.0.2-linux-x86_64.zip",
+      "sha256": "05a4ef940192213b622eb671c784359b49a2fbfca10b3bec313d8735e62a1408",
+      "bytes": 514
+    },
+    "audio/opensmile-3.0.2-linux-x86_64/config/egemaps/v01a/eGeMAPSv01a.conf": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://github.com/audeering/opensmile/releases/download/v3.0.2/opensmile-3.0.2-linux-x86_64.zip",
+      "sha256": "9869cf41cd230273e85d5006dc1b25b2d70cb2141584e665f6000b036f68abfd",
+      "bytes": 1596
+    },
+    "audio/opensmile-3.0.2-linux-x86_64/config/egemaps/v01a/eGeMAPSv01a_core.func.conf.inc": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://github.com/audeering/opensmile/releases/download/v3.0.2/opensmile-3.0.2-linux-x86_64.zip",
+      "sha256": "8ef181f0af4e64c86475183a11764812980f1722a04f1f268698085c411f3f35",
+      "bytes": 2914
+    },
+    "audio/opensmile-3.0.2-linux-x86_64/config/egemaps/v01a/eGeMAPSv01a_core.lld.conf.inc": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://github.com/audeering/opensmile/releases/download/v3.0.2/opensmile-3.0.2-linux-x86_64.zip",
+      "sha256": "41906d3c04550e9102f3a6d49f6741c48e37311df5b4d7035f16f7c55b8918f9",
+      "bytes": 8585
+    },
+    "audio/opensmile-3.0.2-linux-x86_64/config/egemaps/v01b/eGeMAPSv01b.conf": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://github.com/audeering/opensmile/releases/download/v3.0.2/opensmile-3.0.2-linux-x86_64.zip",
+      "sha256": "5aa3b3f39ec99ebe2aaeba0c2a2338bcb186350e0b93bf12fd440b4b29aa11ab",
+      "bytes": 1596
+    },
+    "audio/opensmile-3.0.2-linux-x86_64/config/egemaps/v01b/eGeMAPSv01b_core.func.conf.inc": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://github.com/audeering/opensmile/releases/download/v3.0.2/opensmile-3.0.2-linux-x86_64.zip",
+      "sha256": "9709217ced41f4106c128ea22399ca45f6ce71d165cfca848cb38dc6ed39b2c8",
+      "bytes": 2914
+    },
+    "audio/opensmile-3.0.2-linux-x86_64/config/egemaps/v01b/eGeMAPSv01b_core.lld.conf.inc": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://github.com/audeering/opensmile/releases/download/v3.0.2/opensmile-3.0.2-linux-x86_64.zip",
+      "sha256": "caa2f73755d8f75beb7e89e5749ba4daee7a0b0ce8b4ea029da83611c026ff9d",
+      "bytes": 8585
+    },
+    "audio/opensmile-3.0.2-linux-x86_64/config/egemaps/v02/eGeMAPSv02.conf": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://github.com/audeering/opensmile/releases/download/v3.0.2/opensmile-3.0.2-linux-x86_64.zip",
+      "sha256": "2ce8e6802396f5510633f3c1ce7fe09f7a6697fda6051cc2df2d36776a009f99",
+      "bytes": 1589
+    },
+    "audio/opensmile-3.0.2-linux-x86_64/config/egemaps/v02/eGeMAPSv02_core.func.conf.inc": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://github.com/audeering/opensmile/releases/download/v3.0.2/opensmile-3.0.2-linux-x86_64.zip",
+      "sha256": "4ab5c5d2ce46810f289d8b78df0ee19a39728dd190da4a9428d14aef117973ca",
+      "bytes": 2893
+    },
+    "audio/opensmile-3.0.2-linux-x86_64/config/egemaps/v02/eGeMAPSv02_core.lld.conf.inc": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://github.com/audeering/opensmile/releases/download/v3.0.2/opensmile-3.0.2-linux-x86_64.zip",
+      "sha256": "ad96301a35ea97e14370bb6f5275826ffbf96bad47e80816e5130df072686309",
+      "bytes": 8922
+    },
+    "audio/opensmile-3.0.2-linux-x86_64/config/emobase/emobase.conf": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://github.com/audeering/opensmile/releases/download/v3.0.2/opensmile-3.0.2-linux-x86_64.zip",
+      "sha256": "1e5faa100f1a8ddfb6156e8694cef5641438bb69447a68cf9939eb7e501dd059",
+      "bytes": 9140
+    },
+    "audio/opensmile-3.0.2-linux-x86_64/config/emobase/emobase2010.conf": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://github.com/audeering/opensmile/releases/download/v3.0.2/opensmile-3.0.2-linux-x86_64.zip",
+      "sha256": "e8550e5b49f7ed26457bafddd1752cd978f0d04685d4f6fdb14257ef72fe4fe7",
+      "bytes": 14035
+    },
+    "audio/opensmile-3.0.2-linux-x86_64/config/emobase/emobase_live4.conf": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://github.com/audeering/opensmile/releases/download/v3.0.2/opensmile-3.0.2-linux-x86_64.zip",
+      "sha256": "bf93ff2c65d2a24adfced7569f2979960d158921caee7a33714505e7dd24e2f3",
+      "bytes": 15708
+    },
+    "audio/opensmile-3.0.2-linux-x86_64/config/emobase/emobase_live4_batch.conf": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://github.com/audeering/opensmile/releases/download/v3.0.2/opensmile-3.0.2-linux-x86_64.zip",
+      "sha256": "8a8944fa25e3f0a204f20b9d79efa414d076ef968814476b544b4f954f4edeb3",
+      "bytes": 15264
+    },
+    "audio/opensmile-3.0.2-linux-x86_64/config/emobase/emobase_live4_batch_single.conf": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://github.com/audeering/opensmile/releases/download/v3.0.2/opensmile-3.0.2-linux-x86_64.zip",
+      "sha256": "84373c175a0ef126c3490f4690d3bd738833ce73bef64ec4009d0c6cbd82e4af",
+      "bytes": 13839
+    },
+    "audio/opensmile-3.0.2-linux-x86_64/config/gemaps/CHANGES.txt": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://github.com/audeering/opensmile/releases/download/v3.0.2/opensmile-3.0.2-linux-x86_64.zip",
+      "sha256": "164272f8deaac9f1189cb3559dfa9f43b18b4cb4f06a2097646702c1a608f973",
+      "bytes": 536
+    },
+    "audio/opensmile-3.0.2-linux-x86_64/config/gemaps/v01a/GeMAPSv01a.conf": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://github.com/audeering/opensmile/releases/download/v3.0.2/opensmile-3.0.2-linux-x86_64.zip",
+      "sha256": "90514dbc2922b516a3c75b8f230529284a404b4508c91acc77b4f249bc002504",
+      "bytes": 1513
+    },
+    "audio/opensmile-3.0.2-linux-x86_64/config/gemaps/v01a/GeMAPSv01a_core.func.conf.inc": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://github.com/audeering/opensmile/releases/download/v3.0.2/opensmile-3.0.2-linux-x86_64.zip",
+      "sha256": "2362133dd98564ca359e36f7d85458a0612195ea85ecc4f97d3797cb3a9d7dbe",
+      "bytes": 9168
+    },
+    "audio/opensmile-3.0.2-linux-x86_64/config/gemaps/v01a/GeMAPSv01a_core.lld.conf.inc": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://github.com/audeering/opensmile/releases/download/v3.0.2/opensmile-3.0.2-linux-x86_64.zip",
+      "sha256": "1fe789d394a21dc7793f49da3c6762caf5f0e329f7274dcb7468fbc06e4a4cf0",
+      "bytes": 15309
+    },
+    "audio/opensmile-3.0.2-linux-x86_64/config/gemaps/v01b/GeMAPSv01b.conf": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://github.com/audeering/opensmile/releases/download/v3.0.2/opensmile-3.0.2-linux-x86_64.zip",
+      "sha256": "a1d81fcf850ec3796da54380478ea14edd57d2d09c37e5ae562c72a5452de29c",
+      "bytes": 1513
+    },
+    "audio/opensmile-3.0.2-linux-x86_64/config/gemaps/v01b/GeMAPSv01b_core.func.conf.inc": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://github.com/audeering/opensmile/releases/download/v3.0.2/opensmile-3.0.2-linux-x86_64.zip",
+      "sha256": "94d360b32295a1c910979e732e662665bea2f1732f39107d924a238565a2ff4e",
+      "bytes": 9168
+    },
+    "audio/opensmile-3.0.2-linux-x86_64/config/gemaps/v01b/GeMAPSv01b_core.lld.conf.inc": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://github.com/audeering/opensmile/releases/download/v3.0.2/opensmile-3.0.2-linux-x86_64.zip",
+      "sha256": "ab6bb6981305af2e758f4f084b206755d7207728d50e1980e07cfdc35d487421",
+      "bytes": 15165
+    },
+    "audio/opensmile-3.0.2-linux-x86_64/config/gui/visgui.conf": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://github.com/audeering/opensmile/releases/download/v3.0.2/opensmile-3.0.2-linux-x86_64.zip",
+      "sha256": "a04a805b8471eaecc095d026b68da08607a04e90df6f488b0eb3437ca1dd6898",
+      "bytes": 1164
+    },
+    "audio/opensmile-3.0.2-linux-x86_64/config/gui/visgui_cepstr.conf": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://github.com/audeering/opensmile/releases/download/v3.0.2/opensmile-3.0.2-linux-x86_64.zip",
+      "sha256": "b402d6264ec5aae2d10c629ebecc6b063aeb07ba04830e7711950e45136884ef",
+      "bytes": 1939
+    },
+    "audio/opensmile-3.0.2-linux-x86_64/config/gui/visgui_chroma.conf": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://github.com/audeering/opensmile/releases/download/v3.0.2/opensmile-3.0.2-linux-x86_64.zip",
+      "sha256": "0effcd904ec5ffff95e46ce6c1dc25f8592a6d7470ccb09d79dd131abaa0940b",
+      "bytes": 1794
+    },
+    "audio/opensmile-3.0.2-linux-x86_64/config/gui/visgui_melspec.conf": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://github.com/audeering/opensmile/releases/download/v3.0.2/opensmile-3.0.2-linux-x86_64.zip",
+      "sha256": "e160b2656188e0d45d8df21a7245ae731099a6763f5cece09b9d728451a750dd",
+      "bytes": 2513
+    },
+    "audio/opensmile-3.0.2-linux-x86_64/config/gui/visgui_mfcc.conf": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://github.com/audeering/opensmile/releases/download/v3.0.2/opensmile-3.0.2-linux-x86_64.zip",
+      "sha256": "227f0834c71b9701a94d4f6e1392d045dab86ad9d6c394a8ceebe7914e18eace",
+      "bytes": 2543
+    },
+    "audio/opensmile-3.0.2-linux-x86_64/config/gui/visgui_pitch.conf": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://github.com/audeering/opensmile/releases/download/v3.0.2/opensmile-3.0.2-linux-x86_64.zip",
+      "sha256": "283dc87ee5c411fce36ee7ec29dc8be8b8cc0bbb3dcc548e0e0e443d71b9cf55",
+      "bytes": 3199
+    },
+    "audio/opensmile-3.0.2-linux-x86_64/config/gui/visgui_pitch_funct.conf": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://github.com/audeering/opensmile/releases/download/v3.0.2/opensmile-3.0.2-linux-x86_64.zip",
+      "sha256": "283dc87ee5c411fce36ee7ec29dc8be8b8cc0bbb3dcc548e0e0e443d71b9cf55",
+      "bytes": 3199
+    },
+    "audio/opensmile-3.0.2-linux-x86_64/config/gui/visgui_semitone.conf": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://github.com/audeering/opensmile/releases/download/v3.0.2/opensmile-3.0.2-linux-x86_64.zip",
+      "sha256": "1d30803bad32012685e945734d52aeae3b1b1ed984b3a92e79255b2c8c3265c8",
+      "bytes": 1794
+    },
+    "audio/opensmile-3.0.2-linux-x86_64/config/gui/visgui_spect.conf": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://github.com/audeering/opensmile/releases/download/v3.0.2/opensmile-3.0.2-linux-x86_64.zip",
+      "sha256": "ec7eefdfba393fe670bd946cb425df2f8da8d9efd5df21dfe0871aa2d3a0eb28",
+      "bytes": 2451
+    },
+    "audio/opensmile-3.0.2-linux-x86_64/config/is09-13/IS09_emotion.conf": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://github.com/audeering/opensmile/releases/download/v3.0.2/opensmile-3.0.2-linux-x86_64.zip",
+      "sha256": "32bd1620918f49e1c0d8fb97eb27783efc9f98419b206c528a70873982a295ad",
+      "bytes": 2666
+    },
+    "audio/opensmile-3.0.2-linux-x86_64/config/is09-13/IS09_emotion_core.func.conf.inc": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://github.com/audeering/opensmile/releases/download/v3.0.2/opensmile-3.0.2-linux-x86_64.zip",
+      "sha256": "888bb780d8f7835e30818a66da6b6f331a9926f8545b6bc4f235ece8e115fafb",
+      "bytes": 2254
+    },
+    "audio/opensmile-3.0.2-linux-x86_64/config/is09-13/IS09_emotion_core.lld.conf.inc": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://github.com/audeering/opensmile/releases/download/v3.0.2/opensmile-3.0.2-linux-x86_64.zip",
+      "sha256": "3143cbc85582599f47487c244164e901b076fb12ad8c005802110b7b640d63de",
+      "bytes": 4962
+    },
+    "audio/opensmile-3.0.2-linux-x86_64/config/is09-13/IS10_paraling.conf": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://github.com/audeering/opensmile/releases/download/v3.0.2/opensmile-3.0.2-linux-x86_64.zip",
+      "sha256": "797eb7c3b912540cb5f8f8d5963151a706a60c00b50de5706a77f1976b96e0f5",
+      "bytes": 2189
+    },
+    "audio/opensmile-3.0.2-linux-x86_64/config/is09-13/IS10_paraling_compat.conf": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://github.com/audeering/opensmile/releases/download/v3.0.2/opensmile-3.0.2-linux-x86_64.zip",
+      "sha256": "75e28f7ad5de545fa68b9e392aa3def37f10aa8e8c4e736883ab8a14dd107973",
+      "bytes": 13766
+    },
+    "audio/opensmile-3.0.2-linux-x86_64/config/is09-13/IS10_paraling_core.func.conf.inc": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://github.com/audeering/opensmile/releases/download/v3.0.2/opensmile-3.0.2-linux-x86_64.zip",
+      "sha256": "ac45cdbc3a928c513254d85262da80e767fb32064f7d5c3268a3fad87429aa3f",
+      "bytes": 5335
+    },
+    "audio/opensmile-3.0.2-linux-x86_64/config/is09-13/IS10_paraling_core.lld.conf.inc": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://github.com/audeering/opensmile/releases/download/v3.0.2/opensmile-3.0.2-linux-x86_64.zip",
+      "sha256": "8179a9725904ee334ecd0f3f5c8d4cadc1655ff06ca10c67e15da585a1d9a4d7",
+      "bytes": 7372
+    },
+    "audio/opensmile-3.0.2-linux-x86_64/config/is09-13/IS11_speaker_state.conf": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://github.com/audeering/opensmile/releases/download/v3.0.2/opensmile-3.0.2-linux-x86_64.zip",
+      "sha256": "d9c761f208f1020cf3a2fb89884c4fe21e0f3a791d31460b5844778719a12981",
+      "bytes": 16869
+    },
+    "audio/opensmile-3.0.2-linux-x86_64/config/is09-13/IS12_speaker_trait.conf": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://github.com/audeering/opensmile/releases/download/v3.0.2/opensmile-3.0.2-linux-x86_64.zip",
+      "sha256": "5dfbcbc37814720a676af606f34769387503edc90e5de8826c0b672e87b9feae",
+      "bytes": 17643
+    },
+    "audio/opensmile-3.0.2-linux-x86_64/config/is09-13/IS12_speaker_trait_compat.conf": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://github.com/audeering/opensmile/releases/download/v3.0.2/opensmile-3.0.2-linux-x86_64.zip",
+      "sha256": "7190ea3d7938f777a80c8ff4be5ece859ee652fa1fc4c475b86126da845ea966",
+      "bytes": 17971
+    },
+    "audio/opensmile-3.0.2-linux-x86_64/config/is09-13/IS13_ComParE.conf": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://github.com/audeering/opensmile/releases/download/v3.0.2/opensmile-3.0.2-linux-x86_64.zip",
+      "sha256": "c3550ca81e7d7c32194e05b61c9a36427b302832e29cc894cc24706c44de51f2",
+      "bytes": 1669
+    },
+    "audio/opensmile-3.0.2-linux-x86_64/config/is09-13/IS13_ComParE_Voc.conf": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://github.com/audeering/opensmile/releases/download/v3.0.2/opensmile-3.0.2-linux-x86_64.zip",
+      "sha256": "1146f0f9c78679af23f689448635371801c8bc2908ef6df63aa37a4f27497845",
+      "bytes": 5309
+    },
+    "audio/opensmile-3.0.2-linux-x86_64/config/is09-13/IS13_ComParE_core.func.conf.inc": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://github.com/audeering/opensmile/releases/download/v3.0.2/opensmile-3.0.2-linux-x86_64.zip",
+      "sha256": "a5d467afabd45054ff8dc760884c79764c32ea3a7fab1881e4e07b2396c16ce6",
+      "bytes": 9767
+    },
+    "audio/opensmile-3.0.2-linux-x86_64/config/is09-13/IS13_ComParE_core.lld.conf.inc": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://github.com/audeering/opensmile/releases/download/v3.0.2/opensmile-3.0.2-linux-x86_64.zip",
+      "sha256": "5c4af86d06b6529fee177939167ad2d6738029b52bd6bab75c7795194a93443a",
+      "bytes": 9774
+    },
+    "audio/opensmile-3.0.2-linux-x86_64/config/mediaeval12/MediaEval_Audio_IS12based_subwin2.conf": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://github.com/audeering/opensmile/releases/download/v3.0.2/opensmile-3.0.2-linux-x86_64.zip",
+      "sha256": "80876d0c50312f032e524901928c2cfe575423f14cef7de5e7ead036770a8f76",
+      "bytes": 9455
+    },
+    "audio/opensmile-3.0.2-linux-x86_64/config/mediaeval12/MediaEval_Audio_IS12based_subwin2_step0.5.conf": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://github.com/audeering/opensmile/releases/download/v3.0.2/opensmile-3.0.2-linux-x86_64.zip",
+      "sha256": "f0e53ed826746ada1b3047b964c67b6a0336c169cea228ebde0e3cfb54c1f70b",
+      "bytes": 9529
+    },
+    "audio/opensmile-3.0.2-linux-x86_64/config/mediaeval12/MediaEval_VideoFunctionals.conf": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://github.com/audeering/opensmile/releases/download/v3.0.2/opensmile-3.0.2-linux-x86_64.zip",
+      "sha256": "0952dac8137839f7d34cfb5068f3870484a1b487084436538ffc3ec341f741be",
+      "bytes": 3960
+    },
+    "audio/opensmile-3.0.2-linux-x86_64/config/mediaeval12/MediaEval_VideoFunctionals_subwin.conf": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://github.com/audeering/opensmile/releases/download/v3.0.2/opensmile-3.0.2-linux-x86_64.zip",
+      "sha256": "bc0908e4fee013c229648d762a35ebbd40af1c12ee63ee3efbb4449cd0bb3df3",
+      "bytes": 4636
+    },
+    "audio/opensmile-3.0.2-linux-x86_64/config/mfcc/MFCC12_0_D_A.conf": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://github.com/audeering/opensmile/releases/download/v3.0.2/opensmile-3.0.2-linux-x86_64.zip",
+      "sha256": "678d928b4ed68b114f16d7907555027d076dff26247ecde85f43e92933dc4501",
+      "bytes": 5076
+    },
+    "audio/opensmile-3.0.2-linux-x86_64/config/mfcc/MFCC12_0_D_A_Z.conf": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://github.com/audeering/opensmile/releases/download/v3.0.2/opensmile-3.0.2-linux-x86_64.zip",
+      "sha256": "fc16da3d9b4490eb574bd93d8fbc59b21f2602d8d5330096f008ed7514e1c2dc",
+      "bytes": 6071
+    },
+    "audio/opensmile-3.0.2-linux-x86_64/config/mfcc/MFCC12_E_D_A.conf": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://github.com/audeering/opensmile/releases/download/v3.0.2/opensmile-3.0.2-linux-x86_64.zip",
+      "sha256": "fffe85de866ff9f8c0db753fb7cf60b98f015ffe23817341b0fd9d99aa8126e4",
+      "bytes": 6303
+    },
+    "audio/opensmile-3.0.2-linux-x86_64/config/mfcc/MFCC12_E_D_A_Z.conf": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://github.com/audeering/opensmile/releases/download/v3.0.2/opensmile-3.0.2-linux-x86_64.zip",
+      "sha256": "db057a374c5debcde4e0ceb01cb6df59b8a36b480ee767899a9cd0e87b907cce",
+      "bytes": 6861
+    },
+    "audio/opensmile-3.0.2-linux-x86_64/config/misc/emo_large.conf": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://github.com/audeering/opensmile/releases/download/v3.0.2/opensmile-3.0.2-linux-x86_64.zip",
+      "sha256": "5e6f52cadeec9c7d86c12ce15263ece329471b5158c627bbc90d8b800a411048",
+      "bytes": 8410
+    },
+    "audio/opensmile-3.0.2-linux-x86_64/config/misc/list_audio_devices.conf": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://github.com/audeering/opensmile/releases/download/v3.0.2/opensmile-3.0.2-linux-x86_64.zip",
+      "sha256": "e05045cea9eece0790238647c3ff329cbbbddf45f3b58231549548fc5b0a53bc",
+      "bytes": 786
+    },
+    "audio/opensmile-3.0.2-linux-x86_64/config/plp/PLP_0_D_A.conf": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://github.com/audeering/opensmile/releases/download/v3.0.2/opensmile-3.0.2-linux-x86_64.zip",
+      "sha256": "74d03c48275962cd2f2d3b568125ba940a23414869bf17e81bfb515c0b3a7537",
+      "bytes": 5413
+    },
+    "audio/opensmile-3.0.2-linux-x86_64/config/plp/PLP_0_D_A_Z.conf": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://github.com/audeering/opensmile/releases/download/v3.0.2/opensmile-3.0.2-linux-x86_64.zip",
+      "sha256": "e800bb7dfd0d9d522df578c194944c4259235d88814901d6e910a7afbaf45ce5",
+      "bytes": 5785
+    },
+    "audio/opensmile-3.0.2-linux-x86_64/config/plp/PLP_E_D_A.conf": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://github.com/audeering/opensmile/releases/download/v3.0.2/opensmile-3.0.2-linux-x86_64.zip",
+      "sha256": "65c0f92fa5e3a9277ed4dc5b8914470fe78f5b7e4fb9756fe1ad56fedea0108f",
+      "bytes": 5822
+    },
+    "audio/opensmile-3.0.2-linux-x86_64/config/plp/PLP_E_D_A_Z.conf": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://github.com/audeering/opensmile/releases/download/v3.0.2/opensmile-3.0.2-linux-x86_64.zip",
+      "sha256": "db261f2cfd53b2379a1ee4295c9ae2cac96695ef03504f588b29c63e6615f6d8",
+      "bytes": 6208
+    },
+    "audio/opensmile-3.0.2-linux-x86_64/config/prosody/liveProsodyAcf.conf": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://github.com/audeering/opensmile/releases/download/v3.0.2/opensmile-3.0.2-linux-x86_64.zip",
+      "sha256": "1be66997bf98bda47bc498c6f5f860cb9ecb4cb352ac1c1c340437ec05857563",
+      "bytes": 3666
+    },
+    "audio/opensmile-3.0.2-linux-x86_64/config/prosody/prosodyAcf.conf": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://github.com/audeering/opensmile/releases/download/v3.0.2/opensmile-3.0.2-linux-x86_64.zip",
+      "sha256": "c18df6d7c1e8ca3e48e6f6e0cf76d31b42b3893869b12d6c4bc547fe50a6c7cc",
+      "bytes": 2303
+    },
+    "audio/opensmile-3.0.2-linux-x86_64/config/prosody/prosodyShs.conf": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://github.com/audeering/opensmile/releases/download/v3.0.2/opensmile-3.0.2-linux-x86_64.zip",
+      "sha256": "32344a29b8b5f9dd8706496733e9b8e816da09b4c3d578adee1483d10476473c",
+      "bytes": 3057
+    },
+    "audio/opensmile-3.0.2-linux-x86_64/config/prosody/prosodyShsViterbiLoudness.conf": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://github.com/audeering/opensmile/releases/download/v3.0.2/opensmile-3.0.2-linux-x86_64.zip",
+      "sha256": "220a0704038cde08e4f88b6ff3085f08531e01a8e4b2086b5005e07c21e38faa",
+      "bytes": 8848
+    },
+    "audio/opensmile-3.0.2-linux-x86_64/config/prosody/smileF0.conf": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://github.com/audeering/opensmile/releases/download/v3.0.2/opensmile-3.0.2-linux-x86_64.zip",
+      "sha256": "3aced1aa207786934a70d813a1f60ebd573e49b7621e8e506178ebd3d494d4ee",
+      "bytes": 871
+    },
+    "audio/opensmile-3.0.2-linux-x86_64/config/prosody/smileF0_base.conf.inc": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://github.com/audeering/opensmile/releases/download/v3.0.2/opensmile-3.0.2-linux-x86_64.zip",
+      "sha256": "a959788adca8b5436ea185f04c2c99b79c6605ebc17a10b01fbe297333bd75de",
+      "bytes": 3955
+    },
+    "audio/opensmile-3.0.2-linux-x86_64/config/prosody/smileF0_mean.conf": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://github.com/audeering/opensmile/releases/download/v3.0.2/opensmile-3.0.2-linux-x86_64.zip",
+      "sha256": "6cd46571466d297267a6ede1ee7b5c6c0404e5d713055462ad40992228985d03",
+      "bytes": 1373
+    },
+    "audio/opensmile-3.0.2-linux-x86_64/config/shared/BufferMode.conf.inc": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://github.com/audeering/opensmile/releases/download/v3.0.2/opensmile-3.0.2-linux-x86_64.zip",
+      "sha256": "cada3a58949ec8c7bd1a76900da58fad507b49f87c847064722ad301448d18dd",
+      "bytes": 82
+    },
+    "audio/opensmile-3.0.2-linux-x86_64/config/shared/BufferModeLive.conf.inc": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://github.com/audeering/opensmile/releases/download/v3.0.2/opensmile-3.0.2-linux-x86_64.zip",
+      "sha256": "7d4723a6ab69126f6ffce62ade1d641fcbd4befe3fa93d41f849cbb6ddf243bf",
+      "bytes": 154
+    },
+    "audio/opensmile-3.0.2-linux-x86_64/config/shared/BufferModeRb.conf.inc": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://github.com/audeering/opensmile/releases/download/v3.0.2/opensmile-3.0.2-linux-x86_64.zip",
+      "sha256": "ea9fa31166fef969d7d7c77e8c545994ce9f04238ace225ba4d068d982ea3ac8",
+      "bytes": 106
+    },
+    "audio/opensmile-3.0.2-linux-x86_64/config/shared/BufferModeRbLag.conf.inc": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://github.com/audeering/opensmile/releases/download/v3.0.2/opensmile-3.0.2-linux-x86_64.zip",
+      "sha256": "5f91c78aca4b1b167750806d7e730a0419626977f6d86704451a92a5f3fa1110",
+      "bytes": 136
+    },
+    "audio/opensmile-3.0.2-linux-x86_64/config/shared/FrameModeFunctionals.conf.inc": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://github.com/audeering/opensmile/releases/download/v3.0.2/opensmile-3.0.2-linux-x86_64.zip",
+      "sha256": "fcf898b98f3a424135c1325c3acd18326606bb56887dabc76878c8102a3e23db",
+      "bytes": 360
+    },
+    "audio/opensmile-3.0.2-linux-x86_64/config/shared/FrameModeFunctionalsLive.conf.inc": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://github.com/audeering/opensmile/releases/download/v3.0.2/opensmile-3.0.2-linux-x86_64.zip",
+      "sha256": "58132781ef58f17b7498bd021a41c2b9495e68418cbbbeb906a110825a7a0c60",
+      "bytes": 331
+    },
+    "audio/opensmile-3.0.2-linux-x86_64/config/shared/arff_targets.conf": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://github.com/audeering/opensmile/releases/download/v3.0.2/opensmile-3.0.2-linux-x86_64.zip",
+      "sha256": "26a60904c1d7295cb5217d48a7b98779ff157409f62f896054a871c0da0427c9",
+      "bytes": 1837
+    },
+    "audio/opensmile-3.0.2-linux-x86_64/config/shared/arff_targets.conf.inc": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://github.com/audeering/opensmile/releases/download/v3.0.2/opensmile-3.0.2-linux-x86_64.zip",
+      "sha256": "4f6ab0af1ddd17a8924386434586c7eae8c0e6a611d4b23b0b29a1dd90393c23",
+      "bytes": 1144
+    },
+    "audio/opensmile-3.0.2-linux-x86_64/config/shared/standard_data_output.conf.inc": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://github.com/audeering/opensmile/releases/download/v3.0.2/opensmile-3.0.2-linux-x86_64.zip",
+      "sha256": "901c26e20f6926506548feda693150e7c63e02ddfb6da278b0446e84888d504d",
+      "bytes": 5100
+    },
+    "audio/opensmile-3.0.2-linux-x86_64/config/shared/standard_data_output_lldonly.conf.inc": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://github.com/audeering/opensmile/releases/download/v3.0.2/opensmile-3.0.2-linux-x86_64.zip",
+      "sha256": "5880f6058b94b4f2f17099b965da875d3350b09c620606422af46c297af077fb",
+      "bytes": 2811
+    },
+    "audio/opensmile-3.0.2-linux-x86_64/config/shared/standard_data_output_no_lld_de.conf.inc": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://github.com/audeering/opensmile/releases/download/v3.0.2/opensmile-3.0.2-linux-x86_64.zip",
+      "sha256": "df023a836b81f435b0d98122ec27a211179df40092a4fd484f1bdbe17cd95360",
+      "bytes": 5189
+    },
+    "audio/opensmile-3.0.2-linux-x86_64/config/shared/standard_liveaudio_input.conf.inc": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://github.com/audeering/opensmile/releases/download/v3.0.2/opensmile-3.0.2-linux-x86_64.zip",
+      "sha256": "14b8bc5fc983e7f69813ddecf8c679cbc0cc52258cae6b0138ca209d75f7c20f",
+      "bytes": 749
+    },
+    "audio/opensmile-3.0.2-linux-x86_64/config/shared/standard_result_output.conf.inc": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://github.com/audeering/opensmile/releases/download/v3.0.2/opensmile-3.0.2-linux-x86_64.zip",
+      "sha256": "4fdf66b533b3490c344de467a40679590e93240ad7dba199eaeca6bf3aef9c7e",
+      "bytes": 3346
+    },
+    "audio/opensmile-3.0.2-linux-x86_64/config/shared/standard_wave_input.conf.inc": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://github.com/audeering/opensmile/releases/download/v3.0.2/opensmile-3.0.2-linux-x86_64.zip",
+      "sha256": "f7d3be1bd36c434e0681219f8c9be584f189028638cfeaecec39de50b1caef75",
+      "bytes": 875
+    },
+    "audio/opensmile-3.0.2-linux-x86_64/config/spectrum/spectrogram.conf": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://github.com/audeering/opensmile/releases/download/v3.0.2/opensmile-3.0.2-linux-x86_64.zip",
+      "sha256": "63d9eb5554b6879e98c4eca49e6bddc09188052c1dc67b4de04a5077882f65ec",
+      "bytes": 897
+    },
+    "audio/ffmpeg-linux-x86_64-v7.0.2": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://pypi.org/project/imageio-ffmpeg/0.6.0/",
+      "sha256": "e7e7fb30477f717e6f55f9180a70386c62677ef8a4d4d1a5d948f4098aa3eb99",
+      "bytes": 79826272
+    },
+    "audio/meld_smoke_weights": {
+      "kind": "reconstructed_selector_and_weights",
+      "stage": "smoke",
+      "source": null,
+      "sha256": "95fe6ff06ede06e0c8aa04e4859d56791e3984ec7a59ce681ac41ae841799890",
+      "bytes": 6371186
+    },
+    "audio/meld_smoke_fit": {
+      "kind": "train_validation_receipt",
+      "stage": "smoke",
+      "source": null,
+      "sha256": "3b43fec18869f2a32dcf6e8e6d8c768a1288fd466946041a14ab000d3228778a",
+      "bytes": 1421
+    },
+    "visual/configuration": {
+      "kind": "frozen_configuration",
+      "stage": "shared",
+      "source": null,
+      "sha256": "868c62086851336a2ced807fc308e1687d35bc75489e9a5a090281ce40c21744",
+      "bytes": 2659
+    },
+    "visual/runtime": {
+      "kind": "runtime_configuration",
+      "stage": "shared",
+      "source": null,
+      "sha256": "38fb964a2b2fb719025e2024ff29b24f726ebc0fc1b7b8a88b0b539184ade717",
+      "bytes": 268
+    },
+    "visual/emotion-ferplus-8.onnx": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://huggingface.co/onnxmodelzoo/emotion-ferplus-8/resolve/4d016bfebdb4122b1f37511c5a9d40b5c87054a8/emotion-ferplus-8.onnx",
+      "sha256": "a2a2ba6a335a3b29c21acb6272f962bd3d47f84952aaffa03b60986e04efa61c",
+      "bytes": 35040571
+    },
+    "visual/face_detection_yunet_2023mar.onnx": {
+      "kind": "published_asset",
+      "stage": "shared",
+      "source": "https://media.githubusercontent.com/media/opencv/opencv_zoo/48b10fa505aeb51fbd127fc60a5c660040e823b7/models/face_detection_yunet/face_detection_yunet_2023mar.onnx",
+      "sha256": "8f2383e4dd3cfbb4553ea8718107fc0423210dc964f9f4280604804ed2552fa4",
+      "bytes": 232589
+    },
+    "visual/ferplus-preclassifier.onnx": {
+      "kind": "deterministic_derived_asset",
+      "stage": "shared",
+      "source": null,
+      "sha256": "658f5c633a72deb4f3fc33caec96c71fb312226d7b29d982d752621e7274c02f",
+      "bytes": 35040572
+    },
+    "visual/ferplus-342-projection.npy": {
+      "kind": "deterministic_derived_asset",
+      "stage": "shared",
+      "source": null,
+      "sha256": "bf75b539f4be1c6357342bbd1d4f4ebc4d4ea732cd75901ad670fb03d4110c8d",
+      "bytes": 1400960
+    },
+    "visual/code/extract_visual.py": {
+      "kind": "implementation",
+      "stage": "shared",
+      "source": null,
+      "sha256": "f38b8c41461e956630533d55eef4f9340563f6c5ddd189e2db3e7b34938a7403",
+      "bytes": 22844
+    },
+    "visual/code/prepare_assets.py": {
+      "kind": "implementation",
+      "stage": "shared",
+      "source": null,
+      "sha256": "428efda500079294a27c0052148cef61a7a4a522e406a9562dfed4f7681c377a",
+      "bytes": 6596
+    },
+    "visual/code/requirements.txt": {
+      "kind": "implementation",
+      "stage": "shared",
+      "source": null,
+      "sha256": "1fd48223268432bd2b62a14ac5b330913ddec7450b3a0b0851bce50727292ee5",
+      "bytes": 102
+    },
+    "visual/code/run_formal.py": {
+      "kind": "implementation",
+      "stage": "shared",
+      "source": null,
+      "sha256": "85989e0a93dd9d9c1942bdc4de484d46cbde1f98807f173f28791506c9225713",
+      "bytes": 9585
+    },
+    "visual/code/verify_smoke.py": {
+      "kind": "implementation",
+      "stage": "shared",
+      "source": null,
+      "sha256": "54e9d8fbaa7981229603b8498dbf94d43d0c6a42de61a61d1babfd4551c6285b",
+      "bytes": 5975
+    },
+    "text/final/IEMOCAP/asset_manifest.json": {
+      "kind": "frozen_task_asset",
+      "stage": "formal",
+      "source": null,
+      "sha256": "335149dd1a078ef4808faac3819754781fa99a85b597d15628570a37bff0df90",
+      "bytes": 3812
+    },
+    "text/final/IEMOCAP/cosmic/dict.txt": {
+      "kind": "frozen_task_asset",
+      "stage": "formal",
+      "source": null,
+      "sha256": "2c31c5b236661067fe8626775eb995ef5fe808ac87d2ad4a6ddbef68550f5cc6",
+      "bytes": 603290
+    },
+    "text/final/IEMOCAP/cosmic/encoder.json": {
+      "kind": "frozen_task_asset",
+      "stage": "formal",
+      "source": null,
+      "sha256": "196139668be63f3b5d6574427317ae82f612a97c5d1cdaf36ed2256dbf636783",
+      "bytes": 1042301
+    },
+    "text/final/IEMOCAP/cosmic/vocab.bpe": {
+      "kind": "frozen_task_asset",
+      "stage": "formal",
+      "source": null,
+      "sha256": "1ce1664773c50f3e0cc8842619a93edc4624525b728b188a9e0be33b7726adc5",
+      "bytes": 456318
+    },
+    "text/final/IEMOCAP/data-bin/input0/dict.txt": {
+      "kind": "frozen_task_asset",
+      "stage": "formal",
+      "source": null,
+      "sha256": "2c31c5b236661067fe8626775eb995ef5fe808ac87d2ad4a6ddbef68550f5cc6",
+      "bytes": 603290
+    },
+    "text/final/IEMOCAP/data-bin/label/dict.txt": {
+      "kind": "frozen_task_asset",
+      "stage": "formal",
+      "source": null,
+      "sha256": "de5ba7ce91869ddbdb594790815e183fd124e62f9b800bb9d8eb40fd69ac7fb5",
+      "bytes": 140
+    },
+    "text/final/IEMOCAP/model.pt": {
+      "kind": "frozen_task_asset",
+      "stage": "formal",
+      "source": null,
+      "sha256": "dbaaed147376439ae4e60ee4c93c0ee4567f00dc9a68b98df61e9681a58fe8bf",
+      "bytes": 1631882025
+    },
+    "text/final/IEMOCAP/train_config.json": {
+      "kind": "frozen_task_asset",
+      "stage": "formal",
+      "source": null,
+      "sha256": "8fbe62355990741df61e7926eda7bd1c5afa5925bb118ead0af3a11e6522b394",
+      "bytes": 2303
+    },
+    "text/final/IEMOCAP/checkpoint_receipt.json": {
+      "kind": "train_validation_receipt",
+      "stage": "formal",
+      "source": null,
+      "sha256": "aff2e991dd141c9e925762db5acaaf73d1e69c51a3a82c7aae800fd58154b36c",
+      "bytes": 1357
+    },
+    "text/final/IEMOCAP/prepared_input_receipt": {
+      "kind": "train_validation_receipt",
+      "stage": "formal",
+      "source": null,
+      "sha256": "c422c61c1b93fb47138152ffb03972c8b5bfb4ec319401f2eec72230b1121c80",
+      "bytes": 2235
+    },
+    "text/final/MELD/asset_manifest.json": {
+      "kind": "frozen_task_asset",
+      "stage": "formal",
+      "source": null,
+      "sha256": "335149dd1a078ef4808faac3819754781fa99a85b597d15628570a37bff0df90",
+      "bytes": 3812
+    },
+    "text/final/MELD/cosmic/dict.txt": {
+      "kind": "frozen_task_asset",
+      "stage": "formal",
+      "source": null,
+      "sha256": "2c31c5b236661067fe8626775eb995ef5fe808ac87d2ad4a6ddbef68550f5cc6",
+      "bytes": 603290
+    },
+    "text/final/MELD/cosmic/encoder.json": {
+      "kind": "frozen_task_asset",
+      "stage": "formal",
+      "source": null,
+      "sha256": "196139668be63f3b5d6574427317ae82f612a97c5d1cdaf36ed2256dbf636783",
+      "bytes": 1042301
+    },
+    "text/final/MELD/cosmic/vocab.bpe": {
+      "kind": "frozen_task_asset",
+      "stage": "formal",
+      "source": null,
+      "sha256": "1ce1664773c50f3e0cc8842619a93edc4624525b728b188a9e0be33b7726adc5",
+      "bytes": 456318
+    },
+    "text/final/MELD/data-bin/input0/dict.txt": {
+      "kind": "frozen_task_asset",
+      "stage": "formal",
+      "source": null,
+      "sha256": "2c31c5b236661067fe8626775eb995ef5fe808ac87d2ad4a6ddbef68550f5cc6",
+      "bytes": 603290
+    },
+    "text/final/MELD/data-bin/label/dict.txt": {
+      "kind": "frozen_task_asset",
+      "stage": "formal",
+      "source": null,
+      "sha256": "aff56e5982daa936cdb258ee8a194ba62a7f0effb40d3f848ad72162f3c641cc",
+      "bytes": 131
+    },
+    "text/final/MELD/model.pt": {
+      "kind": "frozen_task_asset",
+      "stage": "formal",
+      "source": null,
+      "sha256": "3b71c63d0e15e40d2fc4b813958928868d50e1201e802fc8d98a4d810db83349",
+      "bytes": 1631888201
+    },
+    "text/final/MELD/train_config.json": {
+      "kind": "frozen_task_asset",
+      "stage": "formal",
+      "source": null,
+      "sha256": "096de4a6694f4a9296155d40b45b1630d2bfa27d8d4cdd0e0cd741ef501072d5",
+      "bytes": 2294
+    },
+    "text/final/MELD/checkpoint_receipt.json": {
+      "kind": "train_validation_receipt",
+      "stage": "formal",
+      "source": null,
+      "sha256": "7a77cb68e29cb5199116b99459696d9d025cf2ab18403784b4fb600be6397b09",
+      "bytes": 1354
+    },
+    "text/final/MELD/prepared_input_receipt": {
+      "kind": "train_validation_receipt",
+      "stage": "formal",
+      "source": null,
+      "sha256": "bfe3011b0d993577c1c1522ddf478f02a1f0538796786f23df59055944fcd40c",
+      "bytes": 2233
+    },
+    "audio/audio_frozen.json": {
+      "kind": "frozen_configuration",
+      "stage": "formal",
+      "source": null,
+      "sha256": "0b597b942ecce9c8539c287834e2ef3d9aa89c316e07720f4b0ccab4dc985992",
+      "bytes": 23842
+    },
+    "audio/meld_final_weights": {
+      "kind": "reconstructed_selector_and_weights",
+      "stage": "formal",
+      "source": null,
+      "sha256": "f5e5537fe396443b649efa7da7461910ff40a57c976a99370c92c566bb627d9e",
+      "bytes": 6371186
+    },
+    "audio/meld_final_fit": {
+      "kind": "train_validation_receipt",
+      "stage": "formal",
+      "source": null,
+      "sha256": "1b8c471cb5937d1b50ce6ffe7ef2174041b79d94fad1125ab1c3d9312f29f362",
+      "bytes": 4313
+    },
+    "audio/meld_train_fit_cache": {
+      "kind": "train_validation_input",
+      "stage": "formal",
+      "source": null,
+      "sha256": "198c3c3deef3350d0daa23ec0b536de087b2d498849a6d3528e379a84ee1ae0d",
+      "bytes": 259755381
+    },
+    "audio/meld_validation_fit_cache": {
+      "kind": "train_validation_input",
+      "stage": "formal",
+      "source": null,
+      "sha256": "cea0761357d0cad5c34bfe2d2930b4befcff4df29738bfcb5505675cd9b66163",
+      "bytes": 30109701
+    }
+  },
+  "lanes": {
+    "IEMOCAP/text": {
+      "state": "frozen",
+      "extractor_variant": "cosmic-fairseq-canonical-task-tuned-four-bos",
+      "frozen_receipt_pins": {
+        "checkpoint_sha256": "dbaaed147376439ae4e60ee4c93c0ee4567f00dc9a68b98df61e9681a58fe8bf",
+        "asset_manifest_sha256": "335149dd1a078ef4808faac3819754781fa99a85b597d15628570a37bff0df90"
+      },
+      "asset_keys": [
+        "text/asset_manifest",
+        "text/runtime",
+        "text/roberta.large/dict.txt",
+        "text/roberta.large/model.pt",
+        "text/roberta.large/NOTE",
+        "text/cosmic/dict.txt",
+        "text/cosmic/vocab.bpe",
+        "text/cosmic/encoder.json",
+        "text/cosmic/multiprocessing_bpe_encoder.py",
+        "text/cosmic/roberta_train_iemocap.sh",
+        "text/cosmic/roberta_train_meld.sh",
+        "text/cosmic/roberta_feature_extract_iemocap.py",
+        "text/cosmic/roberta_feature_extract_meld.py",
+        "text/code/run.py",
+        "text/code/bootstrap_assets.py",
+        "text/code/bootstrap_env.sh",
+        "text/code/bundle.py",
+        "text/code/remote_training.sh",
+        "text/code/finalize.py",
+        "text/code/sync_frozen.sh",
+        "text/code/run_full_remote.py",
+        "text/code/export_full.py",
+        "text/final/IEMOCAP/asset_manifest.json",
+        "text/final/IEMOCAP/cosmic/dict.txt",
+        "text/final/IEMOCAP/cosmic/encoder.json",
+        "text/final/IEMOCAP/cosmic/vocab.bpe",
+        "text/final/IEMOCAP/data-bin/input0/dict.txt",
+        "text/final/IEMOCAP/data-bin/label/dict.txt",
+        "text/final/IEMOCAP/model.pt",
+        "text/final/IEMOCAP/train_config.json",
+        "text/final/IEMOCAP/checkpoint_receipt.json",
+        "text/final/IEMOCAP/prepared_input_receipt"
+      ]
+    },
+    "IEMOCAP/audio": {
+      "state": "frozen",
+      "extractor_variant": "opensmile-is10-standard",
+      "frozen_receipt_pins": {
+        "feature_fields_sha256": "17a1b9e72fd0f3cef6119b41a4e7f3f7928adbe80d5b02ef4e28c2c9c297636c",
+        "weights_sha256": null,
+        "audio_freeze_sha256": "0b597b942ecce9c8539c287834e2ef3d9aa89c316e07720f4b0ccab4dc985992"
+      },
+      "asset_keys": [
+        "audio/asset_manifest",
+        "audio/code/pipeline.py",
+        "audio/code/finalize_local.sh",
+        "audio/code/run_full.sh",
+        "audio/opensmile-3.0.2-linux-x86_64/bin/SMILExtract",
+        "audio/opensmile-3.0.2-linux-x86_64/config/audiovisual/arff_targets_age.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/audiovisual/audio.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/audiovisual/audiovideo.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/audiovisual/video.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/audspec/audspec.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/audspec/audspec_compat.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/avec11-14/avec2011.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/avec11-14/avec2012.readme",
+        "audio/opensmile-3.0.2-linux-x86_64/config/avec11-14/avec2013.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/avec11-14/avec2013_functionals_core.conf.inc",
+        "audio/opensmile-3.0.2-linux-x86_64/config/avec11-14/avec2013_functionals_frame_mode.conf.inc",
+        "audio/opensmile-3.0.2-linux-x86_64/config/avec11-14/avec2013_lld_core.conf.inc",
+        "audio/opensmile-3.0.2-linux-x86_64/config/avec11-14/avec2014.readme",
+        "audio/opensmile-3.0.2-linux-x86_64/config/chroma/chroma_fft.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/chroma/chroma_filt.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/compare16/ComParE_2016.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/compare16/ComParE_2016_core.func.conf.inc",
+        "audio/opensmile-3.0.2-linux-x86_64/config/compare16/ComParE_2016_core.lld.conf.inc",
+        "audio/opensmile-3.0.2-linux-x86_64/config/demo/audioplayer.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/demo/audiorecorder-android.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/demo/audiorecorder.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/demo/demo1_energy.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/demo/signalGenerator.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/egemaps/CHANGES.txt",
+        "audio/opensmile-3.0.2-linux-x86_64/config/egemaps/v01a/eGeMAPSv01a.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/egemaps/v01a/eGeMAPSv01a_core.func.conf.inc",
+        "audio/opensmile-3.0.2-linux-x86_64/config/egemaps/v01a/eGeMAPSv01a_core.lld.conf.inc",
+        "audio/opensmile-3.0.2-linux-x86_64/config/egemaps/v01b/eGeMAPSv01b.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/egemaps/v01b/eGeMAPSv01b_core.func.conf.inc",
+        "audio/opensmile-3.0.2-linux-x86_64/config/egemaps/v01b/eGeMAPSv01b_core.lld.conf.inc",
+        "audio/opensmile-3.0.2-linux-x86_64/config/egemaps/v02/eGeMAPSv02.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/egemaps/v02/eGeMAPSv02_core.func.conf.inc",
+        "audio/opensmile-3.0.2-linux-x86_64/config/egemaps/v02/eGeMAPSv02_core.lld.conf.inc",
+        "audio/opensmile-3.0.2-linux-x86_64/config/emobase/emobase.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/emobase/emobase2010.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/emobase/emobase_live4.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/emobase/emobase_live4_batch.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/emobase/emobase_live4_batch_single.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/gemaps/CHANGES.txt",
+        "audio/opensmile-3.0.2-linux-x86_64/config/gemaps/v01a/GeMAPSv01a.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/gemaps/v01a/GeMAPSv01a_core.func.conf.inc",
+        "audio/opensmile-3.0.2-linux-x86_64/config/gemaps/v01a/GeMAPSv01a_core.lld.conf.inc",
+        "audio/opensmile-3.0.2-linux-x86_64/config/gemaps/v01b/GeMAPSv01b.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/gemaps/v01b/GeMAPSv01b_core.func.conf.inc",
+        "audio/opensmile-3.0.2-linux-x86_64/config/gemaps/v01b/GeMAPSv01b_core.lld.conf.inc",
+        "audio/opensmile-3.0.2-linux-x86_64/config/gui/visgui.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/gui/visgui_cepstr.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/gui/visgui_chroma.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/gui/visgui_melspec.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/gui/visgui_mfcc.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/gui/visgui_pitch.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/gui/visgui_pitch_funct.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/gui/visgui_semitone.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/gui/visgui_spect.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/is09-13/IS09_emotion.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/is09-13/IS09_emotion_core.func.conf.inc",
+        "audio/opensmile-3.0.2-linux-x86_64/config/is09-13/IS09_emotion_core.lld.conf.inc",
+        "audio/opensmile-3.0.2-linux-x86_64/config/is09-13/IS10_paraling.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/is09-13/IS10_paraling_compat.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/is09-13/IS10_paraling_core.func.conf.inc",
+        "audio/opensmile-3.0.2-linux-x86_64/config/is09-13/IS10_paraling_core.lld.conf.inc",
+        "audio/opensmile-3.0.2-linux-x86_64/config/is09-13/IS11_speaker_state.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/is09-13/IS12_speaker_trait.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/is09-13/IS12_speaker_trait_compat.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/is09-13/IS13_ComParE.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/is09-13/IS13_ComParE_Voc.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/is09-13/IS13_ComParE_core.func.conf.inc",
+        "audio/opensmile-3.0.2-linux-x86_64/config/is09-13/IS13_ComParE_core.lld.conf.inc",
+        "audio/opensmile-3.0.2-linux-x86_64/config/mediaeval12/MediaEval_Audio_IS12based_subwin2.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/mediaeval12/MediaEval_Audio_IS12based_subwin2_step0.5.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/mediaeval12/MediaEval_VideoFunctionals.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/mediaeval12/MediaEval_VideoFunctionals_subwin.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/mfcc/MFCC12_0_D_A.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/mfcc/MFCC12_0_D_A_Z.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/mfcc/MFCC12_E_D_A.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/mfcc/MFCC12_E_D_A_Z.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/misc/emo_large.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/misc/list_audio_devices.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/plp/PLP_0_D_A.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/plp/PLP_0_D_A_Z.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/plp/PLP_E_D_A.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/plp/PLP_E_D_A_Z.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/prosody/liveProsodyAcf.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/prosody/prosodyAcf.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/prosody/prosodyShs.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/prosody/prosodyShsViterbiLoudness.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/prosody/smileF0.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/prosody/smileF0_base.conf.inc",
+        "audio/opensmile-3.0.2-linux-x86_64/config/prosody/smileF0_mean.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/shared/BufferMode.conf.inc",
+        "audio/opensmile-3.0.2-linux-x86_64/config/shared/BufferModeLive.conf.inc",
+        "audio/opensmile-3.0.2-linux-x86_64/config/shared/BufferModeRb.conf.inc",
+        "audio/opensmile-3.0.2-linux-x86_64/config/shared/BufferModeRbLag.conf.inc",
+        "audio/opensmile-3.0.2-linux-x86_64/config/shared/FrameModeFunctionals.conf.inc",
+        "audio/opensmile-3.0.2-linux-x86_64/config/shared/FrameModeFunctionalsLive.conf.inc",
+        "audio/opensmile-3.0.2-linux-x86_64/config/shared/arff_targets.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/shared/arff_targets.conf.inc",
+        "audio/opensmile-3.0.2-linux-x86_64/config/shared/standard_data_output.conf.inc",
+        "audio/opensmile-3.0.2-linux-x86_64/config/shared/standard_data_output_lldonly.conf.inc",
+        "audio/opensmile-3.0.2-linux-x86_64/config/shared/standard_data_output_no_lld_de.conf.inc",
+        "audio/opensmile-3.0.2-linux-x86_64/config/shared/standard_liveaudio_input.conf.inc",
+        "audio/opensmile-3.0.2-linux-x86_64/config/shared/standard_result_output.conf.inc",
+        "audio/opensmile-3.0.2-linux-x86_64/config/shared/standard_wave_input.conf.inc",
+        "audio/opensmile-3.0.2-linux-x86_64/config/spectrum/spectrogram.conf",
+        "audio/ffmpeg-linux-x86_64-v7.0.2",
+        "audio/audio_frozen.json"
+      ]
+    },
+    "IEMOCAP/visual": {
+      "state": "frozen",
+      "extractor_variant": "lyx-ferplus-onnx-prelogit-jl342-v1",
+      "frozen_receipt_pins": {
+        "asset_config_sha256": "868c62086851336a2ced807fc308e1687d35bc75489e9a5a090281ce40c21744"
+      },
+      "asset_keys": [
+        "visual/configuration",
+        "visual/runtime",
+        "visual/emotion-ferplus-8.onnx",
+        "visual/face_detection_yunet_2023mar.onnx",
+        "visual/ferplus-preclassifier.onnx",
+        "visual/ferplus-342-projection.npy",
+        "audio/ffmpeg-linux-x86_64-v7.0.2",
+        "visual/code/extract_visual.py",
+        "visual/code/prepare_assets.py",
+        "visual/code/requirements.txt",
+        "visual/code/run_formal.py",
+        "visual/code/verify_smoke.py"
+      ]
+    },
+    "MELD/text": {
+      "state": "frozen",
+      "extractor_variant": "cosmic-fairseq-canonical-task-tuned-four-bos",
+      "frozen_receipt_pins": {
+        "checkpoint_sha256": "3b71c63d0e15e40d2fc4b813958928868d50e1201e802fc8d98a4d810db83349",
+        "asset_manifest_sha256": "335149dd1a078ef4808faac3819754781fa99a85b597d15628570a37bff0df90"
+      },
+      "asset_keys": [
+        "text/asset_manifest",
+        "text/runtime",
+        "text/roberta.large/dict.txt",
+        "text/roberta.large/model.pt",
+        "text/roberta.large/NOTE",
+        "text/cosmic/dict.txt",
+        "text/cosmic/vocab.bpe",
+        "text/cosmic/encoder.json",
+        "text/cosmic/multiprocessing_bpe_encoder.py",
+        "text/cosmic/roberta_train_iemocap.sh",
+        "text/cosmic/roberta_train_meld.sh",
+        "text/cosmic/roberta_feature_extract_iemocap.py",
+        "text/cosmic/roberta_feature_extract_meld.py",
+        "text/code/run.py",
+        "text/code/bootstrap_assets.py",
+        "text/code/bootstrap_env.sh",
+        "text/code/bundle.py",
+        "text/code/remote_training.sh",
+        "text/code/finalize.py",
+        "text/code/sync_frozen.sh",
+        "text/code/run_full_remote.py",
+        "text/code/export_full.py",
+        "text/final/MELD/asset_manifest.json",
+        "text/final/MELD/cosmic/dict.txt",
+        "text/final/MELD/cosmic/encoder.json",
+        "text/final/MELD/cosmic/vocab.bpe",
+        "text/final/MELD/data-bin/input0/dict.txt",
+        "text/final/MELD/data-bin/label/dict.txt",
+        "text/final/MELD/model.pt",
+        "text/final/MELD/train_config.json",
+        "text/final/MELD/checkpoint_receipt.json",
+        "text/final/MELD/prepared_input_receipt"
+      ]
+    },
+    "MELD/audio": {
+      "state": "frozen",
+      "extractor_variant": "compare-l2svm-new-bigru-canonical-train",
+      "frozen_receipt_pins": {
+        "feature_fields_sha256": "a34ab231ba418263fe385d9cf18aa2d5ef2227a4a55a3e8e761debe319a9c3bb",
+        "weights_sha256": "f5e5537fe396443b649efa7da7461910ff40a57c976a99370c92c566bb627d9e",
+        "audio_freeze_sha256": "0b597b942ecce9c8539c287834e2ef3d9aa89c316e07720f4b0ccab4dc985992"
+      },
+      "asset_keys": [
+        "audio/asset_manifest",
+        "audio/code/pipeline.py",
+        "audio/code/finalize_local.sh",
+        "audio/code/run_full.sh",
+        "audio/opensmile-3.0.2-linux-x86_64/bin/SMILExtract",
+        "audio/opensmile-3.0.2-linux-x86_64/config/audiovisual/arff_targets_age.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/audiovisual/audio.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/audiovisual/audiovideo.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/audiovisual/video.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/audspec/audspec.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/audspec/audspec_compat.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/avec11-14/avec2011.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/avec11-14/avec2012.readme",
+        "audio/opensmile-3.0.2-linux-x86_64/config/avec11-14/avec2013.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/avec11-14/avec2013_functionals_core.conf.inc",
+        "audio/opensmile-3.0.2-linux-x86_64/config/avec11-14/avec2013_functionals_frame_mode.conf.inc",
+        "audio/opensmile-3.0.2-linux-x86_64/config/avec11-14/avec2013_lld_core.conf.inc",
+        "audio/opensmile-3.0.2-linux-x86_64/config/avec11-14/avec2014.readme",
+        "audio/opensmile-3.0.2-linux-x86_64/config/chroma/chroma_fft.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/chroma/chroma_filt.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/compare16/ComParE_2016.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/compare16/ComParE_2016_core.func.conf.inc",
+        "audio/opensmile-3.0.2-linux-x86_64/config/compare16/ComParE_2016_core.lld.conf.inc",
+        "audio/opensmile-3.0.2-linux-x86_64/config/demo/audioplayer.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/demo/audiorecorder-android.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/demo/audiorecorder.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/demo/demo1_energy.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/demo/signalGenerator.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/egemaps/CHANGES.txt",
+        "audio/opensmile-3.0.2-linux-x86_64/config/egemaps/v01a/eGeMAPSv01a.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/egemaps/v01a/eGeMAPSv01a_core.func.conf.inc",
+        "audio/opensmile-3.0.2-linux-x86_64/config/egemaps/v01a/eGeMAPSv01a_core.lld.conf.inc",
+        "audio/opensmile-3.0.2-linux-x86_64/config/egemaps/v01b/eGeMAPSv01b.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/egemaps/v01b/eGeMAPSv01b_core.func.conf.inc",
+        "audio/opensmile-3.0.2-linux-x86_64/config/egemaps/v01b/eGeMAPSv01b_core.lld.conf.inc",
+        "audio/opensmile-3.0.2-linux-x86_64/config/egemaps/v02/eGeMAPSv02.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/egemaps/v02/eGeMAPSv02_core.func.conf.inc",
+        "audio/opensmile-3.0.2-linux-x86_64/config/egemaps/v02/eGeMAPSv02_core.lld.conf.inc",
+        "audio/opensmile-3.0.2-linux-x86_64/config/emobase/emobase.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/emobase/emobase2010.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/emobase/emobase_live4.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/emobase/emobase_live4_batch.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/emobase/emobase_live4_batch_single.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/gemaps/CHANGES.txt",
+        "audio/opensmile-3.0.2-linux-x86_64/config/gemaps/v01a/GeMAPSv01a.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/gemaps/v01a/GeMAPSv01a_core.func.conf.inc",
+        "audio/opensmile-3.0.2-linux-x86_64/config/gemaps/v01a/GeMAPSv01a_core.lld.conf.inc",
+        "audio/opensmile-3.0.2-linux-x86_64/config/gemaps/v01b/GeMAPSv01b.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/gemaps/v01b/GeMAPSv01b_core.func.conf.inc",
+        "audio/opensmile-3.0.2-linux-x86_64/config/gemaps/v01b/GeMAPSv01b_core.lld.conf.inc",
+        "audio/opensmile-3.0.2-linux-x86_64/config/gui/visgui.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/gui/visgui_cepstr.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/gui/visgui_chroma.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/gui/visgui_melspec.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/gui/visgui_mfcc.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/gui/visgui_pitch.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/gui/visgui_pitch_funct.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/gui/visgui_semitone.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/gui/visgui_spect.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/is09-13/IS09_emotion.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/is09-13/IS09_emotion_core.func.conf.inc",
+        "audio/opensmile-3.0.2-linux-x86_64/config/is09-13/IS09_emotion_core.lld.conf.inc",
+        "audio/opensmile-3.0.2-linux-x86_64/config/is09-13/IS10_paraling.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/is09-13/IS10_paraling_compat.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/is09-13/IS10_paraling_core.func.conf.inc",
+        "audio/opensmile-3.0.2-linux-x86_64/config/is09-13/IS10_paraling_core.lld.conf.inc",
+        "audio/opensmile-3.0.2-linux-x86_64/config/is09-13/IS11_speaker_state.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/is09-13/IS12_speaker_trait.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/is09-13/IS12_speaker_trait_compat.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/is09-13/IS13_ComParE.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/is09-13/IS13_ComParE_Voc.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/is09-13/IS13_ComParE_core.func.conf.inc",
+        "audio/opensmile-3.0.2-linux-x86_64/config/is09-13/IS13_ComParE_core.lld.conf.inc",
+        "audio/opensmile-3.0.2-linux-x86_64/config/mediaeval12/MediaEval_Audio_IS12based_subwin2.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/mediaeval12/MediaEval_Audio_IS12based_subwin2_step0.5.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/mediaeval12/MediaEval_VideoFunctionals.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/mediaeval12/MediaEval_VideoFunctionals_subwin.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/mfcc/MFCC12_0_D_A.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/mfcc/MFCC12_0_D_A_Z.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/mfcc/MFCC12_E_D_A.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/mfcc/MFCC12_E_D_A_Z.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/misc/emo_large.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/misc/list_audio_devices.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/plp/PLP_0_D_A.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/plp/PLP_0_D_A_Z.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/plp/PLP_E_D_A.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/plp/PLP_E_D_A_Z.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/prosody/liveProsodyAcf.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/prosody/prosodyAcf.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/prosody/prosodyShs.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/prosody/prosodyShsViterbiLoudness.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/prosody/smileF0.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/prosody/smileF0_base.conf.inc",
+        "audio/opensmile-3.0.2-linux-x86_64/config/prosody/smileF0_mean.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/shared/BufferMode.conf.inc",
+        "audio/opensmile-3.0.2-linux-x86_64/config/shared/BufferModeLive.conf.inc",
+        "audio/opensmile-3.0.2-linux-x86_64/config/shared/BufferModeRb.conf.inc",
+        "audio/opensmile-3.0.2-linux-x86_64/config/shared/BufferModeRbLag.conf.inc",
+        "audio/opensmile-3.0.2-linux-x86_64/config/shared/FrameModeFunctionals.conf.inc",
+        "audio/opensmile-3.0.2-linux-x86_64/config/shared/FrameModeFunctionalsLive.conf.inc",
+        "audio/opensmile-3.0.2-linux-x86_64/config/shared/arff_targets.conf",
+        "audio/opensmile-3.0.2-linux-x86_64/config/shared/arff_targets.conf.inc",
+        "audio/opensmile-3.0.2-linux-x86_64/config/shared/standard_data_output.conf.inc",
+        "audio/opensmile-3.0.2-linux-x86_64/config/shared/standard_data_output_lldonly.conf.inc",
+        "audio/opensmile-3.0.2-linux-x86_64/config/shared/standard_data_output_no_lld_de.conf.inc",
+        "audio/opensmile-3.0.2-linux-x86_64/config/shared/standard_liveaudio_input.conf.inc",
+        "audio/opensmile-3.0.2-linux-x86_64/config/shared/standard_result_output.conf.inc",
+        "audio/opensmile-3.0.2-linux-x86_64/config/shared/standard_wave_input.conf.inc",
+        "audio/opensmile-3.0.2-linux-x86_64/config/spectrum/spectrogram.conf",
+        "audio/ffmpeg-linux-x86_64-v7.0.2",
+        "audio/audio_frozen.json",
+        "audio/meld_final_weights",
+        "audio/meld_final_fit",
+        "audio/meld_train_fit_cache",
+        "audio/meld_validation_fit_cache"
+      ]
+    },
+    "MELD/visual": {
+      "state": "frozen",
+      "extractor_variant": "lyx-ferplus-onnx-prelogit-jl342-v1",
+      "frozen_receipt_pins": {
+        "asset_config_sha256": "868c62086851336a2ced807fc308e1687d35bc75489e9a5a090281ce40c21744"
+      },
+      "asset_keys": [
+        "visual/configuration",
+        "visual/runtime",
+        "visual/emotion-ferplus-8.onnx",
+        "visual/face_detection_yunet_2023mar.onnx",
+        "visual/ferplus-preclassifier.onnx",
+        "visual/ferplus-342-projection.npy",
+        "audio/ffmpeg-linux-x86_64-v7.0.2",
+        "visual/code/extract_visual.py",
+        "visual/code/prepare_assets.py",
+        "visual/code/requirements.txt",
+        "visual/code/run_formal.py",
+        "visual/code/verify_smoke.py"
+      ]
+    }
+  },
+  "shards": {
+    "IEMOCAP/text/train": {
+      "path": "features_reconstructed/IEMOCAP/text/train.npz",
+      "sha256": "50db0e1e037195c7e670d7eaf9d84a23362221a871a933891a6f782e8b86cdf4",
+      "bytes": 85464683,
+      "shape": [
+        5163,
+        4,
+        1024
+      ],
+      "dtype": "float32",
+      "valid_rows": 5163,
+      "missing_by_reason": {},
+      "source_file_count": 108,
+      "source_digest_set_sha256": "8de0015abadf9c64b990697fcfa3200de20933122705e98e06cf0eb6f2c92d0f",
+      "ordered_utterance_keys_sha256": "70b01fabf0b618ab81df60279c319b492e7c7774300cddbe844a1b0bcceec124",
+      "receipt_sha256": "4605ea17c008f17adfbb8f1f8c5777da90b75a3a362c387661cd1d17feb98cf9"
+    },
+    "IEMOCAP/text/validation": {
+      "path": "features_reconstructed/IEMOCAP/text/validation.npz",
+      "sha256": "77bd4cbc3b8f83ea1f59fa12346efa502451b70a61706402c6cc177338e261f3",
+      "bytes": 10711335,
+      "shape": [
+        647,
+        4,
+        1024
+      ],
+      "dtype": "float32",
+      "valid_rows": 647,
+      "missing_by_reason": {},
+      "source_file_count": 12,
+      "source_digest_set_sha256": "694729217d63805873f969090c86d3d9fa269c19ec17edde01b9aaabeff31531",
+      "ordered_utterance_keys_sha256": "48efd49475e409bdb8dba57237d1005ac6ce3a971cb1505e662af1c46340ec2c",
+      "receipt_sha256": "39f7d9d1e9b3bbd1f5a103d7fd7d8ca13e7556f06a9bf7ccb0574d01c3df62e5"
+    },
+    "IEMOCAP/text/test": {
+      "path": "features_reconstructed/IEMOCAP/text/test.npz",
+      "sha256": "0db083bb5a495e8263b62e27960d3af23f354f0f3304c75ab34907fb0c8a5525",
+      "bytes": 26880047,
+      "shape": [
+        1623,
+        4,
+        1024
+      ],
+      "dtype": "float32",
+      "valid_rows": 1623,
+      "missing_by_reason": {},
+      "source_file_count": 31,
+      "source_digest_set_sha256": "12e1dae541e13274bf0567fde68230e3fd75a0400cf8bac694f87a2c012f958a",
+      "ordered_utterance_keys_sha256": "3de62fa65ccb86bd6decb1bb940fb2fc135ac7c215dfbd036fa3af1a61f83a07",
+      "receipt_sha256": "9cf76942d0dd96e1091f5d51880385b87ca1e4532aa2e33f205a11020759e375"
+    },
+    "IEMOCAP/audio/train": {
+      "path": "features_reconstructed/IEMOCAP/audio/train.npz",
+      "sha256": "ebc41708265d6c81d0869b2628448be923666f6138457bce4e37106c80fe3883",
+      "bytes": 34867541,
+      "shape": [
+        5163,
+        1582
+      ],
+      "dtype": "float32",
+      "valid_rows": 5163,
+      "missing_by_reason": {},
+      "source_file_count": 5271,
+      "source_digest_set_sha256": "24b554f3a8fce8ac2da562ad657103ba618e96d05ddab413f58db9c6366a6b11",
+      "ordered_utterance_keys_sha256": "70b01fabf0b618ab81df60279c319b492e7c7774300cddbe844a1b0bcceec124",
+      "receipt_sha256": "f56fa0d55aac75b2ecec4b8227d30e134373dbbd5a3c65faeead7b765c024b26"
+    },
+    "IEMOCAP/audio/validation": {
+      "path": "features_reconstructed/IEMOCAP/audio/validation.npz",
+      "sha256": "9340a3a184142841c4d3a7100f759f70ebea81944ff3e948714a58c379b320aa",
+      "bytes": 4370993,
+      "shape": [
+        647,
+        1582
+      ],
+      "dtype": "float32",
+      "valid_rows": 647,
+      "missing_by_reason": {},
+      "source_file_count": 659,
+      "source_digest_set_sha256": "ae2a5a016da35f19bf2ff36fdb31ce5ceddbc4a587e8579de692d5d1bdc5bc11",
+      "ordered_utterance_keys_sha256": "48efd49475e409bdb8dba57237d1005ac6ce3a971cb1505e662af1c46340ec2c",
+      "receipt_sha256": "9fe4e916b9f7b2a13bba9b984b7d5f8d97fde2c4e412e0bc13b1bd2b739b90b5"
+    },
+    "IEMOCAP/audio/test": {
+      "path": "features_reconstructed/IEMOCAP/audio/test.npz",
+      "sha256": "6a2c00f042aeb07cc75dc0c0baa5d112b20056ea550047712be1c4de51bacf5e",
+      "bytes": 10974905,
+      "shape": [
+        1623,
+        1582
+      ],
+      "dtype": "float32",
+      "valid_rows": 1623,
+      "missing_by_reason": {},
+      "source_file_count": 1654,
+      "source_digest_set_sha256": "6379d98c7a02017cd7a324ab76108703c0ec31d4dc52752d789457f6c2198a4c",
+      "ordered_utterance_keys_sha256": "3de62fa65ccb86bd6decb1bb940fb2fc135ac7c215dfbd036fa3af1a61f83a07",
+      "receipt_sha256": "cd24cc2812fbed96fad88b44bffe32cf173bdcce577988f9ad86cbbc399bad10"
+    },
+    "IEMOCAP/visual/train": {
+      "path": "features_reconstructed/IEMOCAP/visual/train.npz",
+      "sha256": "02fd7b3ac67eeed059fffe599c00bd35d2e867766936af22f3328dfbac91f730",
+      "bytes": 8639243,
+      "shape": [
+        5163,
+        342
+      ],
+      "dtype": "float32",
+      "valid_rows": 4569,
+      "missing_by_reason": {
+        "IEMOCAP_TARGET_PANEL_AMBIGUOUS": 372,
+        "IEMOCAP_TARGET_PANEL_NO_STABLE_FACE": 222
+      },
+      "source_file_count": 5379,
+      "source_digest_set_sha256": "7834172973747e17bdd211f1f4f606df1086eb6dab27db3d2a08c137baaa198a",
+      "ordered_utterance_keys_sha256": "70b01fabf0b618ab81df60279c319b492e7c7774300cddbe844a1b0bcceec124",
+      "receipt_sha256": "0e5ef29cc89b2030a63a12b7ce20d528ca3aae5aab8a4207d92d09aaddab9cda",
+      "row_provenance_sha256": "760668c54b025e65a9e5bdeb65b6fc3cb2843efc735c5966a042691c4715bc2c"
+    },
+    "IEMOCAP/visual/validation": {
+      "path": "features_reconstructed/IEMOCAP/visual/validation.npz",
+      "sha256": "87efda7f17202742b675c682ad31f61915f37c8b7872ef7101390ab7dab442d3",
+      "bytes": 1083975,
+      "shape": [
+        647,
+        342
+      ],
+      "dtype": "float32",
+      "valid_rows": 534,
+      "missing_by_reason": {
+        "IEMOCAP_TARGET_PANEL_AMBIGUOUS": 71,
+        "IEMOCAP_TARGET_PANEL_NO_STABLE_FACE": 42
+      },
+      "source_file_count": 671,
+      "source_digest_set_sha256": "3c348cc7a99d1b8012c48bf1ecb4e2e11af5be618f21eaf03626211ec914acb4",
+      "ordered_utterance_keys_sha256": "48efd49475e409bdb8dba57237d1005ac6ce3a971cb1505e662af1c46340ec2c",
+      "receipt_sha256": "c086b0485b1b0bb516ef64f06f5bbb27642662e076a7f16a5cf43c6d309ba681",
+      "row_provenance_sha256": "a939dca62b1a4e49f129810aff83bddf9d310b7e93c76293dcc11e11ca8e4ee9"
+    },
+    "IEMOCAP/visual/test": {
+      "path": "features_reconstructed/IEMOCAP/visual/test.npz",
+      "sha256": "067fd457b684ff129fa6575a71c03e45eb20aeb75fbfdc5fcbb9ecef3250daee",
+      "bytes": 2729807,
+      "shape": [
+        1623,
+        342
+      ],
+      "dtype": "float32",
+      "valid_rows": 1375,
+      "missing_by_reason": {
+        "IEMOCAP_PANEL_GEOMETRY_UNVERIFIED": 102,
+        "IEMOCAP_TARGET_PANEL_AMBIGUOUS": 118,
+        "IEMOCAP_TARGET_PANEL_NO_STABLE_FACE": 28
+      },
+      "source_file_count": 1685,
+      "source_digest_set_sha256": "3db4237173102bed64d5df039ef1e9a98b2f3e1e13302804c60a8bc62e6a0349",
+      "ordered_utterance_keys_sha256": "3de62fa65ccb86bd6decb1bb940fb2fc135ac7c215dfbd036fa3af1a61f83a07",
+      "receipt_sha256": "db47113747eb7e823bb2e4e1de894ae39e6a90b540df51d15485963ba9755110",
+      "row_provenance_sha256": "3c81335332531f2f840adddca0c303bc17ba248cc78ca850e5c4e5f915111026"
+    },
+    "MELD/text/train": {
+      "path": "features_reconstructed/MELD/text/train.npz",
+      "sha256": "94c014bcc7b1d16b5f7b2abd9fd47e31550a1ca4ebb61b4c51c442e4811dfb06",
+      "bytes": 163951001,
+      "shape": [
+        9989,
+        4,
+        1024
+      ],
+      "dtype": "float32",
+      "valid_rows": 9989,
+      "missing_by_reason": {},
+      "source_file_count": 1,
+      "source_digest_set_sha256": "f230121fd82631ce213d47ee7d9140d5fb64e32aaaa263dfc5089f699f0f9c5e",
+      "ordered_utterance_keys_sha256": "c32f77f7448fe80df73909e608dcd9f8e19121a24219b39eb32617c9c8a83f8d",
+      "receipt_sha256": "f570da37d4b7d4fc00f55c563347845680576de12ada6d94d99085b91d63c4f9"
+    },
+    "MELD/text/validation": {
+      "path": "features_reconstructed/MELD/text/validation.npz",
+      "sha256": "4f81e3659d8cd2aab72809861773da91292b58ecfe515e8b5e617b313bde3853",
+      "bytes": 18203561,
+      "shape": [
+        1109,
+        4,
+        1024
+      ],
+      "dtype": "float32",
+      "valid_rows": 1109,
+      "missing_by_reason": {},
+      "source_file_count": 1,
+      "source_digest_set_sha256": "6e6abbfeb396c1dacae60339050872a1bfbedcb2ee81b53ed5863c84469123ec",
+      "ordered_utterance_keys_sha256": "aaabb29d491cf287a42bfc226ae1028e1fc6b89a87e4f2b4ee7686e38c3238ee",
+      "receipt_sha256": "b230951f37ded1e3e724f91192308b0e5bd75960787751ed223899da607bb7c4"
+    },
+    "MELD/text/test": {
+      "path": "features_reconstructed/MELD/text/test.npz",
+      "sha256": "03ce503f284786c35bd38f7c85896bee5fdb57385b7b14372e2f8d8068060e4c",
+      "bytes": 42839474,
+      "shape": [
+        2610,
+        4,
+        1024
+      ],
+      "dtype": "float32",
+      "valid_rows": 2610,
+      "missing_by_reason": {},
+      "source_file_count": 1,
+      "source_digest_set_sha256": "a1ded1a50efd4ed54142bb404974d2dcde33577209d110b84de53fb5eebe4369",
+      "ordered_utterance_keys_sha256": "32f27237f3643cb381025ce406490563a6ea789e894bac13a478a035fc182caf",
+      "receipt_sha256": "2e0fe47aecb95a09731a591b044c84da8f4e5279db00e7161d0a750704316708"
+    },
+    "MELD/audio/train": {
+      "path": "features_reconstructed/MELD/audio/train.npz",
+      "sha256": "1a2d4de5c0b213e33e697e296c34adeedf1247a8e8056271a89a8181d99f1e2c",
+      "bytes": 15594631,
+      "shape": [
+        9989,
+        300
+      ],
+      "dtype": "float32",
+      "valid_rows": 9988,
+      "missing_by_reason": {
+        "missing_audio_source": 1
+      },
+      "source_file_count": 9989,
+      "source_digest_set_sha256": "bb2d0fb14f0d9a3d5d3818a58c947e2eb5de7913f8742153e4912d6bb1ad7679",
+      "ordered_utterance_keys_sha256": "c32f77f7448fe80df73909e608dcd9f8e19121a24219b39eb32617c9c8a83f8d",
+      "receipt_sha256": "7f55feeda281954b36e971bbea8474bac3bcb7581354a678aa8a946eb2e8e9b5"
+    },
+    "MELD/audio/validation": {
+      "path": "features_reconstructed/MELD/audio/validation.npz",
+      "sha256": "ccd6119c3637927168eda1e46245d69c0dc432915c24010e12365665c30ee346",
+      "bytes": 1732951,
+      "shape": [
+        1109,
+        300
+      ],
+      "dtype": "float32",
+      "valid_rows": 1108,
+      "missing_by_reason": {
+        "missing_audio_source": 1
+      },
+      "source_file_count": 1109,
+      "source_digest_set_sha256": "c9bc21338a3a3e37585e0084d50538fd3db7aea727d78ebc82b412f414796aa2",
+      "ordered_utterance_keys_sha256": "aaabb29d491cf287a42bfc226ae1028e1fc6b89a87e4f2b4ee7686e38c3238ee",
+      "receipt_sha256": "3817ee1d099b458dc8fae4cfcb1318c4abbe6aa48bd6cb41f30ded63b5a989fe"
+    },
+    "MELD/audio/test": {
+      "path": "features_reconstructed/MELD/audio/test.npz",
+      "sha256": "aa3a9cbc726d7f16fb0fbd870b395a157f2b11075b98f09bbfe9f463dbec3d5d",
+      "bytes": 3877652,
+      "shape": [
+        2610,
+        300
+      ],
+      "dtype": "float32",
+      "valid_rows": 2610,
+      "missing_by_reason": {},
+      "source_file_count": 2611,
+      "source_digest_set_sha256": "b816f5c852d1ff712ff3ef666ebb80653d365471888bfe896f3155b379ee3864",
+      "ordered_utterance_keys_sha256": "32f27237f3643cb381025ce406490563a6ea789e894bac13a478a035fc182caf",
+      "receipt_sha256": "51253b7229e849375d391f3a9344a874f01901b33a74564ea42b42f105521f1d"
+    },
+    "MELD/visual/train": {
+      "path": "features_reconstructed/MELD/visual/train.npz",
+      "sha256": "f21aaabc6228ebb3480d525c365492921f4b2a7f1f0bd976aa71c160c5b4a43a",
+      "bytes": 15234769,
+      "shape": [
+        9989,
+        342
+      ],
+      "dtype": "float32",
+      "valid_rows": 6945,
+      "missing_by_reason": {
+        "MISSING_VIDEO": 1,
+        "MULTI_FACE_AMBIGUOUS": 735,
+        "MULTI_FACE_NO_SYNCHRONY": 1681,
+        "NO_DETECTED_FACE": 64,
+        "NO_STABLE_FACE": 442,
+        "SINGLE_FACE_WITHOUT_SPEECH_MOTION": 121
+      },
+      "source_file_count": 9989,
+      "source_digest_set_sha256": "bb2d0fb14f0d9a3d5d3818a58c947e2eb5de7913f8742153e4912d6bb1ad7679",
+      "ordered_utterance_keys_sha256": "c32f77f7448fe80df73909e608dcd9f8e19121a24219b39eb32617c9c8a83f8d",
+      "receipt_sha256": "d93b32d956a165f963cebe4c3de96fd4709156bfd2251e2ed4d91fc42fffbea1",
+      "row_provenance_sha256": "404fca0e3f3260fe48213f60841cc9fe0bd30725c9f34690eb8495684a9bd1d6"
+    },
+    "MELD/visual/validation": {
+      "path": "features_reconstructed/MELD/visual/validation.npz",
+      "sha256": "1a5e146668841052e703000816f2cb075f5579d769bd88060232255cbea14ea4",
+      "bytes": 1692769,
+      "shape": [
+        1109,
+        342
+      ],
+      "dtype": "float32",
+      "valid_rows": 761,
+      "missing_by_reason": {
+        "MISSING_VIDEO": 1,
+        "MULTI_FACE_AMBIGUOUS": 82,
+        "MULTI_FACE_NO_SYNCHRONY": 187,
+        "NO_DETECTED_FACE": 7,
+        "NO_STABLE_FACE": 56,
+        "SINGLE_FACE_WITHOUT_SPEECH_MOTION": 15
+      },
+      "source_file_count": 1109,
+      "source_digest_set_sha256": "c9bc21338a3a3e37585e0084d50538fd3db7aea727d78ebc82b412f414796aa2",
+      "ordered_utterance_keys_sha256": "aaabb29d491cf287a42bfc226ae1028e1fc6b89a87e4f2b4ee7686e38c3238ee",
+      "receipt_sha256": "d7bc61b41876c738b95ea341386a70e50b12369e1c87eace77d9dd4ea8222b62",
+      "row_provenance_sha256": "5a42e894efcc80437ed851c7abdbef01d666f5508a0ce0099793a728f7386300"
+    },
+    "MELD/visual/test": {
+      "path": "features_reconstructed/MELD/visual/test.npz",
+      "sha256": "d7ae904dae829f3cc892d05c8322992f1bb421ddeea297ae0962ab1f04553897",
+      "bytes": 3981794,
+      "shape": [
+        2610,
+        342
+      ],
+      "dtype": "float32",
+      "valid_rows": 1825,
+      "missing_by_reason": {
+        "MULTI_FACE_AMBIGUOUS": 162,
+        "MULTI_FACE_NO_SYNCHRONY": 430,
+        "NO_DETECTED_FACE": 26,
+        "NO_STABLE_FACE": 141,
+        "SINGLE_FACE_WITHOUT_SPEECH_MOTION": 26
+      },
+      "source_file_count": 2611,
+      "source_digest_set_sha256": "b816f5c852d1ff712ff3ef666ebb80653d365471888bfe896f3155b379ee3864",
+      "ordered_utterance_keys_sha256": "32f27237f3643cb381025ce406490563a6ea789e894bac13a478a035fc182caf",
+      "receipt_sha256": "01faf441b7daf9d6a8a450c1647a4595dcee99b8487971cee34704ff62eb985a",
+      "row_provenance_sha256": "00536f976dce531063cfdbf88e74f34ec004df903c5bc5f35e89a7033722f8c6"
+    }
+  },
+  "downstream_input_adapter": {
+    "path": "extractor_reconstruction/training_batch.py",
+    "sha256": "6498e755ffa64b0cb710bca4e3a5d17bfe348d481c655d6e5cb2bffdea10794c",
+    "all_dialogues_collated": 1583,
+    "test_batches_labeled": false,
+    "missing_input_policy": "Explicit zero with modality_valid and missing_reason; keep real utterances in structural umask",
+    "supervision_policy": "Index real output rows using supervised_rows before consuming known_targets"
+  }
+}

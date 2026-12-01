@@ -23,6 +23,7 @@ def verify_shard(output, request, model, manifest_sha, asset_sha, approval):
                 "reference": "lyx_fairseq_roberta_task_finetuned", "checkpoint_sha256": model,
                 "asset_manifest_sha256": asset_sha, "source_manifest_sha256": manifest_sha,
                 "feature_sha256": file_sha256(output),
+                "device": "cpu", "batch_size": 8, "torch_threads": 4,
                 "extractor_code_sha256": file_sha256(Path(__file__).with_name("run.py")), **approval}
     if any(info.get(key) != value for key, value in expected.items()):
         raise ValueError(f"{output}: incomplete or different extraction provenance")

@@ -22,7 +22,7 @@ IS10 家族的证据来自 CMERC 的上游特征与相关论文。历史生产�
 
 ## MELD 新选择器与新 BiGRU
 
-MELD 公开说明提及 L2/SVM，作者 issue 另给出 PCA 的描述。定向恢复未找到能绑定至发布 1,611 维坐标的参数，因此原 `audio_weights_emotion.hdf5` 与新坐标严格隔离。新配置先在所有可用 Train 音频上拟合 `StandardScaler`，再在可使用标签的 Train 话语上拟合 L2 `LinearSVC(C=0.01)`。按跨 one-vs-rest 类别的系数 L2 范数取 1,611 列，分数平局以原列序决胜，输出按原列序排列。Train 缩放与选择参数和新的编码器权重存入同一无 pickle NPZ，模型选择依据 Validation 的 weighted F1，平局取最早达到的轮次。 [MELD 论文](https://aclanthology.org/P19-1050/) · [作者 PCA 评论](https://github.com/declare-lab/MELD/issues/4) · [前次资产恢复](../audits/cmerc_final_asset_recovery_20261129/FINAL_ASSET_RECOVERY_REPORT.md)
+MELD 公开说明提及 L2/SVM，作者 issue 另给出 PCA 的描述。定向恢复未找到能绑定至发布 1,611 维坐标的参数，因此原 `audio_weights_emotion.hdf5` 与新坐标严格隔离。新配置先在所有可用 Train 音频上拟合 `StandardScaler`，再用有标签的 Train 话语优化 `LinearSVC(C=0.01)` 对应的 L2 squared-hinge 目标。按跨 one-vs-rest 类别的系数 L2 范数取 1,611 列，分数平局以原列序决胜，输出按原列序排列。Train 缩放与选择参数和新的编码器权重存入同一无 pickle NPZ，模型选择依据 Validation 的 weighted F1，平局取最早达到的轮次。 [MELD 论文](https://aclanthology.org/P19-1050/) · [作者 PCA 评论](https://github.com/declare-lab/MELD/issues/4) · [前次资产恢复](../audits/cmerc_final_asset_recovery_20261129/FINAL_ASSET_RECOVERY_REPORT.md)
 
 MELD arXiv v5 明确记载 IS13 ComParE 及 6,373 个描述符。M³Net 上游附录对 MELD 使用 IS10 的表述与这条一手来源冲突。本次沿 MELD 作者的公开 6,373 维路线重建。旧 `audio_weights_emotion.hdf5` 的历史查验 SHA-256 为 `2f5a006d853ea6b2e2a7b40750005963e6dd59f16b1072c468e702c84632b2da`，仅用其结构配置作参照。 [MELD arXiv v5](https://arxiv.org/pdf/1810.02508v5#page=6) · [旧权重审计](../audits/cmerc_feature_extractor_20261129/AUDIO_EXTRACTOR_AUDIT.md)
 
@@ -44,7 +44,15 @@ MELD arXiv v5 明确记载 IS13 ComParE 及 6,373 个描述符。M³Net 上游�
 
 ## 正式运行与 SHA-256 核验
 
-完整 MELD 中间声学缓存从 9,989 Train / 1,109 Validation 条话语生成，耗时分别为 201.72 秒（12 并发）和 62.02 秒（4 并发）。两集合各一条媒体缺失，保留原 ID、时间位置及原因。以 `(dialogue_id, utterance_id)` 和源文件 SHA-256 逐条重新绑定到共享时序清单，Train 有 87 行位置变化，Validation 有 8 行。MELD 正式选择器在 9,988 条有效的 Train 话语上优化同一 L2 squared-hinge 目标。输入样本数大于 6,373 个特征，因此采用 scikit-learn 推荐的 primal 求解器。 [LinearSVC 文档](https://scikit-learn.org/stable/modules/generated/sklearn.svm.LinearSVC.html)
+完整 MELD 中间声学缓存从 9,989 Train / 1,109 Validation 条话语生成，耗时分别为 201.72 秒（12 并发）和 62.02 秒（4 并发）。两集合各一条媒体缺失，保留原 ID、时间位置及原因。以 `(dialogue_id, utterance_id)` 和源文件 SHA-256 逐条重新绑定到共享时序清单，Train 有 87 行位置变化，Validation 有 8 行。
+
+MELD 新选择器在 9,988 条有效 Train 话语上优化七个 L2 squared-hinge primal 目标，包含与 `LinearSVC` 相同的截距正则化。liblinear 的串行和并行路径均未在试跑时限内返回，后来使用 SciPy L-BFGS-B 和稠密矩阵乘法求解同一个目标。145 条真实 Train 话语的小样本核验中，该求解器与高精度 liblinear 选出相同的 1,611 列，目标差为 `1.8e-12`。正式选择器耗时 150.46 秒，2,149 次迭代，总目标 `106.87071305571818`，终点最大绝对梯度 `2.64137e-5`。只使用这份已收敛且来源可核验的 Train 选择器进入 BiGRU 训练。 [LinearSVC 文档](https://scikit-learn.org/stable/modules/generated/sklearn.svm.LinearSVC.html) · [SciPy L-BFGS-B](https://docs.scipy.org/doc/scipy/reference/optimize.minimize-lbfgsb.html) · [求解器源码](audio/select_primal_vectorized.py) · [正式选择器收据](../features_reconstructed/assets/audio/meld_fit/primal_vectorized/selector_1611.json)
+
+选择器 NPZ SHA-256 为 `23f95604a7794c035c02daa77c6e93dbf7ee5ea3b93e66a12ed5c4f1acf69af9`。`fit-meld --selector` 逐项检查 Canonical、角色、来源缓存、字段顺序、形状及收敛收据，再使用既定 10 轮、最大 batch 16、Validation weighted F1 的新 BiGRU 训练配置。早期未完成求解的作业未进入 GRU 训练。
+
+正式 BiGRU 使用 biggpu 宿主机 GPU 2（UUID `GPU-a8bb25f8-e771-1975-ef10-fdc0679488a4`）和 TensorFlow 2.20.0 / Keras 3.12.0。9,988 条有效 Train 用于训练，1,108 条有效 Validation 用于选择，10 轮耗时 103.06 秒。选中第 4 轮，Validation weighted F1 为 0.387413。冻结 NPZ SHA-256 为 `f5e5537fe396443b649efa7da7461910ff40a57c976a99370c92c566bb627d9e`。 [正式模型收据](../features_reconstructed/assets/audio/meld_fit/meld_bigru_frozen.json)
+
+正式权重和选定 IS10 配方冻结后，四个共享 Clean Smoke 音频分片重新独立解码和提取两次，尺寸分别为 `80×1582`、`108×1582`、`21×300`、`18×300`，全部为有限 float32，重复结果逐元素相等，话语 ID、时序和源 SHA-256 完全匹配。正式 MELD 权重对缺失的 Train 话语 125/3 也产生了约定的零占位和原因，其余八条非缺失话语保持非零。 [正式音频冻结收据](../features_reconstructed/assets/audio/audio_frozen.json) · [正式 Clean Smoke 核验](../features_reconstructed/assets/audio/final_smoke/smoke_verification.json)
 
 `audio/pipeline.py freeze` 写入所选 IS10 及 MELD ComParE 字段顺序、FFmpeg 与 openSMILE 配置树的 SHA-256、正式 MELD 权重摘要。全量原始清单随后还须通过共享 `extractor_config.json` 核验。既有 ComParE Train/Validation 缓存用于正式输出前逐条验证 ID、新时间索引和源 SHA-256。Test 缓存和导出都拒绝带有 `label` 或 `label_source` 的清单。
 
