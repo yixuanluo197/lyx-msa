@@ -1,0 +1,56 @@
+{
+  "scope": "v2_method_smoke_non_test",
+  "preprocessing": {
+    "source": "Canonical released sentence WAV or utterance MP4 first audio stream",
+    "codec": "PCM signed 16-bit little endian",
+    "sampling_rate_hz": 16000,
+    "channels": 1,
+    "historical_status": "reconstructed"
+  },
+  "audio_engine": {
+    "upstream_archive": "openSMILE v3.0.2 Linux x86_64",
+    "reported_executable_version": "3.0.1",
+    "archive_sha256": "416da04a28fde4c7a3fc624bc7aa49901870e39b365b4c64e04e9923564938b9"
+  },
+  "profiles": {
+    "IS10": {"config": "IS10_paraling.conf", "width": 1582},
+    "IS10_COMPAT": {"config": "IS10_paraling_compat.conf", "width": 1582},
+    "IS13_Compare": {"config": "IS13_ComParE.conf", "width": 6373}
+  },
+  "IEMOCAP": {
+    "primary_evidence_supported_family": "IS10",
+    "comparisons": ["IS10_COMPAT", "IS13_Compare"],
+    "historical_exact_configuration_known": false,
+    "learned_weights_required": false
+  },
+  "MELD": {
+    "primary_evidence_supported_family": "IS13_Compare",
+    "comparisons": ["IS10", "IS10_COMPAT"],
+    "legacy_checkpoint_input_policy": "Only exact official 1611-dimensional emotion cache coordinates",
+    "legacy_checkpoint_requires_refitting_for_that_exact_input": false,
+    "candidate_scaler": {"kind": "MinMaxScaler", "fit_role": "train", "clip": false},
+    "candidate_selector": {
+      "kind": "L2 LinearSVC coefficient norm across one-vs-rest classes",
+      "C": 0.01,
+      "loss": "squared_hinge",
+      "width": 1611,
+      "fit_role": "train",
+      "status": "small engineering fit only"
+    },
+    "candidate_recurrent_readout": {
+      "kind": "BiGRU",
+      "input_width": 1611,
+      "width_per_direction": 150,
+      "output_width": 300,
+      "regenerate_weights_for_candidate_coordinates": true,
+      "status": "not trained in V2"
+    },
+    "research_only_alternative": "Train-only scaled PCA; its production role in the official cache is unverified"
+  },
+  "selection_policy": {
+    "fit_on_train_only": true,
+    "use_validation_only_for_later_candidate_selection": true,
+    "test_in_scope": false,
+    "formal_feature_generation_approved": false
+  }
+}

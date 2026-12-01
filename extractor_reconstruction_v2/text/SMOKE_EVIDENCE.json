@@ -1,0 +1,198 @@
+{
+  "stage": "bounded_engineering_smoke",
+  "v1_commit": "4dbf8c628a22adb43d68573887f25c49f354cfba",
+  "official_cmerc_commit": "815c7c060914f5b55db816c0ba3662b11d08552f",
+  "official_model_sha256": "f08a6673649029ca0889b89dcc1ce47cb8a88126e023d46ee1cb874f6945a216",
+  "extractor_sha256": "a85b58379c8eaca881007a2d980207b6962caa3f496cbe63a8f265d6e52b6e28",
+  "sample_sha256": "132de4c5cbca15e36243326e2cf117b0d6cebc52334dd91cd1b2267f48312453",
+  "runs": {
+    "IEMOCAP/train": {
+      "shape": [
+        8,
+        4,
+        1024
+      ],
+      "dtype": "float32",
+      "checkpoint_sha256": "dbaaed147376439ae4e60ee4c93c0ee4567f00dc9a68b98df61e9681a58fe8bf",
+      "extractor_output_sha256": "30cb2cc4ad179941a3dbe48b0f96ddd5ce47be2ad4ab51fe7c7474489339e49b",
+      "repeat_bitwise_equal": true,
+      "match_v1_id_order": true,
+      "max_absolute_error_vs_v1": 4.1961669921875e-05,
+      "downstream_check": {
+        "LN": {
+          "bitwise_equal_to_official_prefix": true,
+          "shape": [
+            8,
+            2,
+            1024
+          ]
+        },
+        "BN": {
+          "bitwise_equal_to_official_prefix": true,
+          "shape": [
+            8,
+            2,
+            1024
+          ]
+        },
+        "LN2": {
+          "bitwise_equal_to_official_prefix": true,
+          "shape": [
+            8,
+            2,
+            1024
+          ]
+        },
+        "none": {
+          "bitwise_equal_to_official_prefix": true,
+          "shape": [
+            8,
+            2,
+            1024
+          ]
+        }
+      }
+    },
+    "IEMOCAP/validation": {
+      "shape": [
+        8,
+        4,
+        1024
+      ],
+      "dtype": "float32",
+      "checkpoint_sha256": "dbaaed147376439ae4e60ee4c93c0ee4567f00dc9a68b98df61e9681a58fe8bf",
+      "extractor_output_sha256": "667b06cd42efb90faea0dc9587e72fa45fe4603fcb304e37f1399830b5f43a9c",
+      "repeat_bitwise_equal": true,
+      "match_v1_id_order": true,
+      "max_absolute_error_vs_v1": 3.0159950256347656e-05,
+      "downstream_check": {
+        "LN": {
+          "bitwise_equal_to_official_prefix": true,
+          "shape": [
+            8,
+            2,
+            1024
+          ]
+        },
+        "BN": {
+          "bitwise_equal_to_official_prefix": true,
+          "shape": [
+            8,
+            2,
+            1024
+          ]
+        },
+        "LN2": {
+          "bitwise_equal_to_official_prefix": true,
+          "shape": [
+            8,
+            2,
+            1024
+          ]
+        },
+        "none": {
+          "bitwise_equal_to_official_prefix": true,
+          "shape": [
+            8,
+            2,
+            1024
+          ]
+        }
+      }
+    },
+    "MELD/train": {
+      "shape": [
+        8,
+        4,
+        1024
+      ],
+      "dtype": "float32",
+      "checkpoint_sha256": "3b71c63d0e15e40d2fc4b813958928868d50e1201e802fc8d98a4d810db83349",
+      "extractor_output_sha256": "f439f248db1c03de1e9ffb9d3cb0dd58c7d0f72bdba876545d8cfdf6f7e9eb49",
+      "repeat_bitwise_equal": true,
+      "match_v1_id_order": true,
+      "max_absolute_error_vs_v1": 2.002716064453125e-05,
+      "downstream_check": {
+        "LN": {
+          "bitwise_equal_to_official_prefix": true,
+          "shape": [
+            8,
+            2,
+            1024
+          ]
+        },
+        "BN": {
+          "bitwise_equal_to_official_prefix": true,
+          "shape": [
+            8,
+            2,
+            1024
+          ]
+        },
+        "LN2": {
+          "bitwise_equal_to_official_prefix": true,
+          "shape": [
+            8,
+            2,
+            1024
+          ]
+        },
+        "none": {
+          "bitwise_equal_to_official_prefix": true,
+          "shape": [
+            8,
+            2,
+            1024
+          ]
+        }
+      }
+    },
+    "MELD/validation": {
+      "shape": [
+        8,
+        4,
+        1024
+      ],
+      "dtype": "float32",
+      "checkpoint_sha256": "3b71c63d0e15e40d2fc4b813958928868d50e1201e802fc8d98a4d810db83349",
+      "extractor_output_sha256": "31c4d0e738e699b861ad1c990e695b4c112cd7a6f049478dd5c60d8fa1bda85e",
+      "repeat_bitwise_equal": true,
+      "match_v1_id_order": true,
+      "max_absolute_error_vs_v1": 3.4332275390625e-05,
+      "downstream_check": {
+        "LN": {
+          "bitwise_equal_to_official_prefix": true,
+          "shape": [
+            8,
+            2,
+            1024
+          ]
+        },
+        "BN": {
+          "bitwise_equal_to_official_prefix": true,
+          "shape": [
+            8,
+            2,
+            1024
+          ]
+        },
+        "LN2": {
+          "bitwise_equal_to_official_prefix": true,
+          "shape": [
+            8,
+            2,
+            1024
+          ]
+        },
+        "none": {
+          "bitwise_equal_to_official_prefix": true,
+          "shape": [
+            8,
+            2,
+            1024
+          ]
+        }
+      }
+    }
+  }
+}

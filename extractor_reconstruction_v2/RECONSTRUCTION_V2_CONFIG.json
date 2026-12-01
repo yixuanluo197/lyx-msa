@@ -1,0 +1,42 @@
+{
+  "schema": "lyx-feature-method-reconstruction-v2",
+  "base_commit": "4dbf8c628a22adb43d68573887f25c49f354cfba",
+  "canonical_manifest_sha256": "f691929b5daf2ddce560ce7533dfdea4f005725a5b5427a113100024a0a867e2",
+  "artifact_root": "features_reconstructed_v2",
+  "stage": "bounded_train_validation_method_smoke",
+  "allowed_roles": ["train", "validation"],
+  "fit_role": "train",
+  "selection_role": "validation",
+  "full_generation_approved": false,
+  "text": {
+    "IEMOCAP": "verified_v1_checkpoint_independent_copy",
+    "MELD": "verified_v1_checkpoint_independent_copy",
+    "native_shape": [4, 1024],
+    "layer_order": [24, 23, 22, 21],
+    "preexport_layer_average": false,
+    "downstream_paper_normalization": "LN",
+    "downstream_readme_normalization": "BN"
+  },
+  "audio": {
+    "engine": "audEERING openSMILE 3.0.2 release",
+    "profiles_and_native_widths": {"is10": 1582, "is10_compat": 1582, "compare": 6373},
+    "IEMOCAP": {"publication_interface_candidate": "is10", "m3net_supplement_candidate": "compare"},
+    "MELD": {
+      "dataset_method_candidate": "compare",
+      "m3net_supplement_candidate": "is10",
+      "historical_readout": "1611 original coordinates to 300",
+      "raw_frontend_candidate": "Train-only MinMax then L2-SVM selection",
+      "allow_historical_readout_on_new_coordinates": false
+    }
+  },
+  "visual": {
+    "IEMOCAP": {
+      "primary_candidate": "iemocap/cmn_style_100.json",
+      "shorter_window_candidate": "iemocap/cmn_style_100_16fps.json",
+      "archive_interface_candidate": "iemocap/archive_interface_512.json",
+      "formal_weights": null
+    },
+    "MELD": {"candidate": "meld/config.json", "formal_weights": null},
+    "speaker_audit": "speaker/protocol.json"
+  }
+}

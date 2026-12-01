@@ -1,0 +1,59 @@
+{
+  "schema": "lyx-v2-meld-denseface-small-sample",
+  "dataset": "MELD",
+  "weight_space": "DenseNet-BC100-k12-FERPlus",
+  "source_implementation": {
+    "repository": "https://github.com/AIM3-RUC/MMIN",
+    "commit": "69a45fedff66fa0da74205ad425440c1ee8f6d1f",
+    "graph_sha256": "f96622b442db26a1528cb99358c68abe08aa509e575120fdb725b607912624c8",
+    "extractor_sha256": "38974f267311725908ade67be3aa5ea2f4908c4989523c2365565e04bd4ecd7c"
+  },
+  "model": {
+    "depth": 100,
+    "growth_rate": 12,
+    "blocks": 3,
+    "bottlenecks_per_block": 16,
+    "transition_reduction": 0.5,
+    "embedding": "last BN, ReLU, spatial global average pooling",
+    "embedding_width": 342,
+    "pretraining_classes": ["neutral", "happiness", "surprise", "sadness", "anger", "disgust", "fear", "contempt"]
+  },
+  "gray_normalization": {"mean": 131.0754, "std": 47.858177, "source": "MMIN defaults on raw 0–255 crops"},
+  "canonical_smoke_manifest_sha256": "132de4c5cbca15e36243326e2cf117b0d6cebc52334dd91cd1b2267f48312453",
+  "matching_source_sha256": "f38b8c41461e956630533d55eef4f9340563f6c5ddd189e2db3e7b34938a7403",
+  "ffmpeg_sha256": "e7e7fb30477f717e6f55f9180a70386c62677ef8a4d4d1a5d948f4098aa3eb99",
+  "detector_sha256": "8f2383e4dd3cfbb4553ea8718107fc0423210dc964f9f4280604804ed2552fa4",
+  "detector_source": "https://media.githubusercontent.com/media/opencv/opencv_zoo/48b10fa505aeb51fbd127fc60a5c660040e823b7/models/face_detection_yunet/face_detection_yunet_2023mar.onnx",
+  "video": {
+    "width": 512,
+    "height": 288,
+    "fps": 8,
+    "minimum_face_pixels": 15,
+    "face_score": 0.6,
+    "nms_threshold": 0.3,
+    "tracking_min_iou": 0.25,
+    "tracking_min_appearance": 0.38,
+    "tracking_max_frame_gap": 2,
+    "fer_crop_size": 64,
+    "eye_left_target": [21, 23],
+    "eye_right_target": [43, 23],
+    "mouth_target": [32, 45]
+  },
+  "speaker": {
+    "sample_rate": 16000,
+    "minimum_coverage": 0.3,
+    "multi_track_min_pairs": 6,
+    "min_av_correlation": 0.22,
+    "minimum_activity": 1.4,
+    "min_track_margin": 0.12
+  },
+  "utterance_pooling": "mean_of_selected_native_frame_embeddings",
+  "unselected_face_policy": "zero_with_valid_false_and_explicit_reason",
+  "smoke_only_random_seed": 20261201,
+  "unresolved_parameter_candidates": {
+    "sample_rate_hz": [8, 12],
+    "match": ["track_and_audio_visual_sync", "track_and_identity_assisted_audio_visual_sync"],
+    "pooling": ["mean_of_selected_native_frame_embeddings", "median_of_selected_native_frame_embeddings"],
+    "selection": "provisional 8Hz, track-and-sync, and mean; identity-labeled Train/Validation comparison pending a real FER+ checkpoint"
+  }
+}
