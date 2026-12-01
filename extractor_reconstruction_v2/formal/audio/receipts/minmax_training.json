@@ -1,0 +1,117 @@
+{
+  "kind": "v2_meld_bigru_new_for_train_only_coordinates",
+  "scaler": "minmax",
+  "base_commit": "0914ed3e456a72c30682479d62cba9ed20a28b4a",
+  "code_sha256": "ba906cd6e17caf7d4cdb78e1014df299cd2758c66d61ddebe5e1f91646960b90",
+  "selector_code_sha256": "611ea85ab8ce98372f93cf0f03cf9245608212a63d7f35c3f70d67d12c82b2b3",
+  "inherited_gru_source_sha256": "b676f71a7f2d3ee5998b188e17c283536664565fa10132225367a779b34ad834",
+  "canonical_sha256": "f691929b5daf2ddce560ce7533dfdea4f005725a5b5427a113100024a0a867e2",
+  "train_cache_sha256": "198c3c3deef3350d0daa23ec0b536de087b2d498849a6d3528e379a84ee1ae0d",
+  "validation_cache_sha256": "cea0761357d0cad5c34bfe2d2930b4befcff4df29738bfcb5505675cd9b66163",
+  "feature_fields_sha256": "a34ab231ba418263fe385d9cf18aa2d5ef2227a4a55a3e8e761debe319a9c3bb",
+  "selector_sha256": "a8922350eb5af560a979d37a13c3d9494983632a95dc96e989171eaac169a552",
+  "selector_receipt_sha256": "bf1331d87bd73a2264e5acb9389e7585c481c78f6cf82144b131454584ed4117",
+  "weight_sha256": "3f7f562872d98b74c03860e1ff791dd6f8c7bd04d28765b208332cf6acaf897f",
+  "n_train_fit": 9988,
+  "n_validation_selection": 1108,
+  "legacy_hdf5_used": false,
+  "width": 300,
+  "coordinates": 1611,
+  "seed": 67137,
+  "batch_size": 16,
+  "optimizer": "Adam lr=0.001",
+  "epoch_limit": 10,
+  "history": [
+    {
+      "epoch": 1,
+      "training_loss": 0.7772451345737164,
+      "validation_weighted_f1": 0.2517701434657498,
+      "validation_accuracy": 0.4232851985559567,
+      "wall_seconds": 27.895241696038283
+    },
+    {
+      "epoch": 2,
+      "training_loss": 0.6532708599017216,
+      "validation_weighted_f1": 0.2517701434657498,
+      "validation_accuracy": 0.4232851985559567,
+      "wall_seconds": 36.59942938806489
+    },
+    {
+      "epoch": 3,
+      "training_loss": 0.6349162376843966,
+      "validation_weighted_f1": 0.2873124545004982,
+      "validation_accuracy": 0.4259927797833935,
+      "wall_seconds": 45.30688616307452
+    },
+    {
+      "epoch": 4,
+      "training_loss": 0.6260988712310791,
+      "validation_weighted_f1": 0.3660449210393138,
+      "validation_accuracy": 0.44133574007220217,
+      "wall_seconds": 54.1046056750929
+    },
+    {
+      "epoch": 5,
+      "training_loss": 0.618671634564033,
+      "validation_weighted_f1": 0.32750317666272905,
+      "validation_accuracy": 0.44855595667870035,
+      "wall_seconds": 62.681544263032265
+    },
+    {
+      "epoch": 6,
+      "training_loss": 0.6159216706569378,
+      "validation_weighted_f1": 0.3324914386577547,
+      "validation_accuracy": 0.4548736462093863,
+      "wall_seconds": 71.41663642099593
+    },
+    {
+      "epoch": 7,
+      "training_loss": 0.6102180710205665,
+      "validation_weighted_f1": 0.33748637969343165,
+      "validation_accuracy": 0.45577617328519854,
+      "wall_seconds": 80.17493805405684
+    },
+    {
+      "epoch": 8,
+      "training_loss": 0.6070302137961754,
+      "validation_weighted_f1": 0.2997022233451847,
+      "validation_accuracy": 0.44314079422382674,
+      "wall_seconds": 88.79707326903008
+    },
+    {
+      "epoch": 9,
+      "training_loss": 0.6047724329508268,
+      "validation_weighted_f1": 0.3394286790401754,
+      "validation_accuracy": 0.44675090252707583,
+      "wall_seconds": 97.5135766150197
+    },
+    {
+      "epoch": 10,
+      "training_loss": 0.6022987503271836,
+      "validation_weighted_f1": 0.32966188443721783,
+      "validation_accuracy": 0.4575812274368231,
+      "wall_seconds": 106.16894564509857
+    }
+  ],
+  "selected": {
+    "epoch": 4,
+    "training_loss": 0.6260988712310791,
+    "validation_weighted_f1": 0.3660449210393138,
+    "validation_accuracy": 0.44133574007220217,
+    "wall_seconds": 54.1046056750929
+  },
+  "criterion": "maximize Canonical Validation weighted F1, earliest tie",
+  "tensorflow": "2.20.0",
+  "keras": "3.12.0",
+  "numpy": "2.2.6",
+  "scikit_learn": "1.7.2",
+  "hostname": "user22",
+  "visible_devices": "GPU-a8bb25f8-e771-1975-ef10-fdc0679488a4",
+  "gpu": {
+    "compute_capability": [
+      7,
+      0
+    ],
+    "device_name": "Tesla V100-SXM2-32GB"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "scope": "Canonical Train and Validation only",
+  "iemocap": {
+    "recipe": "opensmile_v3.0.2_standard_IS10_paraling",
+    "width": 1582,
+    "basis": "MMGCN upstream and actual M3Net and CMERC loader and published cache; M3Net Appendix A IS13 is recorded separately",
+    "calibration_fit": false
+  },
+  "meld": {
+    "frontend": "openSMILE IS13-ComParE functionals",
+    "candidate_scalers": ["standard", "minmax"],
+    "scaler_fit_role": "train",
+    "selector": "L2 squared-hinge seven one-vs-rest with penalized intercept, coefficient row norm, C=0.01",
+    "selector_fit_role": "train",
+    "rank_tie": "lower original column index",
+    "output_column_order": "ascending original column index",
+    "minmax_clip": false,
+    "width_before_selector": 6373,
+    "width_after_selector": 1611,
+    "network": "two masked GRUs, 150 hidden units per direction, new initialization for both candidates",
+    "width": 300,
+    "epochs": 10,
+    "batch_size": 16,
+    "seed": 67137,
+    "optimizer": "Adam lr=0.001",
+    "selection_metric": "Canonical Validation weighted F1 over valid audio utterances",
+    "checkpoint_tie": "earliest epoch",
+    "recipe_tie": "standard (existing documented method)",
+    "legacy_hdf5_on_new_coordinates": false
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "case": "validation-Rachel-02",
+  "frame": 88,
+  "sampling_fps": 8,
+  "coordinate_convention": "horizontal fraction within contact-sheet tile",
+  "status_before": "visible_target",
+  "status_after": "visible_target",
+  "old_face_center_xy": [
+    0.534,
+    0.328
+  ],
+  "corrected_face_center_xy": [
+    0.608,
+    0.328
+  ],
+  "raw_contact_sheet_crop_origin_x_pixels": 704,
+  "raw_contact_sheet_tile_width_pixels": 352,
+  "visually_observed_face_center_x_pixels_in_sheet": 918,
+  "why": "The initial score disagreement prompted a reread of the original unboxed raw frame. The original point fell about 26 pixels left of the face center. The target role, visibility, vertical coordinate, and other frames remained unchanged.",
+  "original_annotations_sha256": "df07c86101f3dc075212e44a1e078053405acca610f9cbbdfcec3852e6fa25f5",
+  "corrected_annotations_sha256": "b2695f3cbc2324788feee3ab5d8ddebad4aca0d3258a80bf3ea46d632f5c41eb",
+  "failed_grid_sha256": "fb9d5cc3394d6806ae90be4b38b1c9ce722e1b13f211a7baa9dd60680a8e36be",
+  "timeline": [
+    "Manually marked raw contact sheet without overlays.",
+    "Scored initial grid against 18 disjoint Validation development clips; no acceptable candidate.",
+    "Reviewed original unboxed raw frame, corrected x-coordinate, and adjusted scene detection on Validation intervals.",
+    "Selected the matcher on Validation, wrote frozen_matching.json, then replayed the separately published historical blind cohort."
+  ],
+  "independent_reviewers": 1,
+  "historical_references_corrected": false
+}

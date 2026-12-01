@@ -1,0 +1,29 @@
+{
+  "schema": "lyx-v2-ferplus-denseface-training-v1",
+  "base_commit": "0914ed3e456a72c30682479d62cba9ed20a28b4a",
+  "fit_source_usage": "Training",
+  "selection_source_usage": "PublicTest",
+  "selection_metric": "PublicTest_macro_f1_without_exact_Training_pixel_duplicates_earliest_tie",
+  "epochs": 24,
+  "early_stop_patience": 8,
+  "batch_size": 128,
+  "seed": 42,
+  "optimizer": {"name": "Adam", "learning_rate": 0.001, "weight_decay": 0.0, "implementation": "foreach"},
+  "scheduler": {"milestones": [12, 18], "gamma": 0.1},
+  "input_size": 64,
+  "gray_normalization": {"mean": 131.0754, "std": 47.858177, "source": "MMIN fixed extractor defaults"},
+  "augment_train": {"reflect_pad": 4, "random_horizontal_flip": 0.5},
+  "runtime": {"training_precision": "cuda_amp_fp16", "validation_precision": "float32", "memory_format": "channels_last"},
+  "fer2013_pixels": {
+    "source": "AutumnQiu/fer2013 parquet mirror, reconstructed in source split order",
+    "url": "https://huggingface.co/datasets/AutumnQiu/fer2013",
+    "sha256": "64903cce0164cafc542a00518cb15ba6c59eb22b0668e07edada7f2335280691"
+  },
+  "ferplus_annotations": {
+    "url": "https://raw.githubusercontent.com/microsoft/FERPlus/ae2128abf776409c93e50cf7c9d87180673314e6/fer2013new.csv",
+    "sha256": "9206e20d62f56475939f516847d61753e4860caeac9718b560129541b776fc2c",
+    "order": ["neutral","happiness","surprise","sadness","anger","disgust","fear","contempt","unknown","NF"]
+  },
+  "split_rows_before_filter": {"Training": 28709, "PublicTest": 3589},
+  "target_policy": "first maximum in published 10-column order; skip all-zero or winning unknown/NF"
+}

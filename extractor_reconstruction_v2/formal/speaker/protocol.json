@@ -1,0 +1,40 @@
+{
+  "stage": "meld_actor_aware_audio_visual",
+  "canonical_train_validation_sha256": "6bdbc9da4ac0899b5f4a23dc8bafe5459d5c3e2a973a833550c1ba1d1c8f0e09",
+  "pinned_video_utilities_sha256": "f38b8c41461e956630533d55eef4f9340563f6c5ddd189e2db3e7b34938a7403",
+  "pinned_video_config_sha256": "868c62086851336a2ced807fc308e1687d35bc75489e9a5a090281ce40c21744",
+  "model": {
+    "name": "OpenCV Zoo SFace FP32",
+    "file": "face_recognition_sface_2021dec.onnx",
+    "sha256": "0ba9fbfa01b5270c96627c4ef784da859931e02f04419c829e83484087c34e79",
+    "source": "https://media.githubusercontent.com/media/opencv/opencv_zoo/48b10fa505aeb51fbd127fc60a5c660040e823b7/models/face_recognition_sface/face_recognition_sface_2021dec.onnx"
+  },
+  "role_ids": ["Chandler", "Joey", "Monica", "Phoebe", "Rachel", "Ross"],
+  "roster_seed": "LYX-MELD-speaker-formal-20261201",
+  "annotation_fractions": [0.25, 0.50, 0.75],
+  "roster_candidates": {"train": 6, "validation": 3},
+  "minimum_train_dialogues_per_role": 2,
+  "minimum_media_duration_seconds": 2.0,
+  "scene_detection": {
+    "comparison_size_wh": [48, 27],
+    "histogram_bins": 16,
+    "mean_bgr_min": 0.13,
+    "high_bgr_min": 0.24,
+    "luminance_histogram_half_l1_min": 0.12
+  },
+  "track_verification": {
+    "minimum_track_fraction_of_shot": 0.35,
+    "minimum_sync_pairs": 4,
+    "minimum_mouth_activity": 1.4,
+    "maximum_identity_frames_per_track": 7,
+    "minimum_identity_frames_per_track": 2,
+    "minimum_identity_agreement": 0.6,
+    "identity_score_top_prototypes": 2,
+    "same_role_multi_track_sync_margin": 0.08
+  },
+  "validation_grid": {
+    "minimum_target_cosine": [0.45, 0.52, 0.60],
+    "minimum_role_margin": [0.05, 0.12],
+    "minimum_av_correlation": [0.15, 0.22, 0.30]
+  }
+}

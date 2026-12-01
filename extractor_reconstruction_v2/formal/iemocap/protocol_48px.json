@@ -1,0 +1,41 @@
+{
+  "protocol": "iemocap-v2-native-3dcnn-48px-sensitivity-20261201",
+  "base_commit": "0914ed3e456a72c30682479d62cba9ed20a28b4a",
+  "canonical_sha256": "f691929b5daf2ddce560ce7533dfdea4f005725a5b5427a113100024a0a867e2",
+  "reference_config_sha256": "9fdf939cf0096f1a37ba34789c55bc7da46d89b09697be6b7edc980ada30cd01",
+  "native_model_sha256": "afc397c6bd91aaf7d72cb50d2eed12f438a2229c745899b2176cc6ad46e093b1",
+  "seed": 20261201,
+  "roles": [
+    "train",
+    "validation"
+  ],
+  "class_order": [
+    "hap",
+    "sad",
+    "neu",
+    "ang",
+    "exc",
+    "fru"
+  ],
+  "embedding_widths": [
+    100,
+    512
+  ],
+  "epochs": 12,
+  "batch_size": 64,
+  "optimizer": "AdamW",
+  "learning_rate": 0.0003,
+  "weight_decay": 0.0001,
+  "class_weight": "inverse square root of observed Train class frequency, normalized to unit mean",
+  "scheduler": "cosine to 0.05 times start learning rate after final epoch",
+  "train_window": "uniformly sample one candidate window per labeled, valid Train utterance per epoch",
+  "validation_window": "all windows, float64 mean of per-window logits before argmax; linearity matches pooled embedding then classifier",
+  "checkpoint_selection": [
+    "validation_macro_f1",
+    "validation_weighted_f1",
+    "earliest_epoch"
+  ],
+  "method_default": "100d CMN-compatible native preclassifier representation; 512d retained as archival comparison",
+  "frozen_fingerprint": "CPU FP32 two independent raw-media repeats; seed-fixed bounded Train and Validation smoke",
+  "sensitivity_design": "post-observation paired comparison; change only resized actor-window resolution from 32x32 to 48x48; reinitialize both candidates from the same seed; identical split, preprocessing otherwise, optimization, 12 epochs and checkpoint selection"
+}

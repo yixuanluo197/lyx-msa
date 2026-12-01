@@ -1,0 +1,101 @@
+{
+  "kind": "lyx_v2_audio_frozen_train_and_validation",
+  "base_commit": "0914ed3e456a72c30682479d62cba9ed20a28b4a",
+  "canonical_sha256": "f691929b5daf2ddce560ce7533dfdea4f005725a5b5427a113100024a0a867e2",
+  "train_validation_manifest_sha256": "6bdbc9da4ac0899b5f4a23dc8bafe5459d5c3e2a973a833550c1ba1d1c8f0e09",
+  "recipe_protocol_sha256": "b97ca988bf408e43d30f80cc35690ec6b9f4490ac4c0f671c3a474fde5082699",
+  "verify_script_sha256": "8647347d408477df8685929fcb077ab6900288b0d504e24ad4b9f93606877127",
+  "tested_roles": [
+    "train",
+    "validation"
+  ],
+  "selected_iemocap_recipe": "is10",
+  "selected_meld_scaler": "standard",
+  "selected_meld_weight_sha256": "1d24ac319a6e4408dc1e9bc030ec51028a02ece442fd6c99e513bfb5b4e11311",
+  "selected_meld_selector_sha256": "23f95604a7794c035c02daa77c6e93dbf7ee5ea3b93e66a12ed5c4f1acf69af9",
+  "selected_meld_fit_receipt_sha256": "ed0d5a976b33c117b204f38448258548d2baf12f23a7d0cf8aad33c7ac72347a",
+  "candidates": {
+    "standard": {
+      "selected": {
+        "epoch": 4,
+        "training_loss": 0.44031412463921765,
+        "validation_weighted_f1": 0.3874129896073235,
+        "validation_accuracy": 0.4305054151624549,
+        "wall_seconds": 58.687717902008444
+      },
+      "weights_sha256": "1d24ac319a6e4408dc1e9bc030ec51028a02ece442fd6c99e513bfb5b4e11311",
+      "fit_receipt_sha256": "ed0d5a976b33c117b204f38448258548d2baf12f23a7d0cf8aad33c7ac72347a"
+    },
+    "minmax": {
+      "selected": {
+        "epoch": 4,
+        "training_loss": 0.6260988712310791,
+        "validation_weighted_f1": 0.3660449210393138,
+        "validation_accuracy": 0.44133574007220217,
+        "wall_seconds": 54.1046056750929
+      },
+      "weights_sha256": "3f7f562872d98b74c03860e1ff791dd6f8c7bd04d28765b208332cf6acaf897f",
+      "fit_receipt_sha256": "ec14a84347dca0ac5081327e0b0fc30c657186fbe8fb6990cb06e3bdbcc58f10"
+    }
+  },
+  "tools": {
+    "engine_receipt_sha256": "5c04b073964ce8e81a0af9a72cf9146924ad4a41c1eec70c933a4555cf24affa",
+    "ffmpeg_sha256": "e7e7fb30477f717e6f55f9180a70386c62677ef8a4d4d1a5d948f4098aa3eb99",
+    "open_smile_executable_sha256": "17518da14793554b3a524f06340d4d7b79914d60d6aac261ea0d7175fe862b4e",
+    "config_sha256": {
+      "is10": "797eb7c3b912540cb5f8f8d5963151a706a60c00b50de5706a77f1976b96e0f5",
+      "compare": "c3550ca81e7d7c32194e05b61c9a36427b302832e29cc894cc24706c44de51f2"
+    }
+  },
+  "smoke": {
+    "IEMOCAP/train": {
+      "profile": "is10",
+      "input_field_sha256": "17a1b9e72fd0f3cef6119b41a4e7f3f7928adbe80d5b02ef4e28c2c9c297636c",
+      "shape": [
+        53,
+        1582
+      ],
+      "valid_rows": 53,
+      "features_sha256": "22d5f29001354cf63cf1ea670410b6c1f2e24e242b2c2a81bd4edab946ceca5b",
+      "raw_repeat_bitwise": true,
+      "frozen_repeat_bitwise": true
+    },
+    "IEMOCAP/validation": {
+      "profile": "is10",
+      "input_field_sha256": "17a1b9e72fd0f3cef6119b41a4e7f3f7928adbe80d5b02ef4e28c2c9c297636c",
+      "shape": [
+        50,
+        1582
+      ],
+      "valid_rows": 50,
+      "features_sha256": "06c04688ced0453664d5105e45c8959972f4a40e14d77694e398fe70059ac8ab",
+      "raw_repeat_bitwise": true,
+      "frozen_repeat_bitwise": true
+    },
+    "MELD/train": {
+      "profile": "compare",
+      "input_field_sha256": "a34ab231ba418263fe385d9cf18aa2d5ef2227a4a55a3e8e761debe319a9c3bb",
+      "shape": [
+        21,
+        300
+      ],
+      "valid_rows": 21,
+      "features_sha256": "9544656d34aecf5f73795498200eeafcb8e9c2f7a25ebf57b5f4fa37e40b2d0c",
+      "raw_repeat_bitwise": true,
+      "frozen_repeat_bitwise": true
+    },
+    "MELD/validation": {
+      "profile": "compare",
+      "input_field_sha256": "a34ab231ba418263fe385d9cf18aa2d5ef2227a4a55a3e8e761debe319a9c3bb",
+      "shape": [
+        18,
+        300
+      ],
+      "valid_rows": 18,
+      "features_sha256": "f190d91b295cfd1cbd12f4f7e547cda0271f97cb6da208f7056898bfcdb0e624",
+      "raw_repeat_bitwise": true,
+      "frozen_repeat_bitwise": true
+    }
+  },
+  "tensorflow_cpu": "2.14.0"
+}

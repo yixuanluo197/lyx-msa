@@ -1,0 +1,751 @@
+{
+  "schema_version": 1,
+  "base_commit": "0914ed3e456a72c30682479d62cba9ed20a28b4a",
+  "canonical_manifest_sha256": "f691929b5daf2ddce560ce7533dfdea4f005725a5b5427a113100024a0a867e2",
+  "raw_input_manifest_sha256": "b5d71e7652d71b16726a2889315271cc3873dba4b768609a00b60f064ae1f12a",
+  "test_usage": {
+    "fit": false,
+    "selection": false,
+    "matching_thresholds": false
+  },
+  "formal_generation_ready": true,
+  "full_features_generated_this_round": false,
+  "readiness_scope": "Frozen source encoders and small-sample extraction; batch production and downstream integration are separate.",
+  "invalid_rows": {
+    "valid": false,
+    "missing_reason": "required nonempty reason",
+    "numeric_placeholder": 0
+  },
+  "lanes": {
+    "IEMOCAP/text": {
+      "state": "frozen",
+      "method": "COSMIC-style fine-tuned Meta Fairseq RoBERTa-Large, four BOS layers",
+      "feature_shape": [
+        4,
+        1024
+      ],
+      "dtype": "float32",
+      "fit_scopes": [
+        "public_pretrained",
+        "canonical_train"
+      ],
+      "selection_scopes": [
+        "canonical_validation"
+      ],
+      "verified_assets": [
+        "v2_text_repeat",
+        "v2_text_bundle_recheck",
+        "v2_text_extractor_source",
+        "v2_text_normalization_source",
+        "iemocap_text_asset_manifest.json",
+        "iemocap_text_cosmic_dict.txt",
+        "iemocap_text_cosmic_encoder.json",
+        "iemocap_text_cosmic_vocab.bpe",
+        "iemocap_text_data-bin_input0_dict.txt",
+        "iemocap_text_data-bin_label_dict.txt",
+        "iemocap_text_model.pt",
+        "iemocap_text_train_config.json",
+        "iemocap_text_training_receipt"
+      ],
+      "origin": "unchanged_verified_v2_bundle"
+    },
+    "MELD/text": {
+      "state": "frozen",
+      "method": "COSMIC-style fine-tuned Meta Fairseq RoBERTa-Large, four BOS layers",
+      "feature_shape": [
+        4,
+        1024
+      ],
+      "dtype": "float32",
+      "fit_scopes": [
+        "public_pretrained",
+        "canonical_train"
+      ],
+      "selection_scopes": [
+        "canonical_validation"
+      ],
+      "verified_assets": [
+        "v2_text_repeat",
+        "v2_text_bundle_recheck",
+        "v2_text_extractor_source",
+        "v2_text_normalization_source",
+        "meld_text_asset_manifest.json",
+        "meld_text_cosmic_dict.txt",
+        "meld_text_cosmic_encoder.json",
+        "meld_text_cosmic_vocab.bpe",
+        "meld_text_data-bin_input0_dict.txt",
+        "meld_text_data-bin_label_dict.txt",
+        "meld_text_model.pt",
+        "meld_text_train_config.json",
+        "meld_text_training_receipt"
+      ],
+      "origin": "unchanged_verified_v2_bundle"
+    },
+    "IEMOCAP/audio": {
+      "state": "frozen",
+      "method": "openSMILE release 3.0.2 standard IS10 static functionals",
+      "feature_shape": [
+        1582
+      ],
+      "dtype": "float32",
+      "fit_scopes": [
+        "no_fit"
+      ],
+      "selection_scopes": [
+        "source_provenance"
+      ],
+      "verified_assets": [
+        "opensmile_engine",
+        "opensmile_wave_include",
+        "opensmile_output_include",
+        "opensmile_asset_provenance",
+        "audio_recipe_protocol",
+        "audio_frozen_repeat",
+        "audio_pipeline_source",
+        "ffmpeg",
+        "IS10_paraling_0",
+        "IS10_paraling_1",
+        "IS10_paraling_2"
+      ],
+      "input_format": "16000 Hz mono signed 16-bit PCM"
+    },
+    "MELD/audio": {
+      "state": "frozen",
+      "method": "IS13 ComParE 6373, Train-only StandardScaler/L2 selection to 1611, new context BiGRU",
+      "feature_shape": [
+        300
+      ],
+      "dtype": "float32",
+      "fit_scopes": [
+        "canonical_train"
+      ],
+      "selection_scopes": [
+        "canonical_validation"
+      ],
+      "verified_assets": [
+        "opensmile_engine",
+        "opensmile_wave_include",
+        "opensmile_output_include",
+        "opensmile_asset_provenance",
+        "audio_recipe_protocol",
+        "audio_frozen_repeat",
+        "audio_pipeline_source",
+        "ffmpeg",
+        "IS13_ComParE_0",
+        "IS13_ComParE_1",
+        "IS13_ComParE_2",
+        "meld_audio_encoder",
+        "meld_audio_scaler_and_selector",
+        "meld_audio_standard_encoder_config",
+        "meld_audio_standard_selector_config",
+        "meld_audio_standard_log",
+        "meld_audio_selector_source",
+        "meld_audio_training_source"
+      ],
+      "seed": 67137,
+      "selected_epoch": 4,
+      "validation_weighted_f1": 0.3874129896073235,
+      "minmax_comparison_weighted_f1": 0.3660449210393138
+    },
+    "IEMOCAP/visual": {
+      "state": "frozen",
+      "method": "Native 128x5x5x5 Conv3D, max pooling and CMN-style pre-classifier 100-D FC",
+      "feature_shape": [
+        100
+      ],
+      "dtype": "float32",
+      "fit_scopes": [
+        "canonical_train"
+      ],
+      "selection_scopes": [
+        "canonical_validation",
+        "source_provenance"
+      ],
+      "verified_assets": [
+        "iemocap_visual_weights",
+        "iemocap_visual_config",
+        "iemocap_visual_protocol",
+        "iemocap_visual_best_checkpoint",
+        "iemocap_visual_last_checkpoint",
+        "iemocap_visual_training_receipt",
+        "iemocap_visual_epoch_metrics",
+        "iemocap_visual_run_log",
+        "iemocap_visual_frozen_repeat",
+        "iemocap_visual_four_candidate_evidence",
+        "iemocap_visual_encoder_source",
+        "iemocap_visual_training_source",
+        "ffmpeg"
+      ],
+      "seed": 20261201,
+      "spatial_size": [
+        48,
+        48
+      ],
+      "selected_epoch": 12,
+      "validation_accuracy_pct": 18.27,
+      "train_majority_on_validation_accuracy_pct": 26.63,
+      "published_cmerc_default_visual_width": 342
+    },
+    "MELD/visual": {
+      "state": "frozen",
+      "method": "FER+ DenseNet-BC100 k12, native 342-D pooled embedding with frozen canonical speaker matching",
+      "feature_shape": [
+        342
+      ],
+      "dtype": "float32",
+      "fit_scopes": [
+        "ferplus_train",
+        "canonical_train",
+        "public_pretrained"
+      ],
+      "selection_scopes": [
+        "ferplus_validation",
+        "canonical_validation"
+      ],
+      "verified_assets": [
+        "meld_visual_weights",
+        "meld_visual_config",
+        "meld_visual_training_receipt",
+        "meld_visual_history",
+        "meld_visual_last_checkpoint",
+        "meld_visual_run_log",
+        "meld_visual_run_hashes",
+        "meld_visual_raw_repeat",
+        "meld_visual_repeat_embeddings",
+        "meld_visual_encoder_source",
+        "meld_visual_training_source",
+        "meld_matcher_frozen_config",
+        "meld_matcher_templates",
+        "meld_matcher_sface",
+        "meld_matcher_yunet",
+        "meld_matcher_audit",
+        "meld_matcher_repeat_receipt",
+        "meld_matcher_protocol",
+        "meld_matcher_source",
+        "meld_matcher_inference",
+        "ffmpeg"
+      ],
+      "encoder_seed": 42,
+      "encoder_selected_epoch": 24,
+      "ferplus_validation_accuracy_pct": 83.06,
+      "ferplus_validation_macro_f1_pct": 62.19,
+      "speaker_audit": {
+        "accepted": 11,
+        "total": 24,
+        "strict_correct": 11
+      }
+    }
+  },
+  "assets": {
+    "canonical_split": {
+      "path": "canonical_split/canonical_split_manifest.json",
+      "kind": "metadata",
+      "bytes": 60625,
+      "sha256": "f691929b5daf2ddce560ce7533dfdea4f005725a5b5427a113100024a0a867e2"
+    },
+    "generation_input_index": {
+      "path": "features_reconstructed/raw_input_manifest.jsonl",
+      "kind": "metadata",
+      "bytes": 24593489,
+      "sha256": "b5d71e7652d71b16726a2889315271cc3873dba4b768609a00b60f064ae1f12a"
+    },
+    "train_validation_input_index": {
+      "path": "features_reconstructed/train_validation_input_manifest.jsonl",
+      "kind": "metadata",
+      "bytes": 20369805,
+      "sha256": "6bdbc9da4ac0899b5f4a23dc8bafe5459d5c3e2a973a833550c1ba1d1c8f0e09"
+    },
+    "v2_method_config": {
+      "path": "extractor_reconstruction_v2/RECONSTRUCTION_V2_CONFIG.json",
+      "kind": "config",
+      "bytes": 1732,
+      "sha256": "fad4cd5901059f4c847a24e2475a0ba4deaa3da8d6a5bd50d5e5e4685a0d3727"
+    },
+    "freeze_checker": {
+      "path": "extractor_reconstruction_v2/formal/verify_freeze.py",
+      "kind": "source",
+      "bytes": 4380,
+      "sha256": "e20ecd0b52c1d53235f7dc3026b8c2267d903156c0316c35c08c4019d9a31a3d"
+    },
+    "v2_text_repeat": {
+      "path": "extractor_reconstruction_v2/text/SMOKE_EVIDENCE.json",
+      "kind": "repeat_receipt",
+      "bytes": 4914,
+      "sha256": "3d93e358765b1a441a75ac4a6ab293862b1ba1d09e03619fd0ac7f71c4362373"
+    },
+    "v2_text_bundle_recheck": {
+      "path": "features_reconstructed_v2/formal/text_reuse_verification_20261201.json",
+      "kind": "verification",
+      "bytes": 2419,
+      "sha256": "123fdf0919d4fb0fd8458965d020fd207d98d8d254ce7072129d34858f29c68f"
+    },
+    "v2_text_extractor_source": {
+      "path": "extractor_reconstruction_v2/text/smoke.py",
+      "kind": "source",
+      "bytes": 8540,
+      "sha256": "b206cb63f873f46f04599cca67347bce9e62bb830d9c9226915f1de64474486d"
+    },
+    "v2_text_normalization_source": {
+      "path": "extractor_reconstruction_v2/text/normalization.py",
+      "kind": "source",
+      "bytes": 1493,
+      "sha256": "45ecc1cfbe4bea521ce5778332e3039e9ece260949828a3e631f898068df2311"
+    },
+    "iemocap_text_asset_manifest.json": {
+      "path": "features_reconstructed_v2/text/weights/IEMOCAP/asset_manifest.json",
+      "kind": "bundle_asset",
+      "bytes": 3812,
+      "sha256": "335149dd1a078ef4808faac3819754781fa99a85b597d15628570a37bff0df90"
+    },
+    "iemocap_text_cosmic_dict.txt": {
+      "path": "features_reconstructed_v2/text/weights/IEMOCAP/cosmic/dict.txt",
+      "kind": "bundle_asset",
+      "bytes": 603290,
+      "sha256": "2c31c5b236661067fe8626775eb995ef5fe808ac87d2ad4a6ddbef68550f5cc6"
+    },
+    "iemocap_text_cosmic_encoder.json": {
+      "path": "features_reconstructed_v2/text/weights/IEMOCAP/cosmic/encoder.json",
+      "kind": "bundle_asset",
+      "bytes": 1042301,
+      "sha256": "196139668be63f3b5d6574427317ae82f612a97c5d1cdaf36ed2256dbf636783"
+    },
+    "iemocap_text_cosmic_vocab.bpe": {
+      "path": "features_reconstructed_v2/text/weights/IEMOCAP/cosmic/vocab.bpe",
+      "kind": "bundle_asset",
+      "bytes": 456318,
+      "sha256": "1ce1664773c50f3e0cc8842619a93edc4624525b728b188a9e0be33b7726adc5"
+    },
+    "iemocap_text_data-bin_input0_dict.txt": {
+      "path": "features_reconstructed_v2/text/weights/IEMOCAP/data-bin/input0/dict.txt",
+      "kind": "bundle_asset",
+      "bytes": 603290,
+      "sha256": "2c31c5b236661067fe8626775eb995ef5fe808ac87d2ad4a6ddbef68550f5cc6"
+    },
+    "iemocap_text_data-bin_label_dict.txt": {
+      "path": "features_reconstructed_v2/text/weights/IEMOCAP/data-bin/label/dict.txt",
+      "kind": "bundle_asset",
+      "bytes": 140,
+      "sha256": "de5ba7ce91869ddbdb594790815e183fd124e62f9b800bb9d8eb40fd69ac7fb5"
+    },
+    "iemocap_text_model.pt": {
+      "path": "features_reconstructed_v2/text/weights/IEMOCAP/model.pt",
+      "kind": "weights",
+      "bytes": 1631882025,
+      "sha256": "dbaaed147376439ae4e60ee4c93c0ee4567f00dc9a68b98df61e9681a58fe8bf"
+    },
+    "iemocap_text_train_config.json": {
+      "path": "features_reconstructed_v2/text/weights/IEMOCAP/train_config.json",
+      "kind": "config",
+      "bytes": 2303,
+      "sha256": "8fbe62355990741df61e7926eda7bd1c5afa5925bb118ead0af3a11e6522b394"
+    },
+    "iemocap_text_training_receipt": {
+      "path": "features_reconstructed_v2/text/weights/IEMOCAP/checkpoint_receipt.json",
+      "kind": "training_receipt",
+      "bytes": 1357,
+      "sha256": "aff2e991dd141c9e925762db5acaaf73d1e69c51a3a82c7aae800fd58154b36c"
+    },
+    "meld_text_asset_manifest.json": {
+      "path": "features_reconstructed_v2/text/weights/MELD/asset_manifest.json",
+      "kind": "bundle_asset",
+      "bytes": 3812,
+      "sha256": "335149dd1a078ef4808faac3819754781fa99a85b597d15628570a37bff0df90"
+    },
+    "meld_text_cosmic_dict.txt": {
+      "path": "features_reconstructed_v2/text/weights/MELD/cosmic/dict.txt",
+      "kind": "bundle_asset",
+      "bytes": 603290,
+      "sha256": "2c31c5b236661067fe8626775eb995ef5fe808ac87d2ad4a6ddbef68550f5cc6"
+    },
+    "meld_text_cosmic_encoder.json": {
+      "path": "features_reconstructed_v2/text/weights/MELD/cosmic/encoder.json",
+      "kind": "bundle_asset",
+      "bytes": 1042301,
+      "sha256": "196139668be63f3b5d6574427317ae82f612a97c5d1cdaf36ed2256dbf636783"
+    },
+    "meld_text_cosmic_vocab.bpe": {
+      "path": "features_reconstructed_v2/text/weights/MELD/cosmic/vocab.bpe",
+      "kind": "bundle_asset",
+      "bytes": 456318,
+      "sha256": "1ce1664773c50f3e0cc8842619a93edc4624525b728b188a9e0be33b7726adc5"
+    },
+    "meld_text_data-bin_input0_dict.txt": {
+      "path": "features_reconstructed_v2/text/weights/MELD/data-bin/input0/dict.txt",
+      "kind": "bundle_asset",
+      "bytes": 603290,
+      "sha256": "2c31c5b236661067fe8626775eb995ef5fe808ac87d2ad4a6ddbef68550f5cc6"
+    },
+    "meld_text_data-bin_label_dict.txt": {
+      "path": "features_reconstructed_v2/text/weights/MELD/data-bin/label/dict.txt",
+      "kind": "bundle_asset",
+      "bytes": 131,
+      "sha256": "aff56e5982daa936cdb258ee8a194ba62a7f0effb40d3f848ad72162f3c641cc"
+    },
+    "meld_text_model.pt": {
+      "path": "features_reconstructed_v2/text/weights/MELD/model.pt",
+      "kind": "weights",
+      "bytes": 1631888201,
+      "sha256": "3b71c63d0e15e40d2fc4b813958928868d50e1201e802fc8d98a4d810db83349"
+    },
+    "meld_text_train_config.json": {
+      "path": "features_reconstructed_v2/text/weights/MELD/train_config.json",
+      "kind": "config",
+      "bytes": 2294,
+      "sha256": "096de4a6694f4a9296155d40b45b1630d2bfa27d8d4cdd0e0cd741ef501072d5"
+    },
+    "meld_text_training_receipt": {
+      "path": "features_reconstructed_v2/text/weights/MELD/checkpoint_receipt.json",
+      "kind": "training_receipt",
+      "bytes": 1354,
+      "sha256": "7a77cb68e29cb5199116b99459696d9d025cf2ab18403784b4fb600be6397b09"
+    },
+    "ffmpeg": {
+      "path": "features_reconstructed/assets/visual/venv/lib/python3.10/site-packages/imageio_ffmpeg/binaries/ffmpeg-linux-x86_64-v7.0.2",
+      "kind": "engine",
+      "bytes": 79826272,
+      "sha256": "e7e7fb30477f717e6f55f9180a70386c62677ef8a4d4d1a5d948f4098aa3eb99"
+    },
+    "opensmile_engine": {
+      "path": "features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/bin/SMILExtract",
+      "kind": "engine",
+      "bytes": 1974448,
+      "sha256": "17518da14793554b3a524f06340d4d7b79914d60d6aac261ea0d7175fe862b4e"
+    },
+    "opensmile_wave_include": {
+      "path": "features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/shared/standard_wave_input.conf.inc",
+      "kind": "config",
+      "bytes": 875,
+      "sha256": "f7d3be1bd36c434e0681219f8c9be584f189028638cfeaecec39de50b1caef75"
+    },
+    "opensmile_output_include": {
+      "path": "features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/shared/standard_data_output.conf.inc",
+      "kind": "config",
+      "bytes": 5100,
+      "sha256": "901c26e20f6926506548feda693150e7c63e02ddfb6da278b0446e84888d504d"
+    },
+    "opensmile_asset_provenance": {
+      "path": "features_reconstructed/assets/audio/open_smile_assets.json",
+      "kind": "metadata",
+      "bytes": 22519,
+      "sha256": "5c04b073964ce8e81a0af9a72cf9146924ad4a41c1eec70c933a4555cf24affa"
+    },
+    "audio_recipe_protocol": {
+      "path": "extractor_reconstruction_v2/formal/audio/RECIPE_PROTOCOL.json",
+      "kind": "config",
+      "bytes": 1256,
+      "sha256": "b97ca988bf408e43d30f80cc35690ec6b9f4490ac4c0f671c3a474fde5082699"
+    },
+    "audio_frozen_repeat": {
+      "path": "extractor_reconstruction_v2/formal/audio/receipts/AUDIO_FREEZE_RECEIPT.json",
+      "kind": "repeat_receipt",
+      "bytes": 3986,
+      "sha256": "280565367a99a5ac1d8bfd6dea25c8661d6b87885a3e74f88a423378855f1661"
+    },
+    "audio_pipeline_source": {
+      "path": "extractor_reconstruction/audio/pipeline.py",
+      "kind": "source",
+      "bytes": 35158,
+      "sha256": "b676f71a7f2d3ee5998b188e17c283536664565fa10132225367a779b34ad834"
+    },
+    "IS10_paraling_0": {
+      "path": "features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/is09-13/IS10_paraling.conf",
+      "kind": "config",
+      "bytes": 2189,
+      "sha256": "797eb7c3b912540cb5f8f8d5963151a706a60c00b50de5706a77f1976b96e0f5"
+    },
+    "IS10_paraling_1": {
+      "path": "features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/is09-13/IS10_paraling_core.lld.conf.inc",
+      "kind": "config",
+      "bytes": 7372,
+      "sha256": "8179a9725904ee334ecd0f3f5c8d4cadc1655ff06ca10c67e15da585a1d9a4d7"
+    },
+    "IS10_paraling_2": {
+      "path": "features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/is09-13/IS10_paraling_core.func.conf.inc",
+      "kind": "config",
+      "bytes": 5335,
+      "sha256": "ac45cdbc3a928c513254d85262da80e767fb32064f7d5c3268a3fad87429aa3f"
+    },
+    "IS13_ComParE_0": {
+      "path": "features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/is09-13/IS13_ComParE.conf",
+      "kind": "config",
+      "bytes": 1669,
+      "sha256": "c3550ca81e7d7c32194e05b61c9a36427b302832e29cc894cc24706c44de51f2"
+    },
+    "IS13_ComParE_1": {
+      "path": "features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/is09-13/IS13_ComParE_core.lld.conf.inc",
+      "kind": "config",
+      "bytes": 9774,
+      "sha256": "5c4af86d06b6529fee177939167ad2d6738029b52bd6bab75c7795194a93443a"
+    },
+    "IS13_ComParE_2": {
+      "path": "features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/is09-13/IS13_ComParE_core.func.conf.inc",
+      "kind": "config",
+      "bytes": 9767,
+      "sha256": "a5d467afabd45054ff8dc760884c79764c32ea3a7fab1881e4e07b2396c16ce6"
+    },
+    "meld_audio_encoder": {
+      "path": "features_reconstructed_v2/formal/audio/runs_20261201/standard/encoder.npz",
+      "kind": "weights",
+      "bytes": 6380150,
+      "sha256": "1d24ac319a6e4408dc1e9bc030ec51028a02ece442fd6c99e513bfb5b4e11311"
+    },
+    "meld_audio_scaler_and_selector": {
+      "path": "features_reconstructed_v2/formal/audio/runs_20261201/standard_selector/selector_1611.npz",
+      "kind": "weights",
+      "bytes": 26558,
+      "sha256": "23f95604a7794c035c02daa77c6e93dbf7ee5ea3b93e66a12ed5c4f1acf69af9"
+    },
+    "meld_audio_standard_encoder_config": {
+      "path": "features_reconstructed_v2/formal/audio/runs_20261201/standard/encoder.json",
+      "kind": "config",
+      "bytes": 4058,
+      "sha256": "ed0d5a976b33c117b204f38448258548d2baf12f23a7d0cf8aad33c7ac72347a"
+    },
+    "meld_audio_standard_selector_config": {
+      "path": "features_reconstructed_v2/formal/audio/runs_20261201/standard_selector/selector_1611.json",
+      "kind": "config",
+      "bytes": 1020,
+      "sha256": "c4541532666711e8569100ff3ab2bbd203ea857ab6807d1c4b62f148560d0478"
+    },
+    "meld_audio_standard_log": {
+      "path": "features_reconstructed_v2/formal/audio/runs_20261201/standard/train.log",
+      "kind": "log",
+      "bytes": 5834,
+      "sha256": "1707ec76f419d92952c281ae2170676128e844d7903453bfa3cc7ca02b11fea7"
+    },
+    "meld_audio_selector_source": {
+      "path": "extractor_reconstruction_v2/formal/audio/fit_selector.py",
+      "kind": "source",
+      "bytes": 4837,
+      "sha256": "611ea85ab8ce98372f93cf0f03cf9245608212a63d7f35c3f70d67d12c82b2b3"
+    },
+    "meld_audio_training_source": {
+      "path": "extractor_reconstruction_v2/formal/audio/train_candidate.py",
+      "kind": "source",
+      "bytes": 8651,
+      "sha256": "ba906cd6e17caf7d4cdb78e1014df299cd2758c66d61ddebe5e1f91646960b90"
+    },
+    "meld_audio_minmax_encoder": {
+      "path": "features_reconstructed_v2/formal/audio/runs_20261201/minmax/encoder.npz",
+      "kind": "comparison",
+      "bytes": 6406192,
+      "sha256": "3f7f562872d98b74c03860e1ff791dd6f8c7bd04d28765b208332cf6acaf897f"
+    },
+    "meld_audio_minmax_selector": {
+      "path": "features_reconstructed_v2/formal/audio/runs_20261201/minmax_selector/selector_1611.npz",
+      "kind": "comparison",
+      "bytes": 52600,
+      "sha256": "a8922350eb5af560a979d37a13c3d9494983632a95dc96e989171eaac169a552"
+    },
+    "meld_audio_minmax_encoder_receipt": {
+      "path": "features_reconstructed_v2/formal/audio/runs_20261201/minmax/encoder.json",
+      "kind": "comparison",
+      "bytes": 4044,
+      "sha256": "ec14a84347dca0ac5081327e0b0fc30c657186fbe8fb6990cb06e3bdbcc58f10"
+    },
+    "meld_audio_minmax_selector_receipt": {
+      "path": "features_reconstructed_v2/formal/audio/runs_20261201/minmax_selector/selector_1611.json",
+      "kind": "comparison",
+      "bytes": 1092,
+      "sha256": "bf1331d87bd73a2264e5acb9389e7585c481c78f6cf82144b131454584ed4117"
+    },
+    "meld_audio_minmax_training_log": {
+      "path": "features_reconstructed_v2/formal/audio/runs_20261201/minmax/train.log",
+      "kind": "comparison",
+      "bytes": 5822,
+      "sha256": "6cd8b960011e0026834d7210347db0fa187a5c6b02ea2718033e6700c3aeb04d"
+    },
+    "iemocap_visual_weights": {
+      "path": "features_reconstructed_v2/formal/iemocap/sensitivity48/runs/100/frozen_best.npz",
+      "kind": "weights",
+      "bytes": 40337742,
+      "sha256": "b716ed19de19b73e32ec674b6fd75b95c174d1dcee4847be1fc989ac7e5d2434"
+    },
+    "iemocap_visual_config": {
+      "path": "extractor_reconstruction_v2/formal/iemocap/reference_48px.json",
+      "kind": "config",
+      "bytes": 633,
+      "sha256": "9fdf939cf0096f1a37ba34789c55bc7da46d89b09697be6b7edc980ada30cd01"
+    },
+    "iemocap_visual_protocol": {
+      "path": "extractor_reconstruction_v2/formal/iemocap/protocol_48px.json",
+      "kind": "config",
+      "bytes": 1760,
+      "sha256": "ea739884a8671dcc712ae10577418be5bf4bef8d980c30fff63388095da133d6"
+    },
+    "iemocap_visual_best_checkpoint": {
+      "path": "features_reconstructed_v2/formal/iemocap/sensitivity48/runs/100/checkpoint_best.pt",
+      "kind": "checkpoint",
+      "bytes": 121024055,
+      "sha256": "68e0dfa57f4c8e90ea259e878b5d7bccda33ca0a0ca704b3d2cb081d05bcdf4f"
+    },
+    "iemocap_visual_last_checkpoint": {
+      "path": "features_reconstructed_v2/formal/iemocap/sensitivity48/runs/100/checkpoint_last.pt",
+      "kind": "checkpoint",
+      "bytes": 121024055,
+      "sha256": "fe93c71994d7d0b8364627e7a243d19e49459c75d0dca98274b001a3e0e422a8"
+    },
+    "iemocap_visual_training_receipt": {
+      "path": "features_reconstructed_v2/formal/iemocap/sensitivity48/runs/100/training_receipt.json",
+      "kind": "training_receipt",
+      "bytes": 2979,
+      "sha256": "5fb7163c6296243b1102a6b7d1ae69587eb85327f79d47d64437705e02609a90"
+    },
+    "iemocap_visual_epoch_metrics": {
+      "path": "features_reconstructed_v2/formal/iemocap/sensitivity48/runs/100/epoch_metrics.jsonl",
+      "kind": "metrics",
+      "bytes": 6775,
+      "sha256": "d7d0dcc2d3b16cbfe463582d2b94296e5ae20a31c3cb2fb96bec9f3d77dbae9e"
+    },
+    "iemocap_visual_run_log": {
+      "path": "features_reconstructed_v2/formal/iemocap/sensitivity48/logs/100.log",
+      "kind": "log",
+      "bytes": 7965,
+      "sha256": "f5a7a7017079f216bf7c6d793199031f19233107028fe31b41db5b9ee2982b26"
+    },
+    "iemocap_visual_frozen_repeat": {
+      "path": "features_reconstructed_v2/formal/iemocap/sensitivity48/smoke/frozen_smoke_receipt.json",
+      "kind": "repeat_receipt",
+      "bytes": 3362,
+      "sha256": "677d002f35c51ac44114807b94236b2c539a70e0112b7756438074c1889a9ac9"
+    },
+    "iemocap_visual_four_candidate_evidence": {
+      "path": "extractor_reconstruction_v2/formal/iemocap/TRAINING_EVIDENCE.json",
+      "kind": "verification",
+      "bytes": 102954,
+      "sha256": "631ebf588b96880cc5ce7cad7b41d5c40271edd6ca5dc80a64aac63f9df18c98"
+    },
+    "iemocap_visual_encoder_source": {
+      "path": "extractor_reconstruction_v2/iemocap/native_3dcnn.py",
+      "kind": "source",
+      "bytes": 12509,
+      "sha256": "afc397c6bd91aaf7d72cb50d2eed12f438a2229c745899b2176cc6ad46e093b1"
+    },
+    "iemocap_visual_training_source": {
+      "path": "extractor_reconstruction_v2/formal/iemocap/fit.py",
+      "kind": "source",
+      "bytes": 12239,
+      "sha256": "9d7860a5e1db0d2706dc040c33ecbd3f483549fa15bded15401469057c334512"
+    },
+    "meld_visual_weights": {
+      "path": "features_reconstructed_v2/formal/meld/run_seed42/denseface_ferplus_frozen.npz",
+      "kind": "weights",
+      "bytes": 3350274,
+      "sha256": "6cd1876ef2bcc9872a5213dede6a6f077a42f74cf8039a6922f0aade5fad6c39"
+    },
+    "meld_visual_config": {
+      "path": "extractor_reconstruction_v2/formal/meld/train_config.json",
+      "kind": "config",
+      "bytes": 1626,
+      "sha256": "fa0dfcbdacbce3e9f04b402e4d1636c8ac70e4ae295dbc5a23a2d16752e452e6"
+    },
+    "meld_visual_training_receipt": {
+      "path": "extractor_reconstruction_v2/formal/meld/TRAINING_RECEIPT.json",
+      "kind": "training_receipt",
+      "bytes": 6227,
+      "sha256": "d48e7d04e0f90029adf2ceb8ea6e68c534b9c06115de172376385b11131c7ef1"
+    },
+    "meld_visual_history": {
+      "path": "extractor_reconstruction_v2/formal/meld/TRAINING_HISTORY.json",
+      "kind": "metrics",
+      "bytes": 122241,
+      "sha256": "13b3f63a65a5c719fd335f9f3cc142792ea7a45cb118772946688dcf97a6175f"
+    },
+    "meld_visual_last_checkpoint": {
+      "path": "features_reconstructed_v2/formal/meld/run_seed42/last_state.pt",
+      "kind": "checkpoint",
+      "bytes": 9773060,
+      "sha256": "040d6eabef51897b7e60dd0aebeae92edf9b58aa7a9a9dbe0545539d0a3df022"
+    },
+    "meld_visual_run_log": {
+      "path": "features_reconstructed_v2/formal/meld/run_seed42/train.log",
+      "kind": "log",
+      "bytes": 46516,
+      "sha256": "5eccd8c9224400b1e8a3ec3d6756aabff549b1c324ab4e510a987bd7cb6316cf"
+    },
+    "meld_visual_run_hashes": {
+      "path": "extractor_reconstruction_v2/formal/meld/RUN_ARTIFACT_SHA256.json",
+      "kind": "verification",
+      "bytes": 4788,
+      "sha256": "520d0143d4f6889294e27fd5b468f059eaf6433a9a536e541520612e6c277adc"
+    },
+    "meld_visual_raw_repeat": {
+      "path": "extractor_reconstruction_v2/formal/meld/FROZEN_VIDEO_SMOKE_RECEIPT.json",
+      "kind": "repeat_receipt",
+      "bytes": 9141,
+      "sha256": "737ae56951a6c04e233562e7aa3d545203fe0a65ee8992996a99f1ff88448b33"
+    },
+    "meld_visual_repeat_embeddings": {
+      "path": "features_reconstructed_v2/formal/meld/corrected_repeat1/features.npz",
+      "kind": "smoke_fixture",
+      "bytes": 38484,
+      "sha256": "d724e1143d9a44002e0e054f8fee897b10f220b6c1a1ec033e96baab6318ef79"
+    },
+    "meld_visual_encoder_source": {
+      "path": "extractor_reconstruction_v2/meld/denseface.py",
+      "kind": "source",
+      "bytes": 4328,
+      "sha256": "ce1127abb2d58d26e3b7966d0b8b14e5cbc6e9652525d48c309424cf89a1b54f"
+    },
+    "meld_visual_training_source": {
+      "path": "extractor_reconstruction_v2/formal/meld/train_ferplus.py",
+      "kind": "source",
+      "bytes": 11438,
+      "sha256": "170c8375b7047c5e8e6e396a772a08bbbd4664fd60b7d299a1911cec3e3d2458"
+    },
+    "meld_matcher_frozen_config": {
+      "path": "extractor_reconstruction_v2/formal/speaker/frozen_matching.json",
+      "kind": "matcher_config",
+      "bytes": 1111,
+      "sha256": "a41995247051d5ac5c9fe0a56ba891d3e81c5f0525fc8b06b4212933684728e8"
+    },
+    "meld_matcher_templates": {
+      "path": "features_reconstructed_v2/formal/speaker/run_02/identity_templates.npz",
+      "kind": "matcher_weights",
+      "bytes": 41224,
+      "sha256": "c37a4651d545b1d1680e8f8c57f89d896d0d14a16412eb4ae29ffe17dce4988b"
+    },
+    "meld_matcher_sface": {
+      "path": "features_reconstructed_v2/formal/speaker/assets/face_recognition_sface_2021dec.onnx",
+      "kind": "matcher_weights",
+      "bytes": 38696353,
+      "sha256": "0ba9fbfa01b5270c96627c4ef784da859931e02f04419c829e83484087c34e79"
+    },
+    "meld_matcher_yunet": {
+      "path": "features_reconstructed/assets/visual/face_detection_yunet_2023mar.onnx",
+      "kind": "matcher_weights",
+      "bytes": 232589,
+      "sha256": "8f2383e4dd3cfbb4553ea8718107fc0423210dc964f9f4280604804ed2552fa4"
+    },
+    "meld_matcher_audit": {
+      "path": "extractor_reconstruction_v2/formal/speaker/matching_audit.json",
+      "kind": "matcher_receipt",
+      "bytes": 82819,
+      "sha256": "5cec29097d5c096bc38c6e196a2e5ee0671c002abceee8a5505029e5041c12e1"
+    },
+    "meld_matcher_repeat_receipt": {
+      "path": "extractor_reconstruction_v2/formal/speaker/raw_repeat_receipt.json",
+      "kind": "matcher_receipt",
+      "bytes": 8870,
+      "sha256": "f72a7c0e006099a23f0a1876666a85059a0f95c0769b3759b2ca5cd62ae0b0bd"
+    },
+    "meld_matcher_protocol": {
+      "path": "extractor_reconstruction_v2/formal/speaker/protocol.json",
+      "kind": "config",
+      "bytes": 1742,
+      "sha256": "66267385a623cb938d0e97f8f207077d64a2b206f706bb6c575211a4761cb0b4"
+    },
+    "meld_matcher_source": {
+      "path": "extractor_reconstruction_v2/formal/speaker/matcher.py",
+      "kind": "source",
+      "bytes": 14920,
+      "sha256": "14a16e7b016967cd396a1e030c217429c41e60b267ecd8d9b03ee85f6df4839f"
+    },
+    "meld_matcher_inference": {
+      "path": "extractor_reconstruction_v2/formal/speaker/inference.py",
+      "kind": "source",
+      "bytes": 3868,
+      "sha256": "475698e82699cf37c41f7b7152410a93d4e48318859926756d59838d11f0b12c"
+    }
+  }
+}
