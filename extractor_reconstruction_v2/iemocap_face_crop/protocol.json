@@ -1,0 +1,37 @@
+{
+  "source_commit": "8eb7ea85c9522f66a8d8448ea33d107230dd90c1",
+  "roles": ["train", "validation"],
+  "views": ["A", "B", "C"],
+  "widths": [100, 512],
+  "base": {
+    "pixels": 48,
+    "fps": 8,
+    "frames": 16,
+    "stride": 8,
+    "lr": 0.0003,
+    "batch_size": 64,
+    "weight_decay": 0.0001,
+    "amp": true
+  },
+  "screen": {
+    "seed": 20261201,
+    "epochs": 12,
+    "minimum_epochs": 12,
+    "patience": 12,
+    "selection": "Use the mean of the two widths' matched Validation Macro-F1 scores to choose the face view, with mean Weighted-F1 then view order as tie breaks."
+  },
+  "confirmation": {
+    "seeds": [20261201, 20261202, 20261203],
+    "epochs": 40,
+    "minimum_epochs": 20,
+    "patience": 10,
+    "views": ["A", "screen_selected_face_view"],
+    "selection": "For each run choose the matched Validation Macro-F1, then Weighted-F1, then earliest epoch.",
+    "gate": "The same input/readout must beat all three full Canonical Train-majority Validation metrics on every confirmation seed; actual raw-media replay and manual target/coverage audit are also required for release."
+  },
+  "evaluation": {
+    "matched": "Identical utterances, labels and native temporal windows available across A, B and C. Use all matched windows at Validation and one seeded random matched window per Train utterance and epoch.",
+    "operational": "After checkpoint selection only, use each view's own available windows and include all labeled Canonical Validation utterances. Unavailable rows abstain, contribute to the Accuracy and recall denominators and have no predicted class.",
+    "missing": "A missing utterance or a native window containing unreliable face frames cannot contribute a crop prediction."
+  }
+}
