@@ -1,0 +1,43 @@
+{
+  "base_commit": "2fc72ca57cc7c1e5b8e4312de28efd065d762849",
+  "protocol": "canonical-iemocap-native-3dcnn-optimization-20261202",
+  "roles": ["train", "validation"],
+  "class_order": ["hap", "sad", "neu", "ang", "exc", "fru"],
+  "primary_metric": "validation_macro_f1",
+  "selection_order": ["validation_macro_f1", "validation_weighted_f1", "earliest_epoch"],
+  "common": {
+    "epochs": 40,
+    "min_epochs": 20,
+    "patience": 10,
+    "batch_size": 64,
+    "weight_decay": 0.0001,
+    "amp": true,
+    "width": 100,
+    "resolution": 48,
+    "fps": 8,
+    "frames": 16,
+    "lr": 0.0003,
+    "class_weight": "sqrt_inverse",
+    "seed": 20261201
+  },
+  "screening": {
+    "anchor_100": {},
+    "anchor_lr_1e4": {"lr": 0.0001},
+    "anchor_uniform": {"class_weight": "uniform"},
+    "anchor_dropout": {"readout_dropout": 0.5},
+    "anchor_512": {"width": 512}
+  },
+  "geometry_one_factor_from_optimization_winner": {
+    "geometry_64": {"resolution": 64},
+    "time_8fps_32": {"frames": 32},
+    "time_16fps_16": {"fps": 16},
+    "readout_512": {"width": 512}
+  },
+  "confirmation": {
+    "select_geometry": "Compare the anchor and one-factor geometry trials at width 100 by Validation macro-F1 then weighted-F1. Do not combine separately screened changes.",
+    "readouts": [100, 512],
+    "fixed_seeds": [20261201, 20261202, 20261203],
+    "stability_decision": "Compare both widths under the chosen geometry using paired seeds, prioritizing mean Validation macro-F1, then weighted-F1, per-class collapse and compatibility.",
+    "formal_gate": "Training majority Validation Accuracy, macro-F1 and weighted-F1 must each be exceeded on all three seeds. Record dispersion, per-class support, and repeatable on-media inference before a freeze. The gate is an engineering criterion, not a generalization claim."
+  }
+}

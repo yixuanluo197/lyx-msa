@@ -1,0 +1,712 @@
+{
+  "schema_version": 1,
+  "input_scope": "IEMOCAP Canonical Train/Validation only",
+  "canonical_sha256": "f691929b5daf2ddce560ce7533dfdea4f005725a5b5427a113100024a0a867e2",
+  "train_validation_source_sha256": "6bdbc9da4ac0899b5f4a23dc8bafe5459d5c3e2a973a833550c1ba1d1c8f0e09",
+  "reference_48px_sha256": "9fdf939cf0096f1a37ba34789c55bc7da46d89b09697be6b7edc980ada30cd01",
+  "cache_prepare_source_sha256": "5e7e38741ad8660314b49d6090e8cdcf49336163bfeff19b62dba8e8dba0a3b0",
+  "role_order_and_all_utterance_ids_labels_missing_reasons_equal_across_caches": true,
+  "resize_only_offsets_equal_to_historical_baseline": true,
+  "caches": {
+    "48x8": {
+      "receipt_sha256": "d286c25035ad1208d23927c0b5257f1b910a9dc2b6ee8b5668365501b1e3e13a",
+      "remote_path": "~/lyx_iemocap_visual_optimization_20261202/cache/48x8",
+      "video": {
+        "decode_width": 512,
+        "decode_height": 288,
+        "fps": 8,
+        "clip_frames": 16,
+        "clip_stride_frames": 8,
+        "crop_size": 48
+      },
+      "dialogue_artifact_count_rehashed_on_biggpu": 120,
+      "roles": {
+        "train": {
+          "dialogues": 108,
+          "utterances": 5163,
+          "decoded_frames": 191324,
+          "unknown_labels": 51
+        },
+        "validation": {
+          "dialogues": 12,
+          "utterances": 647,
+          "decoded_frames": 22155,
+          "unknown_labels": 1
+        }
+      },
+      "window_stats": {
+        "16frames_hop8": {
+          "train": {
+            "usable": 5112,
+            "terminal_padded": 687,
+            "window_count": 20864,
+            "window_histogram": {
+              "1": 821,
+              "2": 1146,
+              "3": 858,
+              "4": 596,
+              "5": 467,
+              "6": 348,
+              "7": 234,
+              "8": 179,
+              "9": 133,
+              "10": 92,
+              "11": 70,
+              "12": 50,
+              "13": 29,
+              "14": 32,
+              "15": 19,
+              "16": 11,
+              "17": 7,
+              "18": 8,
+              "19": 2,
+              "20": 3,
+              "22": 2,
+              "23": 3,
+              "24": 1,
+              "29": 1
+            },
+            "class_stats": {
+              "hap": {
+                "usable": 400,
+                "decoded_frames_median": 29.0,
+                "terminal_padded": 43,
+                "window_count": 1571,
+                "single_window": 53
+              },
+              "sad": {
+                "usable": 771,
+                "decoded_frames_median": 33.0,
+                "terminal_padded": 62,
+                "window_count": 3845,
+                "single_window": 84
+              },
+              "neu": {
+                "usable": 1221,
+                "decoded_frames_median": 26.0,
+                "terminal_padded": 240,
+                "window_count": 4144,
+                "single_window": 273
+              },
+              "ang": {
+                "usable": 831,
+                "decoded_frames_median": 29.0,
+                "terminal_padded": 105,
+                "window_count": 3288,
+                "single_window": 130
+              },
+              "exc": {
+                "usable": 593,
+                "decoded_frames_median": 33.0,
+                "terminal_padded": 81,
+                "window_count": 2648,
+                "single_window": 92
+              },
+              "fru": {
+                "usable": 1296,
+                "decoded_frames_median": 31.0,
+                "terminal_padded": 156,
+                "window_count": 5368,
+                "single_window": 189
+              }
+            }
+          },
+          "validation": {
+            "usable": 646,
+            "terminal_padded": 95,
+            "window_count": 2406,
+            "window_histogram": {
+              "1": 108,
+              "2": 163,
+              "3": 119,
+              "4": 71,
+              "5": 51,
+              "6": 40,
+              "7": 27,
+              "8": 25,
+              "9": 13,
+              "10": 9,
+              "11": 9,
+              "12": 5,
+              "13": 3,
+              "14": 3
+            },
+            "class_stats": {
+              "hap": {
+                "usable": 52,
+                "decoded_frames_median": 25.0,
+                "terminal_padded": 5,
+                "window_count": 159,
+                "single_window": 5
+              },
+              "sad": {
+                "usable": 68,
+                "decoded_frames_median": 30.0,
+                "terminal_padded": 2,
+                "window_count": 303,
+                "single_window": 2
+              },
+              "neu": {
+                "usable": 103,
+                "decoded_frames_median": 26.0,
+                "terminal_padded": 18,
+                "window_count": 343,
+                "single_window": 20
+              },
+              "ang": {
+                "usable": 102,
+                "decoded_frames_median": 29.0,
+                "terminal_padded": 12,
+                "window_count": 399,
+                "single_window": 15
+              },
+              "exc": {
+                "usable": 149,
+                "decoded_frames_median": 24.0,
+                "terminal_padded": 38,
+                "window_count": 527,
+                "single_window": 39
+              },
+              "fru": {
+                "usable": 172,
+                "decoded_frames_median": 28.0,
+                "terminal_padded": 20,
+                "window_count": 675,
+                "single_window": 27
+              }
+            }
+          }
+        },
+        "32frames_hop16": {
+          "train": {
+            "usable": 5112,
+            "terminal_padded": 2736,
+            "window_count": 9931,
+            "window_histogram": {
+              "1": 2825,
+              "2": 1063,
+              "3": 582,
+              "4": 312,
+              "5": 162,
+              "6": 79,
+              "7": 51,
+              "8": 18,
+              "9": 10,
+              "10": 3,
+              "11": 5,
+              "12": 1,
+              "14": 1
+            },
+            "class_stats": {
+              "hap": {
+                "usable": 400,
+                "decoded_frames_median": 29.0,
+                "terminal_padded": 225,
+                "window_count": 735,
+                "single_window": 229
+              },
+              "sad": {
+                "usable": 771,
+                "decoded_frames_median": 33.0,
+                "terminal_padded": 363,
+                "window_count": 1812,
+                "single_window": 378
+              },
+              "neu": {
+                "usable": 1221,
+                "decoded_frames_median": 26.0,
+                "terminal_padded": 762,
+                "window_count": 2032,
+                "single_window": 780
+              },
+              "ang": {
+                "usable": 831,
+                "decoded_frames_median": 29.0,
+                "terminal_padded": 458,
+                "window_count": 1563,
+                "single_window": 474
+              },
+              "exc": {
+                "usable": 593,
+                "decoded_frames_median": 33.0,
+                "terminal_padded": 275,
+                "window_count": 1245,
+                "single_window": 291
+              },
+              "fru": {
+                "usable": 1296,
+                "decoded_frames_median": 31.0,
+                "terminal_padded": 653,
+                "window_count": 2544,
+                "single_window": 673
+              }
+            }
+          },
+          "validation": {
+            "usable": 646,
+            "terminal_padded": 375,
+            "window_count": 1146,
+            "window_histogram": {
+              "1": 390,
+              "2": 122,
+              "3": 67,
+              "4": 38,
+              "5": 18,
+              "6": 8,
+              "7": 3
+            },
+            "class_stats": {
+              "hap": {
+                "usable": 52,
+                "decoded_frames_median": 25.0,
+                "terminal_padded": 36,
+                "window_count": 74,
+                "single_window": 37
+              },
+              "sad": {
+                "usable": 68,
+                "decoded_frames_median": 30.0,
+                "terminal_padded": 37,
+                "window_count": 135,
+                "single_window": 40
+              },
+              "neu": {
+                "usable": 103,
+                "decoded_frames_median": 26.0,
+                "terminal_padded": 62,
+                "window_count": 166,
+                "single_window": 64
+              },
+              "ang": {
+                "usable": 102,
+                "decoded_frames_median": 29.0,
+                "terminal_padded": 57,
+                "window_count": 188,
+                "single_window": 61
+              },
+              "exc": {
+                "usable": 149,
+                "decoded_frames_median": 24.0,
+                "terminal_padded": 87,
+                "window_count": 264,
+                "single_window": 90
+              },
+              "fru": {
+                "usable": 172,
+                "decoded_frames_median": 28.0,
+                "terminal_padded": 96,
+                "window_count": 319,
+                "single_window": 98
+              }
+            }
+          }
+        }
+      }
+    },
+    "64x8": {
+      "receipt_sha256": "e45dc6eae349dc6ff14a62a06632fcb32f7103895425f94e142430ae58d32560",
+      "remote_path": "~/lyx_iemocap_visual_optimization_20261202/cache/64x8",
+      "video": {
+        "decode_width": 512,
+        "decode_height": 288,
+        "fps": 8,
+        "clip_frames": 16,
+        "clip_stride_frames": 8,
+        "crop_size": 64
+      },
+      "dialogue_artifact_count_rehashed_on_biggpu": 120,
+      "roles": {
+        "train": {
+          "dialogues": 108,
+          "utterances": 5163,
+          "decoded_frames": 191324,
+          "unknown_labels": 51
+        },
+        "validation": {
+          "dialogues": 12,
+          "utterances": 647,
+          "decoded_frames": 22155,
+          "unknown_labels": 1
+        }
+      },
+      "window_stats": {
+        "16frames_hop8": {
+          "train": {
+            "usable": 5112,
+            "terminal_padded": 687,
+            "window_count": 20864,
+            "window_histogram": {
+              "1": 821,
+              "2": 1146,
+              "3": 858,
+              "4": 596,
+              "5": 467,
+              "6": 348,
+              "7": 234,
+              "8": 179,
+              "9": 133,
+              "10": 92,
+              "11": 70,
+              "12": 50,
+              "13": 29,
+              "14": 32,
+              "15": 19,
+              "16": 11,
+              "17": 7,
+              "18": 8,
+              "19": 2,
+              "20": 3,
+              "22": 2,
+              "23": 3,
+              "24": 1,
+              "29": 1
+            },
+            "class_stats": {
+              "hap": {
+                "usable": 400,
+                "decoded_frames_median": 29.0,
+                "terminal_padded": 43,
+                "window_count": 1571,
+                "single_window": 53
+              },
+              "sad": {
+                "usable": 771,
+                "decoded_frames_median": 33.0,
+                "terminal_padded": 62,
+                "window_count": 3845,
+                "single_window": 84
+              },
+              "neu": {
+                "usable": 1221,
+                "decoded_frames_median": 26.0,
+                "terminal_padded": 240,
+                "window_count": 4144,
+                "single_window": 273
+              },
+              "ang": {
+                "usable": 831,
+                "decoded_frames_median": 29.0,
+                "terminal_padded": 105,
+                "window_count": 3288,
+                "single_window": 130
+              },
+              "exc": {
+                "usable": 593,
+                "decoded_frames_median": 33.0,
+                "terminal_padded": 81,
+                "window_count": 2648,
+                "single_window": 92
+              },
+              "fru": {
+                "usable": 1296,
+                "decoded_frames_median": 31.0,
+                "terminal_padded": 156,
+                "window_count": 5368,
+                "single_window": 189
+              }
+            }
+          },
+          "validation": {
+            "usable": 646,
+            "terminal_padded": 95,
+            "window_count": 2406,
+            "window_histogram": {
+              "1": 108,
+              "2": 163,
+              "3": 119,
+              "4": 71,
+              "5": 51,
+              "6": 40,
+              "7": 27,
+              "8": 25,
+              "9": 13,
+              "10": 9,
+              "11": 9,
+              "12": 5,
+              "13": 3,
+              "14": 3
+            },
+            "class_stats": {
+              "hap": {
+                "usable": 52,
+                "decoded_frames_median": 25.0,
+                "terminal_padded": 5,
+                "window_count": 159,
+                "single_window": 5
+              },
+              "sad": {
+                "usable": 68,
+                "decoded_frames_median": 30.0,
+                "terminal_padded": 2,
+                "window_count": 303,
+                "single_window": 2
+              },
+              "neu": {
+                "usable": 103,
+                "decoded_frames_median": 26.0,
+                "terminal_padded": 18,
+                "window_count": 343,
+                "single_window": 20
+              },
+              "ang": {
+                "usable": 102,
+                "decoded_frames_median": 29.0,
+                "terminal_padded": 12,
+                "window_count": 399,
+                "single_window": 15
+              },
+              "exc": {
+                "usable": 149,
+                "decoded_frames_median": 24.0,
+                "terminal_padded": 38,
+                "window_count": 527,
+                "single_window": 39
+              },
+              "fru": {
+                "usable": 172,
+                "decoded_frames_median": 28.0,
+                "terminal_padded": 20,
+                "window_count": 675,
+                "single_window": 27
+              }
+            }
+          }
+        }
+      },
+      "receipt_recovery": {
+        "initial_exit_status": 1,
+        "initial_preparation_source_sha256": "1ab6c8d6e4c953c2bc3d0ee4961c179967adf767754345d5f5eb1e0cfb2aa573",
+        "initial_complete_progress_log_sha256": "67102bc117b09e784550c96182d615fd218c62f70a9133c30abbba25df171feb",
+        "recovery_source_sha256": "91d0ae12f2e2882fc40810d7d3dcede1891e04f40563db9856e1dcb349d2979c",
+        "reason": "All decodes completed. NumPy's scalar count was a Python int. Recovery verified stored bytes and corrected metadata count."
+      },
+      "raw_preparation_seconds": 344.71
+    },
+    "48x16": {
+      "receipt_sha256": "a07733becea0e45b84f1aeb7cb9ed733cd3206b3074f28519b70006a460c21ec",
+      "remote_path": "~/lyx_iemocap_visual_optimization_20261202/cache/48x16",
+      "video": {
+        "decode_width": 512,
+        "decode_height": 288,
+        "fps": 16,
+        "clip_frames": 16,
+        "clip_stride_frames": 8,
+        "crop_size": 48
+      },
+      "dialogue_artifact_count_rehashed_on_biggpu": 120,
+      "roles": {
+        "train": {
+          "dialogues": 108,
+          "utterances": 5163,
+          "decoded_frames": 382574,
+          "unknown_labels": 51
+        },
+        "validation": {
+          "dialogues": 12,
+          "utterances": 647,
+          "decoded_frames": 44323,
+          "unknown_labels": 1
+        }
+      },
+      "window_stats": {
+        "16frames_hop8": {
+          "train": {
+            "usable": 5112,
+            "terminal_padded": 19,
+            "window_count": 44484,
+            "window_histogram": {
+              "1": 33,
+              "2": 275,
+              "3": 477,
+              "4": 585,
+              "5": 559,
+              "6": 468,
+              "7": 408,
+              "8": 349,
+              "9": 258,
+              "10": 243,
+              "11": 223,
+              "12": 179,
+              "13": 170,
+              "14": 134,
+              "15": 101,
+              "16": 102,
+              "17": 80,
+              "18": 71,
+              "19": 66,
+              "20": 47,
+              "21": 43,
+              "22": 33,
+              "23": 36,
+              "24": 29,
+              "25": 24,
+              "26": 14,
+              "27": 16,
+              "28": 19,
+              "29": 12,
+              "30": 14,
+              "31": 6,
+              "32": 2,
+              "33": 9,
+              "34": 4,
+              "35": 3,
+              "36": 5,
+              "37": 3,
+              "39": 2,
+              "40": 2,
+              "41": 1,
+              "44": 2,
+              "46": 1,
+              "47": 2,
+              "48": 1,
+              "58": 1
+            },
+            "class_stats": {
+              "hap": {
+                "usable": 400,
+                "decoded_frames_median": 59.0,
+                "terminal_padded": 2,
+                "window_count": 3361,
+                "single_window": 3
+              },
+              "sad": {
+                "usable": 771,
+                "decoded_frames_median": 66.0,
+                "terminal_padded": 3,
+                "window_count": 8121,
+                "single_window": 7
+              },
+              "neu": {
+                "usable": 1221,
+                "decoded_frames_median": 51.0,
+                "terminal_padded": 11,
+                "window_count": 8913,
+                "single_window": 15
+              },
+              "ang": {
+                "usable": 831,
+                "decoded_frames_median": 58.0,
+                "terminal_padded": 1,
+                "window_count": 7031,
+                "single_window": 1
+              },
+              "exc": {
+                "usable": 593,
+                "decoded_frames_median": 66.0,
+                "terminal_padded": 1,
+                "window_count": 5607,
+                "single_window": 2
+              },
+              "fru": {
+                "usable": 1296,
+                "decoded_frames_median": 63.0,
+                "terminal_padded": 1,
+                "window_count": 11451,
+                "single_window": 5
+              }
+            }
+          },
+          "validation": {
+            "usable": 646,
+            "terminal_padded": 1,
+            "window_count": 5176,
+            "window_histogram": {
+              "1": 1,
+              "2": 41,
+              "3": 60,
+              "4": 77,
+              "5": 86,
+              "6": 74,
+              "7": 45,
+              "8": 40,
+              "9": 34,
+              "10": 24,
+              "11": 26,
+              "12": 28,
+              "13": 16,
+              "14": 9,
+              "15": 18,
+              "16": 14,
+              "17": 11,
+              "18": 6,
+              "19": 7,
+              "20": 6,
+              "21": 3,
+              "22": 6,
+              "23": 2,
+              "24": 4,
+              "25": 2,
+              "26": 2,
+              "28": 3,
+              "29": 1
+            },
+            "class_stats": {
+              "hap": {
+                "usable": 52,
+                "decoded_frames_median": 50.0,
+                "terminal_padded": 0,
+                "window_count": 352,
+                "single_window": 0
+              },
+              "sad": {
+                "usable": 68,
+                "decoded_frames_median": 60.0,
+                "terminal_padded": 0,
+                "window_count": 644,
+                "single_window": 0
+              },
+              "neu": {
+                "usable": 103,
+                "decoded_frames_median": 52.0,
+                "terminal_padded": 0,
+                "window_count": 746,
+                "single_window": 0
+              },
+              "ang": {
+                "usable": 102,
+                "decoded_frames_median": 57.5,
+                "terminal_padded": 0,
+                "window_count": 860,
+                "single_window": 0
+              },
+              "exc": {
+                "usable": 149,
+                "decoded_frames_median": 48.0,
+                "terminal_padded": 0,
+                "window_count": 1123,
+                "single_window": 0
+              },
+              "fru": {
+                "usable": 172,
+                "decoded_frames_median": 56.0,
+                "terminal_padded": 1,
+                "window_count": 1451,
+                "single_window": 1
+              }
+            }
+          }
+        }
+      },
+      "frame_count_minus_twice_8fps_histogram": {
+        "train": {
+          "-1": 1314,
+          "0": 2609,
+          "1": 1240
+        },
+        "validation": {
+          "-1": 158,
+          "0": 318,
+          "1": 171
+        }
+      },
+      "receipt_recovery": {
+        "initial_exit_status": 1,
+        "initial_preparation_source_sha256": "1ab6c8d6e4c953c2bc3d0ee4961c179967adf767754345d5f5eb1e0cfb2aa573",
+        "initial_complete_progress_log_sha256": "0e0448edd9f328c85933f7d7fb03ef97d75a3cd1317c03b8b5a1789b4b011f5f",
+        "recovery_source_sha256": "91d0ae12f2e2882fc40810d7d3dcede1891e04f40563db9856e1dcb349d2979c",
+        "reason": "All decodes completed. NumPy's scalar count was a Python int. Recovery verified stored bytes and corrected metadata count."
+      },
+      "raw_preparation_seconds": 423.14
+    }
+  }
+}
