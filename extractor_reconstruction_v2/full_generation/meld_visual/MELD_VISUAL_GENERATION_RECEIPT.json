@@ -1,0 +1,208 @@
+{
+  "lane": "MELD/visual",
+  "completed": true,
+  "frozen_components": "2fc72ca MELD SFace/YuNet speaker matcher and FER+ DenseFace-BC100 k12",
+  "preflight_sha256": "0e98f332a00ad50af59bcb375cf222cd1c3fd583789360a7ae7eb4db2294997e",
+  "test_labels_accessed": false,
+  "execution": {
+    "method": "Same fixed video/audio decoding, matcher thresholds, DenseFace state, normalization and per-utterance mean pooling",
+    "raw_runtime": {
+      "opencv": "4.12.0",
+      "numpy": "2.2.6",
+      "imageio_ffmpeg": "0.6.0"
+    },
+    "embedding_runtime": {
+      "torch": "1.13.1+cu117",
+      "numpy": "1.26.4",
+      "device": "CPU",
+      "threads_per_worker": 2,
+      "frame_batch_size": 16
+    },
+    "label_free_meld_input_index_sha256": "bcd3646310056cc6a2eb9b3a5e3c9ddeb8bb329677eeee82eb92fb107e3ee271",
+    "physical_video_path_mapping": "Only relocated to biggpu staging from the signed source-media root; checked file SHA-256 on every present clip",
+    "train_parallel_partitions": {
+      "biggpu_head": {
+        "range": [
+          0,
+          6500
+        ],
+        "process_workers": 38,
+        "elapsed_seconds": 472.1
+      },
+      "local_tail": {
+        "range": [
+          6500,
+          9989
+        ],
+        "process_workers": 16,
+        "elapsed_seconds": 489.0
+      },
+      "merge": "Canonical row order, each source part authenticated, fresh exact raw replay after merge"
+    },
+    "split_raw_wall_seconds": {
+      "validation": 126.67084948101547,
+      "test": 414.4399490930373
+    },
+    "raw_adapter_sha256": "560d46739a032351d44aa1355490c49345e24b31b1ea66dc68a85ab054282a3b",
+    "embedding_adapter_sha256": "3720341e8a69de2620324820a4de128f98027465bfe7db9f3410d2ee3555eb62"
+  },
+  "cross_host_parity": {
+    "scope": "same signed Validation clips, local CPU vs biggpu CPU raw matching",
+    "repeat_indices": [
+      0,
+      4,
+      206,
+      233,
+      434,
+      446,
+      630,
+      715,
+      883,
+      887,
+      1107,
+      1108
+    ],
+    "crops_missing_reasons_and_decoded_counts_bitwise_equal": true,
+    "remote_raw_receipt_sha256": "eed455812fffcbc7c141d1ab570e1dd26a8d872df73cd2b66e53b1cdcc4d4713",
+    "repeated_prior_denseface_anchor": {
+      "scope": "signed 24 blind Train and Validation fixture, 177 frames",
+      "torch": "1.13.1+cu117",
+      "numpy": "1.26.4",
+      "frozen_weights_sha256": "6cd1876ef2bcc9872a5213dede6a6f077a42f74cf8039a6922f0aade5fad6c39",
+      "fixture_features_sha256": "d724e1143d9a44002e0e054f8fee897b10f220b6c1a1ec033e96baab6318ef79",
+      "fixture_faces_sha256": "340bad0ae3aa941881dfa4541ecd580cd1f7e390a2facc2575538a24b8a8357d",
+      "max_absolute_error": 2.384185791015625e-07,
+      "bitwise_equal": false
+    }
+  },
+  "shards": {
+    "train": {
+      "path": "MELD/visual/train.npz",
+      "receipt_sha256": "c089bfdf935b6626e876117123aedbb063598061ccbfe3adeedac693619a02e1",
+      "sha256": "720e62498c7b8b7608f4d3afc447ba93922c894157d7c3b337b0e34b2537d28d",
+      "shape": [
+        9989,
+        342
+      ],
+      "dtype": "float32",
+      "valid": 4012,
+      "missing_reasons": {
+        "CANONICAL_ROLE_WITHOUT_TRAIN_IDENTITIES": 1683,
+        "MISSING_OR_EMPTY_VIDEO": 1,
+        "NO_STABLE_FACE": 394,
+        "NO_VERIFIED_SPEAKER_SHOT": 3899
+      },
+      "rows": 9989,
+      "supervised_rows": 9989,
+      "repeat": {
+        "indices": [
+          0,
+          1,
+          1946,
+          2015,
+          3988,
+          4004,
+          5952,
+          6071,
+          7979,
+          7995,
+          9987,
+          9988
+        ],
+        "bitwise_equal": true,
+        "max_absolute_error": 0.0,
+        "mode": "independent frozen raw clip decoding, speaker tracking and grayscale crop replay; second CPU DenseFace forward with unchanged frame-batch boundaries"
+      },
+      "row_input_hashes_sha256": "eaf5c904e31afefcc4113be2136391411e53c789a2d63118c11a6d39697390be",
+      "decoded_frames": 250216,
+      "selected_frames": 79262,
+      "raw_matcher_receipt_sha256": "6acc330e4cac1a24d383bd441e13874cebdf668db11e903cd2dccc10985e6f0a",
+      "embedding_elapsed_seconds": 133.65015608503018
+    },
+    "validation": {
+      "path": "MELD/visual/validation.npz",
+      "receipt_sha256": "ac32f64eb4f936ed21e96f3a472179f095a6bda4fc26cb4dd525e7bd46724abf",
+      "sha256": "00e3eb366c03a84d268cdf7ebba8f1f8d88cc8ce45fd7447704abab660de03f5",
+      "shape": [
+        1109,
+        342
+      ],
+      "dtype": "float32",
+      "valid": 445,
+      "missing_reasons": {
+        "CANONICAL_ROLE_WITHOUT_TRAIN_IDENTITIES": 156,
+        "MISSING_OR_EMPTY_VIDEO": 1,
+        "NO_STABLE_FACE": 55,
+        "NO_VERIFIED_SPEAKER_SHOT": 452
+      },
+      "rows": 1109,
+      "supervised_rows": 1109,
+      "repeat": {
+        "indices": [
+          0,
+          4,
+          206,
+          233,
+          434,
+          446,
+          630,
+          715,
+          883,
+          887,
+          1107,
+          1108
+        ],
+        "bitwise_equal": true,
+        "max_absolute_error": 0.0,
+        "mode": "independent frozen raw clip decoding, speaker tracking and grayscale crop replay; second CPU DenseFace forward with unchanged frame-batch boundaries"
+      },
+      "row_input_hashes_sha256": "9c0b99bc36a89e06d373e2a13b3bbd2de37f628d0482e56dd1aa17943dbecd3c",
+      "decoded_frames": 27569,
+      "selected_frames": 9147,
+      "raw_matcher_receipt_sha256": "eed455812fffcbc7c141d1ab570e1dd26a8d872df73cd2b66e53b1cdcc4d4713",
+      "embedding_elapsed_seconds": 35.69283331290353
+    },
+    "test": {
+      "path": "MELD/visual/test.npz",
+      "receipt_sha256": "64cb3ba66da129d7f3e8d40e7eaebc3cc05bfc3315673bdac3af19d75b867730",
+      "sha256": "8665e99806d612fd850e68ba3a646f6a61953095d91f758c8d0b96a7c9f38cbe",
+      "shape": [
+        2610,
+        342
+      ],
+      "dtype": "float32",
+      "valid": 1034,
+      "missing_reasons": {
+        "CANONICAL_ROLE_WITHOUT_TRAIN_IDENTITIES": 454,
+        "NO_STABLE_FACE": 144,
+        "NO_VERIFIED_SPEAKER_SHOT": 978
+      },
+      "rows": 2610,
+      "supervised_rows": 0,
+      "repeat": {
+        "indices": [
+          0,
+          1,
+          498,
+          542,
+          1010,
+          1060,
+          1544,
+          1579,
+          2044,
+          2112,
+          2608,
+          2609
+        ],
+        "bitwise_equal": true,
+        "max_absolute_error": 0.0,
+        "mode": "independent frozen raw clip decoding, speaker tracking and grayscale crop replay; second CPU DenseFace forward with unchanged frame-batch boundaries"
+      },
+      "row_input_hashes_sha256": "90eaa9b8bafe4c4506ca452f3e025a2c3c9ff01100de16892f22c0673101e90e",
+      "decoded_frames": 70664,
+      "selected_frames": 21576,
+      "raw_matcher_receipt_sha256": "67d2c9e7350ed733975f1b342eedaef3e790d42c3cdaf3176cfa579e37d41896",
+      "embedding_elapsed_seconds": 91.40201984206215
+    }
+  }
+}

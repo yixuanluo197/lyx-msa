@@ -1,0 +1,1833 @@
+{
+  "schema_version": 1,
+  "status": "READY_FOR_M3NET_CMERC_TRAINING",
+  "canonical_sha256": "f691929b5daf2ddce560ce7533dfdea4f005725a5b5427a113100024a0a867e2",
+  "preflight_sha256": "0e98f332a00ad50af59bcb375cf222cd1c3fd583789360a7ae7eb4db2294997e",
+  "inference_input_sha256": "bcd3646310056cc6a2eb9b3a5e3c9ddeb8bb329677eeee82eb92fb107e3ee271",
+  "raw_source_sha256": "b5d71e7652d71b16726a2889315271cc3873dba4b768609a00b60f064ae1f12a",
+  "freeze_manifest_sha256": "6e168a380edeed7d645be23f2d47c41e8fc9bf733837033d42183474548d077e",
+  "iemocap_c100_config_sha256": "90b18fbc36ce43af8247e0a19b3026cc35a814f9161983dd29b03aaa551f8b71",
+  "independent_media_evidence_sha256": "9bdd80919252955db0bfc8157ea974a9549cfedfe50d11014c4607d1b78aaaa5",
+  "independent_media_evidence": {
+    "input_sha256": "bcd3646310056cc6a2eb9b3a5e3c9ddeb8bb329677eeee82eb92fb107e3ee271",
+    "original_media_files": 21290,
+    "media_path_digest_ledger_sha256": "2e0c2e2d9ceafc309dcdfd22babff6b6211bbab4fae1dab7832d76706e5941be",
+    "bytes_read": 19626910205,
+    "per_split": {
+      "IEMOCAP/train": {
+        "audio": {
+          "distinct_source_files": 5163,
+          "rows_without_source_path": 0
+        },
+        "video": {
+          "distinct_source_files": 108,
+          "rows_without_source_path": 0
+        }
+      },
+      "IEMOCAP/validation": {
+        "audio": {
+          "distinct_source_files": 647,
+          "rows_without_source_path": 0
+        },
+        "video": {
+          "distinct_source_files": 12,
+          "rows_without_source_path": 0
+        }
+      },
+      "IEMOCAP/test": {
+        "audio": {
+          "distinct_source_files": 1623,
+          "rows_without_source_path": 0
+        },
+        "video": {
+          "distinct_source_files": 31,
+          "rows_without_source_path": 0
+        }
+      },
+      "MELD/train": {
+        "audio": {
+          "distinct_source_files": 9988,
+          "rows_without_source_path": 1
+        },
+        "video": {
+          "distinct_source_files": 9988,
+          "rows_without_source_path": 1
+        }
+      },
+      "MELD/validation": {
+        "audio": {
+          "distinct_source_files": 1108,
+          "rows_without_source_path": 1
+        },
+        "video": {
+          "distinct_source_files": 1108,
+          "rows_without_source_path": 1
+        }
+      },
+      "MELD/test": {
+        "audio": {
+          "distinct_source_files": 2610,
+          "rows_without_source_path": 0
+        },
+        "video": {
+          "distinct_source_files": 2610,
+          "rows_without_source_path": 0
+        }
+      }
+    },
+    "test_labels_accessed": false,
+    "actual_file_bytes_rehashed": true
+  },
+  "test_labels_accessed": false,
+  "extractor_fits_performed": false,
+  "downstream_training_performed": false,
+  "frozen_lanes": {
+    "IEMOCAP/text": {
+      "freeze": "2fc72ca",
+      "method": "COSMIC-style fine-tuned Meta Fairseq RoBERTa-Large, four BOS layers",
+      "shape": [
+        4,
+        1024
+      ],
+      "dtype": "float32",
+      "assets": {
+        "v2_text_repeat": {
+          "path": "extractor_reconstruction_v2/text/SMOKE_EVIDENCE.json",
+          "kind": "repeat_receipt",
+          "bytes": 4914,
+          "sha256": "3d93e358765b1a441a75ac4a6ab293862b1ba1d09e03619fd0ac7f71c4362373"
+        },
+        "v2_text_bundle_recheck": {
+          "path": "features_reconstructed_v2/formal/text_reuse_verification_20261201.json",
+          "kind": "verification",
+          "bytes": 2419,
+          "sha256": "123fdf0919d4fb0fd8458965d020fd207d98d8d254ce7072129d34858f29c68f"
+        },
+        "v2_text_extractor_source": {
+          "path": "extractor_reconstruction_v2/text/smoke.py",
+          "kind": "source",
+          "bytes": 8540,
+          "sha256": "b206cb63f873f46f04599cca67347bce9e62bb830d9c9226915f1de64474486d"
+        },
+        "v2_text_normalization_source": {
+          "path": "extractor_reconstruction_v2/text/normalization.py",
+          "kind": "source",
+          "bytes": 1493,
+          "sha256": "45ecc1cfbe4bea521ce5778332e3039e9ece260949828a3e631f898068df2311"
+        },
+        "iemocap_text_asset_manifest.json": {
+          "path": "features_reconstructed_v2/text/weights/IEMOCAP/asset_manifest.json",
+          "kind": "bundle_asset",
+          "bytes": 3812,
+          "sha256": "335149dd1a078ef4808faac3819754781fa99a85b597d15628570a37bff0df90"
+        },
+        "iemocap_text_cosmic_dict.txt": {
+          "path": "features_reconstructed_v2/text/weights/IEMOCAP/cosmic/dict.txt",
+          "kind": "bundle_asset",
+          "bytes": 603290,
+          "sha256": "2c31c5b236661067fe8626775eb995ef5fe808ac87d2ad4a6ddbef68550f5cc6"
+        },
+        "iemocap_text_cosmic_encoder.json": {
+          "path": "features_reconstructed_v2/text/weights/IEMOCAP/cosmic/encoder.json",
+          "kind": "bundle_asset",
+          "bytes": 1042301,
+          "sha256": "196139668be63f3b5d6574427317ae82f612a97c5d1cdaf36ed2256dbf636783"
+        },
+        "iemocap_text_cosmic_vocab.bpe": {
+          "path": "features_reconstructed_v2/text/weights/IEMOCAP/cosmic/vocab.bpe",
+          "kind": "bundle_asset",
+          "bytes": 456318,
+          "sha256": "1ce1664773c50f3e0cc8842619a93edc4624525b728b188a9e0be33b7726adc5"
+        },
+        "iemocap_text_data-bin_input0_dict.txt": {
+          "path": "features_reconstructed_v2/text/weights/IEMOCAP/data-bin/input0/dict.txt",
+          "kind": "bundle_asset",
+          "bytes": 603290,
+          "sha256": "2c31c5b236661067fe8626775eb995ef5fe808ac87d2ad4a6ddbef68550f5cc6"
+        },
+        "iemocap_text_data-bin_label_dict.txt": {
+          "path": "features_reconstructed_v2/text/weights/IEMOCAP/data-bin/label/dict.txt",
+          "kind": "bundle_asset",
+          "bytes": 140,
+          "sha256": "de5ba7ce91869ddbdb594790815e183fd124e62f9b800bb9d8eb40fd69ac7fb5"
+        },
+        "iemocap_text_model.pt": {
+          "path": "features_reconstructed_v2/text/weights/IEMOCAP/model.pt",
+          "kind": "weights",
+          "bytes": 1631882025,
+          "sha256": "dbaaed147376439ae4e60ee4c93c0ee4567f00dc9a68b98df61e9681a58fe8bf"
+        },
+        "iemocap_text_train_config.json": {
+          "path": "features_reconstructed_v2/text/weights/IEMOCAP/train_config.json",
+          "kind": "config",
+          "bytes": 2303,
+          "sha256": "8fbe62355990741df61e7926eda7bd1c5afa5925bb118ead0af3a11e6522b394"
+        },
+        "iemocap_text_training_receipt": {
+          "path": "features_reconstructed_v2/text/weights/IEMOCAP/checkpoint_receipt.json",
+          "kind": "training_receipt",
+          "bytes": 1357,
+          "sha256": "aff2e991dd141c9e925762db5acaaf73d1e69c51a3a82c7aae800fd58154b36c"
+        }
+      }
+    },
+    "MELD/text": {
+      "freeze": "2fc72ca",
+      "method": "COSMIC-style fine-tuned Meta Fairseq RoBERTa-Large, four BOS layers",
+      "shape": [
+        4,
+        1024
+      ],
+      "dtype": "float32",
+      "assets": {
+        "v2_text_repeat": {
+          "path": "extractor_reconstruction_v2/text/SMOKE_EVIDENCE.json",
+          "kind": "repeat_receipt",
+          "bytes": 4914,
+          "sha256": "3d93e358765b1a441a75ac4a6ab293862b1ba1d09e03619fd0ac7f71c4362373"
+        },
+        "v2_text_bundle_recheck": {
+          "path": "features_reconstructed_v2/formal/text_reuse_verification_20261201.json",
+          "kind": "verification",
+          "bytes": 2419,
+          "sha256": "123fdf0919d4fb0fd8458965d020fd207d98d8d254ce7072129d34858f29c68f"
+        },
+        "v2_text_extractor_source": {
+          "path": "extractor_reconstruction_v2/text/smoke.py",
+          "kind": "source",
+          "bytes": 8540,
+          "sha256": "b206cb63f873f46f04599cca67347bce9e62bb830d9c9226915f1de64474486d"
+        },
+        "v2_text_normalization_source": {
+          "path": "extractor_reconstruction_v2/text/normalization.py",
+          "kind": "source",
+          "bytes": 1493,
+          "sha256": "45ecc1cfbe4bea521ce5778332e3039e9ece260949828a3e631f898068df2311"
+        },
+        "meld_text_asset_manifest.json": {
+          "path": "features_reconstructed_v2/text/weights/MELD/asset_manifest.json",
+          "kind": "bundle_asset",
+          "bytes": 3812,
+          "sha256": "335149dd1a078ef4808faac3819754781fa99a85b597d15628570a37bff0df90"
+        },
+        "meld_text_cosmic_dict.txt": {
+          "path": "features_reconstructed_v2/text/weights/MELD/cosmic/dict.txt",
+          "kind": "bundle_asset",
+          "bytes": 603290,
+          "sha256": "2c31c5b236661067fe8626775eb995ef5fe808ac87d2ad4a6ddbef68550f5cc6"
+        },
+        "meld_text_cosmic_encoder.json": {
+          "path": "features_reconstructed_v2/text/weights/MELD/cosmic/encoder.json",
+          "kind": "bundle_asset",
+          "bytes": 1042301,
+          "sha256": "196139668be63f3b5d6574427317ae82f612a97c5d1cdaf36ed2256dbf636783"
+        },
+        "meld_text_cosmic_vocab.bpe": {
+          "path": "features_reconstructed_v2/text/weights/MELD/cosmic/vocab.bpe",
+          "kind": "bundle_asset",
+          "bytes": 456318,
+          "sha256": "1ce1664773c50f3e0cc8842619a93edc4624525b728b188a9e0be33b7726adc5"
+        },
+        "meld_text_data-bin_input0_dict.txt": {
+          "path": "features_reconstructed_v2/text/weights/MELD/data-bin/input0/dict.txt",
+          "kind": "bundle_asset",
+          "bytes": 603290,
+          "sha256": "2c31c5b236661067fe8626775eb995ef5fe808ac87d2ad4a6ddbef68550f5cc6"
+        },
+        "meld_text_data-bin_label_dict.txt": {
+          "path": "features_reconstructed_v2/text/weights/MELD/data-bin/label/dict.txt",
+          "kind": "bundle_asset",
+          "bytes": 131,
+          "sha256": "aff56e5982daa936cdb258ee8a194ba62a7f0effb40d3f848ad72162f3c641cc"
+        },
+        "meld_text_model.pt": {
+          "path": "features_reconstructed_v2/text/weights/MELD/model.pt",
+          "kind": "weights",
+          "bytes": 1631888201,
+          "sha256": "3b71c63d0e15e40d2fc4b813958928868d50e1201e802fc8d98a4d810db83349"
+        },
+        "meld_text_train_config.json": {
+          "path": "features_reconstructed_v2/text/weights/MELD/train_config.json",
+          "kind": "config",
+          "bytes": 2294,
+          "sha256": "096de4a6694f4a9296155d40b45b1630d2bfa27d8d4cdd0e0cd741ef501072d5"
+        },
+        "meld_text_training_receipt": {
+          "path": "features_reconstructed_v2/text/weights/MELD/checkpoint_receipt.json",
+          "kind": "training_receipt",
+          "bytes": 1354,
+          "sha256": "7a77cb68e29cb5199116b99459696d9d025cf2ab18403784b4fb600be6397b09"
+        }
+      }
+    },
+    "IEMOCAP/audio": {
+      "freeze": "2fc72ca",
+      "method": "openSMILE release 3.0.2 standard IS10 static functionals",
+      "shape": [
+        1582
+      ],
+      "dtype": "float32",
+      "assets": {
+        "opensmile_engine": {
+          "path": "features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/bin/SMILExtract",
+          "kind": "engine",
+          "bytes": 1974448,
+          "sha256": "17518da14793554b3a524f06340d4d7b79914d60d6aac261ea0d7175fe862b4e"
+        },
+        "opensmile_wave_include": {
+          "path": "features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/shared/standard_wave_input.conf.inc",
+          "kind": "config",
+          "bytes": 875,
+          "sha256": "f7d3be1bd36c434e0681219f8c9be584f189028638cfeaecec39de50b1caef75"
+        },
+        "opensmile_output_include": {
+          "path": "features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/shared/standard_data_output.conf.inc",
+          "kind": "config",
+          "bytes": 5100,
+          "sha256": "901c26e20f6926506548feda693150e7c63e02ddfb6da278b0446e84888d504d"
+        },
+        "opensmile_asset_provenance": {
+          "path": "features_reconstructed/assets/audio/open_smile_assets.json",
+          "kind": "metadata",
+          "bytes": 22519,
+          "sha256": "5c04b073964ce8e81a0af9a72cf9146924ad4a41c1eec70c933a4555cf24affa"
+        },
+        "audio_recipe_protocol": {
+          "path": "extractor_reconstruction_v2/formal/audio/RECIPE_PROTOCOL.json",
+          "kind": "config",
+          "bytes": 1256,
+          "sha256": "b97ca988bf408e43d30f80cc35690ec6b9f4490ac4c0f671c3a474fde5082699"
+        },
+        "audio_frozen_repeat": {
+          "path": "extractor_reconstruction_v2/formal/audio/receipts/AUDIO_FREEZE_RECEIPT.json",
+          "kind": "repeat_receipt",
+          "bytes": 3986,
+          "sha256": "280565367a99a5ac1d8bfd6dea25c8661d6b87885a3e74f88a423378855f1661"
+        },
+        "audio_pipeline_source": {
+          "path": "extractor_reconstruction/audio/pipeline.py",
+          "kind": "source",
+          "bytes": 35158,
+          "sha256": "b676f71a7f2d3ee5998b188e17c283536664565fa10132225367a779b34ad834"
+        },
+        "ffmpeg": {
+          "path": "features_reconstructed/assets/visual/venv/lib/python3.10/site-packages/imageio_ffmpeg/binaries/ffmpeg-linux-x86_64-v7.0.2",
+          "kind": "engine",
+          "bytes": 79826272,
+          "sha256": "e7e7fb30477f717e6f55f9180a70386c62677ef8a4d4d1a5d948f4098aa3eb99"
+        },
+        "IS10_paraling_0": {
+          "path": "features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/is09-13/IS10_paraling.conf",
+          "kind": "config",
+          "bytes": 2189,
+          "sha256": "797eb7c3b912540cb5f8f8d5963151a706a60c00b50de5706a77f1976b96e0f5"
+        },
+        "IS10_paraling_1": {
+          "path": "features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/is09-13/IS10_paraling_core.lld.conf.inc",
+          "kind": "config",
+          "bytes": 7372,
+          "sha256": "8179a9725904ee334ecd0f3f5c8d4cadc1655ff06ca10c67e15da585a1d9a4d7"
+        },
+        "IS10_paraling_2": {
+          "path": "features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/is09-13/IS10_paraling_core.func.conf.inc",
+          "kind": "config",
+          "bytes": 5335,
+          "sha256": "ac45cdbc3a928c513254d85262da80e767fb32064f7d5c3268a3fad87429aa3f"
+        }
+      }
+    },
+    "MELD/audio": {
+      "freeze": "2fc72ca",
+      "method": "IS13 ComParE 6373, Train-only StandardScaler/L2 selection to 1611, new context BiGRU",
+      "shape": [
+        300
+      ],
+      "dtype": "float32",
+      "assets": {
+        "opensmile_engine": {
+          "path": "features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/bin/SMILExtract",
+          "kind": "engine",
+          "bytes": 1974448,
+          "sha256": "17518da14793554b3a524f06340d4d7b79914d60d6aac261ea0d7175fe862b4e"
+        },
+        "opensmile_wave_include": {
+          "path": "features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/shared/standard_wave_input.conf.inc",
+          "kind": "config",
+          "bytes": 875,
+          "sha256": "f7d3be1bd36c434e0681219f8c9be584f189028638cfeaecec39de50b1caef75"
+        },
+        "opensmile_output_include": {
+          "path": "features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/shared/standard_data_output.conf.inc",
+          "kind": "config",
+          "bytes": 5100,
+          "sha256": "901c26e20f6926506548feda693150e7c63e02ddfb6da278b0446e84888d504d"
+        },
+        "opensmile_asset_provenance": {
+          "path": "features_reconstructed/assets/audio/open_smile_assets.json",
+          "kind": "metadata",
+          "bytes": 22519,
+          "sha256": "5c04b073964ce8e81a0af9a72cf9146924ad4a41c1eec70c933a4555cf24affa"
+        },
+        "audio_recipe_protocol": {
+          "path": "extractor_reconstruction_v2/formal/audio/RECIPE_PROTOCOL.json",
+          "kind": "config",
+          "bytes": 1256,
+          "sha256": "b97ca988bf408e43d30f80cc35690ec6b9f4490ac4c0f671c3a474fde5082699"
+        },
+        "audio_frozen_repeat": {
+          "path": "extractor_reconstruction_v2/formal/audio/receipts/AUDIO_FREEZE_RECEIPT.json",
+          "kind": "repeat_receipt",
+          "bytes": 3986,
+          "sha256": "280565367a99a5ac1d8bfd6dea25c8661d6b87885a3e74f88a423378855f1661"
+        },
+        "audio_pipeline_source": {
+          "path": "extractor_reconstruction/audio/pipeline.py",
+          "kind": "source",
+          "bytes": 35158,
+          "sha256": "b676f71a7f2d3ee5998b188e17c283536664565fa10132225367a779b34ad834"
+        },
+        "ffmpeg": {
+          "path": "features_reconstructed/assets/visual/venv/lib/python3.10/site-packages/imageio_ffmpeg/binaries/ffmpeg-linux-x86_64-v7.0.2",
+          "kind": "engine",
+          "bytes": 79826272,
+          "sha256": "e7e7fb30477f717e6f55f9180a70386c62677ef8a4d4d1a5d948f4098aa3eb99"
+        },
+        "IS13_ComParE_0": {
+          "path": "features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/is09-13/IS13_ComParE.conf",
+          "kind": "config",
+          "bytes": 1669,
+          "sha256": "c3550ca81e7d7c32194e05b61c9a36427b302832e29cc894cc24706c44de51f2"
+        },
+        "IS13_ComParE_1": {
+          "path": "features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/is09-13/IS13_ComParE_core.lld.conf.inc",
+          "kind": "config",
+          "bytes": 9774,
+          "sha256": "5c4af86d06b6529fee177939167ad2d6738029b52bd6bab75c7795194a93443a"
+        },
+        "IS13_ComParE_2": {
+          "path": "features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/is09-13/IS13_ComParE_core.func.conf.inc",
+          "kind": "config",
+          "bytes": 9767,
+          "sha256": "a5d467afabd45054ff8dc760884c79764c32ea3a7fab1881e4e07b2396c16ce6"
+        },
+        "meld_audio_encoder": {
+          "path": "features_reconstructed_v2/formal/audio/runs_20261201/standard/encoder.npz",
+          "kind": "weights",
+          "bytes": 6380150,
+          "sha256": "1d24ac319a6e4408dc1e9bc030ec51028a02ece442fd6c99e513bfb5b4e11311"
+        },
+        "meld_audio_scaler_and_selector": {
+          "path": "features_reconstructed_v2/formal/audio/runs_20261201/standard_selector/selector_1611.npz",
+          "kind": "weights",
+          "bytes": 26558,
+          "sha256": "23f95604a7794c035c02daa77c6e93dbf7ee5ea3b93e66a12ed5c4f1acf69af9"
+        },
+        "meld_audio_standard_encoder_config": {
+          "path": "features_reconstructed_v2/formal/audio/runs_20261201/standard/encoder.json",
+          "kind": "config",
+          "bytes": 4058,
+          "sha256": "ed0d5a976b33c117b204f38448258548d2baf12f23a7d0cf8aad33c7ac72347a"
+        },
+        "meld_audio_standard_selector_config": {
+          "path": "features_reconstructed_v2/formal/audio/runs_20261201/standard_selector/selector_1611.json",
+          "kind": "config",
+          "bytes": 1020,
+          "sha256": "c4541532666711e8569100ff3ab2bbd203ea857ab6807d1c4b62f148560d0478"
+        },
+        "meld_audio_standard_log": {
+          "path": "features_reconstructed_v2/formal/audio/runs_20261201/standard/train.log",
+          "kind": "log",
+          "bytes": 5834,
+          "sha256": "1707ec76f419d92952c281ae2170676128e844d7903453bfa3cc7ca02b11fea7"
+        },
+        "meld_audio_selector_source": {
+          "path": "extractor_reconstruction_v2/formal/audio/fit_selector.py",
+          "kind": "source",
+          "bytes": 4837,
+          "sha256": "611ea85ab8ce98372f93cf0f03cf9245608212a63d7f35c3f70d67d12c82b2b3"
+        },
+        "meld_audio_training_source": {
+          "path": "extractor_reconstruction_v2/formal/audio/train_candidate.py",
+          "kind": "source",
+          "bytes": 8651,
+          "sha256": "ba906cd6e17caf7d4cdb78e1014df299cd2758c66d61ddebe5e1f91646960b90"
+        }
+      }
+    },
+    "IEMOCAP/visual": {
+      "freeze": "207c8c4",
+      "method": "C100 native Conv3D, face and head/shoulder context",
+      "shape": [
+        100
+      ],
+      "dtype": "float32",
+      "selected_extractor": {
+        "view": "C",
+        "role": "target speaker facial landmarks and head/shoulder context",
+        "resize_px": [
+          48,
+          48
+        ],
+        "channels": "RGB",
+        "fps": 8,
+        "window_frames": 16,
+        "window_stride": 8,
+        "native_model_sha256": "afc397c6bd91aaf7d72cb50d2eed12f438a2229c745899b2176cc6ad46e093b1",
+        "conv3d_channels": 128,
+        "conv3d_kernel": [
+          5,
+          5,
+          5
+        ],
+        "max_pool_kernel": [
+          3,
+          3,
+          3
+        ],
+        "max_pool_stride": [
+          3,
+          3,
+          3
+        ],
+        "readout": {
+          "layer": "post-ReLU penultimate fully connected activation",
+          "width": 100,
+          "dtype": "float32",
+          "utterance_aggregation": "mean over the valid native clip embeddings, float64 accumulation"
+        },
+        "checkpoint": {
+          "run": "confirmation_C100_20261201",
+          "seed": 20261201,
+          "epoch": 39,
+          "weights": "features_reconstructed_v2/iemocap_face_crop/runs/confirmation_C100_20261201/selected_weights.npz",
+          "weights_sha256": "de147c2c8f3fd095500f6b0037cbcee859122d5eded78257b471330d4f4ce472",
+          "receipt_sha256": "8ccfe8d47b190b15a57f6749e4fae2c677ff1b72ab268e624559a23bf4cd971e"
+        },
+        "preprocessing": {
+          "reference_sha256": "9fdf939cf0096f1a37ba34789c55bc7da46d89b09697be6b7edc980ada30cd01",
+          "ffmpeg_sha256": "e7e7fb30477f717e6f55f9180a70386c62677ef8a4d4d1a5d948f4098aa3eb99",
+          "face_pipeline_sha256": "4e62b1f3166a77ec6927c859dd2a3e57682b9ae0dcc9885b9d013f51b85ae6be",
+          "detector_sha256": "8f2383e4dd3cfbb4553ea8718107fc0423210dc964f9f4280604804ed2552fa4",
+          "opencv": "4.12.0",
+          "settings": {
+            "score_threshold": 0.6,
+            "nms_threshold": 0.3,
+            "detector_upscale": 2,
+            "maximum_gap_frames": 2,
+            "minimum_track_share": 0.55,
+            "minimum_short_track_score": 0.8,
+            "maximum_link_center_displacement_in_face_heights_per_frame": 0.44,
+            "maximum_link_scale_ratio": 1.65,
+            "maximum_link_roll_change_degrees": 28.0,
+            "minimum_eyes_over_box_width": 0.16,
+            "minimum_box_size_in_source_pixels": [
+              14,
+              18
+            ],
+            "maximum_roll_degrees": 43.0,
+            "minimum_continuous_track_direct_frames": 3,
+            "B_side_multiplier": 1.6,
+            "B_center_shift_in_face_heights": -0.05,
+            "C_side_multiplier": 2.55,
+            "C_center_shift_in_face_heights": 0.38
+          }
+        },
+        "record_contract": {
+          "row_keys": [
+            "dialogue_id",
+            "utterance_id",
+            "utterance_index"
+          ],
+          "missing": "Preserve utterance and time alignment with valid=false, a nonempty missing_reason, and a zero placeholder.",
+          "published_cmerc_denseface_interface_width": 342,
+          "consume_in_lyx": "Configure the visual input explicitly as 100 and preserve valid and missing_reason."
+        }
+      }
+    },
+    "MELD/visual": {
+      "freeze": "2fc72ca",
+      "method": "FER+ DenseNet-BC100 k12, native 342-D pooled embedding with frozen canonical speaker matching",
+      "shape": [
+        342
+      ],
+      "dtype": "float32",
+      "assets": {
+        "meld_visual_weights": {
+          "path": "features_reconstructed_v2/formal/meld/run_seed42/denseface_ferplus_frozen.npz",
+          "kind": "weights",
+          "bytes": 3350274,
+          "sha256": "6cd1876ef2bcc9872a5213dede6a6f077a42f74cf8039a6922f0aade5fad6c39"
+        },
+        "meld_visual_config": {
+          "path": "extractor_reconstruction_v2/formal/meld/train_config.json",
+          "kind": "config",
+          "bytes": 1626,
+          "sha256": "fa0dfcbdacbce3e9f04b402e4d1636c8ac70e4ae295dbc5a23a2d16752e452e6"
+        },
+        "meld_visual_training_receipt": {
+          "path": "extractor_reconstruction_v2/formal/meld/TRAINING_RECEIPT.json",
+          "kind": "training_receipt",
+          "bytes": 6227,
+          "sha256": "d48e7d04e0f90029adf2ceb8ea6e68c534b9c06115de172376385b11131c7ef1"
+        },
+        "meld_visual_history": {
+          "path": "extractor_reconstruction_v2/formal/meld/TRAINING_HISTORY.json",
+          "kind": "metrics",
+          "bytes": 122241,
+          "sha256": "13b3f63a65a5c719fd335f9f3cc142792ea7a45cb118772946688dcf97a6175f"
+        },
+        "meld_visual_last_checkpoint": {
+          "path": "features_reconstructed_v2/formal/meld/run_seed42/last_state.pt",
+          "kind": "checkpoint",
+          "bytes": 9773060,
+          "sha256": "040d6eabef51897b7e60dd0aebeae92edf9b58aa7a9a9dbe0545539d0a3df022"
+        },
+        "meld_visual_run_log": {
+          "path": "features_reconstructed_v2/formal/meld/run_seed42/train.log",
+          "kind": "log",
+          "bytes": 46516,
+          "sha256": "5eccd8c9224400b1e8a3ec3d6756aabff549b1c324ab4e510a987bd7cb6316cf"
+        },
+        "meld_visual_run_hashes": {
+          "path": "extractor_reconstruction_v2/formal/meld/RUN_ARTIFACT_SHA256.json",
+          "kind": "verification",
+          "bytes": 4788,
+          "sha256": "520d0143d4f6889294e27fd5b468f059eaf6433a9a536e541520612e6c277adc"
+        },
+        "meld_visual_raw_repeat": {
+          "path": "extractor_reconstruction_v2/formal/meld/FROZEN_VIDEO_SMOKE_RECEIPT.json",
+          "kind": "repeat_receipt",
+          "bytes": 9141,
+          "sha256": "737ae56951a6c04e233562e7aa3d545203fe0a65ee8992996a99f1ff88448b33"
+        },
+        "meld_visual_repeat_embeddings": {
+          "path": "features_reconstructed_v2/formal/meld/corrected_repeat1/features.npz",
+          "kind": "smoke_fixture",
+          "bytes": 38484,
+          "sha256": "d724e1143d9a44002e0e054f8fee897b10f220b6c1a1ec033e96baab6318ef79"
+        },
+        "meld_visual_encoder_source": {
+          "path": "extractor_reconstruction_v2/meld/denseface.py",
+          "kind": "source",
+          "bytes": 4328,
+          "sha256": "ce1127abb2d58d26e3b7966d0b8b14e5cbc6e9652525d48c309424cf89a1b54f"
+        },
+        "meld_visual_training_source": {
+          "path": "extractor_reconstruction_v2/formal/meld/train_ferplus.py",
+          "kind": "source",
+          "bytes": 11438,
+          "sha256": "170c8375b7047c5e8e6e396a772a08bbbd4664fd60b7d299a1911cec3e3d2458"
+        },
+        "meld_matcher_frozen_config": {
+          "path": "extractor_reconstruction_v2/formal/speaker/frozen_matching.json",
+          "kind": "matcher_config",
+          "bytes": 1111,
+          "sha256": "a41995247051d5ac5c9fe0a56ba891d3e81c5f0525fc8b06b4212933684728e8"
+        },
+        "meld_matcher_templates": {
+          "path": "features_reconstructed_v2/formal/speaker/run_02/identity_templates.npz",
+          "kind": "matcher_weights",
+          "bytes": 41224,
+          "sha256": "c37a4651d545b1d1680e8f8c57f89d896d0d14a16412eb4ae29ffe17dce4988b"
+        },
+        "meld_matcher_sface": {
+          "path": "features_reconstructed_v2/formal/speaker/assets/face_recognition_sface_2021dec.onnx",
+          "kind": "matcher_weights",
+          "bytes": 38696353,
+          "sha256": "0ba9fbfa01b5270c96627c4ef784da859931e02f04419c829e83484087c34e79"
+        },
+        "meld_matcher_yunet": {
+          "path": "features_reconstructed/assets/visual/face_detection_yunet_2023mar.onnx",
+          "kind": "matcher_weights",
+          "bytes": 232589,
+          "sha256": "8f2383e4dd3cfbb4553ea8718107fc0423210dc964f9f4280604804ed2552fa4"
+        },
+        "meld_matcher_audit": {
+          "path": "extractor_reconstruction_v2/formal/speaker/matching_audit.json",
+          "kind": "matcher_receipt",
+          "bytes": 82819,
+          "sha256": "5cec29097d5c096bc38c6e196a2e5ee0671c002abceee8a5505029e5041c12e1"
+        },
+        "meld_matcher_repeat_receipt": {
+          "path": "extractor_reconstruction_v2/formal/speaker/raw_repeat_receipt.json",
+          "kind": "matcher_receipt",
+          "bytes": 8870,
+          "sha256": "f72a7c0e006099a23f0a1876666a85059a0f95c0769b3759b2ca5cd62ae0b0bd"
+        },
+        "meld_matcher_protocol": {
+          "path": "extractor_reconstruction_v2/formal/speaker/protocol.json",
+          "kind": "config",
+          "bytes": 1742,
+          "sha256": "66267385a623cb938d0e97f8f207077d64a2b206f706bb6c575211a4761cb0b4"
+        },
+        "meld_matcher_source": {
+          "path": "extractor_reconstruction_v2/formal/speaker/matcher.py",
+          "kind": "source",
+          "bytes": 14920,
+          "sha256": "14a16e7b016967cd396a1e030c217429c41e60b267ecd8d9b03ee85f6df4839f"
+        },
+        "meld_matcher_inference": {
+          "path": "extractor_reconstruction_v2/formal/speaker/inference.py",
+          "kind": "source",
+          "bytes": 3868,
+          "sha256": "475698e82699cf37c41f7b7152410a93d4e48318859926756d59838d11f0b12c"
+        },
+        "ffmpeg": {
+          "path": "features_reconstructed/assets/visual/venv/lib/python3.10/site-packages/imageio_ffmpeg/binaries/ffmpeg-linux-x86_64-v7.0.2",
+          "kind": "engine",
+          "bytes": 79826272,
+          "sha256": "e7e7fb30477f717e6f55f9180a70386c62677ef8a4d4d1a5d948f4098aa3eb99"
+        }
+      }
+    }
+  },
+  "shards": {
+    "IEMOCAP/text/train": {
+      "path": "IEMOCAP/text/train.npz",
+      "sha256": "f4a105d648ee7680614cc2f9cacb4d952a3cb471a2913c645248bac075e66a18",
+      "receipt": "IEMOCAP/text/train.json",
+      "receipt_sha256": "b960ebc50707c5e72942337d03ae0e0df63e71e96357e5260a7a0965eb3c7034",
+      "shape": [
+        5163,
+        4,
+        1024
+      ],
+      "dtype": "float32",
+      "dialogues": 108,
+      "utterances": 5163,
+      "valid": 5163,
+      "missing_reasons": {},
+      "supervised_rows": 5112,
+      "row_input_hashes_sha256": "f967f7efcb764003e62b5139aa8820419ed24a07db08bce13d32091ce53c9ca2",
+      "missing_source_hashes": 0,
+      "repeat": {
+        "indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "bitwise_equal": true,
+        "max_absolute_error": 0.0,
+        "mode": "Independent FP32 rerun of the first complete padded batch"
+      },
+      "frozen_at": "2fc72ca",
+      "execution": {
+        "method": "frozen COSMIC-style Fairseq RoBERTa-Large",
+        "backend": "CPU",
+        "parameters_frozen": true,
+        "batch_size": 8,
+        "torch_threads": 4,
+        "checkpoint_sha256": "dbaaed147376439ae4e60ee4c93c0ee4567f00dc9a68b98df61e9681a58fe8bf",
+        "checkpoint_receipt_sha256": "aff2e991dd141c9e925762db5acaaf73d1e69c51a3a82c7aae800fd58154b36c",
+        "asset_manifest_sha256": "335149dd1a078ef4808faac3819754781fa99a85b597d15628570a37bff0df90",
+        "layers": [
+          24,
+          23,
+          22,
+          21
+        ],
+        "position": "BOS",
+        "max_positions": 512,
+        "trimmed_utterances": 0,
+        "forward_seconds": 563.4284322309541,
+        "frozen_preprocessing_source_sha256": "a85b58379c8eaca881007a2d980207b6962caa3f496cbe63a8f265d6e52b6e28",
+        "generation_code_sha256": "19c4dd923106205e5f21bf37ed9f9db9eee3c6dac604cf612a41099a07797f0c",
+        "python": "3.10.13",
+        "torch": "1.13.1+cu117",
+        "fairseq": "0.12.2",
+        "numpy": "1.26.4"
+      }
+    },
+    "IEMOCAP/audio/train": {
+      "path": "IEMOCAP/audio/train.npz",
+      "sha256": "7f8f5ae1cec5fb5c61d0dfbc7967aa1bea952e3ecdfec69d02ec3eafad4d4b81",
+      "receipt": "IEMOCAP/audio/train.json",
+      "receipt_sha256": "1608960ff0568f25d155c7bf0c54b5f9f668da99ba466e8bf03db34695e87f87",
+      "shape": [
+        5163,
+        1582
+      ],
+      "dtype": "float32",
+      "dialogues": 108,
+      "utterances": 5163,
+      "valid": 5163,
+      "missing_reasons": {},
+      "supervised_rows": 5112,
+      "row_input_hashes_sha256": "0e2e5513e1ac25bb467b31684e40866bf3c7d809d552eb0774c9958c84d33bd8",
+      "missing_source_hashes": 0,
+      "repeat": {
+        "indices": [
+          0,
+          2581,
+          5162
+        ],
+        "bitwise_equal": true,
+        "max_absolute_error": 0.0,
+        "mode": "fresh raw source re-extraction on fixed rows"
+      },
+      "frozen_at": "2fc72ca",
+      "execution": {
+        "host": "user23",
+        "device": "CPU",
+        "python": "3.10.20",
+        "numpy": "1.24.3",
+        "tensorflow": null,
+        "frontend_workers": 8,
+        "runtime_seconds": 145.596,
+        "freeze_manifest_sha256": "6e168a380edeed7d645be23f2d47c41e8fc9bf733837033d42183474548d077e",
+        "audio_frozen_repeat_sha256": "280565367a99a5ac1d8bfd6dea25c8661d6b87885a3e74f88a423378855f1661",
+        "profile": "is10",
+        "open_smile_executable_sha256": "17518da14793554b3a524f06340d4d7b79914d60d6aac261ea0d7175fe862b4e",
+        "open_smile_config_sha256": "797eb7c3b912540cb5f8f8d5963151a706a60c00b50de5706a77f1976b96e0f5",
+        "raw_field_sha256": "17a1b9e72fd0f3cef6119b41a4e7f3f7928adbe80d5b02ef4e28c2c9c297636c",
+        "ffmpeg_sha256": "e7e7fb30477f717e6f55f9180a70386c62677ef8a4d4d1a5d948f4098aa3eb99",
+        "weights_sha256": null,
+        "selector_sha256": null,
+        "raw_cache_reused": false,
+        "train_fitting_performed": false,
+        "test_labels_read": false,
+        "driver_sha256": "b9462b08443074767962ae41a93ae8682ca50e9b3b4b0d253c92db3d6356eeae"
+      }
+    },
+    "IEMOCAP/visual/train": {
+      "path": "IEMOCAP/visual/train.npz",
+      "sha256": "696ff2674887b4fd1dac5badecdd781b6c3669ca5bcd2dc7485805256a33c804",
+      "receipt": "IEMOCAP/visual/train.json",
+      "receipt_sha256": "2a79c08476d238d7d9134bf6c4e8db415497e2c03d75c769f2bd10e1cb5d7f2b",
+      "shape": [
+        5163,
+        100
+      ],
+      "dtype": "float32",
+      "dialogues": 108,
+      "utterances": 5163,
+      "valid": 4845,
+      "missing_reasons": {
+        "INSUFFICIENT_TARGET_TRACK_SUPPORT": 197,
+        "NO_ALIGNED_CONTIGUOUS_WINDOW": 42,
+        "AMBIGUOUS_PANEL_FACE_TRACKS": 76,
+        "NO_PLAUSIBLE_TARGET_FACE": 3
+      },
+      "supervised_rows": 5112,
+      "row_input_hashes_sha256": "511401c0cf3313616c6e0ddc2c72705b6e85e8adab70d6e30a076dd7a609c68e",
+      "missing_source_hashes": 0,
+      "repeat": {
+        "indices": [
+          0,
+          3,
+          751,
+          1457,
+          2004,
+          2191,
+          2914,
+          3659,
+          3715,
+          4412,
+          5062,
+          5162
+        ],
+        "bitwise_equal": true,
+        "max_absolute_error": 0.0,
+        "mode": "fresh raw FFmpeg/YuNet C100 replay with identical validity and reasons"
+      },
+      "frozen_at": "207c8c4",
+      "execution": {
+        "input": "rehash source video and signed view-C pixel cache",
+        "weights_sha256": "de147c2c8f3fd095500f6b0037cbcee859122d5eded78257b471330d4f4ce472",
+        "face_release_config_sha256": "90b18fbc36ce43af8247e0a19b3026cc35a814f9161983dd29b03aaa551f8b71",
+        "crop_cache_receipt_sha256": "4cce4bd84fc74b5af79fb76040ceccd4b17f344e28eecdd68e880bb8ff9ac5ea",
+        "workers": 12,
+        "torch": "1.13.1+cu117",
+        "numpy": "1.26.4",
+        "opencv": "4.12.0",
+        "elapsed_seconds": 154.63,
+        "invalid_reasons": {
+          "INSUFFICIENT_TARGET_TRACK_SUPPORT": 197,
+          "NO_ALIGNED_CONTIGUOUS_WINDOW": 42,
+          "AMBIGUOUS_PANEL_FACE_TRACKS": 76,
+          "NO_PLAUSIBLE_TARGET_FACE": 3
+        }
+      }
+    },
+    "IEMOCAP/text/validation": {
+      "path": "IEMOCAP/text/validation.npz",
+      "sha256": "852fc5c6449ced3286b08eaf6ad1414685ecbf82f289ff6dcb3823d960bf32d7",
+      "receipt": "IEMOCAP/text/validation.json",
+      "receipt_sha256": "5f8a0c792c8ce2f54288d950612b77dc0d4f57195d4b235d81b658f4a606feff",
+      "shape": [
+        647,
+        4,
+        1024
+      ],
+      "dtype": "float32",
+      "dialogues": 12,
+      "utterances": 647,
+      "valid": 647,
+      "missing_reasons": {},
+      "supervised_rows": 646,
+      "row_input_hashes_sha256": "fadc816af7cbdfdf97f62c9a2ab648415b85e2e769b4e967fa1a466613ae60fd",
+      "missing_source_hashes": 0,
+      "repeat": {
+        "indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "bitwise_equal": true,
+        "max_absolute_error": 0.0,
+        "mode": "Independent FP32 rerun of the first complete padded batch"
+      },
+      "frozen_at": "2fc72ca",
+      "execution": {
+        "method": "frozen COSMIC-style Fairseq RoBERTa-Large",
+        "backend": "CPU",
+        "parameters_frozen": true,
+        "batch_size": 8,
+        "torch_threads": 4,
+        "checkpoint_sha256": "dbaaed147376439ae4e60ee4c93c0ee4567f00dc9a68b98df61e9681a58fe8bf",
+        "checkpoint_receipt_sha256": "aff2e991dd141c9e925762db5acaaf73d1e69c51a3a82c7aae800fd58154b36c",
+        "asset_manifest_sha256": "335149dd1a078ef4808faac3819754781fa99a85b597d15628570a37bff0df90",
+        "layers": [
+          24,
+          23,
+          22,
+          21
+        ],
+        "position": "BOS",
+        "max_positions": 512,
+        "trimmed_utterances": 0,
+        "forward_seconds": 76.55693218600936,
+        "frozen_preprocessing_source_sha256": "a85b58379c8eaca881007a2d980207b6962caa3f496cbe63a8f265d6e52b6e28",
+        "generation_code_sha256": "19c4dd923106205e5f21bf37ed9f9db9eee3c6dac604cf612a41099a07797f0c",
+        "python": "3.10.13",
+        "torch": "1.13.1+cu117",
+        "fairseq": "0.12.2",
+        "numpy": "1.26.4"
+      }
+    },
+    "IEMOCAP/audio/validation": {
+      "path": "IEMOCAP/audio/validation.npz",
+      "sha256": "10909b23ad8cee6de75ea706bb15ba2d5bb6ea5e98914266c6fb4cf272affc04",
+      "receipt": "IEMOCAP/audio/validation.json",
+      "receipt_sha256": "0db510b9f927f06093ff0625644ff82c9369f6061ecf549758f3e49dccfb2eb3",
+      "shape": [
+        647,
+        1582
+      ],
+      "dtype": "float32",
+      "dialogues": 12,
+      "utterances": 647,
+      "valid": 647,
+      "missing_reasons": {},
+      "supervised_rows": 646,
+      "row_input_hashes_sha256": "ab6ee906920a2b64c8b27886002a67fc7f103687dcc7996ce07659acde4d06b0",
+      "missing_source_hashes": 0,
+      "repeat": {
+        "indices": [
+          0,
+          323,
+          646
+        ],
+        "bitwise_equal": true,
+        "max_absolute_error": 0.0,
+        "mode": "fresh raw source re-extraction on fixed rows"
+      },
+      "frozen_at": "2fc72ca",
+      "execution": {
+        "host": "user23",
+        "device": "CPU",
+        "python": "3.10.20",
+        "numpy": "1.24.3",
+        "tensorflow": null,
+        "frontend_workers": 8,
+        "runtime_seconds": 11.753,
+        "freeze_manifest_sha256": "6e168a380edeed7d645be23f2d47c41e8fc9bf733837033d42183474548d077e",
+        "audio_frozen_repeat_sha256": "280565367a99a5ac1d8bfd6dea25c8661d6b87885a3e74f88a423378855f1661",
+        "profile": "is10",
+        "open_smile_executable_sha256": "17518da14793554b3a524f06340d4d7b79914d60d6aac261ea0d7175fe862b4e",
+        "open_smile_config_sha256": "797eb7c3b912540cb5f8f8d5963151a706a60c00b50de5706a77f1976b96e0f5",
+        "raw_field_sha256": "17a1b9e72fd0f3cef6119b41a4e7f3f7928adbe80d5b02ef4e28c2c9c297636c",
+        "ffmpeg_sha256": "e7e7fb30477f717e6f55f9180a70386c62677ef8a4d4d1a5d948f4098aa3eb99",
+        "weights_sha256": null,
+        "selector_sha256": null,
+        "raw_cache_reused": false,
+        "train_fitting_performed": false,
+        "test_labels_read": false,
+        "driver_sha256": "b9462b08443074767962ae41a93ae8682ca50e9b3b4b0d253c92db3d6356eeae"
+      }
+    },
+    "IEMOCAP/visual/validation": {
+      "path": "IEMOCAP/visual/validation.npz",
+      "sha256": "2b47090e18dde8303d30a7733dfd4a018748513d051f30862b84301a4175f65b",
+      "receipt": "IEMOCAP/visual/validation.json",
+      "receipt_sha256": "8d27abd4f64c23fa47fac33dde30e8e79f5b00c7f93440b82ece6681036c9a30",
+      "shape": [
+        647,
+        100
+      ],
+      "dtype": "float32",
+      "dialogues": 12,
+      "utterances": 647,
+      "valid": 592,
+      "missing_reasons": {
+        "INSUFFICIENT_TARGET_TRACK_SUPPORT": 23,
+        "AMBIGUOUS_PANEL_FACE_TRACKS": 22,
+        "NO_ALIGNED_CONTIGUOUS_WINDOW": 10
+      },
+      "supervised_rows": 646,
+      "row_input_hashes_sha256": "31d4f7adfc3c8641f36270883539baa00831aac86fd02ff1f7a22953873c414f",
+      "missing_source_hashes": 0,
+      "repeat": {
+        "indices": [
+          0,
+          38,
+          95,
+          186,
+          188,
+          287,
+          343,
+          376,
+          464,
+          559,
+          645,
+          646
+        ],
+        "bitwise_equal": true,
+        "max_absolute_error": 0.0,
+        "mode": "fresh raw FFmpeg/YuNet C100 replay with identical validity and reasons"
+      },
+      "frozen_at": "207c8c4",
+      "execution": {
+        "input": "rehash source video and signed view-C pixel cache",
+        "weights_sha256": "de147c2c8f3fd095500f6b0037cbcee859122d5eded78257b471330d4f4ce472",
+        "face_release_config_sha256": "90b18fbc36ce43af8247e0a19b3026cc35a814f9161983dd29b03aaa551f8b71",
+        "crop_cache_receipt_sha256": "4cce4bd84fc74b5af79fb76040ceccd4b17f344e28eecdd68e880bb8ff9ac5ea",
+        "workers": 12,
+        "torch": "1.13.1+cu117",
+        "numpy": "1.26.4",
+        "opencv": "4.12.0",
+        "elapsed_seconds": 31.61,
+        "invalid_reasons": {
+          "INSUFFICIENT_TARGET_TRACK_SUPPORT": 23,
+          "AMBIGUOUS_PANEL_FACE_TRACKS": 22,
+          "NO_ALIGNED_CONTIGUOUS_WINDOW": 10
+        }
+      }
+    },
+    "IEMOCAP/text/test": {
+      "path": "IEMOCAP/text/test.npz",
+      "sha256": "d371564e1382c648c1ea170540f1efbe9806f4686df0d5e965af1cf3505c5ce0",
+      "receipt": "IEMOCAP/text/test.json",
+      "receipt_sha256": "4c3626172165672a0a019518fa19c67fa22b025cda6ab89101e95b96ced3fad5",
+      "shape": [
+        1623,
+        4,
+        1024
+      ],
+      "dtype": "float32",
+      "dialogues": 31,
+      "utterances": 1623,
+      "valid": 1623,
+      "missing_reasons": {},
+      "supervised_rows": 0,
+      "row_input_hashes_sha256": "fe0c7f6de72341c9b5220bab2e7457cea02e51f7eca74aaff21d13259ee327b7",
+      "missing_source_hashes": 0,
+      "repeat": {
+        "indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "bitwise_equal": true,
+        "max_absolute_error": 0.0,
+        "mode": "Independent FP32 rerun of the first complete padded batch"
+      },
+      "frozen_at": "2fc72ca",
+      "execution": {
+        "method": "frozen COSMIC-style Fairseq RoBERTa-Large",
+        "backend": "CPU",
+        "parameters_frozen": true,
+        "batch_size": 8,
+        "torch_threads": 4,
+        "checkpoint_sha256": "dbaaed147376439ae4e60ee4c93c0ee4567f00dc9a68b98df61e9681a58fe8bf",
+        "checkpoint_receipt_sha256": "aff2e991dd141c9e925762db5acaaf73d1e69c51a3a82c7aae800fd58154b36c",
+        "asset_manifest_sha256": "335149dd1a078ef4808faac3819754781fa99a85b597d15628570a37bff0df90",
+        "layers": [
+          24,
+          23,
+          22,
+          21
+        ],
+        "position": "BOS",
+        "max_positions": 512,
+        "trimmed_utterances": 0,
+        "forward_seconds": 185.21588067198172,
+        "frozen_preprocessing_source_sha256": "a85b58379c8eaca881007a2d980207b6962caa3f496cbe63a8f265d6e52b6e28",
+        "generation_code_sha256": "19c4dd923106205e5f21bf37ed9f9db9eee3c6dac604cf612a41099a07797f0c",
+        "python": "3.10.13",
+        "torch": "1.13.1+cu117",
+        "fairseq": "0.12.2",
+        "numpy": "1.26.4"
+      }
+    },
+    "IEMOCAP/audio/test": {
+      "path": "IEMOCAP/audio/test.npz",
+      "sha256": "b14a4e38b9ad14605492349cbe6d135d82ecae747fb6f5daa691faf22bef4494",
+      "receipt": "IEMOCAP/audio/test.json",
+      "receipt_sha256": "de5ac4deeea9a689799f62ff0104b61bbb1b1746ab553d112ae53bdbaa5382c0",
+      "shape": [
+        1623,
+        1582
+      ],
+      "dtype": "float32",
+      "dialogues": 31,
+      "utterances": 1623,
+      "valid": 1623,
+      "missing_reasons": {},
+      "supervised_rows": 0,
+      "row_input_hashes_sha256": "aa52732f8c6d90ace4c14bac5d37dba7cad91f97cf70ca40931ccf111639cacf",
+      "missing_source_hashes": 0,
+      "repeat": {
+        "indices": [
+          0,
+          811,
+          1622
+        ],
+        "bitwise_equal": true,
+        "max_absolute_error": 0.0,
+        "mode": "fresh raw source re-extraction on fixed rows"
+      },
+      "frozen_at": "2fc72ca",
+      "execution": {
+        "host": "user23",
+        "device": "CPU",
+        "python": "3.10.20",
+        "numpy": "1.24.3",
+        "tensorflow": null,
+        "frontend_workers": 8,
+        "runtime_seconds": 33.16,
+        "freeze_manifest_sha256": "6e168a380edeed7d645be23f2d47c41e8fc9bf733837033d42183474548d077e",
+        "audio_frozen_repeat_sha256": "280565367a99a5ac1d8bfd6dea25c8661d6b87885a3e74f88a423378855f1661",
+        "profile": "is10",
+        "open_smile_executable_sha256": "17518da14793554b3a524f06340d4d7b79914d60d6aac261ea0d7175fe862b4e",
+        "open_smile_config_sha256": "797eb7c3b912540cb5f8f8d5963151a706a60c00b50de5706a77f1976b96e0f5",
+        "raw_field_sha256": "17a1b9e72fd0f3cef6119b41a4e7f3f7928adbe80d5b02ef4e28c2c9c297636c",
+        "ffmpeg_sha256": "e7e7fb30477f717e6f55f9180a70386c62677ef8a4d4d1a5d948f4098aa3eb99",
+        "weights_sha256": null,
+        "selector_sha256": null,
+        "raw_cache_reused": false,
+        "train_fitting_performed": false,
+        "test_labels_read": false,
+        "driver_sha256": "b9462b08443074767962ae41a93ae8682ca50e9b3b4b0d253c92db3d6356eeae"
+      }
+    },
+    "IEMOCAP/visual/test": {
+      "path": "IEMOCAP/visual/test.npz",
+      "sha256": "aa8a6412bea71ea185e04c6f11e3f817b4102f9ea37c1279990696a791376d7d",
+      "receipt": "IEMOCAP/visual/test.json",
+      "receipt_sha256": "3065b1ae270b850435845ce14751b4bf04dd5ed3056e8c2b55e38fbd0c7df888",
+      "shape": [
+        1623,
+        100
+      ],
+      "dtype": "float32",
+      "dialogues": 31,
+      "utterances": 1623,
+      "valid": 1441,
+      "missing_reasons": {
+        "AMBIGUOUS_PANEL_FACE_TRACKS": 19,
+        "INSUFFICIENT_TARGET_TRACK_SUPPORT": 42,
+        "NO_ALIGNED_CONTIGUOUS_WINDOW": 18,
+        "NO_PLAUSIBLE_TARGET_FACE": 1,
+        "PANEL_GEOMETRY_UNVERIFIED": 102
+      },
+      "supervised_rows": 0,
+      "row_input_hashes_sha256": "f600cb13a41e20804f80c4194e2efbaf33b2715db3946df589ba1da85ae58350",
+      "missing_source_hashes": 0,
+      "repeat": {
+        "indices": [
+          0,
+          5,
+          222,
+          443,
+          659,
+          712,
+          924,
+          1133,
+          1150,
+          1365,
+          1579,
+          1622
+        ],
+        "bitwise_equal": true,
+        "max_absolute_error": 0.0,
+        "mode": "fresh raw FFmpeg/YuNet C100 replay with identical validity and reasons"
+      },
+      "frozen_at": "207c8c4",
+      "execution": {
+        "input": "fresh raw video",
+        "weights_sha256": "de147c2c8f3fd095500f6b0037cbcee859122d5eded78257b471330d4f4ce472",
+        "face_release_config_sha256": "90b18fbc36ce43af8247e0a19b3026cc35a814f9161983dd29b03aaa551f8b71",
+        "crop_cache_receipt_sha256": null,
+        "workers": 28,
+        "torch": "1.13.1+cu117",
+        "numpy": "1.26.4",
+        "opencv": "4.12.0",
+        "elapsed_seconds": 248.3,
+        "invalid_reasons": {
+          "AMBIGUOUS_PANEL_FACE_TRACKS": 19,
+          "INSUFFICIENT_TARGET_TRACK_SUPPORT": 42,
+          "NO_ALIGNED_CONTIGUOUS_WINDOW": 18,
+          "NO_PLAUSIBLE_TARGET_FACE": 1,
+          "PANEL_GEOMETRY_UNVERIFIED": 102
+        }
+      }
+    },
+    "MELD/text/train": {
+      "path": "MELD/text/train.npz",
+      "sha256": "5bd8cba99bef34e677dfc56eae031d7c280f8806c4b2ce0df6096d6072532554",
+      "receipt": "MELD/text/train.json",
+      "receipt_sha256": "9b1d7a6436ec1a33516f5c686cea1525904f67aab7cf4629264d86f2a40b6f80",
+      "shape": [
+        9989,
+        4,
+        1024
+      ],
+      "dtype": "float32",
+      "dialogues": 1038,
+      "utterances": 9989,
+      "valid": 9989,
+      "missing_reasons": {},
+      "supervised_rows": 9989,
+      "row_input_hashes_sha256": "13773b69d18f6007c75e737d45c796d7edc031def8c455827ec19cd932ecd31f",
+      "missing_source_hashes": 0,
+      "repeat": {
+        "indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "bitwise_equal": true,
+        "max_absolute_error": 0.0,
+        "mode": "Independent FP32 rerun of the first complete padded batch"
+      },
+      "frozen_at": "2fc72ca",
+      "execution": {
+        "method": "frozen COSMIC-style Fairseq RoBERTa-Large",
+        "backend": "CPU",
+        "parameters_frozen": true,
+        "batch_size": 8,
+        "torch_threads": 4,
+        "checkpoint_sha256": "3b71c63d0e15e40d2fc4b813958928868d50e1201e802fc8d98a4d810db83349",
+        "checkpoint_receipt_sha256": "7a77cb68e29cb5199116b99459696d9d025cf2ab18403784b4fb600be6397b09",
+        "asset_manifest_sha256": "335149dd1a078ef4808faac3819754781fa99a85b597d15628570a37bff0df90",
+        "layers": [
+          24,
+          23,
+          22,
+          21
+        ],
+        "position": "BOS",
+        "max_positions": 512,
+        "trimmed_utterances": 0,
+        "forward_seconds": 900.3781140550273,
+        "frozen_preprocessing_source_sha256": "a85b58379c8eaca881007a2d980207b6962caa3f496cbe63a8f265d6e52b6e28",
+        "generation_code_sha256": "19c4dd923106205e5f21bf37ed9f9db9eee3c6dac604cf612a41099a07797f0c",
+        "python": "3.10.13",
+        "torch": "1.13.1+cu117",
+        "fairseq": "0.12.2",
+        "numpy": "1.26.4"
+      }
+    },
+    "MELD/audio/train": {
+      "path": "MELD/audio/train.npz",
+      "sha256": "0d8c5de96bc8a18dee5ea69416bf8345ffded12f9c3e9db899c5711f9b2ce82c",
+      "receipt": "MELD/audio/train.json",
+      "receipt_sha256": "269bb12b674dee901d0273869ad10f6b4d529a08594d8015f734ffe7e5725353",
+      "shape": [
+        9989,
+        300
+      ],
+      "dtype": "float32",
+      "dialogues": 1038,
+      "utterances": 9989,
+      "valid": 9988,
+      "missing_reasons": {
+        "missing_audio_source": 1
+      },
+      "supervised_rows": 9989,
+      "row_input_hashes_sha256": "eaf5c904e31afefcc4113be2136391411e53c789a2d63118c11a6d39697390be",
+      "missing_source_hashes": 1,
+      "repeat": {
+        "indices": [
+          0,
+          4994,
+          9988
+        ],
+        "bitwise_equal": true,
+        "max_absolute_error": 0.0,
+        "mode": "fresh raw source re-extraction on fixed rows and bitwise repeat of the entire contextual BiGRU forward"
+      },
+      "frozen_at": "2fc72ca",
+      "execution": {
+        "host": "user23",
+        "device": "CPU",
+        "python": "3.10.20",
+        "numpy": "1.24.3",
+        "tensorflow": "2.14.0",
+        "frontend_workers": 8,
+        "runtime_seconds": 302.847,
+        "freeze_manifest_sha256": "6e168a380edeed7d645be23f2d47c41e8fc9bf733837033d42183474548d077e",
+        "audio_frozen_repeat_sha256": "280565367a99a5ac1d8bfd6dea25c8661d6b87885a3e74f88a423378855f1661",
+        "profile": "compare",
+        "open_smile_executable_sha256": "17518da14793554b3a524f06340d4d7b79914d60d6aac261ea0d7175fe862b4e",
+        "open_smile_config_sha256": "c3550ca81e7d7c32194e05b61c9a36427b302832e29cc894cc24706c44de51f2",
+        "raw_field_sha256": "a34ab231ba418263fe385d9cf18aa2d5ef2227a4a55a3e8e761debe319a9c3bb",
+        "ffmpeg_sha256": "e7e7fb30477f717e6f55f9180a70386c62677ef8a4d4d1a5d948f4098aa3eb99",
+        "weights_sha256": "1d24ac319a6e4408dc1e9bc030ec51028a02ece442fd6c99e513bfb5b4e11311",
+        "selector_sha256": "23f95604a7794c035c02daa77c6e93dbf7ee5ea3b93e66a12ed5c4f1acf69af9",
+        "raw_cache_reused": false,
+        "train_fitting_performed": false,
+        "test_labels_read": false,
+        "driver_sha256": "b9462b08443074767962ae41a93ae8682ca50e9b3b4b0d253c92db3d6356eeae"
+      }
+    },
+    "MELD/visual/train": {
+      "path": "MELD/visual/train.npz",
+      "sha256": "720e62498c7b8b7608f4d3afc447ba93922c894157d7c3b337b0e34b2537d28d",
+      "receipt": "MELD/visual/train.json",
+      "receipt_sha256": "c089bfdf935b6626e876117123aedbb063598061ccbfe3adeedac693619a02e1",
+      "shape": [
+        9989,
+        342
+      ],
+      "dtype": "float32",
+      "dialogues": 1038,
+      "utterances": 9989,
+      "valid": 4012,
+      "missing_reasons": {
+        "CANONICAL_ROLE_WITHOUT_TRAIN_IDENTITIES": 1683,
+        "NO_VERIFIED_SPEAKER_SHOT": 3899,
+        "NO_STABLE_FACE": 394,
+        "MISSING_OR_EMPTY_VIDEO": 1
+      },
+      "supervised_rows": 9989,
+      "row_input_hashes_sha256": "eaf5c904e31afefcc4113be2136391411e53c789a2d63118c11a6d39697390be",
+      "missing_source_hashes": 1,
+      "repeat": {
+        "indices": [
+          0,
+          1,
+          1946,
+          2015,
+          3988,
+          4004,
+          5952,
+          6071,
+          7979,
+          7995,
+          9987,
+          9988
+        ],
+        "bitwise_equal": true,
+        "max_absolute_error": 0.0,
+        "mode": "independent frozen raw clip decoding, speaker tracking and grayscale crop replay; second CPU DenseFace forward with unchanged frame-batch boundaries"
+      },
+      "frozen_at": "2fc72ca",
+      "execution": {
+        "implementation": "frozen actor-aware matcher and DenseFace-BC100 k12",
+        "device": "CPU",
+        "numpy": "1.26.4",
+        "torch": "1.13.1+cu117",
+        "raw_matcher_receipt_sha256": "6acc330e4cac1a24d383bd441e13874cebdf668db11e903cd2dccc10985e6f0a",
+        "raw_elapsed_seconds": 8.048056419938803,
+        "embedding_elapsed_seconds": 133.65015608503018,
+        "frozen_assets": {
+          "meld_visual_weights": "6cd1876ef2bcc9872a5213dede6a6f077a42f74cf8039a6922f0aade5fad6c39",
+          "meld_visual_config": "fa0dfcbdacbce3e9f04b402e4d1636c8ac70e4ae295dbc5a23a2d16752e452e6",
+          "meld_visual_encoder_source": "ce1127abb2d58d26e3b7966d0b8b14e5cbc6e9652525d48c309424cf89a1b54f",
+          "meld_matcher_frozen_config": "a41995247051d5ac5c9fe0a56ba891d3e81c5f0525fc8b06b4212933684728e8",
+          "meld_matcher_templates": "c37a4651d545b1d1680e8f8c57f89d896d0d14a16412eb4ae29ffe17dce4988b",
+          "meld_matcher_sface": "0ba9fbfa01b5270c96627c4ef784da859931e02f04419c829e83484087c34e79",
+          "meld_matcher_yunet": "8f2383e4dd3cfbb4553ea8718107fc0423210dc964f9f4280604804ed2552fa4",
+          "meld_matcher_source": "14a16e7b016967cd396a1e030c217429c41e60b267ecd8d9b03ee85f6df4839f",
+          "meld_matcher_protocol": "66267385a623cb938d0e97f8f207077d64a2b206f706bb6c575211a4761cb0b4",
+          "meld_matcher_inference": "475698e82699cf37c41f7b7152410a93d4e48318859926756d59838d11f0b12c"
+        },
+        "frozen_embedding_helper_sha256": "7584d65d9eb4cfb9fe684923b9295466ab59ca9b5525995c529d20b67ba53800",
+        "encoder_adapter_sha256": "3720341e8a69de2620324820a4de128f98027465bfe7db9f3410d2ee3555eb62",
+        "input_frames": 79262,
+        "frame_batch_size": 16
+      }
+    },
+    "MELD/text/validation": {
+      "path": "MELD/text/validation.npz",
+      "sha256": "2251c6a5bb709874629c81354496d437fde3c28ef319da897c9f1ad3b05815d2",
+      "receipt": "MELD/text/validation.json",
+      "receipt_sha256": "06b7f998853cd2b60e01dfd1fbb7da40f25c90eff15f77b84cd145ac060f57a3",
+      "shape": [
+        1109,
+        4,
+        1024
+      ],
+      "dtype": "float32",
+      "dialogues": 114,
+      "utterances": 1109,
+      "valid": 1109,
+      "missing_reasons": {},
+      "supervised_rows": 1109,
+      "row_input_hashes_sha256": "b0e5e0611fd46f1c0b99726e705934f7348353a2dd0924cc3039c14f5a75c159",
+      "missing_source_hashes": 0,
+      "repeat": {
+        "indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "bitwise_equal": true,
+        "max_absolute_error": 0.0,
+        "mode": "Independent FP32 rerun of the first complete padded batch"
+      },
+      "frozen_at": "2fc72ca",
+      "execution": {
+        "method": "frozen COSMIC-style Fairseq RoBERTa-Large",
+        "backend": "CPU",
+        "parameters_frozen": true,
+        "batch_size": 8,
+        "torch_threads": 4,
+        "checkpoint_sha256": "3b71c63d0e15e40d2fc4b813958928868d50e1201e802fc8d98a4d810db83349",
+        "checkpoint_receipt_sha256": "7a77cb68e29cb5199116b99459696d9d025cf2ab18403784b4fb600be6397b09",
+        "asset_manifest_sha256": "335149dd1a078ef4808faac3819754781fa99a85b597d15628570a37bff0df90",
+        "layers": [
+          24,
+          23,
+          22,
+          21
+        ],
+        "position": "BOS",
+        "max_positions": 512,
+        "trimmed_utterances": 0,
+        "forward_seconds": 58.7416317780735,
+        "frozen_preprocessing_source_sha256": "a85b58379c8eaca881007a2d980207b6962caa3f496cbe63a8f265d6e52b6e28",
+        "generation_code_sha256": "19c4dd923106205e5f21bf37ed9f9db9eee3c6dac604cf612a41099a07797f0c",
+        "python": "3.10.13",
+        "torch": "1.13.1+cu117",
+        "fairseq": "0.12.2",
+        "numpy": "1.26.4"
+      }
+    },
+    "MELD/audio/validation": {
+      "path": "MELD/audio/validation.npz",
+      "sha256": "330929045bf895e15247731cf44b5f30945411d1c2f82703b63666d712a6a08c",
+      "receipt": "MELD/audio/validation.json",
+      "receipt_sha256": "d6c65f9efa6c5a4ae736b763125a5e35f757b3dfb3bacd41a2740ba101da9d98",
+      "shape": [
+        1109,
+        300
+      ],
+      "dtype": "float32",
+      "dialogues": 114,
+      "utterances": 1109,
+      "valid": 1108,
+      "missing_reasons": {
+        "missing_audio_source": 1
+      },
+      "supervised_rows": 1109,
+      "row_input_hashes_sha256": "9c0b99bc36a89e06d373e2a13b3bbd2de37f628d0482e56dd1aa17943dbecd3c",
+      "missing_source_hashes": 1,
+      "repeat": {
+        "indices": [
+          0,
+          554,
+          1108
+        ],
+        "bitwise_equal": true,
+        "max_absolute_error": 0.0,
+        "mode": "fresh raw source re-extraction on fixed rows and bitwise repeat of the entire contextual BiGRU forward"
+      },
+      "frozen_at": "2fc72ca",
+      "execution": {
+        "host": "user23",
+        "device": "CPU",
+        "python": "3.10.20",
+        "numpy": "1.24.3",
+        "tensorflow": "2.14.0",
+        "frontend_workers": 8,
+        "runtime_seconds": 27.012,
+        "freeze_manifest_sha256": "6e168a380edeed7d645be23f2d47c41e8fc9bf733837033d42183474548d077e",
+        "audio_frozen_repeat_sha256": "280565367a99a5ac1d8bfd6dea25c8661d6b87885a3e74f88a423378855f1661",
+        "profile": "compare",
+        "open_smile_executable_sha256": "17518da14793554b3a524f06340d4d7b79914d60d6aac261ea0d7175fe862b4e",
+        "open_smile_config_sha256": "c3550ca81e7d7c32194e05b61c9a36427b302832e29cc894cc24706c44de51f2",
+        "raw_field_sha256": "a34ab231ba418263fe385d9cf18aa2d5ef2227a4a55a3e8e761debe319a9c3bb",
+        "ffmpeg_sha256": "e7e7fb30477f717e6f55f9180a70386c62677ef8a4d4d1a5d948f4098aa3eb99",
+        "weights_sha256": "1d24ac319a6e4408dc1e9bc030ec51028a02ece442fd6c99e513bfb5b4e11311",
+        "selector_sha256": "23f95604a7794c035c02daa77c6e93dbf7ee5ea3b93e66a12ed5c4f1acf69af9",
+        "raw_cache_reused": false,
+        "train_fitting_performed": false,
+        "test_labels_read": false,
+        "driver_sha256": "b9462b08443074767962ae41a93ae8682ca50e9b3b4b0d253c92db3d6356eeae"
+      }
+    },
+    "MELD/visual/validation": {
+      "path": "MELD/visual/validation.npz",
+      "sha256": "00e3eb366c03a84d268cdf7ebba8f1f8d88cc8ce45fd7447704abab660de03f5",
+      "receipt": "MELD/visual/validation.json",
+      "receipt_sha256": "ac32f64eb4f936ed21e96f3a472179f095a6bda4fc26cb4dd525e7bd46724abf",
+      "shape": [
+        1109,
+        342
+      ],
+      "dtype": "float32",
+      "dialogues": 114,
+      "utterances": 1109,
+      "valid": 445,
+      "missing_reasons": {
+        "NO_VERIFIED_SPEAKER_SHOT": 452,
+        "CANONICAL_ROLE_WITHOUT_TRAIN_IDENTITIES": 156,
+        "NO_STABLE_FACE": 55,
+        "MISSING_OR_EMPTY_VIDEO": 1
+      },
+      "supervised_rows": 1109,
+      "row_input_hashes_sha256": "9c0b99bc36a89e06d373e2a13b3bbd2de37f628d0482e56dd1aa17943dbecd3c",
+      "missing_source_hashes": 1,
+      "repeat": {
+        "indices": [
+          0,
+          4,
+          206,
+          233,
+          434,
+          446,
+          630,
+          715,
+          883,
+          887,
+          1107,
+          1108
+        ],
+        "bitwise_equal": true,
+        "max_absolute_error": 0.0,
+        "mode": "independent frozen raw clip decoding, speaker tracking and grayscale crop replay; second CPU DenseFace forward with unchanged frame-batch boundaries"
+      },
+      "frozen_at": "2fc72ca",
+      "execution": {
+        "implementation": "frozen actor-aware matcher and DenseFace-BC100 k12",
+        "device": "CPU",
+        "numpy": "1.26.4",
+        "torch": "1.13.1+cu117",
+        "raw_matcher_receipt_sha256": "eed455812fffcbc7c141d1ab570e1dd26a8d872df73cd2b66e53b1cdcc4d4713",
+        "raw_elapsed_seconds": 126.67084948101547,
+        "embedding_elapsed_seconds": 35.69283331290353,
+        "frozen_assets": {
+          "meld_visual_weights": "6cd1876ef2bcc9872a5213dede6a6f077a42f74cf8039a6922f0aade5fad6c39",
+          "meld_visual_config": "fa0dfcbdacbce3e9f04b402e4d1636c8ac70e4ae295dbc5a23a2d16752e452e6",
+          "meld_visual_encoder_source": "ce1127abb2d58d26e3b7966d0b8b14e5cbc6e9652525d48c309424cf89a1b54f",
+          "meld_matcher_frozen_config": "a41995247051d5ac5c9fe0a56ba891d3e81c5f0525fc8b06b4212933684728e8",
+          "meld_matcher_templates": "c37a4651d545b1d1680e8f8c57f89d896d0d14a16412eb4ae29ffe17dce4988b",
+          "meld_matcher_sface": "0ba9fbfa01b5270c96627c4ef784da859931e02f04419c829e83484087c34e79",
+          "meld_matcher_yunet": "8f2383e4dd3cfbb4553ea8718107fc0423210dc964f9f4280604804ed2552fa4",
+          "meld_matcher_source": "14a16e7b016967cd396a1e030c217429c41e60b267ecd8d9b03ee85f6df4839f",
+          "meld_matcher_protocol": "66267385a623cb938d0e97f8f207077d64a2b206f706bb6c575211a4761cb0b4",
+          "meld_matcher_inference": "475698e82699cf37c41f7b7152410a93d4e48318859926756d59838d11f0b12c"
+        },
+        "frozen_embedding_helper_sha256": "7584d65d9eb4cfb9fe684923b9295466ab59ca9b5525995c529d20b67ba53800",
+        "encoder_adapter_sha256": "3720341e8a69de2620324820a4de128f98027465bfe7db9f3410d2ee3555eb62",
+        "input_frames": 9147,
+        "frame_batch_size": 16
+      }
+    },
+    "MELD/text/test": {
+      "path": "MELD/text/test.npz",
+      "sha256": "e3ae5b84d1168471a8a537e7fc60c87837a0590e630bd76e211fc1da1fa166ac",
+      "receipt": "MELD/text/test.json",
+      "receipt_sha256": "cbc85f41f274763cafed5284d38991442caff31f6dafc7548cec3865374c5f4c",
+      "shape": [
+        2610,
+        4,
+        1024
+      ],
+      "dtype": "float32",
+      "dialogues": 280,
+      "utterances": 2610,
+      "valid": 2610,
+      "missing_reasons": {},
+      "supervised_rows": 0,
+      "row_input_hashes_sha256": "faa9ae3ce4e65e8467791d24a65f76b06b3fbcdc7f8170b936d9d0cbf1322b28",
+      "missing_source_hashes": 0,
+      "repeat": {
+        "indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "bitwise_equal": true,
+        "max_absolute_error": 0.0,
+        "mode": "Independent FP32 rerun of the first complete padded batch"
+      },
+      "frozen_at": "2fc72ca",
+      "execution": {
+        "method": "frozen COSMIC-style Fairseq RoBERTa-Large",
+        "backend": "CPU",
+        "parameters_frozen": true,
+        "batch_size": 8,
+        "torch_threads": 4,
+        "checkpoint_sha256": "3b71c63d0e15e40d2fc4b813958928868d50e1201e802fc8d98a4d810db83349",
+        "checkpoint_receipt_sha256": "7a77cb68e29cb5199116b99459696d9d025cf2ab18403784b4fb600be6397b09",
+        "asset_manifest_sha256": "335149dd1a078ef4808faac3819754781fa99a85b597d15628570a37bff0df90",
+        "layers": [
+          24,
+          23,
+          22,
+          21
+        ],
+        "position": "BOS",
+        "max_positions": 512,
+        "trimmed_utterances": 0,
+        "forward_seconds": 136.05118278204463,
+        "frozen_preprocessing_source_sha256": "a85b58379c8eaca881007a2d980207b6962caa3f496cbe63a8f265d6e52b6e28",
+        "generation_code_sha256": "19c4dd923106205e5f21bf37ed9f9db9eee3c6dac604cf612a41099a07797f0c",
+        "python": "3.10.13",
+        "torch": "1.13.1+cu117",
+        "fairseq": "0.12.2",
+        "numpy": "1.26.4"
+      }
+    },
+    "MELD/audio/test": {
+      "path": "MELD/audio/test.npz",
+      "sha256": "20b034aab9a3164c323c994ea8898296dad6c794407ae5d518a9720204bfdaef",
+      "receipt": "MELD/audio/test.json",
+      "receipt_sha256": "0b3b071e4e7292325c59d75a13fea7bd68f72bdf3995dc72b47c7fc538211a8a",
+      "shape": [
+        2610,
+        300
+      ],
+      "dtype": "float32",
+      "dialogues": 280,
+      "utterances": 2610,
+      "valid": 2610,
+      "missing_reasons": {},
+      "supervised_rows": 0,
+      "row_input_hashes_sha256": "90eaa9b8bafe4c4506ca452f3e025a2c3c9ff01100de16892f22c0673101e90e",
+      "missing_source_hashes": 0,
+      "repeat": {
+        "indices": [
+          0,
+          1305,
+          2609
+        ],
+        "bitwise_equal": true,
+        "max_absolute_error": 0.0,
+        "mode": "fresh raw source re-extraction on fixed rows and bitwise repeat of the entire contextual BiGRU forward"
+      },
+      "frozen_at": "2fc72ca",
+      "execution": {
+        "host": "user23",
+        "device": "CPU",
+        "python": "3.10.20",
+        "numpy": "1.24.3",
+        "tensorflow": "2.14.0",
+        "frontend_workers": 8,
+        "runtime_seconds": 67.939,
+        "freeze_manifest_sha256": "6e168a380edeed7d645be23f2d47c41e8fc9bf733837033d42183474548d077e",
+        "audio_frozen_repeat_sha256": "280565367a99a5ac1d8bfd6dea25c8661d6b87885a3e74f88a423378855f1661",
+        "profile": "compare",
+        "open_smile_executable_sha256": "17518da14793554b3a524f06340d4d7b79914d60d6aac261ea0d7175fe862b4e",
+        "open_smile_config_sha256": "c3550ca81e7d7c32194e05b61c9a36427b302832e29cc894cc24706c44de51f2",
+        "raw_field_sha256": "a34ab231ba418263fe385d9cf18aa2d5ef2227a4a55a3e8e761debe319a9c3bb",
+        "ffmpeg_sha256": "e7e7fb30477f717e6f55f9180a70386c62677ef8a4d4d1a5d948f4098aa3eb99",
+        "weights_sha256": "1d24ac319a6e4408dc1e9bc030ec51028a02ece442fd6c99e513bfb5b4e11311",
+        "selector_sha256": "23f95604a7794c035c02daa77c6e93dbf7ee5ea3b93e66a12ed5c4f1acf69af9",
+        "raw_cache_reused": false,
+        "train_fitting_performed": false,
+        "test_labels_read": false,
+        "driver_sha256": "b9462b08443074767962ae41a93ae8682ca50e9b3b4b0d253c92db3d6356eeae"
+      }
+    },
+    "MELD/visual/test": {
+      "path": "MELD/visual/test.npz",
+      "sha256": "8665e99806d612fd850e68ba3a646f6a61953095d91f758c8d0b96a7c9f38cbe",
+      "receipt": "MELD/visual/test.json",
+      "receipt_sha256": "64cb3ba66da129d7f3e8d40e7eaebc3cc05bfc3315673bdac3af19d75b867730",
+      "shape": [
+        2610,
+        342
+      ],
+      "dtype": "float32",
+      "dialogues": 280,
+      "utterances": 2610,
+      "valid": 1034,
+      "missing_reasons": {
+        "CANONICAL_ROLE_WITHOUT_TRAIN_IDENTITIES": 454,
+        "NO_VERIFIED_SPEAKER_SHOT": 978,
+        "NO_STABLE_FACE": 144
+      },
+      "supervised_rows": 0,
+      "row_input_hashes_sha256": "90eaa9b8bafe4c4506ca452f3e025a2c3c9ff01100de16892f22c0673101e90e",
+      "missing_source_hashes": 0,
+      "repeat": {
+        "indices": [
+          0,
+          1,
+          498,
+          542,
+          1010,
+          1060,
+          1544,
+          1579,
+          2044,
+          2112,
+          2608,
+          2609
+        ],
+        "bitwise_equal": true,
+        "max_absolute_error": 0.0,
+        "mode": "independent frozen raw clip decoding, speaker tracking and grayscale crop replay; second CPU DenseFace forward with unchanged frame-batch boundaries"
+      },
+      "frozen_at": "2fc72ca",
+      "execution": {
+        "implementation": "frozen actor-aware matcher and DenseFace-BC100 k12",
+        "device": "CPU",
+        "numpy": "1.26.4",
+        "torch": "1.13.1+cu117",
+        "raw_matcher_receipt_sha256": "67d2c9e7350ed733975f1b342eedaef3e790d42c3cdaf3176cfa579e37d41896",
+        "raw_elapsed_seconds": 414.4399490930373,
+        "embedding_elapsed_seconds": 91.40201984206215,
+        "frozen_assets": {
+          "meld_visual_weights": "6cd1876ef2bcc9872a5213dede6a6f077a42f74cf8039a6922f0aade5fad6c39",
+          "meld_visual_config": "fa0dfcbdacbce3e9f04b402e4d1636c8ac70e4ae295dbc5a23a2d16752e452e6",
+          "meld_visual_encoder_source": "ce1127abb2d58d26e3b7966d0b8b14e5cbc6e9652525d48c309424cf89a1b54f",
+          "meld_matcher_frozen_config": "a41995247051d5ac5c9fe0a56ba891d3e81c5f0525fc8b06b4212933684728e8",
+          "meld_matcher_templates": "c37a4651d545b1d1680e8f8c57f89d896d0d14a16412eb4ae29ffe17dce4988b",
+          "meld_matcher_sface": "0ba9fbfa01b5270c96627c4ef784da859931e02f04419c829e83484087c34e79",
+          "meld_matcher_yunet": "8f2383e4dd3cfbb4553ea8718107fc0423210dc964f9f4280604804ed2552fa4",
+          "meld_matcher_source": "14a16e7b016967cd396a1e030c217429c41e60b267ecd8d9b03ee85f6df4839f",
+          "meld_matcher_protocol": "66267385a623cb938d0e97f8f207077d64a2b206f706bb6c575211a4761cb0b4",
+          "meld_matcher_inference": "475698e82699cf37c41f7b7152410a93d4e48318859926756d59838d11f0b12c"
+        },
+        "frozen_embedding_helper_sha256": "7584d65d9eb4cfb9fe684923b9295466ab59ca9b5525995c529d20b67ba53800",
+        "encoder_adapter_sha256": "3720341e8a69de2620324820a4de128f98027465bfe7db9f3410d2ee3555eb62",
+        "input_frames": 21576,
+        "frame_batch_size": 16
+      }
+    }
+  },
+  "availability": {
+    "IEMOCAP/train": {
+      "modality_order": [
+        "text",
+        "audio",
+        "visual"
+      ],
+      "availability_patterns": {
+        "110": 318,
+        "111": 4845
+      },
+      "known_supervision": 5112,
+      "unknown_supervision": 51,
+      "fully_observed": 4845
+    },
+    "IEMOCAP/validation": {
+      "modality_order": [
+        "text",
+        "audio",
+        "visual"
+      ],
+      "availability_patterns": {
+        "110": 55,
+        "111": 592
+      },
+      "known_supervision": 646,
+      "unknown_supervision": 1,
+      "fully_observed": 592
+    },
+    "IEMOCAP/test": {
+      "modality_order": [
+        "text",
+        "audio",
+        "visual"
+      ],
+      "availability_patterns": {
+        "110": 182,
+        "111": 1441
+      },
+      "known_supervision": 0,
+      "unknown_supervision": null,
+      "fully_observed": 1441
+    },
+    "MELD/train": {
+      "modality_order": [
+        "text",
+        "audio",
+        "visual"
+      ],
+      "availability_patterns": {
+        "100": 1,
+        "110": 5976,
+        "111": 4012
+      },
+      "known_supervision": 9989,
+      "unknown_supervision": 0,
+      "fully_observed": 4012
+    },
+    "MELD/validation": {
+      "modality_order": [
+        "text",
+        "audio",
+        "visual"
+      ],
+      "availability_patterns": {
+        "100": 1,
+        "110": 663,
+        "111": 445
+      },
+      "known_supervision": 1109,
+      "unknown_supervision": 0,
+      "fully_observed": 445
+    },
+    "MELD/test": {
+      "modality_order": [
+        "text",
+        "audio",
+        "visual"
+      ],
+      "availability_patterns": {
+        "110": 1576,
+        "111": 1034
+      },
+      "known_supervision": 0,
+      "unknown_supervision": null,
+      "fully_observed": 1034
+    }
+  }
+}
