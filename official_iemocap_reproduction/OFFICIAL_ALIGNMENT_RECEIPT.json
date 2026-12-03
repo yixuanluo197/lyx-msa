@@ -1,0 +1,410 @@
+{
+  "schema": "official_iemocap_three_modality_v1",
+  "dataset": "IEMOCAP",
+  "canonical_sha256": "f691929b5daf2ddce560ce7533dfdea4f005725a5b5427a113100024a0a867e2",
+  "feature_manifest_sha256": null,
+  "inference_input_sha256": "bcd3646310056cc6a2eb9b3a5e3c9ddeb8bb329677eeee82eb92fb107e3ee271",
+  "supervision_source_sha256": "6bdbc9da4ac0899b5f4a23dc8bafe5459d5c3e2a973a833550c1ba1d1c8f0e09",
+  "recovery_source_sha256": "00395e9c257135932cdbacede1ad050d8d53cf858a066182c2bde0a423b152ec",
+  "sources": {
+    "IEMOCAP_features.pkl": {
+      "expected_sha256": "ceb5cc9a45d1792998438e27f86a12642320aa6315546e4425316140ea503fb3",
+      "actual_sha256": "ceb5cc9a45d1792998438e27f86a12642320aa6315546e4425316140ea503fb3",
+      "bytes": 72216498,
+      "matches": true,
+      "slots": {
+        "utterance_id": 0,
+        "speaker": 1,
+        "labels_tv_only": 2,
+        "audio": 4,
+        "visual": 5,
+        "sentence": 6,
+        "train_pool": 7,
+        "test": 8
+      }
+    },
+    "iemocap_features_roberta.pkl": {
+      "expected_sha256": "4bd60c581a5b7c70e217e18439f741b191605fbd6f2cf4dc1a6dcb7fcaa18f06",
+      "actual_sha256": "4bd60c581a5b7c70e217e18439f741b191605fbd6f2cf4dc1a6dcb7fcaa18f06",
+      "bytes": 124438886,
+      "matches": true,
+      "slots": {
+        "speaker": 0,
+        "labels_tv_only": 1,
+        "layers": [
+          2,
+          3,
+          4,
+          5
+        ],
+        "sentence": 6,
+        "train": 7,
+        "validation": 9,
+        "test": 8
+      }
+    }
+  },
+  "partition": {
+    "duplicate_dialogue_id_counts": {
+      "train": 0,
+      "validation": 0,
+      "test": 0
+    },
+    "pairwise_intersection_counts": {
+      "train_validation": 0,
+      "train_test": 0,
+      "validation_test": 0
+    },
+    "coverage": {
+      "union_dialogue_count": 151,
+      "source_dialogue_count": 151,
+      "missing_dialogue_ids": [],
+      "unexpected_dialogue_ids": []
+    }
+  },
+  "ordered_release_splits_sha256": "326af8b1d1ed1f695616ba7a7bdaf8370c89159e4fb770bba2f1eada4ba9f9aa",
+  "traversal_order_sha256": "4eecac2cd29454f39005d0c552c02b103c047aaae0e26193dce05f477135e691",
+  "release_split_lists_exactly_equal_canonical": true,
+  "test_target_fields_indexed": false,
+  "roles": {
+    "train": {
+      "dialogues": 108,
+      "utterances": 5163,
+      "dialogue_ids": [
+        "Ses02F_script01_3",
+        "Ses03F_script03_1",
+        "Ses01M_impro03",
+        "Ses02M_impro07",
+        "Ses02M_impro08",
+        "Ses02F_script01_1",
+        "Ses02M_script02_2",
+        "Ses03M_impro05b",
+        "Ses01M_script02_2",
+        "Ses02M_impro02",
+        "Ses04F_script01_1",
+        "Ses02M_impro05",
+        "Ses03M_impro07",
+        "Ses04M_script03_1",
+        "Ses03F_impro03",
+        "Ses04F_script01_3",
+        "Ses02F_script02_1",
+        "Ses04M_impro02",
+        "Ses04F_impro08",
+        "Ses04M_impro08",
+        "Ses04F_script03_2",
+        "Ses01F_impro07",
+        "Ses01F_impro02",
+        "Ses01M_impro02",
+        "Ses04F_impro03",
+        "Ses03M_script02_1",
+        "Ses04F_impro04",
+        "Ses02M_script01_3",
+        "Ses01F_script03_2",
+        "Ses04F_script03_1",
+        "Ses04F_script02_2",
+        "Ses04F_impro02",
+        "Ses03F_impro06",
+        "Ses03M_impro04",
+        "Ses02F_script02_2",
+        "Ses04F_impro01",
+        "Ses04F_impro05",
+        "Ses01M_impro06",
+        "Ses02F_script03_2",
+        "Ses04M_script02_1",
+        "Ses02F_impro08",
+        "Ses02M_impro03",
+        "Ses01F_script02_1",
+        "Ses01F_script01_1",
+        "Ses03M_impro01",
+        "Ses02F_impro05",
+        "Ses01F_script03_1",
+        "Ses04M_impro04",
+        "Ses02M_impro04",
+        "Ses04M_impro06",
+        "Ses03M_impro05a",
+        "Ses04M_script03_2",
+        "Ses03F_impro08",
+        "Ses04M_impro07",
+        "Ses03F_script01_1",
+        "Ses01F_impro04",
+        "Ses03F_script02_1",
+        "Ses01M_script01_3",
+        "Ses01M_script01_1",
+        "Ses03F_script03_2",
+        "Ses01F_script01_3",
+        "Ses03M_impro03",
+        "Ses03M_script01_2",
+        "Ses01M_impro07",
+        "Ses03F_script01_2",
+        "Ses02F_script03_1",
+        "Ses04M_impro05",
+        "Ses02F_impro06",
+        "Ses02M_impro01",
+        "Ses03M_script01_1",
+        "Ses04M_script01_2",
+        "Ses01F_script01_2",
+        "Ses04F_impro06",
+        "Ses03M_impro08b",
+        "Ses02M_script01_1",
+        "Ses02M_script03_2",
+        "Ses03F_impro02",
+        "Ses01M_script02_1",
+        "Ses03M_script01_3",
+        "Ses04M_impro01",
+        "Ses02F_script01_2",
+        "Ses04F_script01_2",
+        "Ses01F_script02_2",
+        "Ses01M_impro05",
+        "Ses02M_script02_1",
+        "Ses03M_script03_1",
+        "Ses03F_impro05",
+        "Ses02F_impro04",
+        "Ses02M_script03_1",
+        "Ses01F_impro03",
+        "Ses03F_impro07",
+        "Ses01F_impro01",
+        "Ses02M_impro06",
+        "Ses04M_impro03",
+        "Ses02F_impro03",
+        "Ses03F_impro04",
+        "Ses04M_script02_2",
+        "Ses01M_script03_2",
+        "Ses01M_impro04",
+        "Ses01M_script01_2",
+        "Ses01F_impro06",
+        "Ses04M_script01_3",
+        "Ses04M_script01_1",
+        "Ses01F_impro05",
+        "Ses03F_script02_2",
+        "Ses03M_impro06",
+        "Ses02F_impro01",
+        "Ses03F_script01_3"
+      ],
+      "official_identity_row_checks": 5163,
+      "roberta_raw_speaker_sentence_order_matches": 5163,
+      "duplicate_roberta_speaker_sentence_occurrences_beyond_first": 81,
+      "raw_label_known": 5112,
+      "cache_label_known": 5163,
+      "visual_zero": 19,
+      "all_zero_by_modality": {
+        "text": 0,
+        "audio": 0,
+        "visual": 19
+      },
+      "released_dtypes": {
+        "text": "float32",
+        "audio": "float32",
+        "visual": "float64"
+      },
+      "native_shapes": {
+        "text": [
+          5163,
+          4,
+          1024
+        ],
+        "audio": [
+          5163,
+          1582
+        ],
+        "visual": [
+          5163,
+          342
+        ]
+      },
+      "official_float32_cast_preserves_all_numeric_values": true,
+      "different_dialogue_positions_vs_canonical": 106,
+      "source_order_different_dialogues": 46,
+      "source_order_moved_rows": 176,
+      "official_sequence_negative_timestamp_steps": 84,
+      "batches": [
+        {
+          "dialogues": 16,
+          "utterances": 755,
+          "padded_utterances": 509
+        },
+        {
+          "dialogues": 16,
+          "utterances": 750,
+          "padded_utterances": 306
+        },
+        {
+          "dialogues": 16,
+          "utterances": 786,
+          "padded_utterances": 398
+        },
+        {
+          "dialogues": 16,
+          "utterances": 871,
+          "padded_utterances": 633
+        },
+        {
+          "dialogues": 16,
+          "utterances": 761,
+          "padded_utterances": 567
+        },
+        {
+          "dialogues": 16,
+          "utterances": 644,
+          "padded_utterances": 508
+        },
+        {
+          "dialogues": 12,
+          "utterances": 596,
+          "padded_utterances": 328
+        }
+      ],
+      "official_storage_roundtrip_bitwise_equal": true,
+      "sha256": "409055db28d337e3a09a683441933eb66d8c337c766bd129f5148109b8641825"
+    },
+    "validation": {
+      "dialogues": 12,
+      "utterances": 647,
+      "dialogue_ids": [
+        "Ses04F_script02_1",
+        "Ses02F_impro07",
+        "Ses02M_script01_2",
+        "Ses03M_impro02",
+        "Ses03M_impro08a",
+        "Ses01M_impro01",
+        "Ses04F_impro07",
+        "Ses03F_impro01",
+        "Ses02F_impro02",
+        "Ses01M_script03_1",
+        "Ses03M_script02_2",
+        "Ses03M_script03_2"
+      ],
+      "official_identity_row_checks": 647,
+      "roberta_raw_speaker_sentence_order_matches": 647,
+      "duplicate_roberta_speaker_sentence_occurrences_beyond_first": 7,
+      "raw_label_known": 646,
+      "cache_label_known": 647,
+      "visual_zero": 2,
+      "all_zero_by_modality": {
+        "text": 0,
+        "audio": 0,
+        "visual": 2
+      },
+      "released_dtypes": {
+        "text": "float32",
+        "audio": "float32",
+        "visual": "float64"
+      },
+      "native_shapes": {
+        "text": [
+          647,
+          4,
+          1024
+        ],
+        "audio": [
+          647,
+          1582
+        ],
+        "visual": [
+          647,
+          342
+        ]
+      },
+      "official_float32_cast_preserves_all_numeric_values": true,
+      "different_dialogue_positions_vs_canonical": 0,
+      "source_order_different_dialogues": 5,
+      "source_order_moved_rows": 28,
+      "official_sequence_negative_timestamp_steps": 13,
+      "batches": [
+        {
+          "dialogues": 12,
+          "utterances": 647,
+          "padded_utterances": 673
+        }
+      ],
+      "official_storage_roundtrip_bitwise_equal": true,
+      "sha256": "3281adefb8662a0af2538058c4c3bc22e853c7da5d4cf56c3793f4778957f8fe"
+    },
+    "test": {
+      "dialogues": 31,
+      "utterances": 1623,
+      "dialogue_ids": [
+        "Ses05F_impro08",
+        "Ses05M_impro02",
+        "Ses05F_impro01",
+        "Ses05F_script01_2",
+        "Ses05F_impro05",
+        "Ses05M_script01_2",
+        "Ses05F_impro04",
+        "Ses05M_impro08",
+        "Ses05F_script03_2",
+        "Ses05F_script02_2",
+        "Ses05M_impro04",
+        "Ses05M_script03_2",
+        "Ses05M_impro05",
+        "Ses05M_impro03",
+        "Ses05M_script01_3",
+        "Ses05F_impro02",
+        "Ses05F_script02_1",
+        "Ses05F_impro03",
+        "Ses05F_impro06",
+        "Ses05M_script02_2",
+        "Ses05F_script03_1",
+        "Ses05M_script03_1",
+        "Ses05M_script02_1",
+        "Ses05M_script01_1b",
+        "Ses05F_script01_3",
+        "Ses05F_script01_1",
+        "Ses05M_impro01",
+        "Ses05F_impro07",
+        "Ses05M_impro07",
+        "Ses05M_script01_1",
+        "Ses05M_impro06"
+      ],
+      "official_identity_row_checks": 1623,
+      "roberta_raw_speaker_sentence_order_matches": 1623,
+      "duplicate_roberta_speaker_sentence_occurrences_beyond_first": 35,
+      "raw_label_known": null,
+      "cache_label_known": null,
+      "visual_zero": 58,
+      "all_zero_by_modality": {
+        "text": 0,
+        "audio": 0,
+        "visual": 58
+      },
+      "released_dtypes": {
+        "text": "float32",
+        "audio": "float32",
+        "visual": "float64"
+      },
+      "native_shapes": {
+        "text": [
+          1623,
+          4,
+          1024
+        ],
+        "audio": [
+          1623,
+          1582
+        ],
+        "visual": [
+          1623,
+          342
+        ]
+      },
+      "official_float32_cast_preserves_all_numeric_values": true,
+      "different_dialogue_positions_vs_canonical": 30,
+      "source_order_different_dialogues": 6,
+      "source_order_moved_rows": 14,
+      "official_sequence_negative_timestamp_steps": 7,
+      "batches": [
+        {
+          "dialogues": 16,
+          "utterances": 861,
+          "padded_utterances": 595
+        },
+        {
+          "dialogues": 15,
+          "utterances": 762,
+          "padded_utterances": 483
+        }
+      ],
+      "official_storage_roundtrip_bitwise_equal": true,
+      "sha256": "be419e6b4cd93d248d68c73d775a8e611587270084a62e8f983b80dc090c4fc7"
+    }
+  }
+}

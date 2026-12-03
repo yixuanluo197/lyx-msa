@@ -1,0 +1,66 @@
+{
+  "fixture_lengths": [
+    5,
+    8,
+    3
+  ],
+  "visual_width": 342,
+  "zero_visual_rows": 2,
+  "test_targets_used": false,
+  "pytorch": "1.13.1+cu117",
+  "reference": "repository non-causal published layer implementations; CPU .cuda() shim only; existing reverse MessagePassing size fix",
+  "mean_view_reference": "published train_cm.py dimensional means followed by repeat and stock Model, Model_Intra and Model_Inter",
+  "models": {
+    "m3net": {
+      "eval_max_abs_log_prob_diff": 2.384185791015625e-07,
+      "train_max_abs_log_prob_diff": 2.384185791015625e-07,
+      "train_loss_abs_difference": 1.1920928955078125e-07,
+      "nontrivial_gradient_max_abs_differences": {
+        "linear_v.weight": 2.8303475119173527e-09,
+        "gru_l.weight_ih_l0": 5.820766091346741e-10,
+        "graph_model.hyperedge_weight": 2.3283064365386963e-09,
+        "graph_model.EW_weight": 1.862645149230957e-09,
+        "graph_model.conv1.gate.weight": 1.0011717677116394e-08,
+        "smax_fc.weight": 5.960464477539063e-08
+      },
+      "running_bn_statistics_bitwise_equal": true,
+      "identical_initial_state_across_forward_rules": true,
+      "padding_context_max_abs_logit_diff": 0.0046663060784339905,
+      "zero_visual_fusion_max_abs": 0.47017213702201843,
+      "zero_visual_masked_fusion_max_abs": 0.0,
+      "stock_mean_and_context_view_max_abs_log_prob_diff": {}
+    },
+    "cmerc": {
+      "eval_max_abs_log_prob_diff": 2.384185791015625e-07,
+      "train_max_abs_log_prob_diff": 2.384185791015625e-07,
+      "train_loss_abs_difference": 1.1920928955078125e-07,
+      "nontrivial_gradient_max_abs_differences": {
+        "linear_v.weight": 2.8303475119173527e-09,
+        "gru_l.weight_ih_l0": 5.820766091346741e-10,
+        "graph_model.hyperedge_weight": 2.3283064365386963e-09,
+        "graph_model.EW_weight": 1.862645149230957e-09,
+        "graph_model.conv1.gate.weight": 1.0011717677116394e-08,
+        "smax_fc.weight": 5.960464477539063e-08
+      },
+      "running_bn_statistics_bitwise_equal": true,
+      "identical_initial_state_across_forward_rules": true,
+      "padding_context_max_abs_logit_diff": 0.0046663060784339905,
+      "zero_visual_fusion_max_abs": 0.47017213702201843,
+      "zero_visual_masked_fusion_max_abs": 0.0,
+      "stock_mean_and_context_view_max_abs_log_prob_diff": {
+        "text": 2.384185791015625e-07,
+        "audio": 2.384185791015625e-07,
+        "visual": 2.384185791015625e-07,
+        "intra": 2.384185791015625e-07,
+        "inter": 2.384185791015625e-07
+      }
+    }
+  },
+  "cmerc_aux_terms": {
+    "loss": 1.8236268758773804,
+    "classification": 1.801975131034851,
+    "rank": 4.33034086227417,
+    "modal_contrast": -4.2915343101412873e-07,
+    "context_contrast": -2.8610227786884934e-07
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "role": "validation",
+  "seed": 20261203,
+  "added_right_steps": 16,
+  "normal_shape": [
+    12,
+    110
+  ],
+  "padded_shape": [
+    12,
+    126
+  ],
+  "training_steps": 0,
+  "test_files_accessed": false,
+  "role_size": 647,
+  "scored_size": 646,
+  "unaltered_batch_statistics_shift_pad_vs_real": [
+    {
+      "mean_abs_channel_mean_shift": 0.1865251362323761,
+      "mean_abs_channel_variance_shift": 0.34548360109329224
+    },
+    {
+      "mean_abs_channel_mean_shift": 0.19863377511501312,
+      "mean_abs_channel_variance_shift": 0.24575598537921906
+    },
+    {
+      "mean_abs_channel_mean_shift": 0.15458887815475464,
+      "mean_abs_channel_variance_shift": 0.23206055164337158
+    },
+    {
+      "mean_abs_channel_mean_shift": 0.11855006217956543,
+      "mean_abs_channel_variance_shift": 0.2211630940437317
+    }
+  ],
+  "results": [
+    {
+      "arm": "official_cache",
+      "model": "m3net",
+      "seed": 20261203,
+      "selected_epoch": 26,
+      "checkpoint_sha256": "a8d06a8c18b24cdb30fe9d048ee145a9d60c2ee4fa58bbe168d448a734646d02",
+      "absolute_logit_difference_max": 0.22323346138000488,
+      "absolute_logit_difference_average": 0.00365646043792367,
+      "utterances_with_prediction_change": 1,
+      "known_utterances_with_prediction_change": 1,
+      "before_weighted_f1": 68.90752665386877,
+      "after_weighted_f1": 68.74113441046202
+    },
+    {
+      "arm": "mask_cache",
+      "model": "m3net",
+      "seed": 20261203,
+      "selected_epoch": 65,
+      "checkpoint_sha256": "f9bc13434a16fd21267243fcee03cd1da766b5b5b897c9a0feffc98bbad6b448",
+      "absolute_logit_difference_max": 0.0,
+      "absolute_logit_difference_average": 0.0,
+      "utterances_with_prediction_change": 0,
+      "known_utterances_with_prediction_change": 0,
+      "before_weighted_f1": 68.40452223472579,
+      "after_weighted_f1": 68.40452223472579
+    },
+    {
+      "arm": "official_cache",
+      "model": "cmerc",
+      "seed": 20261203,
+      "selected_epoch": 41,
+      "checkpoint_sha256": "798bdd755c176127a7b3af1886aecae51d04d3741fe408fec6638f6169c13eb4",
+      "absolute_logit_difference_max": 0.4297914505004883,
+      "absolute_logit_difference_average": 0.007158069405704737,
+      "utterances_with_prediction_change": 4,
+      "known_utterances_with_prediction_change": 4,
+      "before_weighted_f1": 72.7606835656566,
+      "after_weighted_f1": 72.72718859282412
+    },
+    {
+      "arm": "mask_cache",
+      "model": "cmerc",
+      "seed": 20261203,
+      "selected_epoch": 48,
+      "checkpoint_sha256": "eaf9148eb74868e17f26b1873780e747c63fc7279f71434d639e0f6cea2dd75b",
+      "absolute_logit_difference_max": 0.536644697189331,
+      "absolute_logit_difference_average": 0.009756602346897125,
+      "utterances_with_prediction_change": 0,
+      "known_utterances_with_prediction_change": 0,
+      "before_weighted_f1": 71.63777608750442,
+      "after_weighted_f1": 71.63777608750442
+    }
+  ]
+}
