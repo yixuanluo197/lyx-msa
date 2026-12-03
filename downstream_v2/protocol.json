@@ -1,0 +1,24 @@
+{
+  "feature_commit": "ccee80b224884da8a3c15b39b136fd2ec6958184",
+  "feature_manifest_sha256": "bc4df148bd613ef9146096a69aaf6846ab46749ca029ec9576461d770ed5ee78",
+  "seeds": [20261203, 20261204, 20261205],
+  "reference_m3net": "4d0fa88cd4f92c72b053527e877763f54e29ccb2",
+  "reference_cmerc": "815c7c0",
+  "dataset": {
+    "IEMOCAP": {"classes": 6, "text": [4, 1024], "audio": 1582, "visual": 100,
+                "epochs": 80, "dropout": 0.5, "num_L": 3, "num_K": 4,
+                "course_ratio": 0.15, "rank_weight": 0.005, "mscl_weight": 0.05, "cscl_weight": 0.05},
+    "MELD": {"classes": 7, "text": [4, 1024], "audio": 300, "visual": 342,
+             "epochs": 40, "dropout": 0.4, "num_L": 3, "num_K": 3,
+             "course_ratio": 0.4, "rank_weight": 0.002, "mscl_weight": 0.15, "cscl_weight": 0.15}
+  },
+  "base": {"optimizer": "Adam", "lr": 0.0001, "weight_decay": 0.00003,
+           "batch_size": 16, "max_utterances": 952, "precision": "float32",
+           "base_model": "GRU", "norm": "BN", "modalities": "avl", "num_threads": 1},
+  "selection": "validation_weighted_f1",
+  "tie_break": "earliest_epoch",
+  "initialization": {"m3net": "reference_random_initialization",
+                     "cmerc": "reference_random_initialization_with_paired_frozen_m3net_train_difficulty"},
+  "meld_budget_note": "The CMERC reproducibility README uses 40 MELD epochs for both M3Net teacher and CMERC, while the standalone M3Net README uses 15. This paired study uses 40 for both.",
+  "test_policy": "Open Test labels only behind the complete 12-checkpoint Validation selection barrier."
+}

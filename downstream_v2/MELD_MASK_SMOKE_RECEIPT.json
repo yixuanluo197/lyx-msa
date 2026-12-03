@@ -1,0 +1,1167 @@
+{
+  "device": "cpu",
+  "torch_version": "1.13.1+cu117",
+  "seed": 20261203,
+  "classifier_dataset": "MELD",
+  "test_labels_read": false,
+  "formal_training_steps": 0,
+  "legacy": {
+    "m3net": {
+      "missing_visual_utterances": 3,
+      "raw_missing_visual_max_abs": 0.0,
+      "visual_linear_max_abs": 0.053998250514268875,
+      "graph_projection_max_abs": 0.07488343864679337,
+      "first_hypergraph_max_abs": 0.40040308237075806,
+      "first_high_frequency_message_max_abs": 0.19670863449573517,
+      "absent_hypergraph_memberships": 6,
+      "outgoing_high_frequency_edges_from_absent": 16,
+      "incoming_high_frequency_edges_to_absent": 16,
+      "head_visual_input_max_abs": 0.3946426212787628,
+      "log_probability_difference_if_head_visual_slot_removed": 0.0629655122756958
+    },
+    "cmerc": {
+      "missing_visual_utterances": 3,
+      "raw_missing_visual_max_abs": 0.0,
+      "visual_linear_max_abs": 0.053998250514268875,
+      "graph_projection_max_abs": 0.07488343864679337,
+      "first_hypergraph_max_abs": 0.40040308237075806,
+      "first_high_frequency_message_max_abs": 0.19670863449573517,
+      "absent_hypergraph_memberships": 6,
+      "outgoing_high_frequency_edges_from_absent": 16,
+      "incoming_high_frequency_edges_to_absent": 16,
+      "head_visual_input_max_abs": 0.3946426212787628,
+      "log_probability_difference_if_head_visual_slot_removed": 0.0629655122756958
+    }
+  },
+  "production": {
+    "m3net": {
+      "cases": {
+        "all_valid": {
+          "shapes": {
+            "text": [
+              5,
+              2,
+              4,
+              1024
+            ],
+            "audio": [
+              5,
+              2,
+              300
+            ],
+            "visual": [
+              5,
+              2,
+              342
+            ],
+            "qmask": [
+              5,
+              2,
+              9
+            ],
+            "umask": [
+              2,
+              5
+            ],
+            "label_mask": [
+              2,
+              5
+            ]
+          },
+          "masked_intermediates": {
+            "text": {
+              "missing": 0,
+              "masked_fusion_max_abs": 0.0,
+              "present_fusion_max_abs": 1.9949560165405273,
+              "masked_projection_max_abs": 0.0
+            },
+            "audio": {
+              "missing": 0,
+              "masked_fusion_max_abs": 0.0,
+              "present_fusion_max_abs": 1.2824989557266235,
+              "masked_projection_max_abs": 0.0
+            },
+            "visual": {
+              "missing": 0,
+              "masked_fusion_max_abs": 0.0,
+              "present_fusion_max_abs": 1.1446692943572998,
+              "masked_projection_max_abs": 0.0
+            }
+          },
+          "invalid_raw_payload": "NaN at every absent modality or padding slot",
+          "invalid_payload_logit_max_abs_difference": 0.0,
+          "valid_visual_own_logit_max_abs_difference": 0.36678433418273926,
+          "valid_visual_neighbor_logit_max_abs_difference": 0.02371641993522644,
+          "batch_vs_solo_order_max_abs_difference": 7.450580596923828e-08,
+          "time_or_speaker_masks_changed": false,
+          "probabilities_finite_normalized": true,
+          "training_backward": {
+            "finite": true,
+            "loss": 5.490047931671143,
+            "masked_output_grad_max_abs": 0.0,
+            "unknown_target_changed_to_out_of_range_loss_difference": 0.0,
+            "input_grad": {
+              "text": {
+                "missing_max_abs": 0.0,
+                "present_max_abs": 0.0017548213945701718
+              },
+              "audio": {
+                "missing_max_abs": 0.0,
+                "present_max_abs": 0.012529185973107815
+              },
+              "visual": {
+                "missing_max_abs": 0.0,
+                "present_max_abs": 0.01081183459609747
+              }
+            },
+            "supervised_count": 7,
+            "unknown_real_rows": 1
+          }
+        },
+        "visual_missing": {
+          "shapes": {
+            "text": [
+              5,
+              2,
+              4,
+              1024
+            ],
+            "audio": [
+              5,
+              2,
+              300
+            ],
+            "visual": [
+              5,
+              2,
+              342
+            ],
+            "qmask": [
+              5,
+              2,
+              9
+            ],
+            "umask": [
+              2,
+              5
+            ],
+            "label_mask": [
+              2,
+              5
+            ]
+          },
+          "masked_intermediates": {
+            "text": {
+              "missing": 0,
+              "masked_fusion_max_abs": 0.0,
+              "present_fusion_max_abs": 1.9918954372406006,
+              "masked_projection_max_abs": 0.0
+            },
+            "audio": {
+              "missing": 0,
+              "masked_fusion_max_abs": 0.0,
+              "present_fusion_max_abs": 1.2770507335662842,
+              "masked_projection_max_abs": 0.0
+            },
+            "visual": {
+              "missing": 5,
+              "masked_fusion_max_abs": 0.0,
+              "present_fusion_max_abs": 1.1452698707580566,
+              "masked_projection_max_abs": 0.0
+            }
+          },
+          "invalid_raw_payload": "NaN at every absent modality or padding slot",
+          "invalid_payload_logit_max_abs_difference": 0.0,
+          "valid_visual_own_logit_max_abs_difference": 0.3217014670372009,
+          "valid_visual_neighbor_logit_max_abs_difference": 0.13743409514427185,
+          "batch_vs_solo_order_max_abs_difference": 9.685754776000977e-08,
+          "time_or_speaker_masks_changed": false,
+          "probabilities_finite_normalized": true,
+          "training_backward": {
+            "finite": true,
+            "loss": 5.4843525886535645,
+            "masked_output_grad_max_abs": 0.0,
+            "unknown_target_changed_to_out_of_range_loss_difference": 0.0,
+            "input_grad": {
+              "text": {
+                "missing_max_abs": 0.0,
+                "present_max_abs": 0.0017588409828022122
+              },
+              "audio": {
+                "missing_max_abs": 0.0,
+                "present_max_abs": 0.01107904501259327
+              },
+              "visual": {
+                "missing_max_abs": 0.0,
+                "present_max_abs": 0.009693646803498268
+              }
+            },
+            "supervised_count": 7,
+            "unknown_real_rows": 1
+          }
+        },
+        "audio_visual_missing": {
+          "shapes": {
+            "text": [
+              5,
+              2,
+              4,
+              1024
+            ],
+            "audio": [
+              5,
+              2,
+              300
+            ],
+            "visual": [
+              5,
+              2,
+              342
+            ],
+            "qmask": [
+              5,
+              2,
+              9
+            ],
+            "umask": [
+              2,
+              5
+            ],
+            "label_mask": [
+              2,
+              5
+            ]
+          },
+          "masked_intermediates": {
+            "text": {
+              "missing": 0,
+              "masked_fusion_max_abs": 0.0,
+              "present_fusion_max_abs": 2.005225896835327,
+              "masked_projection_max_abs": 0.0
+            },
+            "audio": {
+              "missing": 6,
+              "masked_fusion_max_abs": 0.0,
+              "present_fusion_max_abs": 1.1667156219482422,
+              "masked_projection_max_abs": 0.0
+            },
+            "visual": {
+              "missing": 6,
+              "masked_fusion_max_abs": 0.0,
+              "present_fusion_max_abs": 1.1458678245544434,
+              "masked_projection_max_abs": 0.0
+            }
+          },
+          "invalid_raw_payload": "NaN at every absent modality or padding slot",
+          "invalid_payload_logit_max_abs_difference": 0.0,
+          "valid_visual_own_logit_max_abs_difference": 0.3047768473625183,
+          "valid_visual_neighbor_logit_max_abs_difference": 0.07329355180263519,
+          "batch_vs_solo_order_max_abs_difference": 1.1362135410308838e-07,
+          "time_or_speaker_masks_changed": false,
+          "probabilities_finite_normalized": true,
+          "training_backward": {
+            "finite": true,
+            "loss": 5.560276031494141,
+            "masked_output_grad_max_abs": 0.0,
+            "unknown_target_changed_to_out_of_range_loss_difference": 0.0,
+            "input_grad": {
+              "text": {
+                "missing_max_abs": 0.0,
+                "present_max_abs": 0.001629401813261211
+              },
+              "audio": {
+                "missing_max_abs": 0.0,
+                "present_max_abs": 0.012872002087533474
+              },
+              "visual": {
+                "missing_max_abs": 0.0,
+                "present_max_abs": 0.009612889029085636
+              }
+            },
+            "supervised_count": 7,
+            "unknown_real_rows": 1
+          }
+        },
+        "mixed": {
+          "shapes": {
+            "text": [
+              5,
+              2,
+              4,
+              1024
+            ],
+            "audio": [
+              5,
+              2,
+              300
+            ],
+            "visual": [
+              5,
+              2,
+              342
+            ],
+            "qmask": [
+              5,
+              2,
+              9
+            ],
+            "umask": [
+              2,
+              5
+            ],
+            "label_mask": [
+              2,
+              5
+            ]
+          },
+          "masked_intermediates": {
+            "text": {
+              "missing": 0,
+              "masked_fusion_max_abs": 0.0,
+              "present_fusion_max_abs": 1.995706558227539,
+              "masked_projection_max_abs": 0.0
+            },
+            "audio": {
+              "missing": 1,
+              "masked_fusion_max_abs": 0.0,
+              "present_fusion_max_abs": 1.2763099670410156,
+              "masked_projection_max_abs": 0.0
+            },
+            "visual": {
+              "missing": 3,
+              "masked_fusion_max_abs": 0.0,
+              "present_fusion_max_abs": 1.146359920501709,
+              "masked_projection_max_abs": 0.0
+            }
+          },
+          "invalid_raw_payload": "NaN at every absent modality or padding slot",
+          "invalid_payload_logit_max_abs_difference": 0.0,
+          "valid_visual_own_logit_max_abs_difference": 0.3737870156764984,
+          "valid_visual_neighbor_logit_max_abs_difference": 0.0378124862909317,
+          "batch_vs_solo_order_max_abs_difference": 1.2014061212539673e-07,
+          "time_or_speaker_masks_changed": false,
+          "probabilities_finite_normalized": true,
+          "training_backward": {
+            "finite": true,
+            "loss": 5.580664157867432,
+            "masked_output_grad_max_abs": 0.0,
+            "unknown_target_changed_to_out_of_range_loss_difference": 0.0,
+            "input_grad": {
+              "text": {
+                "missing_max_abs": 0.0,
+                "present_max_abs": 0.0017868909053504467
+              },
+              "audio": {
+                "missing_max_abs": 0.0,
+                "present_max_abs": 0.012718569487333298
+              },
+              "visual": {
+                "missing_max_abs": 0.0,
+                "present_max_abs": 0.010535540990531445
+              }
+            },
+            "supervised_count": 7,
+            "unknown_real_rows": 1
+          }
+        }
+      },
+      "original_parity": {
+        "finite_original_equal_width_comparison": true,
+        "max_absolute_log_probability_error": 2.384185791015625e-07,
+        "all_dialogues_equal_length": true,
+        "model_torch_cuda_monkeypatch_only_on_original_cpu_reference": true
+      },
+      "canonical_features": {
+        "train": {
+          "shapes": {
+            "text": [
+              9,
+              2,
+              4,
+              1024
+            ],
+            "audio": [
+              9,
+              2,
+              300
+            ],
+            "visual": [
+              9,
+              2,
+              342
+            ],
+            "qmask": [
+              9,
+              2,
+              9
+            ],
+            "umask": [
+              2,
+              9
+            ],
+            "label_mask": [
+              2,
+              9
+            ]
+          },
+          "masked_intermediates": {
+            "text": {
+              "missing": 0,
+              "masked_fusion_max_abs": 0.0,
+              "present_fusion_max_abs": 1.8968722820281982,
+              "masked_projection_max_abs": 0.0
+            },
+            "audio": {
+              "missing": 0,
+              "masked_fusion_max_abs": 0.0,
+              "present_fusion_max_abs": 0.8374266028404236,
+              "masked_projection_max_abs": 0.0
+            },
+            "visual": {
+              "missing": 4,
+              "masked_fusion_max_abs": 0.0,
+              "present_fusion_max_abs": 0.516864001750946,
+              "masked_projection_max_abs": 0.0
+            }
+          },
+          "invalid_raw_payload": "NaN at every absent modality or padding slot",
+          "invalid_payload_logit_max_abs_difference": 0.0,
+          "valid_visual_own_logit_max_abs_difference": 0.20201483368873596,
+          "valid_visual_neighbor_logit_max_abs_difference": 0.02283516153693199,
+          "batch_vs_solo_order_max_abs_difference": 1.043081283569336e-07,
+          "time_or_speaker_masks_changed": false,
+          "probabilities_finite_normalized": true,
+          "training_backward": {
+            "finite": true,
+            "loss": 5.812439918518066,
+            "masked_output_grad_max_abs": 0.0,
+            "unknown_target_changed_to_out_of_range_loss_difference": 0.0,
+            "input_grad": {
+              "text": {
+                "missing_max_abs": 0.0,
+                "present_max_abs": 0.0032387222163379192
+              },
+              "audio": {
+                "missing_max_abs": 0.0,
+                "present_max_abs": 0.005480683408677578
+              },
+              "visual": {
+                "missing_max_abs": 0.0,
+                "present_max_abs": 0.005467669107019901
+              }
+            },
+            "supervised_count": 16,
+            "unknown_real_rows": 0
+          },
+          "dialogue_ids": [
+            1,
+            3
+          ],
+          "utterance_ids": [
+            [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              8
+            ],
+            [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              8,
+              9
+            ]
+          ]
+        },
+        "validation": {
+          "shapes": {
+            "text": [
+              6,
+              2,
+              4,
+              1024
+            ],
+            "audio": [
+              6,
+              2,
+              300
+            ],
+            "visual": [
+              6,
+              2,
+              342
+            ],
+            "qmask": [
+              6,
+              2,
+              9
+            ],
+            "umask": [
+              2,
+              6
+            ],
+            "label_mask": [
+              2,
+              6
+            ]
+          },
+          "masked_intermediates": {
+            "text": {
+              "missing": 0,
+              "masked_fusion_max_abs": 0.0,
+              "present_fusion_max_abs": 1.8715298175811768,
+              "masked_projection_max_abs": 0.0
+            },
+            "audio": {
+              "missing": 0,
+              "masked_fusion_max_abs": 0.0,
+              "present_fusion_max_abs": 0.786583423614502,
+              "masked_projection_max_abs": 0.0
+            },
+            "visual": {
+              "missing": 6,
+              "masked_fusion_max_abs": 0.0,
+              "present_fusion_max_abs": 0.5099806189537048,
+              "masked_projection_max_abs": 0.0
+            }
+          },
+          "invalid_raw_payload": "NaN at every absent modality or padding slot",
+          "invalid_payload_logit_max_abs_difference": 0.0,
+          "valid_visual_own_logit_max_abs_difference": 0.1741737425327301,
+          "valid_visual_neighbor_logit_max_abs_difference": 0.004206802695989609,
+          "batch_vs_solo_order_max_abs_difference": 7.450580596923828e-08,
+          "time_or_speaker_masks_changed": false,
+          "probabilities_finite_normalized": true,
+          "training_backward": {
+            "finite": true,
+            "loss": 5.894122123718262,
+            "masked_output_grad_max_abs": 0.0,
+            "unknown_target_changed_to_out_of_range_loss_difference": 0.0,
+            "input_grad": {
+              "text": {
+                "missing_max_abs": 0.0,
+                "present_max_abs": 0.005479044280946255
+              },
+              "audio": {
+                "missing_max_abs": 0.0,
+                "present_max_abs": 0.009517556056380272
+              },
+              "visual": {
+                "missing_max_abs": 0.0,
+                "present_max_abs": 0.007672952953726053
+              }
+            },
+            "supervised_count": 9,
+            "unknown_real_rows": 0
+          },
+          "dialogue_ids": [
+            1041,
+            1042
+          ],
+          "utterance_ids": [
+            [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            [
+              0,
+              1,
+              2
+            ]
+          ]
+        }
+      }
+    },
+    "cmerc": {
+      "cases": {
+        "all_valid": {
+          "shapes": {
+            "text": [
+              5,
+              2,
+              4,
+              1024
+            ],
+            "audio": [
+              5,
+              2,
+              300
+            ],
+            "visual": [
+              5,
+              2,
+              342
+            ],
+            "qmask": [
+              5,
+              2,
+              9
+            ],
+            "umask": [
+              2,
+              5
+            ],
+            "label_mask": [
+              2,
+              5
+            ]
+          },
+          "masked_intermediates": {
+            "text": {
+              "missing": 0,
+              "masked_fusion_max_abs": 0.0,
+              "present_fusion_max_abs": 1.9949562549591064
+            },
+            "audio": {
+              "missing": 0,
+              "masked_fusion_max_abs": 0.0,
+              "present_fusion_max_abs": 1.2824989557266235
+            },
+            "visual": {
+              "missing": 0,
+              "masked_fusion_max_abs": 0.0,
+              "present_fusion_max_abs": 1.1433098316192627
+            }
+          },
+          "invalid_raw_payload": "NaN at every absent modality or padding slot",
+          "invalid_payload_logit_max_abs_difference": 0.0,
+          "valid_visual_own_logit_max_abs_difference": 0.36678436398506165,
+          "valid_visual_neighbor_logit_max_abs_difference": 0.023716434836387634,
+          "batch_vs_solo_order_max_abs_difference": 8.940696716308594e-08,
+          "time_or_speaker_masks_changed": false,
+          "probabilities_finite_normalized": true,
+          "training_backward": {
+            "finite": true,
+            "loss": 5.482860565185547,
+            "masked_output_grad_max_abs": 0.0,
+            "unknown_target_changed_to_out_of_range_loss_difference": 0.0,
+            "input_grad": {
+              "text": {
+                "missing_max_abs": 0.0,
+                "present_max_abs": 0.0020474037155508995
+              },
+              "audio": {
+                "missing_max_abs": 0.0,
+                "present_max_abs": 0.01331254467368126
+              },
+              "visual": {
+                "missing_max_abs": 0.0,
+                "present_max_abs": 0.010669536888599396
+              }
+            },
+            "supervised_count": 7,
+            "unknown_real_rows": 1,
+            "original_cmerc_terms": {
+              "loss": 9.80014705657959,
+              "classification": 5.482860565185547,
+              "rank": 0.2756408452987671,
+              "modal_contrast": 28.778234481811523,
+              "context_contrast": -2.0435876990632096e-07
+            },
+            "auxiliary_unknown_target_invariance": true
+          }
+        },
+        "visual_missing": {
+          "shapes": {
+            "text": [
+              5,
+              2,
+              4,
+              1024
+            ],
+            "audio": [
+              5,
+              2,
+              300
+            ],
+            "visual": [
+              5,
+              2,
+              342
+            ],
+            "qmask": [
+              5,
+              2,
+              9
+            ],
+            "umask": [
+              2,
+              5
+            ],
+            "label_mask": [
+              2,
+              5
+            ]
+          },
+          "masked_intermediates": {
+            "text": {
+              "missing": 0,
+              "masked_fusion_max_abs": 0.0,
+              "present_fusion_max_abs": 1.992034673690796
+            },
+            "audio": {
+              "missing": 0,
+              "masked_fusion_max_abs": 0.0,
+              "present_fusion_max_abs": 1.2768110036849976
+            },
+            "visual": {
+              "missing": 5,
+              "masked_fusion_max_abs": 0.0,
+              "present_fusion_max_abs": 1.1439183950424194
+            }
+          },
+          "invalid_raw_payload": "NaN at every absent modality or padding slot",
+          "invalid_payload_logit_max_abs_difference": 0.0,
+          "valid_visual_own_logit_max_abs_difference": 0.3208307921886444,
+          "valid_visual_neighbor_logit_max_abs_difference": 0.13715822994709015,
+          "batch_vs_solo_order_max_abs_difference": 1.1920928955078125e-07,
+          "time_or_speaker_masks_changed": false,
+          "probabilities_finite_normalized": true,
+          "training_backward": {
+            "finite": true,
+            "loss": 5.479150295257568,
+            "masked_output_grad_max_abs": 0.0,
+            "unknown_target_changed_to_out_of_range_loss_difference": 0.0,
+            "input_grad": {
+              "text": {
+                "missing_max_abs": 0.0,
+                "present_max_abs": 0.002891323296353221
+              },
+              "audio": {
+                "missing_max_abs": 0.0,
+                "present_max_abs": 0.012871544808149338
+              },
+              "visual": {
+                "missing_max_abs": 0.0,
+                "present_max_abs": 0.009712880477309227
+              }
+            },
+            "supervised_count": 7,
+            "unknown_real_rows": 1,
+            "original_cmerc_terms": {
+              "loss": 17.612804412841797,
+              "classification": 5.479150295257568,
+              "rank": 0.3372159004211426,
+              "modal_contrast": 46.220123291015625,
+              "context_contrast": 34.66640853881836
+            },
+            "auxiliary_unknown_target_invariance": true
+          }
+        },
+        "audio_visual_missing": {
+          "shapes": {
+            "text": [
+              5,
+              2,
+              4,
+              1024
+            ],
+            "audio": [
+              5,
+              2,
+              300
+            ],
+            "visual": [
+              5,
+              2,
+              342
+            ],
+            "qmask": [
+              5,
+              2,
+              9
+            ],
+            "umask": [
+              2,
+              5
+            ],
+            "label_mask": [
+              2,
+              5
+            ]
+          },
+          "masked_intermediates": {
+            "text": {
+              "missing": 0,
+              "masked_fusion_max_abs": 0.0,
+              "present_fusion_max_abs": 2.005352258682251
+            },
+            "audio": {
+              "missing": 6,
+              "masked_fusion_max_abs": 0.0,
+              "present_fusion_max_abs": 1.1669927835464478
+            },
+            "visual": {
+              "missing": 6,
+              "masked_fusion_max_abs": 0.0,
+              "present_fusion_max_abs": 1.1443414688110352
+            }
+          },
+          "invalid_raw_payload": "NaN at every absent modality or padding slot",
+          "invalid_payload_logit_max_abs_difference": 0.0,
+          "valid_visual_own_logit_max_abs_difference": 0.30470266938209534,
+          "valid_visual_neighbor_logit_max_abs_difference": 0.07310647517442703,
+          "batch_vs_solo_order_max_abs_difference": 8.195638656616211e-08,
+          "time_or_speaker_masks_changed": false,
+          "probabilities_finite_normalized": true,
+          "training_backward": {
+            "finite": true,
+            "loss": 5.555511951446533,
+            "masked_output_grad_max_abs": 0.0,
+            "unknown_target_changed_to_out_of_range_loss_difference": 0.0,
+            "input_grad": {
+              "text": {
+                "missing_max_abs": 0.0,
+                "present_max_abs": 0.0016402420587837696
+              },
+              "audio": {
+                "missing_max_abs": 0.0,
+                "present_max_abs": 0.012600825168192387
+              },
+              "visual": {
+                "missing_max_abs": 0.0,
+                "present_max_abs": 0.009123643860220909
+              }
+            },
+            "supervised_count": 7,
+            "unknown_real_rows": 1,
+            "original_cmerc_terms": {
+              "loss": 13.483529090881348,
+              "classification": 5.555511951446533,
+              "rank": 0.16339647769927979,
+              "modal_contrast": 17.617088317871094,
+              "context_contrast": 35.23417663574219
+            },
+            "auxiliary_unknown_target_invariance": true
+          }
+        },
+        "mixed": {
+          "shapes": {
+            "text": [
+              5,
+              2,
+              4,
+              1024
+            ],
+            "audio": [
+              5,
+              2,
+              300
+            ],
+            "visual": [
+              5,
+              2,
+              342
+            ],
+            "qmask": [
+              5,
+              2,
+              9
+            ],
+            "umask": [
+              2,
+              5
+            ],
+            "label_mask": [
+              2,
+              5
+            ]
+          },
+          "masked_intermediates": {
+            "text": {
+              "missing": 0,
+              "masked_fusion_max_abs": 0.0,
+              "present_fusion_max_abs": 1.9965431690216064
+            },
+            "audio": {
+              "missing": 1,
+              "masked_fusion_max_abs": 0.0,
+              "present_fusion_max_abs": 1.2757437229156494
+            },
+            "visual": {
+              "missing": 3,
+              "masked_fusion_max_abs": 0.0,
+              "present_fusion_max_abs": 1.1449315547943115
+            }
+          },
+          "invalid_raw_payload": "NaN at every absent modality or padding slot",
+          "invalid_payload_logit_max_abs_difference": 0.0,
+          "valid_visual_own_logit_max_abs_difference": 0.37376683950424194,
+          "valid_visual_neighbor_logit_max_abs_difference": 0.03780142962932587,
+          "batch_vs_solo_order_max_abs_difference": 8.940696716308594e-08,
+          "time_or_speaker_masks_changed": false,
+          "probabilities_finite_normalized": true,
+          "training_backward": {
+            "finite": true,
+            "loss": 5.576704502105713,
+            "masked_output_grad_max_abs": 0.0,
+            "unknown_target_changed_to_out_of_range_loss_difference": 0.0,
+            "input_grad": {
+              "text": {
+                "missing_max_abs": 0.0,
+                "present_max_abs": 0.001580954296514392
+              },
+              "audio": {
+                "missing_max_abs": 0.0,
+                "present_max_abs": 0.012817725539207458
+              },
+              "visual": {
+                "missing_max_abs": 0.0,
+                "present_max_abs": 0.010883433744311333
+              }
+            },
+            "supervised_count": 7,
+            "unknown_real_rows": 1,
+            "original_cmerc_terms": {
+              "loss": 5.577181816101074,
+              "classification": 5.576704502105713,
+              "rank": 0.23860812187194824,
+              "modal_contrast": -3.4059792142215883e-07,
+              "context_contrast": -2.0435876990632096e-07
+            },
+            "auxiliary_unknown_target_invariance": true
+          }
+        }
+      },
+      "original_parity": {
+        "finite_original_equal_width_comparison": true,
+        "max_absolute_log_probability_error": 2.384185791015625e-07,
+        "all_dialogues_equal_length": true,
+        "model_torch_cuda_monkeypatch_only_on_original_cpu_reference": true
+      },
+      "canonical_features": {
+        "train": {
+          "shapes": {
+            "text": [
+              9,
+              2,
+              4,
+              1024
+            ],
+            "audio": [
+              9,
+              2,
+              300
+            ],
+            "visual": [
+              9,
+              2,
+              342
+            ],
+            "qmask": [
+              9,
+              2,
+              9
+            ],
+            "umask": [
+              2,
+              9
+            ],
+            "label_mask": [
+              2,
+              9
+            ]
+          },
+          "masked_intermediates": {
+            "text": {
+              "missing": 0,
+              "masked_fusion_max_abs": 0.0,
+              "present_fusion_max_abs": 1.896840214729309
+            },
+            "audio": {
+              "missing": 0,
+              "masked_fusion_max_abs": 0.0,
+              "present_fusion_max_abs": 0.837527334690094
+            },
+            "visual": {
+              "missing": 4,
+              "masked_fusion_max_abs": 0.0,
+              "present_fusion_max_abs": 0.5162915587425232
+            }
+          },
+          "invalid_raw_payload": "NaN at every absent modality or padding slot",
+          "invalid_payload_logit_max_abs_difference": 0.0,
+          "valid_visual_own_logit_max_abs_difference": 0.20209579169750214,
+          "valid_visual_neighbor_logit_max_abs_difference": 0.02272932603955269,
+          "batch_vs_solo_order_max_abs_difference": 1.0803341865539551e-07,
+          "time_or_speaker_masks_changed": false,
+          "probabilities_finite_normalized": true,
+          "training_backward": {
+            "finite": true,
+            "loss": 5.82736349105835,
+            "masked_output_grad_max_abs": 0.0,
+            "unknown_target_changed_to_out_of_range_loss_difference": 0.0,
+            "input_grad": {
+              "text": {
+                "missing_max_abs": 0.0,
+                "present_max_abs": 0.004077044781297445
+              },
+              "audio": {
+                "missing_max_abs": 0.0,
+                "present_max_abs": 0.00542303454130888
+              },
+              "visual": {
+                "missing_max_abs": 0.0,
+                "present_max_abs": 0.005596703849732876
+              }
+            },
+            "supervised_count": 16,
+            "unknown_real_rows": 0,
+            "original_cmerc_terms": {
+              "loss": 5.831023693084717,
+              "classification": 5.82736349105835,
+              "rank": 1.8300892114639282,
+              "modal_contrast": -4.1226542180083925e-07,
+              "context_contrast": -2.8312203426139604e-07
+            },
+            "auxiliary_unknown_target_invariance": true
+          },
+          "dialogue_ids": [
+            1,
+            3
+          ],
+          "utterance_ids": [
+            [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              8
+            ],
+            [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              8,
+              9
+            ]
+          ]
+        },
+        "validation": {
+          "shapes": {
+            "text": [
+              6,
+              2,
+              4,
+              1024
+            ],
+            "audio": [
+              6,
+              2,
+              300
+            ],
+            "visual": [
+              6,
+              2,
+              342
+            ],
+            "qmask": [
+              6,
+              2,
+              9
+            ],
+            "umask": [
+              2,
+              6
+            ],
+            "label_mask": [
+              2,
+              6
+            ]
+          },
+          "masked_intermediates": {
+            "text": {
+              "missing": 0,
+              "masked_fusion_max_abs": 0.0,
+              "present_fusion_max_abs": 1.929929256439209
+            },
+            "audio": {
+              "missing": 0,
+              "masked_fusion_max_abs": 0.0,
+              "present_fusion_max_abs": 0.7861071228981018
+            },
+            "visual": {
+              "missing": 6,
+              "masked_fusion_max_abs": 0.0,
+              "present_fusion_max_abs": 0.5076249837875366
+            }
+          },
+          "invalid_raw_payload": "NaN at every absent modality or padding slot",
+          "invalid_payload_logit_max_abs_difference": 0.0,
+          "valid_visual_own_logit_max_abs_difference": 0.17679056525230408,
+          "valid_visual_neighbor_logit_max_abs_difference": 0.004082821309566498,
+          "batch_vs_solo_order_max_abs_difference": 6.984919309616089e-08,
+          "time_or_speaker_masks_changed": false,
+          "probabilities_finite_normalized": true,
+          "training_backward": {
+            "finite": true,
+            "loss": 5.904623508453369,
+            "masked_output_grad_max_abs": 0.0,
+            "unknown_target_changed_to_out_of_range_loss_difference": 0.0,
+            "input_grad": {
+              "text": {
+                "missing_max_abs": 0.0,
+                "present_max_abs": 0.006186012178659439
+              },
+              "audio": {
+                "missing_max_abs": 0.0,
+                "present_max_abs": 0.009708116762340069
+              },
+              "visual": {
+                "missing_max_abs": 0.0,
+                "present_max_abs": 0.007690812461078167
+              }
+            },
+            "supervised_count": 9,
+            "unknown_real_rows": 0,
+            "original_cmerc_terms": {
+              "loss": 5.90547513961792,
+              "classification": 5.904623508453369,
+              "rank": 0.4257359504699707,
+              "modal_contrast": -3.576278402306343e-07,
+              "context_contrast": -2.3841855067985307e-07
+            },
+            "auxiliary_unknown_target_invariance": true
+          },
+          "dialogue_ids": [
+            1041,
+            1042
+          ],
+          "utterance_ids": [
+            [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            [
+              0,
+              1,
+              2
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "status": "PASS"
+}
