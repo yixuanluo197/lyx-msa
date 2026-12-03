@@ -144,9 +144,9 @@ def validate(adapter,model,items,config,location,max_batches=None):
     return {**selection_scores(confusion),"classification_batch_mean":total_loss/n_batch,"batches":n_batch}
 
 
-def smoke(args, adapter, model, config, location, gpu):
-    train=prepare_dialogues(args.runtime,args.manifest,args.dataset,"train")
-    valid=prepare_dialogues(args.runtime,args.manifest,args.dataset,"validation")
+def smoke(args, adapter, model, config, location, gpu, *, prepare=prepare_dialogues, code_hashes=source_hashes):
+    train=prepare(args.runtime,args.manifest,args.dataset,"train")
+    valid=prepare(args.runtime,args.manifest,args.dataset,"validation")
     teacher=adapter.build_model(args.dataset,config).to(location).eval() if args.model=="cmerc" else None
     if teacher is not None:
         teacher.load_state_dict(model.state_dict(),strict=True)
@@ -165,7 +165,7 @@ def smoke(args, adapter, model, config, location, gpu):
     opt.step()
     validation=validate(adapter,model,valid,config,location,max_batches=2)
     receipt={**config,"gpu":gpu,"role_access":["train","validation"],"feature_manifest_sha256":sha256(args.manifest),
-             "code_sha256":source_hashes(),"train_loss":float(loss["loss"].detach()),
+             "code_sha256":code_hashes(),"train_loss":float(loss["loss"].detach()),
              "train_utterances":int(batch["umask"].sum()),"validation":validation,
              "duration_seconds":time.monotonic()-started,"peak_gpu_bytes":torch.cuda.max_memory_allocated(),
              "finite_backward":True,"optimizer_steps":1,"test_labels_read":False}
@@ -193,17 +193,17 @@ def load_curriculum(args, train, feature_sha):
     return order,{"path":str(args.difficulty.resolve()),"sha256":sha256(args.difficulty),"teacher_sha256":sha256(teacher)}
 
 
-def train_full(args, adapter, model, config, location, gpu):
+def train_full(args, adapter, model, config, location, gpu, *, prepare=prepare_dialogues, code_hashes=source_hashes):
     if args.smoke_receipt is None or not read_json(args.smoke_receipt)["finite_backward"]:
         raise ValueError("Formal training requires a passing endpoint smoke")
     feature_sha=sha256(args.manifest)
     smoke_proof=read_json(args.smoke_receipt)
-    code=source_hashes()
+    code=code_hashes()
     if (smoke_proof["dataset"]!=args.dataset or smoke_proof["model"]!=args.model
             or smoke_proof["feature_manifest_sha256"]!=feature_sha):
         raise ValueError("Smoke proof does not cover this model, dataset and feature release")
-    train=prepare_dialogues(args.runtime,args.manifest,args.dataset,"train")
-    validation=prepare_dialogues(args.runtime,args.manifest,args.dataset,"validation")
+    train=prepare(args.runtime,args.manifest,args.dataset,"train")
+    validation=prepare(args.runtime,args.manifest,args.dataset,"validation")
     curriculum,difficulty=load_curriculum(args,train,feature_sha)
     effective={**config,"gpu":gpu,"host":platform.node(),"torch":str(torch.__version__),"numpy":str(np.__version__),
                "feature_manifest_sha256":feature_sha,"code_sha256":code,"difficulty":difficulty,

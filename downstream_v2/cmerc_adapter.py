@@ -20,7 +20,7 @@ def build_model(dataset, config):
         "GRU", 1024, 512 if iemocap else 1024, 150, 100, 100, 100,
         config.get("graph_hidden", 512), 2 if iemocap else 9, 200, 10, 10,
         n_classes=6 if iemocap else 7, graph_type="hyper", graph_construct="direct",
-        use_residue=False, D_m_v=100 if iemocap else 342, D_m_a=1582 if iemocap else 300,
+        use_residue=False, D_m_v=config.get("visual", 100 if iemocap else 342), D_m_a=1582 if iemocap else 300,
         dropout=dropout, modals="avl", att_type="concat_DHT", dropout_rec=0.1,
         av_using_lstm=False, dataset=dataset, use_speaker=True, use_modal=False,
         norm="BN", num_L=config.get("num_L", 3), num_K=config.get("num_K", 4 if iemocap else 3),

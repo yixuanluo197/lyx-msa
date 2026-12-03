@@ -1,0 +1,118 @@
+{
+  "schema": "iemocap_denseface_aligned_v1",
+  "dataset": "IEMOCAP",
+  "canonical_sha256": "f691929b5daf2ddce560ce7533dfdea4f005725a5b5427a113100024a0a867e2",
+  "feature_manifest_sha256": "bc4df148bd613ef9146096a69aaf6846ab46749ca029ec9576461d770ed5ee78",
+  "inference_input_sha256": "bcd3646310056cc6a2eb9b3a5e3c9ddeb8bb329677eeee82eb92fb107e3ee271",
+  "recovery_source_sha256": "c2e2afb0af68102c3b383b171d35b5ce72ca22bb5f06679de32387cfb96d2379",
+  "sources": {
+    "IEMOCAP_features.pkl": {
+      "expected_sha256": "ceb5cc9a45d1792998438e27f86a12642320aa6315546e4425316140ea503fb3",
+      "actual_sha256": "ceb5cc9a45d1792998438e27f86a12642320aa6315546e4425316140ea503fb3",
+      "bytes": 72216498,
+      "matches": true,
+      "slot_utterance_ids": 0,
+      "slot_speakers": 1,
+      "slot_visual": 5,
+      "slot_train_pool": 7,
+      "slot_test_pool": 8
+    },
+    "iemocap_features_roberta.pkl": {
+      "expected_sha256": "4bd60c581a5b7c70e217e18439f741b191605fbd6f2cf4dc1a6dcb7fcaa18f06",
+      "actual_sha256": "4bd60c581a5b7c70e217e18439f741b191605fbd6f2cf4dc1a6dcb7fcaa18f06",
+      "bytes": 124438886,
+      "matches": true,
+      "slot_train": 7,
+      "slot_validation": 9,
+      "slot_test": 8
+    }
+  },
+  "partition": {
+    "duplicate_dialogue_id_counts": {
+      "train": 0,
+      "validation": 0,
+      "test": 0
+    },
+    "pairwise_intersection_counts": {
+      "train_validation": 0,
+      "train_test": 0,
+      "validation_test": 0
+    },
+    "coverage": {
+      "union_dialogue_count": 151,
+      "source_dialogue_count": 151,
+      "missing_dialogue_ids": [],
+      "unexpected_dialogue_ids": []
+    }
+  },
+  "shared_rule": "intersection of C100 native validity and nonzero released DenseFace vector",
+  "test_label_access": false,
+  "roles": {
+    "train": {
+      "dialogues": 108,
+      "utterances": 5163,
+      "source_order_different_dialogues": 46,
+      "source_order_moved_rows": 176,
+      "official_id_joins": 5163,
+      "speaker_matches": 5163,
+      "transcript_verified_utterances": 5163,
+      "denseface_native_valid": 5144,
+      "denseface_all_zero": 19,
+      "c100_native_valid": 4845,
+      "shared_valid": 4837,
+      "released_features_shape": [
+        5163,
+        342
+      ],
+      "released_features_dtype": "float64",
+      "official_float64_roundtrip_bitwise_equal": true,
+      "max_abs_float32_cast_error": 0.0,
+      "c100_shard_sha256": "696ff2674887b4fd1dac5badecdd781b6c3669ca5bcd2dc7485805256a33c804",
+      "shard_sha256": "c049659dc70eb13449a8b02b629771670aa75224129471cf39c42b9340b7652b"
+    },
+    "validation": {
+      "dialogues": 12,
+      "utterances": 647,
+      "source_order_different_dialogues": 5,
+      "source_order_moved_rows": 28,
+      "official_id_joins": 647,
+      "speaker_matches": 647,
+      "transcript_verified_utterances": 647,
+      "denseface_native_valid": 645,
+      "denseface_all_zero": 2,
+      "c100_native_valid": 592,
+      "shared_valid": 590,
+      "released_features_shape": [
+        647,
+        342
+      ],
+      "released_features_dtype": "float64",
+      "official_float64_roundtrip_bitwise_equal": true,
+      "max_abs_float32_cast_error": 0.0,
+      "c100_shard_sha256": "2b47090e18dde8303d30a7733dfd4a018748513d051f30862b84301a4175f65b",
+      "shard_sha256": "5b3e2f4b12a3ab10e77e522d706dfa8a6fece1d26e0c916b7cd12ee73efeca89"
+    },
+    "test": {
+      "dialogues": 31,
+      "utterances": 1623,
+      "source_order_different_dialogues": 6,
+      "source_order_moved_rows": 14,
+      "official_id_joins": 1623,
+      "speaker_matches": 1623,
+      "transcript_verified_utterances": 1623,
+      "denseface_native_valid": 1565,
+      "denseface_all_zero": 58,
+      "c100_native_valid": 1441,
+      "shared_valid": 1440,
+      "released_features_shape": [
+        1623,
+        342
+      ],
+      "released_features_dtype": "float64",
+      "official_float64_roundtrip_bitwise_equal": true,
+      "max_abs_float32_cast_error": 0.0,
+      "c100_shard_sha256": "aa8a6412bea71ea185e04c6f11e3f817b4102f9ea37c1279990696a791376d7d",
+      "shard_sha256": "9d9e1a0655ebaf49a30ed37a7bb317e620e1d13c593d3ac7b4cf0615837cef08"
+    }
+  }
+}

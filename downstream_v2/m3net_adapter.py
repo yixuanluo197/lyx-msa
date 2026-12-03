@@ -94,8 +94,8 @@ def _inputs(model, batch):
         layers = batch["text"].unbind(dim=2)
     if len(layers) != 4 or any(x.shape != (*utterances.T.shape, dims["text"]) for x in layers):
         raise ValueError("Expected four aligned 1024-dimensional text layers")
-    for modality in ("audio", "visual"):
-        if batch[modality].shape != (*utterances.T.shape, dims[modality]):
+    for modality, width in (("audio", model.linear_a.in_features), ("visual", model.linear_v.in_features)):
+        if batch[modality].shape != (*utterances.T.shape, width):
             raise ValueError(f"Invalid input dimensions for {modality}")
     return utterances, lengths, qmask, validity, layers
 
@@ -125,7 +125,7 @@ class MaskedM3Net(OfficialModel):
 
 
 def build_model(dataset, config: Mapping):
-    """Construct the published GRU/BN/concat_DHT variant for fixed V2 widths."""
+    """Construct the published GRU/BN/concat_DHT variant for the selected feature widths."""
     dims = DIMS[dataset]
     dropout = float(config.get("dropout", 0.5 if dataset == "IEMOCAP" else 0.4))
     return MaskedM3Net(
@@ -133,7 +133,8 @@ def build_model(dataset, config: Mapping):
         n_speakers=dims["speaker"], max_seq_len=200, window_past=10, window_future=10,
         n_classes=dims["classes"], context_attention="general", dropout=dropout,
         no_cuda=True, graph_type="hyper", graph_construct="direct",
-        use_residue=bool(config.get("use_residue", False)), D_m_v=dims["visual"], D_m_a=dims["audio"],
+        use_residue=bool(config.get("use_residue", False)), D_m_v=config.get("visual", dims["visual"]),
+        D_m_a=dims["audio"],
         modals="avl", att_type="concat_DHT", av_using_lstm=False, dataset=dataset, use_speaker=True,
         use_modal=False, norm="BN", num_L=int(config.get("num_L", 3)),
         num_K=int(config.get("num_K", 4 if dataset=="IEMOCAP" else 3)),
