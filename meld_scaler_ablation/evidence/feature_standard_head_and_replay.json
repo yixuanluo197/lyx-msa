@@ -1,0 +1,275 @@
+{
+  "base_revision": "0652b761c6bbd8af2f5ba78284c8f126e0668f11",
+  "canonical_sha256": "f691929b5daf2ddce560ce7533dfdea4f005725a5b5427a113100024a0a867e2",
+  "raw_cache_sha256": {
+    "train": "198c3c3deef3350d0daa23ec0b536de087b2d498849a6d3528e379a84ee1ae0d",
+    "validation": "cea0761357d0cad5c34bfe2d2930b4befcff4df29738bfcb5505675cd9b66163"
+  },
+  "selector_sha256": "23f95604a7794c035c02daa77c6e93dbf7ee5ea3b93e66a12ed5c4f1acf69af9",
+  "selector_receipt_sha256": "c4541532666711e8569100ff3ab2bbd203ea857ab6807d1c4b62f148560d0478",
+  "fit_checkpoint_sha256": "0fc6b6d794353e3fd9ee82cfe42565f373c57f46d7588d5f10c4839c46be7ca8",
+  "fit_receipt_sha256": "9ee86af9cec0c63cce1049e8fd581bf98bc3376ebb169bdd4d3f4b3c96e73cf3",
+  "replay_source_sha256": "618e44d267e4f98d9c7daf3821d55bf1858a22ec66f929705d6fa4e2c615e289",
+  "replay_tensorflow": "2.14.0",
+  "scope": [
+    "train",
+    "validation"
+  ],
+  "test_accessed": false,
+  "reference_1611": "Signed float32 original input transform and independent 33-step keyed packing. The baseline release contains no standalone 1611-coordinate checkpoint.",
+  "validation_loss_available_for_epochs": [
+    10
+  ],
+  "training_loss_history_original": [
+    {
+      "epoch": 1,
+      "train_loss": 1.5837486652227548,
+      "validation_weighted_f1": 0.33893026295980566,
+      "validation_accuracy": 0.44133574007220217,
+      "validation_macro_f1": 0.16572412910164822,
+      "elapsed_seconds": 26.28924083104357
+    },
+    {
+      "epoch": 2,
+      "train_loss": 1.4308048468369705,
+      "validation_weighted_f1": 0.3772085587425613,
+      "validation_accuracy": 0.45938628158844763,
+      "validation_macro_f1": 0.20351895546860801,
+      "elapsed_seconds": 40.45870570698753
+    },
+    {
+      "epoch": 3,
+      "train_loss": 1.3564521165994496,
+      "validation_weighted_f1": 0.36297975594973714,
+      "validation_accuracy": 0.44314079422382674,
+      "validation_macro_f1": 0.19396944859523538,
+      "elapsed_seconds": 54.585036874050274
+    },
+    {
+      "epoch": 4,
+      "train_loss": 1.2587730260995718,
+      "validation_weighted_f1": 0.37126879250144157,
+      "validation_accuracy": 0.44855595667870035,
+      "validation_macro_f1": 0.20539974868452054,
+      "elapsed_seconds": 68.72988628502935
+    },
+    {
+      "epoch": 5,
+      "train_loss": 1.15875579393827,
+      "validation_weighted_f1": 0.37949777875417756,
+      "validation_accuracy": 0.3971119133574007,
+      "validation_macro_f1": 0.23568462918494193,
+      "elapsed_seconds": 82.8191860410152
+    },
+    {
+      "epoch": 6,
+      "train_loss": 1.0585237640600937,
+      "validation_weighted_f1": 0.3830637400533719,
+      "validation_accuracy": 0.44765342960288806,
+      "validation_macro_f1": 0.21404837938999613,
+      "elapsed_seconds": 96.92588668107055
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.968542468547821,
+      "validation_weighted_f1": 0.3744315162517854,
+      "validation_accuracy": 0.41606498194945846,
+      "validation_macro_f1": 0.23004499125988379,
+      "elapsed_seconds": 111.08715654199477
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.8579984444838303,
+      "validation_weighted_f1": 0.3834087687455228,
+      "validation_accuracy": 0.41696750902527074,
+      "validation_macro_f1": 0.24067545128692874,
+      "elapsed_seconds": 125.18770867097192
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.7714223439876849,
+      "validation_weighted_f1": 0.37681345001102823,
+      "validation_accuracy": 0.4214801444043321,
+      "validation_macro_f1": 0.22393061737928033,
+      "elapsed_seconds": 139.18481648806483
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.6920276871094337,
+      "validation_weighted_f1": 0.3834271645139368,
+      "validation_accuracy": 0.4232851985559567,
+      "validation_macro_f1": 0.22794530218149017,
+      "elapsed_seconds": 153.26779607497156
+    }
+  ],
+  "roles": {
+    "train": {
+      "coordinates_shape": [
+        9989,
+        1611
+      ],
+      "coordinate_rows_sha256_float32_c_order": "50f4c38fb101dcbbb3bb75d4a4c970164cfedaccda18e7326e42680665584742",
+      "padded_input_shape": [
+        1038,
+        33,
+        1611
+      ],
+      "padded_input_sha256_float32_c_order": "e8d9183fa975f4e5c7b663ef027cbadbe135cbeca458d54876e6ca14ff5faaa2",
+      "mask_sha256_bool_c_order": "8d8ba4f50c66d412d71a1c045ea4315e70ca44293b3966d389d3965ec4d19667",
+      "signed_formula_reassembly_bitwise_equal": true,
+      "baseline_and_replay_300d_npz_sha256": "101a593d4ff71265c5534f80ffa868eb410f25378395a63511b275adc1156728",
+      "replayed_300d_archive_bitwise_equal": true,
+      "raw_valid_audio": 9988
+    },
+    "validation": {
+      "coordinates_shape": [
+        1109,
+        1611
+      ],
+      "coordinate_rows_sha256_float32_c_order": "90190520a114cbd8ee4c13c75cf0138d8aba7d7ca3e0ea36202df049445f76ff",
+      "padded_input_shape": [
+        114,
+        33,
+        1611
+      ],
+      "padded_input_sha256_float32_c_order": "34387537880ad871e02d31a9a0e358d4d4648b18286a72ca15470201a80ed461",
+      "mask_sha256_bool_c_order": "a0f803e37ed3b2af249f2d7c2daf474aa97155725a254fcd8eccae4771920adf",
+      "signed_formula_reassembly_bitwise_equal": true,
+      "baseline_and_replay_300d_npz_sha256": "83ef8262974710a1348018e18e70f67be83c8ee9ac7aeb4d408a2c43adba0544",
+      "replayed_300d_archive_bitwise_equal": true,
+      "raw_valid_audio": 1108
+    }
+  },
+  "validation_head": {
+    "num_samples": 1108,
+    "accuracy": 42.32851985559567,
+    "weighted_f1": 38.342716451393684,
+    "macro_f1": 22.794530218149024,
+    "per_class": [
+      {
+        "class_id": 0,
+        "class_name": "neutral",
+        "precision": 51.09489051094891,
+        "recall": 74.6268656716418,
+        "f1": 60.65857885615252,
+        "support": 469
+      },
+      {
+        "class_id": 1,
+        "class_name": "surprise",
+        "precision": 28.037383177570092,
+        "recall": 20.0,
+        "f1": 23.346303501945524,
+        "support": 150
+      },
+      {
+        "class_id": 2,
+        "class_name": "fear",
+        "precision": 20.0,
+        "recall": 2.5,
+        "f1": 4.4444444444444455,
+        "support": 40
+      },
+      {
+        "class_id": 3,
+        "class_name": "sadness",
+        "precision": 55.00000000000001,
+        "recall": 9.90990990990991,
+        "f1": 16.793893129770993,
+        "support": 111
+      },
+      {
+        "class_id": 4,
+        "class_name": "joy",
+        "precision": 16.666666666666664,
+        "recall": 19.631901840490798,
+        "f1": 18.028169014084504,
+        "support": 163
+      },
+      {
+        "class_id": 5,
+        "class_name": "disgust",
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 22
+      },
+      {
+        "class_id": 6,
+        "class_name": "anger",
+        "precision": 47.368421052631575,
+        "recall": 29.411764705882355,
+        "f1": 36.29032258064516,
+        "support": 153
+      }
+    ],
+    "confusion_matrix": [
+      [
+        350,
+        27,
+        1,
+        3,
+        69,
+        3,
+        16
+      ],
+      [
+        75,
+        30,
+        1,
+        1,
+        32,
+        0,
+        11
+      ],
+      [
+        22,
+        8,
+        1,
+        1,
+        5,
+        0,
+        3
+      ],
+      [
+        72,
+        6,
+        0,
+        11,
+        17,
+        0,
+        5
+      ],
+      [
+        94,
+        21,
+        0,
+        3,
+        32,
+        1,
+        12
+      ],
+      [
+        10,
+        1,
+        0,
+        1,
+        7,
+        0,
+        3
+      ],
+      [
+        62,
+        14,
+        2,
+        0,
+        30,
+        0,
+        45
+      ]
+    ],
+    "validation_loss": 2.0051462650299072,
+    "validation_loss_definition": "Mean categorical cross-entropy over valid Validation audio rows",
+    "validation_loss_epoch": 10
+  }
+}

@@ -1,0 +1,265 @@
+{
+  "status": "validated_minmax_candidate",
+  "base_git_revision": "0652b761c6bbd8af2f5ba78284c8f126e0668f11",
+  "canonical_sha256": "f691929b5daf2ddce560ce7533dfdea4f005725a5b5427a113100024a0a867e2",
+  "roles": [
+    "train",
+    "validation"
+  ],
+  "test_accessed": false,
+  "feature_order": "unchanged signed 1611 indices in original ComParE column order",
+  "shape": {
+    "input": [
+      33,
+      1611
+    ],
+    "utter_layer": 300
+  },
+  "dtype": "float32",
+  "scaler": {
+    "path": "features_reconstructed_v2/meld_scaler_ablation_20261204/minmax/scaler.npz",
+    "sha256": "4afa7534387277b5505005ef06d3050e5ec260befbf8c10e62f5a5c2a9de7ae5",
+    "bytes": 33238
+  },
+  "bi_gru_weights": {
+    "path": "features_reconstructed_v2/meld_scaler_ablation_20261204/minmax/encoder.npz",
+    "sha256": "cd19000ab160405221dfed18ffc94931808f80b9dfaba44b4e214f1271f188d1",
+    "bytes": 6530668
+  },
+  "artifacts": {
+    "scaler.json": {
+      "path": "features_reconstructed_v2/meld_scaler_ablation_20261204/minmax/scaler.json",
+      "sha256": "cee0d7d52bac1ec3ccd788706b9d87c2cfdf5b7f1abf12a9fe5afd652b1e6ccd",
+      "bytes": 2132
+    },
+    "encoder.json": {
+      "path": "features_reconstructed_v2/meld_scaler_ablation_20261204/minmax/encoder.json",
+      "sha256": "c6bc1fcf224412cd914c1300c7b258b5e14449aec728b581d8fa194eb4103e5c",
+      "bytes": 6393
+    },
+    "train.log": {
+      "path": "features_reconstructed_v2/meld_scaler_ablation_20261204/minmax/train.log",
+      "sha256": "709bd19835735a3d9892f5ea10efc5f8cc85856f288edabdb7adc04e75858629",
+      "bytes": 3580
+    },
+    "command.txt": {
+      "path": "features_reconstructed_v2/meld_scaler_ablation_20261204/minmax/command.txt",
+      "sha256": "7aecb9305c1a35dfeb713cb699ffe799d84e2cdb6301f11e67bb81a45de6ad9d",
+      "bytes": 595
+    },
+    "gpu.csv": {
+      "path": "features_reconstructed_v2/meld_scaler_ablation_20261204/minmax/gpu.csv",
+      "sha256": "6adae16ea2ef5e2d84fa50cb1ad22a168a65d22783ed34aba5c4028f10069b6d",
+      "bytes": 172
+    },
+    "MINMAX_AUDIO_RECEIPT.json": {
+      "path": "features_reconstructed_v2/meld_scaler_ablation_20261204/minmax/MINMAX_AUDIO_RECEIPT.json",
+      "sha256": "a69fc4610467df1b9875758443d278c99b862d3e7307d6dd6d735ee8d99481d8",
+      "bytes": 4101
+    },
+    "WAV_EQUIVALENCE.json": {
+      "path": "features_reconstructed_v2/meld_scaler_ablation_20261204/minmax/WAV_EQUIVALENCE.json",
+      "sha256": "889831e5cb311f6d76859c3dff8535081ca0fa66f41fbf13146f635b17813d23",
+      "bytes": 1006
+    },
+    "validation_gpu_replay.json": {
+      "path": "features_reconstructed_v2/meld_scaler_ablation_20261204/minmax/validation_gpu_replay.json",
+      "sha256": "b4288bb0d07d104711912b6b9a1f21dc4b58e1c4da40725d0545210814af68d2",
+      "bytes": 570
+    },
+    "train.npz": {
+      "path": "features_reconstructed_v2/meld_scaler_ablation_20261204/minmax/train.npz",
+      "sha256": "2234a6f601970ab4a9b458fd728fee5e3c8366bd473c41c1ef901d9bd76c68b2",
+      "bytes": 17443122
+    },
+    "validation.npz": {
+      "path": "features_reconstructed_v2/meld_scaler_ablation_20261204/minmax/validation.npz",
+      "sha256": "95ecee29fb95dc9c2f96c5bdf3051e04cf4b7cab003019db3759f971766dd8cf",
+      "bytes": 1938642
+    }
+  },
+  "source_media_frontend": {
+    "path": "extractor_reconstruction_v2/formal/V2_EXTRACTOR_FREEZE_MANIFEST.json",
+    "sha256": "6e168a380edeed7d645be23f2d47c41e8fc9bf733837033d42183474548d077e",
+    "bytes": 29376
+  },
+  "candidate_source": {
+    "path": "meld_scaler_ablation/candidate.py",
+    "sha256": "6d6d7bfcaf5da2d75c9219c74c871c848bba1202fac44fd8941b69f892c44b8d",
+    "bytes": 21048
+  },
+  "independent_replay_source": {
+    "path": "meld_scaler_ablation/candidate_replay.py",
+    "sha256": "0bfab241e8b23f46ae9db626a525a35320127eea0675013c20a9533d591214ab",
+    "bytes": 6855
+  },
+  "unchanged_baseline_architecture": {
+    "path": "meld_audio_official_recovery/minimal.py",
+    "sha256": "69657a04a0bb7a6c5e9fe9257def296f82ad641091a01375d1367a93fe5d1e5d",
+    "bytes": 13344
+  },
+  "unchanged_baseline_raw_frontend": {
+    "path": "meld_audio_official_recovery/minimal_apply.py",
+    "sha256": "618e44d267e4f98d9c7daf3821d55bf1858a22ec66f929705d6fa4e2c615e289",
+    "bytes": 12136
+  },
+  "receipt": {
+    "canonical_sha256": "f691929b5daf2ddce560ce7533dfdea4f005725a5b5427a113100024a0a867e2",
+    "fit_sha256": "cd19000ab160405221dfed18ffc94931808f80b9dfaba44b4e214f1271f188d1",
+    "fit_receipt_sha256": "c6bc1fcf224412cd914c1300c7b258b5e14449aec728b581d8fa194eb4103e5c",
+    "selector_sha256": "23f95604a7794c035c02daa77c6e93dbf7ee5ea3b93e66a12ed5c4f1acf69af9",
+    "scaler_sha256": "4afa7534387277b5505005ef06d3050e5ec260befbf8c10e62f5a5c2a9de7ae5",
+    "fields_sha256": "a34ab231ba418263fe385d9cf18aa2d5ef2227a4a55a3e8e761debe319a9c3bb",
+    "raw_cache_sha256": {
+      "train": "198c3c3deef3350d0daa23ec0b536de087b2d498849a6d3528e379a84ee1ae0d",
+      "validation": "cea0761357d0cad5c34bfe2d2930b4befcff4df29738bfcb5505675cd9b66163"
+    },
+    "export_source_sha256": "0bfab241e8b23f46ae9db626a525a35320127eea0675013c20a9533d591214ab",
+    "model_source_sha256": "6d6d7bfcaf5da2d75c9219c74c871c848bba1202fac44fd8941b69f892c44b8d",
+    "tensorflow_cpu": "2.14.0",
+    "test_accessed": false,
+    "selected": {
+      "epoch": 10,
+      "train_loss": 1.5043177953133215,
+      "validation_loss": 1.555463277906287,
+      "validation_weighted_f1": 0.2751478906870981,
+      "validation_accuracy": 0.4332129963898917,
+      "validation_macro_f1": 0.10632307891444104,
+      "elapsed_seconds": 159.23154542292468
+    },
+    "steps": 33,
+    "roles": {
+      "train": {
+        "path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/minmax/train.npz",
+        "sha256": "2234a6f601970ab4a9b458fd728fee5e3c8366bd473c41c1ef901d9bd76c68b2",
+        "shape": [
+          9989,
+          300
+        ],
+        "valid": 9988,
+        "missing_reasons": {
+          "missing_audio_source": 1
+        },
+        "masked_real_steps_with_context_before_export": 1,
+        "repeated_inference_bitwise_equal": true
+      },
+      "validation": {
+        "path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/minmax/validation.npz",
+        "sha256": "95ecee29fb95dc9c2f96c5bdf3051e04cf4b7cab003019db3759f971766dd8cf",
+        "shape": [
+          1109,
+          300
+        ],
+        "valid": 1108,
+        "missing_reasons": {
+          "missing_audio_source": 1
+        },
+        "masked_real_steps_with_context_before_export": 1,
+        "repeated_inference_bitwise_equal": true
+      }
+    },
+    "validation_audio_head": {
+      "scored": 1108,
+      "accuracy": 0.4332129963898917,
+      "weighted_f1": 0.27514789068709816,
+      "macro_f1": 0.10632307891444105,
+      "per_emotion": {
+        "neutral": {
+          "precision": 0.43373493975903615,
+          "recall": 0.997867803837953,
+          "f1": 0.6046511627906977,
+          "support": 469
+        },
+        "surprise": {
+          "precision": 0.5,
+          "recall": 0.013333333333333334,
+          "f1": 0.025974025974025976,
+          "support": 150
+        },
+        "fear": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 40
+        },
+        "sadness": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 111
+        },
+        "joy": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 163
+        },
+        "disgust": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 22
+        },
+        "anger": {
+          "precision": 0.43478260869565216,
+          "recall": 0.06535947712418301,
+          "f1": 0.11363636363636363,
+          "support": 153
+        }
+      }
+    },
+    "validation_prediction_replay": {
+      "count": 1108,
+      "identity_fields": [
+        "dialogue_id",
+        "utterance_id",
+        "utterance_index",
+        "predicted_class_id"
+      ],
+      "class_ids_sha256": "6dc2a300fd24aac5481a96e6f280039f1c616c78ab87c8d89d09ff5c22dab098",
+      "identical_per_utterance_class_ids": true,
+      "fit_gpu_receipt_sha256": "b4288bb0d07d104711912b6b9a1f21dc4b58e1c4da40725d0545210814af68d2",
+      "cpu_sklearn": "1.3.2",
+      "gpu_sklearn": "1.7.2",
+      "metric_deltas": {
+        "weighted_f1": 5.551115123125783e-17,
+        "macro_f1": 1.3877787807814457e-17,
+        "neutral.f1": 1.1102230246251565e-16
+      },
+      "max_reported_metric_delta": 1.1102230246251565e-16
+    }
+  },
+  "waveform_equivalence": {
+    "test_accessed": false,
+    "fit_sha256": "cd19000ab160405221dfed18ffc94931808f80b9dfaba44b4e214f1271f188d1",
+    "scaler_sha256": "4afa7534387277b5505005ef06d3050e5ec260befbf8c10e62f5a5c2a9de7ae5",
+    "candidate_code_sha256": "6d6d7bfcaf5da2d75c9219c74c871c848bba1202fac44fd8941b69f892c44b8d",
+    "checks": {
+      "train": {
+        "dialogue_id": 125,
+        "rows": 9,
+        "utterance_id": 0,
+        "original_sha256": "b15d9de70ead023470b20594956e0bffdf177e47c16a2b4f576cb997187ac2ad",
+        "equivalent_pcm_wav_sha256": "0c6406b05c162f8fa29f2fa9d94a41d68cd51eef3e6d41d20ab66f566e5be83c",
+        "descriptors_and_300d_context_bitwise_equal": true
+      },
+      "validation": {
+        "dialogue_id": 1149,
+        "rows": 10,
+        "utterance_id": 0,
+        "original_sha256": "a95f691d6f8804d06141f77312b77a8271bed8a10c707a8c46f16a50d6f4ff91",
+        "equivalent_pcm_wav_sha256": "e70cbe70ea30ed91e7f06235dc144f773a96d9b921e5898ef50e5d27e0e1e6de",
+        "descriptors_and_300d_context_bitwise_equal": true
+      }
+    }
+  },
+  "frozen_inference_environment": {
+    "tensorflow": "2.14.0",
+    "CUDA_VISIBLE_DEVICES": "-1",
+    "TF_ENABLE_ONEDNN_OPTS": "0",
+    "TF_NUM_INTRAOP_THREADS": "2",
+    "TF_NUM_INTEROP_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1"
+  }
+}

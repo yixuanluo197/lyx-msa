@@ -1,0 +1,64 @@
+{
+  "kind": "train_only_minmax_same_signed_l2_columns",
+  "base_git_revision": "0652b761c6bbd8af2f5ba78284c8f126e0668f11",
+  "canonical_sha256": "f691929b5daf2ddce560ce7533dfdea4f005725a5b5427a113100024a0a867e2",
+  "feature_fields_sha256": "a34ab231ba418263fe385d9cf18aa2d5ef2227a4a55a3e8e761debe319a9c3bb",
+  "source_selector_sha256": "23f95604a7794c035c02daa77c6e93dbf7ee5ea3b93e66a12ed5c4f1acf69af9",
+  "source_selector_receipt_sha256": "c4541532666711e8569100ff3ab2bbd203ea857ab6807d1c4b62f148560d0478",
+  "scaler_sha256": "4afa7534387277b5505005ef06d3050e5ec260befbf8c10e62f5a5c2a9de7ae5",
+  "fit_role": "train",
+  "fit_rows": 9988,
+  "fit_source_sha256": "198c3c3deef3350d0daa23ec0b536de087b2d498849a6d3528e379a84ee1ae0d",
+  "diagnostics_source_sha256": {
+    "validation": "cea0761357d0cad5c34bfe2d2930b4befcff4df29738bfcb5505675cd9b66163"
+  },
+  "coordinate_count": 1611,
+  "compute_dtype": "float32",
+  "preserved_coordinate_order": true,
+  "clip": false,
+  "constant_denominator": 1.0,
+  "constant_positions": [],
+  "constant_original_columns": [],
+  "test_accessed": false,
+  "diagnostics": {
+    "train": {
+      "rows": 9989,
+      "valid": 9988,
+      "distinct_dialogues": 1038,
+      "steps": 33,
+      "masked_steps": 24266,
+      "all_zero_valid_rows": 0,
+      "nonzero_masked_input_values": 0,
+      "values_below_0": 0,
+      "values_above_1": 0,
+      "out_of_range_value_fraction": 0.0,
+      "out_of_range_row_fraction": 0.0,
+      "maximum_below_0": 0.0,
+      "maximum_above_1": 0.0,
+      "min_scaled": 0.0,
+      "max_scaled": 1.0
+    },
+    "validation": {
+      "rows": 1109,
+      "valid": 1108,
+      "distinct_dialogues": 114,
+      "steps": 33,
+      "masked_steps": 2654,
+      "all_zero_valid_rows": 0,
+      "nonzero_masked_input_values": 0,
+      "values_below_0": 79,
+      "values_above_1": 185,
+      "out_of_range_value_fraction": 0.0001479001539506148,
+      "out_of_range_row_fraction": 0.11101083032490974,
+      "maximum_below_0": 0.5092970132827759,
+      "maximum_above_1": 4.881422996520996,
+      "min_scaled": -0.5092970132827759,
+      "max_scaled": 5.881422996520996
+    }
+  },
+  "artifact": {
+    "path": "features_reconstructed_v2/meld_scaler_ablation_20261204/minmax/scaler.npz",
+    "sha256": "4afa7534387277b5505005ef06d3050e5ec260befbf8c10e62f5a5c2a9de7ae5",
+    "bytes": 33238
+  }
+}

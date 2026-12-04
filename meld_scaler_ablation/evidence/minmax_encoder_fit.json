@@ -1,0 +1,198 @@
+{
+  "kind": "minmax_b_same_l2_fresh_bi_gru",
+  "base_git_revision": "0652b761c6bbd8af2f5ba78284c8f126e0668f11",
+  "canonical_sha256": "f691929b5daf2ddce560ce7533dfdea4f005725a5b5427a113100024a0a867e2",
+  "raw_cache_sha256": {
+    "train": "198c3c3deef3350d0daa23ec0b536de087b2d498849a6d3528e379a84ee1ae0d",
+    "validation": "cea0761357d0cad5c34bfe2d2930b4befcff4df29738bfcb5505675cd9b66163"
+  },
+  "fields_sha256": "a34ab231ba418263fe385d9cf18aa2d5ef2227a4a55a3e8e761debe319a9c3bb",
+  "selector_sha256": "23f95604a7794c035c02daa77c6e93dbf7ee5ea3b93e66a12ed5c4f1acf69af9",
+  "scaler_sha256": "4afa7534387277b5505005ef06d3050e5ec260befbf8c10e62f5a5c2a9de7ae5",
+  "scaler_receipt_sha256": "cee0d7d52bac1ec3ccd788706b9d87c2cfdf5b7f1abf12a9fe5afd652b1e6ccd",
+  "checkpoint_sha256": "cd19000ab160405221dfed18ffc94931808f80b9dfaba44b4e214f1271f188d1",
+  "candidate_code_sha256": "6d6d7bfcaf5da2d75c9219c74c871c848bba1202fac44fd8941b69f892c44b8d",
+  "baseline_model_source_sha256": "69657a04a0bb7a6c5e9fe9257def296f82ad641091a01375d1367a93fe5d1e5d",
+  "test_accessed": false,
+  "loaded_old_weights": false,
+  "selection": "validation_weighted_f1_earliest_on_tie",
+  "selected": {
+    "epoch": 10,
+    "train_loss": 1.5043177953133215,
+    "validation_loss": 1.555463277906287,
+    "validation_weighted_f1": 0.2751478906870981,
+    "validation_accuracy": 0.4332129963898917,
+    "validation_macro_f1": 0.10632307891444104,
+    "elapsed_seconds": 159.23154542292468
+  },
+  "validation_head": {
+    "scored": 1108,
+    "accuracy": 0.4332129963898917,
+    "weighted_f1": 0.2751478906870981,
+    "macro_f1": 0.10632307891444104,
+    "per_emotion": {
+      "neutral": {
+        "precision": 0.43373493975903615,
+        "recall": 0.997867803837953,
+        "f1": 0.6046511627906976,
+        "support": 469
+      },
+      "surprise": {
+        "precision": 0.5,
+        "recall": 0.013333333333333334,
+        "f1": 0.025974025974025976,
+        "support": 150
+      },
+      "fear": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 40
+      },
+      "sadness": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 111
+      },
+      "joy": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 163
+      },
+      "disgust": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 22
+      },
+      "anger": {
+        "precision": 0.43478260869565216,
+        "recall": 0.06535947712418301,
+        "f1": 0.11363636363636363,
+        "support": 153
+      }
+    }
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 1.5971374548398531,
+      "validation_loss": 1.6193185558387948,
+      "validation_weighted_f1": 0.2517701434657498,
+      "validation_accuracy": 0.4232851985559567,
+      "validation_macro_f1": 0.0849714648065948,
+      "elapsed_seconds": 28.58727816690225
+    },
+    {
+      "epoch": 2,
+      "train_loss": 1.5523616332274217,
+      "validation_loss": 1.6356488238172842,
+      "validation_weighted_f1": 0.2517701434657498,
+      "validation_accuracy": 0.4232851985559567,
+      "validation_macro_f1": 0.0849714648065948,
+      "elapsed_seconds": 43.8830793609377
+    },
+    {
+      "epoch": 3,
+      "train_loss": 1.535374874335069,
+      "validation_loss": 1.6635608191094244,
+      "validation_weighted_f1": 0.2517701434657498,
+      "validation_accuracy": 0.4232851985559567,
+      "validation_macro_f1": 0.0849714648065948,
+      "elapsed_seconds": 59.943129012943245
+    },
+    {
+      "epoch": 4,
+      "train_loss": 1.535906560604389,
+      "validation_loss": 1.5899001579422383,
+      "validation_weighted_f1": 0.2517701434657498,
+      "validation_accuracy": 0.4232851985559567,
+      "validation_macro_f1": 0.0849714648065948,
+      "elapsed_seconds": 74.46398458594922
+    },
+    {
+      "epoch": 5,
+      "train_loss": 1.5239706369546744,
+      "validation_loss": 1.600525955861226,
+      "validation_weighted_f1": 0.2517701434657498,
+      "validation_accuracy": 0.4232851985559567,
+      "validation_macro_f1": 0.0849714648065948,
+      "elapsed_seconds": 88.18346659897361
+    },
+    {
+      "epoch": 6,
+      "train_loss": 1.5187827587127685,
+      "validation_loss": 1.5963868061988362,
+      "validation_weighted_f1": 0.2517701434657498,
+      "validation_accuracy": 0.4232851985559567,
+      "validation_macro_f1": 0.0849714648065948,
+      "elapsed_seconds": 102.23754707199987
+    },
+    {
+      "epoch": 7,
+      "train_loss": 1.5189203555767352,
+      "validation_loss": 1.5747818000049798,
+      "validation_weighted_f1": 0.2517701434657498,
+      "validation_accuracy": 0.4232851985559567,
+      "validation_macro_f1": 0.0849714648065948,
+      "elapsed_seconds": 116.47605573490728
+    },
+    {
+      "epoch": 8,
+      "train_loss": 1.505435298039363,
+      "validation_loss": 1.5898864071291707,
+      "validation_weighted_f1": 0.25171216381726524,
+      "validation_accuracy": 0.4223826714801444,
+      "validation_macro_f1": 0.08495189689598838,
+      "elapsed_seconds": 130.82264003390446
+    },
+    {
+      "epoch": 9,
+      "train_loss": 1.5103440578167255,
+      "validation_loss": 1.5812525800849557,
+      "validation_weighted_f1": 0.2519298960948524,
+      "validation_accuracy": 0.4232851985559567,
+      "validation_macro_f1": 0.0850253807106599,
+      "elapsed_seconds": 144.84129267197568
+    },
+    {
+      "epoch": 10,
+      "train_loss": 1.5043177953133215,
+      "validation_loss": 1.555463277906287,
+      "validation_weighted_f1": 0.2751478906870981,
+      "validation_accuracy": 0.4332129963898917,
+      "validation_macro_f1": 0.10632307891444104,
+      "elapsed_seconds": 159.23154542292468
+    }
+  ],
+  "steps": 33,
+  "batch_size": 16,
+  "epochs": 10,
+  "seed": 67137,
+  "precision": "float32",
+  "host": "user22",
+  "cuda_visible_devices": "GPU-c38d9fe1-0b58-158f-a289-32d21e96df2e",
+  "tensorflow": "2.20.0",
+  "keras": "3.12.0",
+  "gpu": {
+    "compute_capability": [
+      7,
+      0
+    ],
+    "device_name": "Tesla V100-SXM2-32GB"
+  },
+  "optimizer": "Adam .001 beta1=.9 beta2=.999 epsilon=1e-7 amsgrad=false",
+  "objective": "temporal categorical crossentropy averaged over unmasked real source audio",
+  "fit_inputs": {
+    "train": {
+      "dialogues": 1038,
+      "valid_steps": 9988
+    },
+    "validation": {
+      "dialogues": 114,
+      "valid_steps": 1108
+    }
+  }
+}

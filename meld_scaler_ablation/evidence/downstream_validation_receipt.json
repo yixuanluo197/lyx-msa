@@ -1,0 +1,616 @@
+{
+  "canonical_sha256": "f691929b5daf2ddce560ce7533dfdea4f005725a5b5427a113100024a0a867e2",
+  "cohorts": {
+    "all_known": 1109,
+    "common_audio_known": 1108,
+    "common_visual_known": 421
+  },
+  "all_inputs_except_audio_vectors_equal": true,
+  "coverage": {
+    "MELD/train": {
+      "audio": {
+        "rows": 9989,
+        "official_valid": 9988,
+        "rebuilt_valid": 9988,
+        "common_valid": 9987,
+        "common_keys_sha256": "e2d04d137ebbee82def3ca85aa251f0be2dc3be3eac3d0f19824dfafe6593f6d"
+      },
+      "visual": {
+        "rows": 9989,
+        "official_valid": 6582,
+        "rebuilt_valid": 4012,
+        "common_valid": 2786,
+        "common_keys_sha256": "f9a6ea47938e6133866d7ada0853b18ba7773dcbb4b6beb5383ef2528d1bbe40"
+      }
+    },
+    "MELD/validation": {
+      "audio": {
+        "rows": 1109,
+        "official_valid": 1109,
+        "rebuilt_valid": 1108,
+        "common_valid": 1108,
+        "common_keys_sha256": "da35596e7c0e1ab064e37f0ffcafe23ca26a23e6b8a97c19400bdc8175f9e85d"
+      },
+      "visual": {
+        "rows": 1109,
+        "official_valid": 1014,
+        "rebuilt_valid": 445,
+        "common_valid": 421,
+        "common_keys_sha256": "07bb28995ca8db841b777d9e796efb358df53a87edbf0925b936585f007a13c8"
+      }
+    }
+  },
+  "reference": {
+    "path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/hybrid_text_20261204/aligned/HYBRID_FEATURE_MANIFEST.json",
+    "sha256": "aa1c64cd27ecbf1b9a7ddd1cfdc9486e1bb7181197fff7f1f9ea0e8a5357bf9c"
+  },
+  "visual": {
+    "train": {
+      "path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/full_generation/MELD/visual/train.npz",
+      "sha256": "720e62498c7b8b7608f4d3afc447ba93922c894157d7c3b337b0e34b2537d28d"
+    },
+    "validation": {
+      "path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/full_generation/MELD/visual/validation.npz",
+      "sha256": "00e3eb366c03a84d268cdf7ebba8f1f8d88cc8ce45fd7447704abab660de03f5"
+    }
+  },
+  "standard": {
+    "train": {
+      "path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_audio_official_recovery_20261204/minimal/train.npz",
+      "sha256": "101a593d4ff71265c5534f80ffa868eb410f25378395a63511b275adc1156728"
+    },
+    "validation": {
+      "path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_audio_official_recovery_20261204/minimal/validation.npz",
+      "sha256": "83ef8262974710a1348018e18e70f67be83c8ee9ac7aeb4d408a2c43adba0544"
+    }
+  },
+  "minmax": {
+    "train": {
+      "path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/minmax/train.npz",
+      "sha256": "2234a6f601970ab4a9b458fd728fee5e3c8366bd473c41c1ef901d9bd76c68b2"
+    },
+    "validation": {
+      "path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/minmax/validation.npz",
+      "sha256": "95ecee29fb95dc9c2f96c5bdf3051e04cf4b7cab003019db3759f971766dd8cf"
+    }
+  },
+  "test_opened": false,
+  "baseline_sha256": "2d2dc6acd632a05a2b08b5b7ed0b3a4ef901cdfa528d41949f709581deb0eb8d",
+  "seeds": [
+    20261203,
+    20261204,
+    20261205,
+    20261206,
+    20261207
+  ],
+  "models": {
+    "official_cache/m3net/20261203": {
+      "checkpoint_sha256": "dcb6c2d9acf2e313db1d26e94235a1dd757f6ce65628ee8fcbf0ad2dc87b5ed4",
+      "selection_sha256": "f29a9fb81fbd3f36eafbeebf5e2c5d7797b90e8f90e4640533eca9b06138aacc",
+      "last_checkpoint_sha256": "e985814ef120ff3e942fae2ae72ffd6362cde30fbe490728a4a079c866857edf",
+      "epochs_sha256": "f57082dfd3fd2a560e4fd0644b431614e8cc2963f5f58aeaab16f9ad3084b29e",
+      "selected_epoch": 7,
+      "effective_config_sha256": "2b8eab260dde2eaf8e44574d52ccd742dbeddfad6ef268e7b68bb18b7c01db95",
+      "difficulty": null,
+      "validation_receipt_sha256": "fc450c030204a3b96b83c9537c1b664dc00c183b921f4db9dbeb64f4107d9857",
+      "validation_predictions_sha256": "c72bbf29cec71a9896edd67aa4a13b1bd184bb57b6c27b396e47c80347dd46b6",
+      "validation_keys_sha256": "7fad4a5a11a6f488cd9d2fafa6a38febcffb56c89e0fb5970274f86a1a270cca",
+      "validation_known_keys_sha256": "7fad4a5a11a6f488cd9d2fafa6a38febcffb56c89e0fb5970274f86a1a270cca",
+      "validation_common_visual_keys_sha256": "07bb28995ca8db841b777d9e796efb358df53a87edbf0925b936585f007a13c8",
+      "checkpoint": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_audio_official_recovery_20261204/arm_C/C/runs/m3net_MELD_20261203/checkpoint_best.pt",
+      "metrics": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_audio_official_recovery_20261204/arm_C/pretest/C/m3net_MELD_20261203/validation_metrics.json"
+    },
+    "official_cache/m3net/20261204": {
+      "checkpoint_sha256": "36e16899f9a353c329546ba90bc12d9b72b916e5321d8d469c41d01bbf340074",
+      "selection_sha256": "0df0362260a3f5f8464304a18e03b9c517df484647729cee734500a84410ee8e",
+      "last_checkpoint_sha256": "c51dcc1605bf8fe7004b14e23d2e45137497857563e36e3b49ef7f07d45ef45e",
+      "epochs_sha256": "1dd6a3787ec2ca662659ce8e5165a57f6fd738fdc033f053d47fce38c80b58fa",
+      "selected_epoch": 19,
+      "effective_config_sha256": "b3ae49f2b6d1a76602fd829743c63772b12f42c64e2813f91b3ace271e5618ef",
+      "difficulty": null,
+      "validation_receipt_sha256": "34d37c51ea8c05b323b1353298a801254b873921ae6ad43b9d6ae7cb232d7969",
+      "validation_predictions_sha256": "161d045aa6760ce31c41d3f5f5069b50742b7bbddeb5be0a1e3c2db94d4a60c4",
+      "validation_keys_sha256": "7fad4a5a11a6f488cd9d2fafa6a38febcffb56c89e0fb5970274f86a1a270cca",
+      "validation_known_keys_sha256": "7fad4a5a11a6f488cd9d2fafa6a38febcffb56c89e0fb5970274f86a1a270cca",
+      "validation_common_visual_keys_sha256": "07bb28995ca8db841b777d9e796efb358df53a87edbf0925b936585f007a13c8",
+      "checkpoint": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_audio_official_recovery_20261204/arm_C/C/runs/m3net_MELD_20261204/checkpoint_best.pt",
+      "metrics": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_audio_official_recovery_20261204/arm_C/pretest/C/m3net_MELD_20261204/validation_metrics.json"
+    },
+    "official_cache/m3net/20261205": {
+      "checkpoint_sha256": "b49f44048e372090140724547d4ed6708024659ba24ddced848d9edcb895ff01",
+      "selection_sha256": "2acceb2059289eac7a97fca8e406b64d9cde4cd173ddc5eb2195ef1028327532",
+      "last_checkpoint_sha256": "6174389d7fc8a729f892dd20333bf8797742e4512b31f02b9e74d452eb19e422",
+      "epochs_sha256": "06f344acaff367472da40ca717eff9f2c2f17107692ba306f6c33745a85ecb96",
+      "selected_epoch": 7,
+      "effective_config_sha256": "849478fbea6022e921a09aeca0e45d2dbceb5b5c9caef8a5737adb18a101894b",
+      "difficulty": null,
+      "validation_receipt_sha256": "3468982d19c437840549925b88aecb625cd866ecc7686c57c0049927e7dcdc60",
+      "validation_predictions_sha256": "fe129e5bb3a10de8cb57231398c2f2d7e6b1a1d761e126926107a63d59096843",
+      "validation_keys_sha256": "7fad4a5a11a6f488cd9d2fafa6a38febcffb56c89e0fb5970274f86a1a270cca",
+      "validation_known_keys_sha256": "7fad4a5a11a6f488cd9d2fafa6a38febcffb56c89e0fb5970274f86a1a270cca",
+      "validation_common_visual_keys_sha256": "07bb28995ca8db841b777d9e796efb358df53a87edbf0925b936585f007a13c8",
+      "checkpoint": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_audio_official_recovery_20261204/arm_C/C/runs/m3net_MELD_20261205/checkpoint_best.pt",
+      "metrics": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_audio_official_recovery_20261204/arm_C/pretest/C/m3net_MELD_20261205/validation_metrics.json"
+    },
+    "official_cache/m3net/20261206": {
+      "checkpoint_sha256": "e9c00036585aa4b8d9a00f080d58180aafb89e6712f32dddf53730ef65985f9d",
+      "selection_sha256": "e9a6a0873d6312aebe7cf614048994d5c3dfba5cbb690c960910ba7d1c6581c1",
+      "last_checkpoint_sha256": "15c54b6974b8d28f7f896976757769bfce3ef0bbbc7b4b52f32d9f4fee0e3ac3",
+      "epochs_sha256": "b2fa896e076251591ebfd70c25c27447918c0440f57f6b083fc8759c55d2fa90",
+      "selected_epoch": 14,
+      "effective_config_sha256": "9dfdd2385c5498788b588846ddadf6643ea8d77a9addd2f80414fac1b954fe0b",
+      "difficulty": null,
+      "validation_receipt_sha256": "dc7f758d4dfb452b0d271cc3df7e03af1a5ed3530813785846b02819b00c3be6",
+      "validation_predictions_sha256": "9f2d57ea2e958e618d107c381393e03b9308e7f974e6e9d31345b0e723bb37a7",
+      "validation_keys_sha256": "7fad4a5a11a6f488cd9d2fafa6a38febcffb56c89e0fb5970274f86a1a270cca",
+      "validation_known_keys_sha256": "7fad4a5a11a6f488cd9d2fafa6a38febcffb56c89e0fb5970274f86a1a270cca",
+      "validation_common_visual_keys_sha256": "07bb28995ca8db841b777d9e796efb358df53a87edbf0925b936585f007a13c8",
+      "checkpoint": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_audio_official_recovery_20261204/arm_C/C/runs/m3net_MELD_20261206/checkpoint_best.pt",
+      "metrics": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_audio_official_recovery_20261204/arm_C/pretest/C/m3net_MELD_20261206/validation_metrics.json"
+    },
+    "official_cache/m3net/20261207": {
+      "checkpoint_sha256": "a79614af84f2a89f86d972032a93e46e12140aefbfd264b62d3755a03782d5ca",
+      "selection_sha256": "046f9c677146fe5bdb8268d305b2185eeb63e5d91fbe0381f4073d9b6a8e36fd",
+      "last_checkpoint_sha256": "7c0c4f00c3841d165a7d16679e224b014fbd13e5845046daaf8211a53b170325",
+      "epochs_sha256": "90f398b2f97ee0cfe5963a4a9a50f7b8a1126696989a37cb8d5417a82ffe21b2",
+      "selected_epoch": 6,
+      "effective_config_sha256": "d4d6917bc441ca04922a6129740717ffa2349a958d3b73c84792515f9c1b3359",
+      "difficulty": null,
+      "validation_receipt_sha256": "004276892536cb00421f36ea92e2b7a4ffcab32b474bdc59ab140425fa789c9d",
+      "validation_predictions_sha256": "350ff749848c66f55fc70db828419efa63d8c10390d98789deacf43504794da0",
+      "validation_keys_sha256": "7fad4a5a11a6f488cd9d2fafa6a38febcffb56c89e0fb5970274f86a1a270cca",
+      "validation_known_keys_sha256": "7fad4a5a11a6f488cd9d2fafa6a38febcffb56c89e0fb5970274f86a1a270cca",
+      "validation_common_visual_keys_sha256": "07bb28995ca8db841b777d9e796efb358df53a87edbf0925b936585f007a13c8",
+      "checkpoint": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_audio_official_recovery_20261204/arm_C/C/runs/m3net_MELD_20261207/checkpoint_best.pt",
+      "metrics": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_audio_official_recovery_20261204/arm_C/pretest/C/m3net_MELD_20261207/validation_metrics.json"
+    },
+    "official_cache/cmerc/20261203": {
+      "checkpoint_sha256": "f33b66bb26f0a0ed44fbca6689938914c8df9870e1040bac7420fff6bf99fceb",
+      "selection_sha256": "7160cfd6395d816ff8e279a917676a0777249b4516a9b827f444e465efbe9333",
+      "last_checkpoint_sha256": "628a173bfef238f02c69b29cbd5bbb4e12366dd34ea3dc7ce49e37af5fa05920",
+      "epochs_sha256": "b52fcde198cc395cf486ba322215162300339d574203a368cfee7ae5263e413d",
+      "selected_epoch": 7,
+      "effective_config_sha256": "c3d2e684e617f401aa827907a6275bc050cf05309ada4de02d560d326d55db6b",
+      "difficulty": {
+        "sha256": "11a054ec6b91c7cc035f90c44fb6271afbdd4c1fa8b6793489c95459f6eac720",
+        "teacher_sha256": "dcb6c2d9acf2e313db1d26e94235a1dd757f6ce65628ee8fcbf0ad2dc87b5ed4"
+      },
+      "validation_receipt_sha256": "012e338343971ef23881655c10b6f18ff1bb5a8b8901d26695acdd8d4d1869f8",
+      "validation_predictions_sha256": "385b6dcb83138029d156a991e1269502b5cd917f4b4c4b17ed3220e13daf4ff4",
+      "validation_keys_sha256": "7fad4a5a11a6f488cd9d2fafa6a38febcffb56c89e0fb5970274f86a1a270cca",
+      "validation_known_keys_sha256": "7fad4a5a11a6f488cd9d2fafa6a38febcffb56c89e0fb5970274f86a1a270cca",
+      "validation_common_visual_keys_sha256": "07bb28995ca8db841b777d9e796efb358df53a87edbf0925b936585f007a13c8",
+      "checkpoint": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_audio_official_recovery_20261204/arm_C/C/runs/cmerc_MELD_20261203/checkpoint_best.pt",
+      "metrics": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_audio_official_recovery_20261204/arm_C/pretest/C/cmerc_MELD_20261203/validation_metrics.json"
+    },
+    "official_cache/cmerc/20261204": {
+      "checkpoint_sha256": "89fae40f94796ef56642e354db0951629bb4e0ef76c1e1f21747ce0efa056c63",
+      "selection_sha256": "06f43f0bd1b87ed180f048df792e161c0e971e19b74fb574f29c05f9584ad264",
+      "last_checkpoint_sha256": "f4365f16101f6090a8c8bac5fc7953706fe8d4c14327fa0373ef6921517c1e8b",
+      "epochs_sha256": "7fb83de9399f3d8cce2e571b7d1a7a1657ccf444e1c08817045cc3e93e5ca8c6",
+      "selected_epoch": 9,
+      "effective_config_sha256": "35fa62daba4c782d79c2bd9204ea6deb9ce4090ed02bc374772ca3609cd5cd4f",
+      "difficulty": {
+        "sha256": "c27ed7fb47444b54d3cd28de404e6c53155fd083885396225c63be87d4881b5e",
+        "teacher_sha256": "36e16899f9a353c329546ba90bc12d9b72b916e5321d8d469c41d01bbf340074"
+      },
+      "validation_receipt_sha256": "78bc55d84820430fc2e2433fc8758091c48c3d793fb84761e8a8f1c28e72b028",
+      "validation_predictions_sha256": "61ca399a497a96c40ae8edf5a01982072b7493535742bdfc5105800aec482b20",
+      "validation_keys_sha256": "7fad4a5a11a6f488cd9d2fafa6a38febcffb56c89e0fb5970274f86a1a270cca",
+      "validation_known_keys_sha256": "7fad4a5a11a6f488cd9d2fafa6a38febcffb56c89e0fb5970274f86a1a270cca",
+      "validation_common_visual_keys_sha256": "07bb28995ca8db841b777d9e796efb358df53a87edbf0925b936585f007a13c8",
+      "checkpoint": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_audio_official_recovery_20261204/arm_C/C/runs/cmerc_MELD_20261204/checkpoint_best.pt",
+      "metrics": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_audio_official_recovery_20261204/arm_C/pretest/C/cmerc_MELD_20261204/validation_metrics.json"
+    },
+    "official_cache/cmerc/20261205": {
+      "checkpoint_sha256": "6c75d916e25596cb85819114bbce9700ba8a36703a4289ff1093426711b4e49e",
+      "selection_sha256": "621bf089ff6c471822f5008f2ab7f8669be5d1e1b5644d781f788e497a4e9908",
+      "last_checkpoint_sha256": "c5aafbd9b3c791e18230df1e00a90eee40b6c8fbb16cc77ab5d224e2f07f982e",
+      "epochs_sha256": "db285821bae6791b0dfc2901d8f99bbb52e2e0a1af59da2c00aa5a0da770e06a",
+      "selected_epoch": 14,
+      "effective_config_sha256": "2dc9a11bece7b76703fd1ee035e5860ee0032d25ebc164ca12d23d05d483ac9c",
+      "difficulty": {
+        "sha256": "4d437e96e8f90f1d518dd8417cac3c7387f163e17dcf0c3abdde61d392949a62",
+        "teacher_sha256": "b49f44048e372090140724547d4ed6708024659ba24ddced848d9edcb895ff01"
+      },
+      "validation_receipt_sha256": "16e1102cf3a0a03084f9a27fccb90d8e6edad66f65e4e49bf75bf8f99d647f60",
+      "validation_predictions_sha256": "d709417d904a8487958a0c666521800cc4afd49f463152a4658ce9bcaa674276",
+      "validation_keys_sha256": "7fad4a5a11a6f488cd9d2fafa6a38febcffb56c89e0fb5970274f86a1a270cca",
+      "validation_known_keys_sha256": "7fad4a5a11a6f488cd9d2fafa6a38febcffb56c89e0fb5970274f86a1a270cca",
+      "validation_common_visual_keys_sha256": "07bb28995ca8db841b777d9e796efb358df53a87edbf0925b936585f007a13c8",
+      "checkpoint": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_audio_official_recovery_20261204/arm_C/C/runs/cmerc_MELD_20261205/checkpoint_best.pt",
+      "metrics": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_audio_official_recovery_20261204/arm_C/pretest/C/cmerc_MELD_20261205/validation_metrics.json"
+    },
+    "official_cache/cmerc/20261206": {
+      "checkpoint_sha256": "9d8bc82989a14cddf9bec8c02b6685f3e936544289a105aafa0834e73f52de3c",
+      "selection_sha256": "1de99a57ef2025a0000d2018866e5bdf2ab3d71a0d7937b50484833985dd03da",
+      "last_checkpoint_sha256": "f51af2b723f3ad0b7bb6f5cb6158fead74987d163b49b9c7251a78b19b6c52bc",
+      "epochs_sha256": "d404b3184eb5c7878cce06b3d02a98b8bf92d3e30829ef4ac5f7c9381d4c62d2",
+      "selected_epoch": 5,
+      "effective_config_sha256": "2b5572b143dccbef74f973c2dd0ba42d507976b34a52374e4276c1c41c46fc4b",
+      "difficulty": {
+        "sha256": "c82166aa378896c11c4d6a2f3b955d109212329aac24a98e80c297ce636e83e8",
+        "teacher_sha256": "e9c00036585aa4b8d9a00f080d58180aafb89e6712f32dddf53730ef65985f9d"
+      },
+      "validation_receipt_sha256": "cea8799c99cb300f8d654072b9eca92f19af6eaa85945728fa717624a5957177",
+      "validation_predictions_sha256": "b79601c0439af60910dde0e7757a26013718691fcd9095a748912b108cc64e07",
+      "validation_keys_sha256": "7fad4a5a11a6f488cd9d2fafa6a38febcffb56c89e0fb5970274f86a1a270cca",
+      "validation_known_keys_sha256": "7fad4a5a11a6f488cd9d2fafa6a38febcffb56c89e0fb5970274f86a1a270cca",
+      "validation_common_visual_keys_sha256": "07bb28995ca8db841b777d9e796efb358df53a87edbf0925b936585f007a13c8",
+      "checkpoint": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_audio_official_recovery_20261204/arm_C/C/runs/cmerc_MELD_20261206/checkpoint_best.pt",
+      "metrics": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_audio_official_recovery_20261204/arm_C/pretest/C/cmerc_MELD_20261206/validation_metrics.json"
+    },
+    "official_cache/cmerc/20261207": {
+      "checkpoint_sha256": "fa239cf006084d4cce8edacfd1e5e233ae7dec593daa941cc8c47e0335e6d86e",
+      "selection_sha256": "d1fb92c01036aaf83c50322eca8efc76b3c2375461f1909099747cda4b94a47d",
+      "last_checkpoint_sha256": "91d1e641d8968be9da809f33489dceec230deadc05d86a91bb20ff8c24e701e0",
+      "epochs_sha256": "9ebf15583d14f7fcfcb513412771767aee2c99cb7fe4600e411d52ca5e4bac4c",
+      "selected_epoch": 7,
+      "effective_config_sha256": "df90af19796833b601295cc70d7e4e151ccbb04954642e13cb9e5990947a1b14",
+      "difficulty": {
+        "sha256": "f9ec2696147d8ab801ea11d0a9bfd3e460e43fd96843b769efe1c180b2f9cce0",
+        "teacher_sha256": "a79614af84f2a89f86d972032a93e46e12140aefbfd264b62d3755a03782d5ca"
+      },
+      "validation_receipt_sha256": "55b21d6a93058987330eda6e1c8efb3233092a9a5b927178b1664f3431629d45",
+      "validation_predictions_sha256": "1984d72c6e4e0fdda8f55794dc566b99efeacc22558d63f98368c37fdc5e8023",
+      "validation_keys_sha256": "7fad4a5a11a6f488cd9d2fafa6a38febcffb56c89e0fb5970274f86a1a270cca",
+      "validation_known_keys_sha256": "7fad4a5a11a6f488cd9d2fafa6a38febcffb56c89e0fb5970274f86a1a270cca",
+      "validation_common_visual_keys_sha256": "07bb28995ca8db841b777d9e796efb358df53a87edbf0925b936585f007a13c8",
+      "checkpoint": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_audio_official_recovery_20261204/arm_C/C/runs/cmerc_MELD_20261207/checkpoint_best.pt",
+      "metrics": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_audio_official_recovery_20261204/arm_C/pretest/C/cmerc_MELD_20261207/validation_metrics.json"
+    },
+    "standard_a/m3net/20261203": {
+      "checkpoint_sha256": "ba58aae848f47a22cae0aea9d2c2b1a243cc138ff5d8f0bd0747c45f6d5d5338",
+      "selection_sha256": "f0339f4e47ef7fe99867f0bbfe62a8268ebe90018770e73db69ed0df9241d6d4",
+      "last_checkpoint_sha256": "45cd0dc4690ccdd900c55cf5c79f8af98fa21a8d50c34b506c761a44ad95a239",
+      "epochs_sha256": "4eb931a3b4bbc38e69d472d3784655ff7696de43113b08d9d37a9d2c29bbcb03",
+      "selected_epoch": 3,
+      "effective_config_sha256": "9c5c455760160c72ae6bbbf7837085abc030d19733d37ffc7b4531c6f4d3d414",
+      "difficulty": null,
+      "validation_receipt_sha256": "642b02bacc6c6ad13f793fb24f822d7db946c0ce8fc76275045166aa0913c615",
+      "validation_predictions_sha256": "6ac34238fe3195954532132a3593eba5712d7f70c0989dfd3778ff80e1e6f3e8",
+      "validation_keys_sha256": "7fad4a5a11a6f488cd9d2fafa6a38febcffb56c89e0fb5970274f86a1a270cca",
+      "validation_known_keys_sha256": "7fad4a5a11a6f488cd9d2fafa6a38febcffb56c89e0fb5970274f86a1a270cca",
+      "validation_common_visual_keys_sha256": "07bb28995ca8db841b777d9e796efb358df53a87edbf0925b936585f007a13c8",
+      "checkpoint": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_audio_official_recovery_20261204/arm_D/D/runs/m3net_MELD_20261203/checkpoint_best.pt",
+      "metrics": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_audio_official_recovery_20261204/arm_D/pretest/D/m3net_MELD_20261203/validation_metrics.json"
+    },
+    "standard_a/m3net/20261204": {
+      "checkpoint_sha256": "0839b1536be16c491d9199a1bb56e6a6882badfbcff060e051445f210989f20e",
+      "selection_sha256": "60444499865d39de895245f5932311f1481fe79dc4c84dce8eefdb12967f2e81",
+      "last_checkpoint_sha256": "ead9a5779593b7d04204232633e64bf9b8970d5d5917c957ec34269d24c9331b",
+      "epochs_sha256": "b4bf56944089b6cc7366c2bb476271603615bad8e0728a0939947f4131206c7c",
+      "selected_epoch": 2,
+      "effective_config_sha256": "4a7e41bac9f58fc6934387e37c1ec4c3b3402f9b65eae4367b2e99941318d8d1",
+      "difficulty": null,
+      "validation_receipt_sha256": "dec08e0283f5677a06511fa64412218307db00acf91adee669f000d8325b2532",
+      "validation_predictions_sha256": "1cd2fa73bdf5fa40fd52f4174ebc3cd3381338aea1236a9eb793bd04a06688be",
+      "validation_keys_sha256": "7fad4a5a11a6f488cd9d2fafa6a38febcffb56c89e0fb5970274f86a1a270cca",
+      "validation_known_keys_sha256": "7fad4a5a11a6f488cd9d2fafa6a38febcffb56c89e0fb5970274f86a1a270cca",
+      "validation_common_visual_keys_sha256": "07bb28995ca8db841b777d9e796efb358df53a87edbf0925b936585f007a13c8",
+      "checkpoint": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_audio_official_recovery_20261204/arm_D/D/runs/m3net_MELD_20261204/checkpoint_best.pt",
+      "metrics": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_audio_official_recovery_20261204/arm_D/pretest/D/m3net_MELD_20261204/validation_metrics.json"
+    },
+    "standard_a/m3net/20261205": {
+      "checkpoint_sha256": "2078fcb66487533b4809a61719ab5bb65483818c62514543580b4fc2f23b8fe3",
+      "selection_sha256": "26aa778b7b7bad273eda9026d9df652eb4d820f30166112991d23cc20dc7e07a",
+      "last_checkpoint_sha256": "90defa47178e8b384ff44232857798d14eafbd25692b3c76eba3110dbebbadb7",
+      "epochs_sha256": "3b16cfb137854ba5b3c3aad06d1f4828149e92db993ccbd6824fae2b270a7dd0",
+      "selected_epoch": 4,
+      "effective_config_sha256": "bd6a11a657f5abe6ce1af8147f865ab40342fec3304ca93bf77fa2df66751b05",
+      "difficulty": null,
+      "validation_receipt_sha256": "acae3974fdadfe2adb197a81e5fd01bf9cf1a1d4dda19636d058835ef7e88301",
+      "validation_predictions_sha256": "8bf32b526ed6bf0f19c7faefea087779a0a4cb0add03552b8c4bb50412b21fd6",
+      "validation_keys_sha256": "7fad4a5a11a6f488cd9d2fafa6a38febcffb56c89e0fb5970274f86a1a270cca",
+      "validation_known_keys_sha256": "7fad4a5a11a6f488cd9d2fafa6a38febcffb56c89e0fb5970274f86a1a270cca",
+      "validation_common_visual_keys_sha256": "07bb28995ca8db841b777d9e796efb358df53a87edbf0925b936585f007a13c8",
+      "checkpoint": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_audio_official_recovery_20261204/arm_D/D/runs/m3net_MELD_20261205/checkpoint_best.pt",
+      "metrics": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_audio_official_recovery_20261204/arm_D/pretest/D/m3net_MELD_20261205/validation_metrics.json"
+    },
+    "standard_a/m3net/20261206": {
+      "checkpoint_sha256": "3a4c37cc7994516c67b1d4cbce83274f2bf04298f565e574d4e1812537d29323",
+      "selection_sha256": "7058f6df6ad2f074d31a3ae92f05b666aeb78d5c1a65efdcf97d42416174a320",
+      "last_checkpoint_sha256": "2b24d0ff9d70a8ab1f9dc8824143b15b01e18dea585d097ddf06939e3b98eb15",
+      "epochs_sha256": "9257a3ea0d266274aba742ec1da4c140e93fe8ed617f64e5dd6dc28560dd9bbc",
+      "selected_epoch": 3,
+      "effective_config_sha256": "2106f4662612660bd3c84c514f567525211d469795e677eae026171ebac41389",
+      "difficulty": null,
+      "validation_receipt_sha256": "3546e62c57027fba9487a59367db4f4a74115880916bc7f5e43ad97d1d5c1b67",
+      "validation_predictions_sha256": "6b9ead92ae142886ebb4c38deb8979b11dfe37343d1a876d3b8588a538fea516",
+      "validation_keys_sha256": "7fad4a5a11a6f488cd9d2fafa6a38febcffb56c89e0fb5970274f86a1a270cca",
+      "validation_known_keys_sha256": "7fad4a5a11a6f488cd9d2fafa6a38febcffb56c89e0fb5970274f86a1a270cca",
+      "validation_common_visual_keys_sha256": "07bb28995ca8db841b777d9e796efb358df53a87edbf0925b936585f007a13c8",
+      "checkpoint": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_audio_official_recovery_20261204/arm_D/D/runs/m3net_MELD_20261206/checkpoint_best.pt",
+      "metrics": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_audio_official_recovery_20261204/arm_D/pretest/D/m3net_MELD_20261206/validation_metrics.json"
+    },
+    "standard_a/m3net/20261207": {
+      "checkpoint_sha256": "97964b7e583b82e13ca05615e35f51b9c1326479269a7f67a7c9b69d28d34e77",
+      "selection_sha256": "5f0bcf72c363611a8e82fa1b587009efa883761571fef41d98666a6342e7b6be",
+      "last_checkpoint_sha256": "9ee574e0b809e03818fcd2d68f11d6198ffddf8ccafd7fd118b31f2fe79e9af5",
+      "epochs_sha256": "df9f147d6a6e8e84abb111853d20ce6243e78fc153f7595184fa72fc8447a306",
+      "selected_epoch": 3,
+      "effective_config_sha256": "745a2579222c4a4165df387f76600fef34256b73c07eebc1bdad9f88d3ebdc1e",
+      "difficulty": null,
+      "validation_receipt_sha256": "225d8008824da0f47e12832e993a5e2decda6b0b14db457c4f97b72e12b997fd",
+      "validation_predictions_sha256": "f58b6776396e465d485298117b7a1aee2a0c34aa07800f543adf5e47a4c74ec6",
+      "validation_keys_sha256": "7fad4a5a11a6f488cd9d2fafa6a38febcffb56c89e0fb5970274f86a1a270cca",
+      "validation_known_keys_sha256": "7fad4a5a11a6f488cd9d2fafa6a38febcffb56c89e0fb5970274f86a1a270cca",
+      "validation_common_visual_keys_sha256": "07bb28995ca8db841b777d9e796efb358df53a87edbf0925b936585f007a13c8",
+      "checkpoint": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_audio_official_recovery_20261204/arm_D/D/runs/m3net_MELD_20261207/checkpoint_best.pt",
+      "metrics": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_audio_official_recovery_20261204/arm_D/pretest/D/m3net_MELD_20261207/validation_metrics.json"
+    },
+    "standard_a/cmerc/20261203": {
+      "checkpoint_sha256": "77f1b75a7c4a68a588142e9186c5cdd068678b66ed7a47fb5362cf177c9d4525",
+      "selection_sha256": "5dab2812b06681ca23ff270bdd1861b23b351a40b6d8c2b4333378fa18c1fcf1",
+      "last_checkpoint_sha256": "ca4d8a798457e4a2af750792394e8a54dc74783ad62afec11b11f79e8f6aa042",
+      "epochs_sha256": "f0fa0519729bb253103dee842fa90ac5b45903d98de07aab18177262ca91b426",
+      "selected_epoch": 3,
+      "effective_config_sha256": "46e466d85cff272c594ae98d779dd49a3877e1625ac384ea9422194fa1b2c824",
+      "difficulty": {
+        "sha256": "9ebd40610268f189d97a097d2734a5ceaeef55e3c21d1daecc4741fcbe1b10c4",
+        "teacher_sha256": "ba58aae848f47a22cae0aea9d2c2b1a243cc138ff5d8f0bd0747c45f6d5d5338"
+      },
+      "validation_receipt_sha256": "6ba474e5abd503138e23f272d55ad430dcf1e074fd39451bf7331f355bda02a9",
+      "validation_predictions_sha256": "b6e63bd856baae43b8ed4c3edcb689e44add3c5cc0b565fbc45dbddaacde4311",
+      "validation_keys_sha256": "7fad4a5a11a6f488cd9d2fafa6a38febcffb56c89e0fb5970274f86a1a270cca",
+      "validation_known_keys_sha256": "7fad4a5a11a6f488cd9d2fafa6a38febcffb56c89e0fb5970274f86a1a270cca",
+      "validation_common_visual_keys_sha256": "07bb28995ca8db841b777d9e796efb358df53a87edbf0925b936585f007a13c8",
+      "checkpoint": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_audio_official_recovery_20261204/arm_D/D/runs/cmerc_MELD_20261203/checkpoint_best.pt",
+      "metrics": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_audio_official_recovery_20261204/arm_D/pretest/D/cmerc_MELD_20261203/validation_metrics.json"
+    },
+    "standard_a/cmerc/20261204": {
+      "checkpoint_sha256": "17faf34ef5a9c9fb1ace6c60a14c1bef56543d5450f8523a572c940312992da9",
+      "selection_sha256": "9cfcc2bce9e097533fd28267e71a7029dd988417a18ecd295077b84624328ed7",
+      "last_checkpoint_sha256": "515da9375ce7255aa94118071f1bbcb725e92bf9ec210abe1c341b3df5fc5e6c",
+      "epochs_sha256": "179f2280b264fbbe6d9b61dd954cc9027b7355592928ad6a98dee3b832c8baf2",
+      "selected_epoch": 4,
+      "effective_config_sha256": "88833a49a0d82b1ed3379249b3dbdacf2f19c7749b288e0fa9f82855c7134306",
+      "difficulty": {
+        "sha256": "c487f4d4f692a910009b08072d679b01ff3b7f3e7681a3d7b3a1b8194d44e37a",
+        "teacher_sha256": "0839b1536be16c491d9199a1bb56e6a6882badfbcff060e051445f210989f20e"
+      },
+      "validation_receipt_sha256": "f3570948000c98db282d0b824f439432a980a4fb794e77a75007afe6506ce2ab",
+      "validation_predictions_sha256": "5cbacd92f3cfd8d29ba77b608cd0866ef03cdb68f471379801ff09a43c8a5c49",
+      "validation_keys_sha256": "7fad4a5a11a6f488cd9d2fafa6a38febcffb56c89e0fb5970274f86a1a270cca",
+      "validation_known_keys_sha256": "7fad4a5a11a6f488cd9d2fafa6a38febcffb56c89e0fb5970274f86a1a270cca",
+      "validation_common_visual_keys_sha256": "07bb28995ca8db841b777d9e796efb358df53a87edbf0925b936585f007a13c8",
+      "checkpoint": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_audio_official_recovery_20261204/arm_D/D/runs/cmerc_MELD_20261204/checkpoint_best.pt",
+      "metrics": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_audio_official_recovery_20261204/arm_D/pretest/D/cmerc_MELD_20261204/validation_metrics.json"
+    },
+    "standard_a/cmerc/20261205": {
+      "checkpoint_sha256": "ae99ff88ad9bf002f018aeb1bfb919a325b62c33cb71f91382cf3bd569131944",
+      "selection_sha256": "cd86ca64c46da72bf75ae20dff2f42853b0ef517c63d9c0c2bf5190c844fc570",
+      "last_checkpoint_sha256": "3dc354781640b2f4f0e071df6426e869ad7b5e7005cdd5c20bca2bc122f5c125",
+      "epochs_sha256": "7f9e78b5133fa07792cb3c8d14a018b8c764612ea349d05b3bebcfcc43f4fe12",
+      "selected_epoch": 7,
+      "effective_config_sha256": "3c955f2a2d877b0e7b034ffca3b1a972ec4b736814228476abc7fd1364dbd9f7",
+      "difficulty": {
+        "sha256": "0238c2b24af148598de4e0e7031dcf37ab79a4967bf835fce6190b8c106afa35",
+        "teacher_sha256": "2078fcb66487533b4809a61719ab5bb65483818c62514543580b4fc2f23b8fe3"
+      },
+      "validation_receipt_sha256": "72c82a5fbc27f5458fbb92ae0b88fbd60cd2151aacd1ae9a28da346f14342b7f",
+      "validation_predictions_sha256": "0c0ad2a29eb5392bac406cdaa9d5a12819b86f669f095bb7ffec486ac63fd320",
+      "validation_keys_sha256": "7fad4a5a11a6f488cd9d2fafa6a38febcffb56c89e0fb5970274f86a1a270cca",
+      "validation_known_keys_sha256": "7fad4a5a11a6f488cd9d2fafa6a38febcffb56c89e0fb5970274f86a1a270cca",
+      "validation_common_visual_keys_sha256": "07bb28995ca8db841b777d9e796efb358df53a87edbf0925b936585f007a13c8",
+      "checkpoint": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_audio_official_recovery_20261204/arm_D/D/runs/cmerc_MELD_20261205/checkpoint_best.pt",
+      "metrics": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_audio_official_recovery_20261204/arm_D/pretest/D/cmerc_MELD_20261205/validation_metrics.json"
+    },
+    "standard_a/cmerc/20261206": {
+      "checkpoint_sha256": "e04326fb29be94586ee2c6ad11bcd06909c2ba3dbe6de47780e4819ccb152eee",
+      "selection_sha256": "cbda4db0509a04beccdccac748d7b926a33c36b9f88aeef028232933e8d109a3",
+      "last_checkpoint_sha256": "233262a54979bbfcb7b6e0a3dc8ef1e83931f8e145898373fb070d088d284f03",
+      "epochs_sha256": "1d1c79d975b4ab729c86486034921d879e932915caa2520c37ceb1b424236504",
+      "selected_epoch": 5,
+      "effective_config_sha256": "17339c84714676aace655cda0f3fe51b2cf0dd81cac259ac907d75f20bee40b6",
+      "difficulty": {
+        "sha256": "0e8dd06cfb12be37d6d8919c0bbdb81eb51ee21fb7bd2b58f3b42d787d59ff71",
+        "teacher_sha256": "3a4c37cc7994516c67b1d4cbce83274f2bf04298f565e574d4e1812537d29323"
+      },
+      "validation_receipt_sha256": "27db5a337496e635d1353d5271b93bfedc1cd1d7c3a1c5e20fb18217c2fdbe90",
+      "validation_predictions_sha256": "d7543344ad7fb0091370315fb023c6726a6f4aa473e80c50902dd9053208830f",
+      "validation_keys_sha256": "7fad4a5a11a6f488cd9d2fafa6a38febcffb56c89e0fb5970274f86a1a270cca",
+      "validation_known_keys_sha256": "7fad4a5a11a6f488cd9d2fafa6a38febcffb56c89e0fb5970274f86a1a270cca",
+      "validation_common_visual_keys_sha256": "07bb28995ca8db841b777d9e796efb358df53a87edbf0925b936585f007a13c8",
+      "checkpoint": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_audio_official_recovery_20261204/arm_D/D/runs/cmerc_MELD_20261206/checkpoint_best.pt",
+      "metrics": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_audio_official_recovery_20261204/arm_D/pretest/D/cmerc_MELD_20261206/validation_metrics.json"
+    },
+    "standard_a/cmerc/20261207": {
+      "checkpoint_sha256": "8bed680e561780765ee1e99f3d362ad82edb136a8f95374f82f006ed5ec5e928",
+      "selection_sha256": "e60b55c42a7e0b721293d0d2271fbcfa401b4464f1aa4a7b18d27c6c6660523a",
+      "last_checkpoint_sha256": "3a6c1d50b69463b03d56afef0420c90bd16a9917e8ae0ef9572ad68ef8259d55",
+      "epochs_sha256": "0120bb1fc594cecc2503990a37e8db62be264981163764bb4ebb61a2387eb31d",
+      "selected_epoch": 4,
+      "effective_config_sha256": "2305ccb1ee92e1d256a81a14d90f25ffaaca27d219edef75218d81f7c9077631",
+      "difficulty": {
+        "sha256": "0cf7e24f0ff03db33eff6e217eb747dc2883c4d4f282e2dffa8acf09978c6009",
+        "teacher_sha256": "97964b7e583b82e13ca05615e35f51b9c1326479269a7f67a7c9b69d28d34e77"
+      },
+      "validation_receipt_sha256": "e9513bfd41d7e1bc5c5b8377afc40103c221d56930b76f75a328894efef46f58",
+      "validation_predictions_sha256": "84a4dfda65809573ebdc829415c81c682d3e7e8769ef5771becf5fcad3025f3a",
+      "validation_keys_sha256": "7fad4a5a11a6f488cd9d2fafa6a38febcffb56c89e0fb5970274f86a1a270cca",
+      "validation_known_keys_sha256": "7fad4a5a11a6f488cd9d2fafa6a38febcffb56c89e0fb5970274f86a1a270cca",
+      "validation_common_visual_keys_sha256": "07bb28995ca8db841b777d9e796efb358df53a87edbf0925b936585f007a13c8",
+      "checkpoint": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_audio_official_recovery_20261204/arm_D/D/runs/cmerc_MELD_20261207/checkpoint_best.pt",
+      "metrics": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_audio_official_recovery_20261204/arm_D/pretest/D/cmerc_MELD_20261207/validation_metrics.json"
+    },
+    "minmax_b/m3net/20261203": {
+      "checkpoint_sha256": "b72f3035d555fd3cba44fb6cbb061faae8eb040da70b82442386cdc3722e0e8c",
+      "selection_sha256": "4a66e7a1bae3bdea6a6dbefb00fd6174576f581c2cee41f445a3ed93a126a1de",
+      "last_checkpoint_sha256": "4bfafcebad9a461e3d9b94dc0d0b2b838433076545ebee18ed6461f69807c457",
+      "epochs_sha256": "223730e41a9ae23244ed1c3fa358ba12c1603e1ab6c981232aaf1c1b4f0de4e5",
+      "selected_epoch": 9,
+      "effective_config_sha256": "4d466a0ab8291d7bd371a42fa5016a5fb63e0bcefe090f3706bf5b42dff9c523",
+      "difficulty": null,
+      "validation_receipt_sha256": "ceb44ec33210c15f4c2f53a8b8de49d69e250215ee543dcb8e9a0f613cf9ac2f",
+      "validation_predictions_sha256": "06dbaa3054b4ed91f0b5fec8a0db79e7b6a5d5b46216fecd34e6d80be2b6d65b",
+      "validation_keys_sha256": "7fad4a5a11a6f488cd9d2fafa6a38febcffb56c89e0fb5970274f86a1a270cca",
+      "validation_known_keys_sha256": "7fad4a5a11a6f488cd9d2fafa6a38febcffb56c89e0fb5970274f86a1a270cca",
+      "validation_common_visual_keys_sha256": "07bb28995ca8db841b777d9e796efb358df53a87edbf0925b936585f007a13c8",
+      "checkpoint": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/m3net_MELD_20261203/checkpoint_best.pt",
+      "metrics": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/pretest/D/m3net_MELD_20261203/validation_metrics.json"
+    },
+    "minmax_b/m3net/20261204": {
+      "checkpoint_sha256": "c3f8405546639245d6ace922ed9fa293a9b291bc0eb55a766cec2886e8c78bcc",
+      "selection_sha256": "aa5b62fe40d825018571f279bfe737fd444dfdd197ec9514dc51040813c4f2b1",
+      "last_checkpoint_sha256": "99f3b384b46bacba60f3d781b8dd705b56ad964fbfbb6de2b94320bdf6ed0fcf",
+      "epochs_sha256": "34e1ab58173c3be540fbe09b865a5ed0206d01a60645aaef61d19cc7bd164d13",
+      "selected_epoch": 6,
+      "effective_config_sha256": "d617ef26f9fe840cc279510abcbbc02e97e48fd31203760b363d49487c233505",
+      "difficulty": null,
+      "validation_receipt_sha256": "2d9018d147ea23bd6d67e591b58cbe8c2f724bf06af8a79c23254bcc32199324",
+      "validation_predictions_sha256": "9254a8e4bdcb3dbb1d78dba837b1171dd3b1115d46e6b896b0ac5f62cf60b4d6",
+      "validation_keys_sha256": "7fad4a5a11a6f488cd9d2fafa6a38febcffb56c89e0fb5970274f86a1a270cca",
+      "validation_known_keys_sha256": "7fad4a5a11a6f488cd9d2fafa6a38febcffb56c89e0fb5970274f86a1a270cca",
+      "validation_common_visual_keys_sha256": "07bb28995ca8db841b777d9e796efb358df53a87edbf0925b936585f007a13c8",
+      "checkpoint": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/m3net_MELD_20261204/checkpoint_best.pt",
+      "metrics": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/pretest/D/m3net_MELD_20261204/validation_metrics.json"
+    },
+    "minmax_b/m3net/20261205": {
+      "checkpoint_sha256": "915652046941ac6e73bc88fe71b188b24158a497aebe4f9573c54e71e87a3a08",
+      "selection_sha256": "c77f5c89a168632f69a0705dcff7632fa2f1b7a3b75d0ef64e4dd956f6175403",
+      "last_checkpoint_sha256": "b6557830e9066f5c62fb8d9cd6e83973c3b5fe57b9ddbee587fe8850ad6896ab",
+      "epochs_sha256": "77d0b3a72b63dbd849e4ceadfa56874fffba44e494c521a4d5356a1d93d71054",
+      "selected_epoch": 8,
+      "effective_config_sha256": "453e4ffbcc615dff0f4d0f100ded4aed8e5d7611845580f9f677f8469ccdfea0",
+      "difficulty": null,
+      "validation_receipt_sha256": "d6c79639517b34aa1d17e4fb7b7c517b6c92e81e39a3f655fe957d2e9f4a75bf",
+      "validation_predictions_sha256": "775d472b49c6f7a247a5262d6edf02b7b8c52811c79f26c37dd63826ae544930",
+      "validation_keys_sha256": "7fad4a5a11a6f488cd9d2fafa6a38febcffb56c89e0fb5970274f86a1a270cca",
+      "validation_known_keys_sha256": "7fad4a5a11a6f488cd9d2fafa6a38febcffb56c89e0fb5970274f86a1a270cca",
+      "validation_common_visual_keys_sha256": "07bb28995ca8db841b777d9e796efb358df53a87edbf0925b936585f007a13c8",
+      "checkpoint": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/m3net_MELD_20261205/checkpoint_best.pt",
+      "metrics": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/pretest/D/m3net_MELD_20261205/validation_metrics.json"
+    },
+    "minmax_b/m3net/20261206": {
+      "checkpoint_sha256": "6e521db34e144e8073b8a0a92a3ba5817d2157e3a7395a70de4d0c3059648d32",
+      "selection_sha256": "ad62b13049ad414e0586ad5f1e7749e1479a78f75488fa68a084458a981b17e1",
+      "last_checkpoint_sha256": "34403a9210a5bf963fed5c0b912b8d5c2d0b136992a9e8a0321edce192fcb30b",
+      "epochs_sha256": "17cc826706cafeb19cd44386c6a32a2566ea547e09168948e06536d1636c71c5",
+      "selected_epoch": 15,
+      "effective_config_sha256": "6dc767d9f3fe2b8235789dc8ce1a73323b64913fe3c3d42292d24ddddf0545f7",
+      "difficulty": null,
+      "validation_receipt_sha256": "9e7aa95e3bb1c3e5e858ae96f21e1493291e06db2befc2b0cf023ca13285bd14",
+      "validation_predictions_sha256": "e66ab511e151d8c139d280db9bc057f5a4ece1a8d48dd1b26f64205f6ae9120b",
+      "validation_keys_sha256": "7fad4a5a11a6f488cd9d2fafa6a38febcffb56c89e0fb5970274f86a1a270cca",
+      "validation_known_keys_sha256": "7fad4a5a11a6f488cd9d2fafa6a38febcffb56c89e0fb5970274f86a1a270cca",
+      "validation_common_visual_keys_sha256": "07bb28995ca8db841b777d9e796efb358df53a87edbf0925b936585f007a13c8",
+      "checkpoint": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/m3net_MELD_20261206/checkpoint_best.pt",
+      "metrics": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/pretest/D/m3net_MELD_20261206/validation_metrics.json"
+    },
+    "minmax_b/m3net/20261207": {
+      "checkpoint_sha256": "6436524fca23ad2c15b4c88cbfabc2ce061218387dd49f1ff60225a4acdee511",
+      "selection_sha256": "51761e7ed1c3d5361e7891305432992519285e6766c16a734ca9516950299ce9",
+      "last_checkpoint_sha256": "45d22996983db0c3b83d7a70d26c3228cf94768896a8b8fe188100d68c4fb89b",
+      "epochs_sha256": "8fd5806bf3bc577397533e163f60b504ad59f167a0334d30de349e37a067320c",
+      "selected_epoch": 20,
+      "effective_config_sha256": "28f5236a307a5631f828325fa9f67b277e0774bd5158d1223ef93e2b298774fc",
+      "difficulty": null,
+      "validation_receipt_sha256": "e475269992d218cd318e2271a6785a15d55e825e98361ffab8215d82269638b3",
+      "validation_predictions_sha256": "c70808861e469d7ce297009885e1495ab4543152f8a36fe1117d7eb4059afc3b",
+      "validation_keys_sha256": "7fad4a5a11a6f488cd9d2fafa6a38febcffb56c89e0fb5970274f86a1a270cca",
+      "validation_known_keys_sha256": "7fad4a5a11a6f488cd9d2fafa6a38febcffb56c89e0fb5970274f86a1a270cca",
+      "validation_common_visual_keys_sha256": "07bb28995ca8db841b777d9e796efb358df53a87edbf0925b936585f007a13c8",
+      "checkpoint": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/m3net_MELD_20261207/checkpoint_best.pt",
+      "metrics": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/pretest/D/m3net_MELD_20261207/validation_metrics.json"
+    },
+    "minmax_b/cmerc/20261203": {
+      "checkpoint_sha256": "62ba60a93d93602b4557f3691c1ab4c298156b16a9c89b18ba69833873082ff8",
+      "selection_sha256": "04cdeef18a0791d40eed2c1e86f33ef2351bf66af73a7e90a7622e7aeae91d90",
+      "last_checkpoint_sha256": "0adf6e01ba1a4c3d36d75a58287cfc0d77284e7b1a3ea2c9fce970b44301b6cd",
+      "epochs_sha256": "093282ba7040697873ed204201c771cc859ae1936c11831ba7ed394d1d519982",
+      "selected_epoch": 11,
+      "effective_config_sha256": "f4c3749018a61bb4bff196997e35dc5f55ba39d8a3afea7ee2bfa625c04d4f50",
+      "difficulty": {
+        "sha256": "8669907da455501a66b86a608507ede69cbaefdcde42b41ea3f987b641bfa966",
+        "teacher_sha256": "b72f3035d555fd3cba44fb6cbb061faae8eb040da70b82442386cdc3722e0e8c"
+      },
+      "validation_receipt_sha256": "e747496551649b47ba43d0e045866dc2c96f41bb124dfde6178b0a39b078229c",
+      "validation_predictions_sha256": "38647b4e90d3a1633e9c5edd9f9a698531302cd3f127094ef40d04a2b931eae8",
+      "validation_keys_sha256": "7fad4a5a11a6f488cd9d2fafa6a38febcffb56c89e0fb5970274f86a1a270cca",
+      "validation_known_keys_sha256": "7fad4a5a11a6f488cd9d2fafa6a38febcffb56c89e0fb5970274f86a1a270cca",
+      "validation_common_visual_keys_sha256": "07bb28995ca8db841b777d9e796efb358df53a87edbf0925b936585f007a13c8",
+      "checkpoint": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/cmerc_MELD_20261203/checkpoint_best.pt",
+      "metrics": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/pretest/D/cmerc_MELD_20261203/validation_metrics.json"
+    },
+    "minmax_b/cmerc/20261204": {
+      "checkpoint_sha256": "87fe7046508a200efa9771cf002d84db3d4204e4382854debf775210db027ad4",
+      "selection_sha256": "bdbe2a8d05edf96ec32ba7215f30628f815529416eb8bca183e0e12dc94deb02",
+      "last_checkpoint_sha256": "f88bf801a45a924ba597e5fe57a7aef21060d7623d20694eb86f78ffd7677ad7",
+      "epochs_sha256": "cb3a2bc887ea33fda0e73136a49d7cc611ca07ca25c89d442ef37bcc7f2cc932",
+      "selected_epoch": 19,
+      "effective_config_sha256": "75fa39b57446cc2e37d550c17447d4a226f9cc1e2473dab597fb796885ad42ae",
+      "difficulty": {
+        "sha256": "df8bbb2e7f35202bc6cdd02292d47936fe2e6d33faf4a600f4e1774c002cafb0",
+        "teacher_sha256": "c3f8405546639245d6ace922ed9fa293a9b291bc0eb55a766cec2886e8c78bcc"
+      },
+      "validation_receipt_sha256": "2ca52e921a644fb976bafa4ca1187440a2ec295e1cbd53ed9644a01c8d4190fd",
+      "validation_predictions_sha256": "bc6b6dd194d3fafe16ab79e0cf7d9fdedf40267e60f402310c66e5ee74e1d185",
+      "validation_keys_sha256": "7fad4a5a11a6f488cd9d2fafa6a38febcffb56c89e0fb5970274f86a1a270cca",
+      "validation_known_keys_sha256": "7fad4a5a11a6f488cd9d2fafa6a38febcffb56c89e0fb5970274f86a1a270cca",
+      "validation_common_visual_keys_sha256": "07bb28995ca8db841b777d9e796efb358df53a87edbf0925b936585f007a13c8",
+      "checkpoint": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/cmerc_MELD_20261204/checkpoint_best.pt",
+      "metrics": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/pretest/D/cmerc_MELD_20261204/validation_metrics.json"
+    },
+    "minmax_b/cmerc/20261205": {
+      "checkpoint_sha256": "eb9eb79602e15cdeec944b1c0f637c5bfb1da5be119cbfa92600a6784d68b985",
+      "selection_sha256": "e4d6defbd977d566cfa2b6c7aca0df7189167e8162e0f026f67b06af15cbb94a",
+      "last_checkpoint_sha256": "029e2384443a57d80e209cde97b1ef2dfafefce6505b2a968cb1bfa88060d895",
+      "epochs_sha256": "6bbba3f29e5cd76c51888900c81919c25b72fd4e5efdbc57f16a61386d02f6fd",
+      "selected_epoch": 11,
+      "effective_config_sha256": "96dec710af95311a71188bac764dfacd356769274e892a9df0238b65329f410b",
+      "difficulty": {
+        "sha256": "ae55a698fc61e4080bd1e9b9907eedad8a53b0152b15866efb7ac6cb2f908a01",
+        "teacher_sha256": "915652046941ac6e73bc88fe71b188b24158a497aebe4f9573c54e71e87a3a08"
+      },
+      "validation_receipt_sha256": "a0248f094980c1ab0b845af422f8bf3f687f1981265a21ad546d329d252b40ae",
+      "validation_predictions_sha256": "e9dd42c9a1e5781152e2e5a0e0ff14420b1f9e6ae0ed0f507ce3117b7e96235f",
+      "validation_keys_sha256": "7fad4a5a11a6f488cd9d2fafa6a38febcffb56c89e0fb5970274f86a1a270cca",
+      "validation_known_keys_sha256": "7fad4a5a11a6f488cd9d2fafa6a38febcffb56c89e0fb5970274f86a1a270cca",
+      "validation_common_visual_keys_sha256": "07bb28995ca8db841b777d9e796efb358df53a87edbf0925b936585f007a13c8",
+      "checkpoint": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/cmerc_MELD_20261205/checkpoint_best.pt",
+      "metrics": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/pretest/D/cmerc_MELD_20261205/validation_metrics.json"
+    },
+    "minmax_b/cmerc/20261206": {
+      "checkpoint_sha256": "c6c2bd8fd8f1df103e7fd1dfb3d3484b85426e57b2df34bd14d8821e27d3ef93",
+      "selection_sha256": "22985e26e000d64cb7ccdbc8543bcfbd991a83ae9fbbc6167e70ba2346591fc5",
+      "last_checkpoint_sha256": "9e1f78baf5fb433638a2733067ac9d4181198b0a4b7b7c58a89861e0333879e1",
+      "epochs_sha256": "9dc8733edd0eb6ce1838c733945e9404086772ec3fb22f58d6ae8adba3a9b4bf",
+      "selected_epoch": 15,
+      "effective_config_sha256": "b77bba2c03992acdec4d4fdd35f800075c302acb3717ac3bdd10c78f0c31fb18",
+      "difficulty": {
+        "sha256": "3189fa13fe4ce9204c363ea169bf653db85d320623ddb9affbd3ac0e035e1b63",
+        "teacher_sha256": "6e521db34e144e8073b8a0a92a3ba5817d2157e3a7395a70de4d0c3059648d32"
+      },
+      "validation_receipt_sha256": "49e443619198256edc8642e0adf683a640c37072772e7544d0c3e88f335c24bc",
+      "validation_predictions_sha256": "93b365bfb269174d8fff223514eac581d80f19a7156590e0d5da77aea36f64c2",
+      "validation_keys_sha256": "7fad4a5a11a6f488cd9d2fafa6a38febcffb56c89e0fb5970274f86a1a270cca",
+      "validation_known_keys_sha256": "7fad4a5a11a6f488cd9d2fafa6a38febcffb56c89e0fb5970274f86a1a270cca",
+      "validation_common_visual_keys_sha256": "07bb28995ca8db841b777d9e796efb358df53a87edbf0925b936585f007a13c8",
+      "checkpoint": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/cmerc_MELD_20261206/checkpoint_best.pt",
+      "metrics": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/pretest/D/cmerc_MELD_20261206/validation_metrics.json"
+    },
+    "minmax_b/cmerc/20261207": {
+      "checkpoint_sha256": "d43491c4feda127c5b0d23087546fb4491e8d40b002df65ab509347d17d4b7b2",
+      "selection_sha256": "8731ba2096b372ece356417c41a334fa4f68b91ad54fcdaed143779327c11ea3",
+      "last_checkpoint_sha256": "651f1d8efefe36a40a242c858f8380a810e4c53bc0bb96ba527dc15f171f3d02",
+      "epochs_sha256": "edaedc362c26c15cdc5818122657142e724d7f73fd76bd71be9cae959264505c",
+      "selected_epoch": 16,
+      "effective_config_sha256": "c52ad881a7449618774cde3ee7c9f339a7196505ee4a6443f500607111ccd2d5",
+      "difficulty": {
+        "sha256": "dfdf3b208c797e3accf6c3d7087399c3de5adf01c367fa6c48e0bb378b50b4dd",
+        "teacher_sha256": "6436524fca23ad2c15b4c88cbfabc2ce061218387dd49f1ff60225a4acdee511"
+      },
+      "validation_receipt_sha256": "6505e46dfc8e423c9d8e5ee831e4dbd8c1daabe1ae889f55410ed224e22a202b",
+      "validation_predictions_sha256": "a86ae31899d9940d00e6ab9a733f02b754875206029e3332791600f5be8c4fb2",
+      "validation_keys_sha256": "7fad4a5a11a6f488cd9d2fafa6a38febcffb56c89e0fb5970274f86a1a270cca",
+      "validation_known_keys_sha256": "7fad4a5a11a6f488cd9d2fafa6a38febcffb56c89e0fb5970274f86a1a270cca",
+      "validation_common_visual_keys_sha256": "07bb28995ca8db841b777d9e796efb358df53a87edbf0925b936585f007a13c8",
+      "checkpoint": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/cmerc_MELD_20261207/checkpoint_best.pt",
+      "metrics": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/pretest/D/cmerc_MELD_20261207/validation_metrics.json"
+    }
+  },
+  "new_trainings": 10,
+  "reused_trainings": 20,
+  "csv_sha256": "8cef5d4d28c7bd2bcd913cb79824f972027955dd5d1eed41467603012621c0b4"
+}

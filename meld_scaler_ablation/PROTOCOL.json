@@ -1,0 +1,17 @@
+{
+  "base_commit": "0652b761c6bbd8af2f5ba78284c8f126e0668f11",
+  "dataset": "MELD",
+  "roles": ["train", "validation"],
+  "selector_sha256": "23f95604a7794c035c02daa77c6e93dbf7ee5ea3b93e66a12ed5c4f1acf69af9",
+  "changed_factor": "normalization of the same 1611 original ComParE columns",
+  "standard_a": "reuse signed scaler, pretrained paired encoder, and ten downstream checkpoints",
+  "minmax_b": "fit each minimum and maximum on valid Canonical Train audio, retain original columns and all Validation outliers, train a fresh paired encoder and ten downstream checkpoints",
+  "constant_column_denominator": 1.0,
+  "distribution_primary": "pooled 1-Wasserstein distance between valid scalars and the released 1611 cache, by role; no coordinate identity implied",
+  "audio_fit": {"seed": 67137, "batch_dialogues": 16, "epochs": 10, "precision": "float32", "learning_rate": 0.001,
+    "selection": "Validation Weighted-F1, earliest epoch on a tie", "context_steps": 33},
+  "downstream_seeds": [20261203, 20261204, 20261205, 20261206, 20261207],
+  "downstream_cohorts": {"all_known": 1109, "common_audio_known": 1108, "common_visual_known": 421},
+  "candidate_decision": "Use the paired gains on all_known as primary evidence. Require positive 95 percent paired t interval lower bounds for both model means to call the improvement stable and clear, and report the shared cohorts as a consistency check. Otherwise retain the existing A pipeline. Intervals describe variability over five training seeds.",
+  "uses_test": false
+}
