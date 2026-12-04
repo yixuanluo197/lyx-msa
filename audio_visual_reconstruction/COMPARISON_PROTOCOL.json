@@ -1,0 +1,28 @@
+{
+  "feature_reference_commit": "f880336",
+  "text_freeze_commit": "7a87f7b",
+  "canonical_sha256": "f691929b5daf2ddce560ce7533dfdea4f005725a5b5427a113100024a0a867e2",
+  "candidate_roles": ["train", "validation"],
+  "candidate_seed": 20261203,
+  "formal_seeds": [20261203, 20261204, 20261205, 20261206, 20261207],
+  "arms": {
+    "A": ["lyx_text", "published_audio", "published_denseface"],
+    "B": ["lyx_text", "rebuilt_audio", "published_denseface"],
+    "C": ["lyx_text", "published_audio", "rebuilt_denseface"],
+    "D": ["lyx_text", "rebuilt_audio", "rebuilt_denseface"]
+  },
+  "role_traversal": "published_release_order_with_frozen_canonical_membership",
+  "observation_policy": "official_and_rebuilt_valid_intersection_per_modality_in_all_arms_preserve_all_utterance_positions",
+  "reporting_cohorts": ["original_known_labels", "original_known_labels_and_common_visual"],
+  "selection": "validation_weighted_f1",
+  "same_score": "earliest_epoch",
+  "teacher": "same_dataset_arm_and_seed_m3net_selected_on_validation_scores_only_train_dialogues",
+  "hardware": "four_local_titan_xp_single_process_per_device_fp32",
+  "candidate_resolution": {
+    "IEMOCAP/audio": "prefer verified 1582-coordinate OpenSMILE IS10 and retain proven recipe absent evidence for a closer compatible route",
+    "MELD/audio": "use historical BiGRU only after matching the original 1611 input basis; otherwise compare Train-fitted paired alternatives on Validation",
+    "IEMOCAP/visual": "MMIN-style gray64 FER+ DenseNet-BC100 k12 and target actor tracking; retain C100 only as a diagnostic reference",
+    "MELD/visual": "use native MMIN-style gray64 342D readout and preserve an evidence-based speaker rejection rule"
+  },
+  "test_policy": "freeze extractor configuration and all 80 downstream selections before label-free Test media inference; read targets only after a matching final evaluation barrier"
+}

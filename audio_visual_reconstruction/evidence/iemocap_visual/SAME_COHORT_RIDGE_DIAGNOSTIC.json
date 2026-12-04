@@ -1,0 +1,871 @@
+{
+  "canonical_sha256": "f691929b5daf2ddce560ce7533dfdea4f005725a5b5427a113100024a0a867e2",
+  "roles": {
+    "train": {
+      "rows": 5163,
+      "visual_valid_rows": {
+        "official_denseface": 5144,
+        "v2_c100": 4845,
+        "rebuilt_denseface": 4887
+      },
+      "common_labeled_rows": 4789,
+      "shard_sha256": {
+        "official": "d8c528c55bd5fcef7b7089c59f1e1f2f38808fdcf975f7b80ea0220bd21ae9d8",
+        "c100": "696ff2674887b4fd1dac5badecdd781b6c3669ca5bcd2dc7485805256a33c804",
+        "rebuilt": "08b300f068492215c9cd99dd2d002f2be19cb0046d766a0c289e299651d2cdf1"
+      },
+      "distributions": {
+        "official_denseface": {
+          "coordinate_mean": 0.10524817505681243,
+          "coordinate_std": 0.295337545976578,
+          "coordinate_p05_p50_p95": [
+            0.0002496842338587158,
+            0.004059063969179988,
+            0.7805476903915396
+          ],
+          "row_norm_median": 5.730621794341398
+        },
+        "v2_c100": {
+          "coordinate_mean": 1.5578435100041432,
+          "coordinate_std": 4.882001051603143,
+          "coordinate_p05_p50_p95": [
+            0.0,
+            0.0,
+            11.461556863784786
+          ],
+          "row_norm_median": 49.23192647224359
+        },
+        "rebuilt_denseface": {
+          "coordinate_mean": 0.3412737595788282,
+          "coordinate_std": 0.23222371195751942,
+          "coordinate_p05_p50_p95": [
+            0.05073641873896122,
+            0.2954978048801422,
+            0.7723759263753889
+          ],
+          "row_norm_median": 7.582915239928202
+        }
+      },
+      "official_rebuilt_native_coordinate_row_cosine_median": 0.2996141991735564,
+      "official_rebuilt_native_coordinate_channel_pearson_median": 0.01130163635648013,
+      "official_rebuilt_native_coordinate_channel_abs_pearson_median": 0.222362419133127,
+      "native_coordinate_channels_nonconstant": 342,
+      "sample_pair_geometry_rows": 512,
+      "pearson_of_pairwise_utterance_cosines_to_official": {
+        "v2_c100": 0.240659721608957,
+        "rebuilt_denseface": 0.405577490006491
+      }
+    },
+    "validation": {
+      "rows": 647,
+      "visual_valid_rows": {
+        "official_denseface": 645,
+        "v2_c100": 592,
+        "rebuilt_denseface": 602
+      },
+      "common_labeled_rows": 590,
+      "shard_sha256": {
+        "official": "1229ba4294260280bc2407171e9e1cac0ac38960867cf837b6163440da57907d",
+        "c100": "2b47090e18dde8303d30a7733dfd4a018748513d051f30862b84301a4175f65b",
+        "rebuilt": "76cc794f5ceb8cfa715120a69669af48a06839099bd0dd31505809d86562e5f4"
+      },
+      "distributions": {
+        "official_denseface": {
+          "coordinate_mean": 0.1066480242839801,
+          "coordinate_std": 0.2999064249401802,
+          "coordinate_p05_p50_p95": [
+            0.0002432464360026643,
+            0.004048948874697089,
+            0.7902786910533891
+          ],
+          "row_norm_median": 5.8503643396298735
+        },
+        "v2_c100": {
+          "coordinate_mean": 1.5462871833405876,
+          "coordinate_std": 4.884966274319769,
+          "coordinate_p05_p50_p95": [
+            0.0,
+            0.0,
+            10.98016300201408
+          ],
+          "row_norm_median": 47.201449785682115
+        },
+        "rebuilt_denseface": {
+          "coordinate_mean": 0.34034055769872884,
+          "coordinate_std": 0.23346705319325908,
+          "coordinate_p05_p50_p95": [
+            0.05035507082939149,
+            0.2925866097211838,
+            0.7732480794191359
+          ],
+          "row_norm_median": 7.61860545017792
+        }
+      },
+      "official_rebuilt_native_coordinate_row_cosine_median": 0.30386099810307166,
+      "official_rebuilt_native_coordinate_channel_pearson_median": 0.03375116506409897,
+      "official_rebuilt_native_coordinate_channel_abs_pearson_median": 0.252732480615494,
+      "native_coordinate_channels_nonconstant": 342,
+      "sample_pair_geometry_rows": 512,
+      "pearson_of_pairwise_utterance_cosines_to_official": {
+        "v2_c100": 0.2991424089407577,
+        "rebuilt_denseface": 0.5625688563901114
+      }
+    }
+  },
+  "probe": "Train-only Ridge alpha=1, standardized blocks, sqrt(width) scaling",
+  "selection": "joint visual visibility, raw label known, fixed audio and text observed",
+  "validation": {
+    "fixed_text_audio": {
+      "num_samples": 590,
+      "accuracy": 57.96610169491525,
+      "weighted_f1": 57.80068982656701,
+      "macro_f1": 56.37606975865005,
+      "per_class": [
+        {
+          "class_id": 0,
+          "class_name": "happy",
+          "precision": 63.63636363636363,
+          "recall": 29.166666666666668,
+          "f1": 40.0,
+          "support": 48
+        },
+        {
+          "class_id": 1,
+          "class_name": "sad",
+          "precision": 61.66666666666667,
+          "recall": 61.66666666666667,
+          "f1": 61.66666666666667,
+          "support": 60
+        },
+        {
+          "class_id": 2,
+          "class_name": "neutral",
+          "precision": 46.808510638297875,
+          "recall": 67.3469387755102,
+          "f1": 55.23012552301254,
+          "support": 98
+        },
+        {
+          "class_id": 3,
+          "class_name": "angry",
+          "precision": 63.44086021505376,
+          "recall": 62.10526315789474,
+          "f1": 62.76595744680852,
+          "support": 95
+        },
+        {
+          "class_id": 4,
+          "class_name": "excited",
+          "precision": 73.46938775510205,
+          "recall": 52.55474452554745,
+          "f1": 61.27659574468085,
+          "support": 137
+        },
+        {
+          "class_id": 5,
+          "class_name": "frustrated",
+          "precision": 53.40909090909091,
+          "recall": 61.8421052631579,
+          "f1": 57.31707317073172,
+          "support": 152
+        }
+      ],
+      "confusion_matrix": [
+        [
+          14,
+          2,
+          14,
+          1,
+          13,
+          4
+        ],
+        [
+          1,
+          37,
+          10,
+          0,
+          0,
+          12
+        ],
+        [
+          0,
+          5,
+          66,
+          4,
+          4,
+          19
+        ],
+        [
+          0,
+          3,
+          6,
+          59,
+          1,
+          26
+        ],
+        [
+          7,
+          4,
+          21,
+          12,
+          72,
+          21
+        ],
+        [
+          0,
+          9,
+          24,
+          17,
+          8,
+          94
+        ]
+      ]
+    },
+    "official_denseface": {
+      "visual_only": {
+        "num_samples": 590,
+        "accuracy": 30.508474576271187,
+        "weighted_f1": 30.926862908315723,
+        "macro_f1": 27.7800966420364,
+        "per_class": [
+          {
+            "class_id": 0,
+            "class_name": "happy",
+            "precision": 11.76470588235294,
+            "recall": 4.166666666666666,
+            "f1": 6.153846153846154,
+            "support": 48
+          },
+          {
+            "class_id": 1,
+            "class_name": "sad",
+            "precision": 25.842696629213485,
+            "recall": 38.333333333333336,
+            "f1": 30.872483221476514,
+            "support": 60
+          },
+          {
+            "class_id": 2,
+            "class_name": "neutral",
+            "precision": 18.072289156626507,
+            "recall": 30.612244897959183,
+            "f1": 22.727272727272723,
+            "support": 98
+          },
+          {
+            "class_id": 3,
+            "class_name": "angry",
+            "precision": 28.71287128712871,
+            "recall": 30.526315789473685,
+            "f1": 29.591836734693878,
+            "support": 95
+          },
+          {
+            "class_id": 4,
+            "class_name": "excited",
+            "precision": 57.608695652173914,
+            "recall": 38.68613138686132,
+            "f1": 46.288209606986904,
+            "support": 137
+          },
+          {
+            "class_id": 5,
+            "class_name": "frustrated",
+            "precision": 34.4,
+            "recall": 28.289473684210524,
+            "f1": 31.046931407942242,
+            "support": 152
+          }
+        ],
+        "confusion_matrix": [
+          [
+            2,
+            8,
+            16,
+            4,
+            17,
+            1
+          ],
+          [
+            0,
+            23,
+            15,
+            5,
+            0,
+            17
+          ],
+          [
+            1,
+            16,
+            30,
+            15,
+            6,
+            30
+          ],
+          [
+            1,
+            6,
+            33,
+            29,
+            9,
+            17
+          ],
+          [
+            11,
+            3,
+            27,
+            26,
+            53,
+            17
+          ],
+          [
+            2,
+            33,
+            45,
+            22,
+            7,
+            43
+          ]
+        ]
+      },
+      "with_fixed_text_audio": {
+        "num_samples": 590,
+        "accuracy": 58.13559322033899,
+        "weighted_f1": 58.258910980764625,
+        "macro_f1": 56.51407870014719,
+        "per_class": [
+          {
+            "class_id": 0,
+            "class_name": "happy",
+            "precision": 58.333333333333336,
+            "recall": 29.166666666666668,
+            "f1": 38.88888888888889,
+            "support": 48
+          },
+          {
+            "class_id": 1,
+            "class_name": "sad",
+            "precision": 59.67741935483871,
+            "recall": 61.66666666666667,
+            "f1": 60.655737704918046,
+            "support": 60
+          },
+          {
+            "class_id": 2,
+            "class_name": "neutral",
+            "precision": 45.25547445255474,
+            "recall": 63.26530612244898,
+            "f1": 52.76595744680851,
+            "support": 98
+          },
+          {
+            "class_id": 3,
+            "class_name": "angry",
+            "precision": 65.93406593406593,
+            "recall": 63.1578947368421,
+            "f1": 64.51612903225805,
+            "support": 95
+          },
+          {
+            "class_id": 4,
+            "class_name": "excited",
+            "precision": 78.0952380952381,
+            "recall": 59.854014598540154,
+            "f1": 67.76859504132233,
+            "support": 137
+          },
+          {
+            "class_id": 5,
+            "class_name": "frustrated",
+            "precision": 51.461988304093566,
+            "recall": 57.89473684210527,
+            "f1": 54.4891640866873,
+            "support": 152
+          }
+        ],
+        "confusion_matrix": [
+          [
+            14,
+            5,
+            13,
+            0,
+            14,
+            2
+          ],
+          [
+            0,
+            37,
+            8,
+            0,
+            0,
+            15
+          ],
+          [
+            2,
+            9,
+            62,
+            3,
+            1,
+            21
+          ],
+          [
+            0,
+            3,
+            7,
+            60,
+            2,
+            23
+          ],
+          [
+            7,
+            1,
+            20,
+            5,
+            82,
+            22
+          ],
+          [
+            1,
+            7,
+            27,
+            23,
+            6,
+            88
+          ]
+        ]
+      },
+      "visual_gain_weighted_f1_pp": 0.45822115419761644
+    },
+    "v2_c100": {
+      "visual_only": {
+        "num_samples": 590,
+        "accuracy": 30.677966101694913,
+        "weighted_f1": 29.406552927922725,
+        "macro_f1": 27.29075475407758,
+        "per_class": [
+          {
+            "class_id": 0,
+            "class_name": "happy",
+            "precision": 37.5,
+            "recall": 6.25,
+            "f1": 10.714285714285714,
+            "support": 48
+          },
+          {
+            "class_id": 1,
+            "class_name": "sad",
+            "precision": 24.096385542168676,
+            "recall": 33.33333333333333,
+            "f1": 27.97202797202797,
+            "support": 60
+          },
+          {
+            "class_id": 2,
+            "class_name": "neutral",
+            "precision": 25.0,
+            "recall": 40.816326530612244,
+            "f1": 31.007751937984494,
+            "support": 98
+          },
+          {
+            "class_id": 3,
+            "class_name": "angry",
+            "precision": 28.688524590163933,
+            "recall": 36.84210526315789,
+            "f1": 32.25806451612903,
+            "support": 95
+          },
+          {
+            "class_id": 4,
+            "class_name": "excited",
+            "precision": 37.93103448275862,
+            "recall": 16.05839416058394,
+            "f1": 22.564102564102562,
+            "support": 137
+          },
+          {
+            "class_id": 5,
+            "class_name": "frustrated",
+            "precision": 38.36477987421384,
+            "recall": 40.131578947368425,
+            "f1": 39.228295819935695,
+            "support": 152
+          }
+        ],
+        "confusion_matrix": [
+          [
+            3,
+            8,
+            18,
+            6,
+            9,
+            4
+          ],
+          [
+            1,
+            20,
+            9,
+            7,
+            1,
+            22
+          ],
+          [
+            0,
+            7,
+            40,
+            18,
+            4,
+            29
+          ],
+          [
+            1,
+            4,
+            21,
+            35,
+            15,
+            19
+          ],
+          [
+            2,
+            24,
+            43,
+            22,
+            22,
+            24
+          ],
+          [
+            1,
+            20,
+            29,
+            34,
+            7,
+            61
+          ]
+        ]
+      },
+      "with_fixed_text_audio": {
+        "num_samples": 590,
+        "accuracy": 52.54237288135594,
+        "weighted_f1": 52.04651044890278,
+        "macro_f1": 49.104549601945706,
+        "per_class": [
+          {
+            "class_id": 0,
+            "class_name": "happy",
+            "precision": 38.88888888888889,
+            "recall": 14.583333333333334,
+            "f1": 21.21212121212121,
+            "support": 48
+          },
+          {
+            "class_id": 1,
+            "class_name": "sad",
+            "precision": 54.83870967741935,
+            "recall": 56.666666666666664,
+            "f1": 55.73770491803278,
+            "support": 60
+          },
+          {
+            "class_id": 2,
+            "class_name": "neutral",
+            "precision": 40.689655172413794,
+            "recall": 60.204081632653065,
+            "f1": 48.559670781893,
+            "support": 98
+          },
+          {
+            "class_id": 3,
+            "class_name": "angry",
+            "precision": 58.24175824175825,
+            "recall": 55.78947368421052,
+            "f1": 56.98924731182795,
+            "support": 95
+          },
+          {
+            "class_id": 4,
+            "class_name": "excited",
+            "precision": 67.3076923076923,
+            "recall": 51.09489051094891,
+            "f1": 58.09128630705395,
+            "support": 137
+          },
+          {
+            "class_id": 5,
+            "class_name": "frustrated",
+            "precision": 51.17647058823529,
+            "recall": 57.23684210526315,
+            "f1": 54.037267080745345,
+            "support": 152
+          }
+        ],
+        "confusion_matrix": [
+          [
+            7,
+            3,
+            16,
+            1,
+            17,
+            4
+          ],
+          [
+            2,
+            34,
+            6,
+            0,
+            0,
+            18
+          ],
+          [
+            1,
+            7,
+            59,
+            5,
+            6,
+            20
+          ],
+          [
+            0,
+            2,
+            11,
+            53,
+            3,
+            26
+          ],
+          [
+            7,
+            7,
+            26,
+            12,
+            70,
+            15
+          ],
+          [
+            1,
+            9,
+            27,
+            20,
+            8,
+            87
+          ]
+        ]
+      },
+      "visual_gain_weighted_f1_pp": -5.754179377664229
+    },
+    "rebuilt_denseface": {
+      "visual_only": {
+        "num_samples": 590,
+        "accuracy": 28.8135593220339,
+        "weighted_f1": 28.672502060914795,
+        "macro_f1": 24.270466038616945,
+        "per_class": [
+          {
+            "class_id": 0,
+            "class_name": "happy",
+            "precision": 14.285714285714285,
+            "recall": 2.083333333333333,
+            "f1": 3.6363636363636362,
+            "support": 48
+          },
+          {
+            "class_id": 1,
+            "class_name": "sad",
+            "precision": 14.925373134328357,
+            "recall": 16.666666666666664,
+            "f1": 15.748031496062993,
+            "support": 60
+          },
+          {
+            "class_id": 2,
+            "class_name": "neutral",
+            "precision": 19.565217391304348,
+            "recall": 36.734693877551024,
+            "f1": 25.53191489361702,
+            "support": 98
+          },
+          {
+            "class_id": 3,
+            "class_name": "angry",
+            "precision": 27.397260273972602,
+            "recall": 21.052631578947366,
+            "f1": 23.809523809523807,
+            "support": 95
+          },
+          {
+            "class_id": 4,
+            "class_name": "excited",
+            "precision": 54.347826086956516,
+            "recall": 36.496350364963504,
+            "f1": 43.66812227074236,
+            "support": 137
+          },
+          {
+            "class_id": 5,
+            "class_name": "frustrated",
+            "precision": 31.736526946107784,
+            "recall": 34.868421052631575,
+            "f1": 33.22884012539185,
+            "support": 152
+          }
+        ],
+        "confusion_matrix": [
+          [
+            1,
+            6,
+            20,
+            1,
+            17,
+            3
+          ],
+          [
+            0,
+            10,
+            11,
+            2,
+            6,
+            31
+          ],
+          [
+            0,
+            14,
+            36,
+            6,
+            4,
+            38
+          ],
+          [
+            0,
+            6,
+            39,
+            20,
+            7,
+            23
+          ],
+          [
+            5,
+            10,
+            35,
+            18,
+            50,
+            19
+          ],
+          [
+            1,
+            21,
+            43,
+            26,
+            8,
+            53
+          ]
+        ]
+      },
+      "with_fixed_text_audio": {
+        "num_samples": 590,
+        "accuracy": 58.8135593220339,
+        "weighted_f1": 58.8200861268109,
+        "macro_f1": 56.66413562473191,
+        "per_class": [
+          {
+            "class_id": 0,
+            "class_name": "happy",
+            "precision": 60.86956521739131,
+            "recall": 29.166666666666668,
+            "f1": 39.436619718309856,
+            "support": 48
+          },
+          {
+            "class_id": 1,
+            "class_name": "sad",
+            "precision": 58.06451612903226,
+            "recall": 60.0,
+            "f1": 59.01639344262295,
+            "support": 60
+          },
+          {
+            "class_id": 2,
+            "class_name": "neutral",
+            "precision": 44.11764705882353,
+            "recall": 61.224489795918366,
+            "f1": 51.28205128205129,
+            "support": 98
+          },
+          {
+            "class_id": 3,
+            "class_name": "angry",
+            "precision": 69.04761904761905,
+            "recall": 61.05263157894737,
+            "f1": 64.80446927374302,
+            "support": 95
+          },
+          {
+            "class_id": 4,
+            "class_name": "excited",
+            "precision": 72.97297297297297,
+            "recall": 59.12408759124088,
+            "f1": 65.32258064516128,
+            "support": 137
+          },
+          {
+            "class_id": 5,
+            "class_name": "frustrated",
+            "precision": 56.32183908045977,
+            "recall": 64.47368421052632,
+            "f1": 60.12269938650307,
+            "support": 152
+          }
+        ],
+        "confusion_matrix": [
+          [
+            14,
+            2,
+            12,
+            1,
+            16,
+            3
+          ],
+          [
+            3,
+            36,
+            7,
+            0,
+            0,
+            14
+          ],
+          [
+            2,
+            7,
+            60,
+            4,
+            5,
+            20
+          ],
+          [
+            0,
+            3,
+            8,
+            58,
+            1,
+            25
+          ],
+          [
+            4,
+            6,
+            25,
+            7,
+            81,
+            14
+          ],
+          [
+            0,
+            8,
+            24,
+            14,
+            8,
+            98
+          ]
+        ]
+      },
+      "visual_gain_weighted_f1_pp": 1.0193963002438906
+    }
+  },
+  "test_labels_read": false
+}

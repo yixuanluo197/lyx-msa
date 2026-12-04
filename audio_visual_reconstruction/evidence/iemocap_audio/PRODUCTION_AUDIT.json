@@ -1,0 +1,1092 @@
+{
+  "dataset": "IEMOCAP",
+  "roles": {
+    "train": {
+      "full_media_headers": [
+        {
+          "sample_rate_hz": 16000,
+          "channels": 1,
+          "pcm_width_bytes": 2,
+          "compression": "NONE",
+          "rows": 5163
+        }
+      ],
+      "role_frozen_source": {
+        "path": "IEMOCAP/audio/train.npz",
+        "sha256": "7f8f5ae1cec5fb5c61d0dfbc7967aa1bea952e3ecdfec69d02ec3eafad4d4b81",
+        "receipt": "IEMOCAP/audio/train.json",
+        "receipt_sha256": "1608960ff0568f25d155c7bf0c54b5f9f668da99ba466e8bf03db34695e87f87",
+        "shape": [
+          5163,
+          1582
+        ],
+        "dtype": "float32",
+        "dialogues": 108,
+        "utterances": 5163,
+        "valid": 5163,
+        "missing_reasons": {},
+        "supervised_rows": 5112,
+        "row_input_hashes_sha256": "0e2e5513e1ac25bb467b31684e40866bf3c7d809d552eb0774c9958c84d33bd8",
+        "missing_source_hashes": 0,
+        "repeat": {
+          "indices": [
+            0,
+            2581,
+            5162
+          ],
+          "bitwise_equal": true,
+          "max_absolute_error": 0.0,
+          "mode": "fresh raw source re-extraction on fixed rows"
+        },
+        "frozen_at": "2fc72ca",
+        "execution": {
+          "host": "user23",
+          "device": "CPU",
+          "python": "3.10.20",
+          "numpy": "1.24.3",
+          "tensorflow": null,
+          "frontend_workers": 8,
+          "runtime_seconds": 145.596,
+          "freeze_manifest_sha256": "6e168a380edeed7d645be23f2d47c41e8fc9bf733837033d42183474548d077e",
+          "audio_frozen_repeat_sha256": "280565367a99a5ac1d8bfd6dea25c8661d6b87885a3e74f88a423378855f1661",
+          "profile": "is10",
+          "open_smile_executable_sha256": "17518da14793554b3a524f06340d4d7b79914d60d6aac261ea0d7175fe862b4e",
+          "open_smile_config_sha256": "797eb7c3b912540cb5f8f8d5963151a706a60c00b50de5706a77f1976b96e0f5",
+          "raw_field_sha256": "17a1b9e72fd0f3cef6119b41a4e7f3f7928adbe80d5b02ef4e28c2c9c297636c",
+          "ffmpeg_sha256": "e7e7fb30477f717e6f55f9180a70386c62677ef8a4d4d1a5d948f4098aa3eb99",
+          "weights_sha256": null,
+          "selector_sha256": null,
+          "raw_cache_reused": false,
+          "train_fitting_performed": false,
+          "test_labels_read": false,
+          "driver_sha256": "b9462b08443074767962ae41a93ae8682ca50e9b3b4b0d253c92db3d6356eeae"
+        }
+      },
+      "full_reference": {
+        "shape": [
+          5163,
+          1582
+        ],
+        "dtype": "float32",
+        "nonzero_rows": 5163,
+        "coordinate_mean_quantiles": [
+          -0.02141922662258393,
+          -0.0030270893160243752,
+          0.014952203532519331
+        ],
+        "coordinate_sd_quantiles": [
+          0.9778641154483133,
+          1.000964528999368,
+          1.0153395114651014
+        ],
+        "row_l2_quantiles": [
+          26.104121989204064,
+          36.49341425150647,
+          56.25883391988814
+        ]
+      },
+      "full_frozen": {
+        "shape": [
+          5163,
+          1582
+        ],
+        "dtype": "float32",
+        "nonzero_rows": 5163,
+        "coordinate_mean_quantiles": [
+          -5.849986170180771,
+          0.17347667472811326,
+          219.0768835948092
+        ],
+        "coordinate_sd_quantiles": [
+          0.0012101935681763539,
+          0.3618544932182977,
+          211.68359267775344
+        ],
+        "row_l2_quantiles": [
+          1734.3738397272882,
+          5164.124605035055,
+          15717.48261692311
+        ]
+      },
+      "full_comparison": {
+        "mae": 29.461667942132607,
+        "rmse": 196.46371637511984,
+        "maximum_absolute_error": 38130.572894096375,
+        "cosine_quantiles": [
+          -0.11285103581004804,
+          0.054574236731052446,
+          0.5583432994019463
+        ],
+        "exact_rows": 0,
+        "close_rows": 0
+      },
+      "full_scale_and_column_diagnostic": {
+        "sd_ratio_official_to_frozen": [
+          0.004791462022551713,
+          2.7689016955388657,
+          829.5256896958205
+        ],
+        "same_index_pearson": [
+          0.96709657814509,
+          0.9999715546731522,
+          0.9999998966175099
+        ],
+        "connected_nonconstant_fields": 1582
+      },
+      "matched_raw_wav_diagnostic": {
+        "rows": 128,
+        "pcm_audit_sha256": "3897f08db5fcd70b5934e993e814d78444c50bb7477663075200995ab884719f",
+        "same_pcm_rows": 128,
+        "same_zero_and_edge_silence_counts": 128,
+        "fully_silent_rows": 0,
+        "candidates": {
+          "frozen_standard_302": {
+            "sha256": "0ea554145cfe5cd81a045c0114ab5320af175246f868799e9d9d1aefd5dcfbf0",
+            "fields_sha256": "17a1b9e72fd0f3cef6119b41a4e7f3f7928adbe80d5b02ef4e28c2c9c297636c",
+            "same_field_names_as_frozen": 1582,
+            "same_field_positions_as_frozen": 1582,
+            "statistics": {
+              "shape": [
+                128,
+                1582
+              ],
+              "dtype": "float32",
+              "nonzero_rows": 128,
+              "coordinate_mean_quantiles": [
+                -5.908685465902089,
+                0.17349384994304273,
+                214.84140624999998
+              ],
+              "coordinate_sd_quantiles": [
+                0.0009688390003080548,
+                0.3669935238036625,
+                196.89701227434432
+              ],
+              "row_l2_quantiles": [
+                1840.407840577086,
+                5465.455628649812,
+                20853.61533851992
+              ]
+            },
+            "vs_v2": {
+              "mae": 0.0,
+              "rmse": 0.0,
+              "maximum_absolute_error": 0.0,
+              "cosine_quantiles": [
+                0.9999999999999998,
+                1.0,
+                1.0000000000000002
+              ],
+              "exact_rows": 128,
+              "close_rows": 128
+            },
+            "vs_official": {
+              "mae": 29.899413033580757,
+              "rmse": 223.88156819008012,
+              "maximum_absolute_error": 26483.067537784576,
+              "cosine_quantiles": [
+                -0.11621967966184321,
+                0.05929905443630562,
+                0.5366813493779315
+              ],
+              "exact_rows": 0,
+              "close_rows": 0
+            }
+          },
+          "native_pcm_standard_302": {
+            "sha256": "0ea554145cfe5cd81a045c0114ab5320af175246f868799e9d9d1aefd5dcfbf0",
+            "fields_sha256": "17a1b9e72fd0f3cef6119b41a4e7f3f7928adbe80d5b02ef4e28c2c9c297636c",
+            "same_field_names_as_frozen": 1582,
+            "same_field_positions_as_frozen": 1582,
+            "statistics": {
+              "shape": [
+                128,
+                1582
+              ],
+              "dtype": "float32",
+              "nonzero_rows": 128,
+              "coordinate_mean_quantiles": [
+                -5.908685465902089,
+                0.17349384994304273,
+                214.84140624999998
+              ],
+              "coordinate_sd_quantiles": [
+                0.0009688390003080548,
+                0.3669935238036625,
+                196.89701227434432
+              ],
+              "row_l2_quantiles": [
+                1840.407840577086,
+                5465.455628649812,
+                20853.61533851992
+              ]
+            },
+            "vs_v2": {
+              "mae": 0.0,
+              "rmse": 0.0,
+              "maximum_absolute_error": 0.0,
+              "cosine_quantiles": [
+                0.9999999999999998,
+                1.0,
+                1.0000000000000002
+              ],
+              "exact_rows": 128,
+              "close_rows": 128
+            },
+            "vs_official": {
+              "mae": 29.899413033580757,
+              "rmse": 223.88156819008012,
+              "maximum_absolute_error": 26483.067537784576,
+              "cosine_quantiles": [
+                -0.11621967966184321,
+                0.05929905443630562,
+                0.5366813493779315
+              ],
+              "exact_rows": 0,
+              "close_rows": 0
+            }
+          },
+          "legacy_compat_302": {
+            "sha256": "85e7669f6aea042381d2718d91b4624f04c07d6976af1d462dab2950e6fbee7c",
+            "fields_sha256": "4494c8bf8fb393755f1b6316f4f42fc9db539b9d2b863400435c757e000c155a",
+            "same_field_names_as_frozen": 1581,
+            "same_field_positions_as_frozen": 1581,
+            "statistics": {
+              "shape": [
+                128,
+                1582
+              ],
+              "dtype": "float32",
+              "nonzero_rows": 128,
+              "coordinate_mean_quantiles": [
+                -5.94594797603786,
+                0.17943259860294347,
+                215.14062499999994
+              ],
+              "coordinate_sd_quantiles": [
+                0.0012921857990050218,
+                0.36634077479962335,
+                195.62859383462322
+              ],
+              "row_l2_quantiles": [
+                2041.5534123530483,
+                6373.306681764458,
+                23596.015905116725
+              ]
+            },
+            "vs_v2": {
+              "mae": 4.817436618346976,
+              "rmse": 112.72567506550499,
+              "maximum_absolute_error": 20024.306640625,
+              "cosine_quantiles": [
+                0.7371934214973745,
+                0.9236824308760399,
+                0.987878021973683
+              ],
+              "exact_rows": 0,
+              "close_rows": 0
+            },
+            "vs_official": {
+              "mae": 32.43787341239111,
+              "rmse": 271.0305474259453,
+              "maximum_absolute_error": 29439.485057115555,
+              "cosine_quantiles": [
+                -0.0955445725025582,
+                0.04522432625528021,
+                0.47675883158384275
+              ],
+              "exact_rows": 0,
+              "close_rows": 0
+            }
+          },
+          "standard_300": {
+            "sha256": "50778f3ffc0074b545f005392bcb2fcb8f494ccc924d9e30b2bdc970569b1b8f",
+            "fields_sha256": "17a1b9e72fd0f3cef6119b41a4e7f3f7928adbe80d5b02ef4e28c2c9c297636c",
+            "same_field_names_as_frozen": 1582,
+            "same_field_positions_as_frozen": 1582,
+            "statistics": {
+              "shape": [
+                128,
+                1582
+              ],
+              "dtype": "float32",
+              "nonzero_rows": 128,
+              "coordinate_mean_quantiles": [
+                -5.908685443457215,
+                0.17349385186389554,
+                214.84140624999998
+              ],
+              "coordinate_sd_quantiles": [
+                0.0009921053901183188,
+                0.3669933621202729,
+                196.89701227434432
+              ],
+              "row_l2_quantiles": [
+                1840.3377460172799,
+                5466.295312203394,
+                20854.058714980754
+              ]
+            },
+            "vs_v2": {
+              "mae": 0.046197956091807345,
+              "rmse": 1.616742331990158,
+              "maximum_absolute_error": 225.9077911376953,
+              "cosine_quantiles": [
+                0.9997418956259787,
+                0.9999917695813276,
+                0.9999999999994339
+              ],
+              "exact_rows": 0,
+              "close_rows": 0
+            },
+            "vs_official": {
+              "mae": 29.897973324738132,
+              "rmse": 223.87768713484164,
+              "maximum_absolute_error": 26483.067537784576,
+              "cosine_quantiles": [
+                -0.11631310965913388,
+                0.059298933247608265,
+                0.5361079806750633
+              ],
+              "exact_rows": 0,
+              "close_rows": 0
+            }
+          },
+          "legacy_compat_300": {
+            "sha256": "624efbb4d5227e325e4a543e5a5078a92b012b3f6615f63c7c3cd19d3b49ae55",
+            "fields_sha256": "4494c8bf8fb393755f1b6316f4f42fc9db539b9d2b863400435c757e000c155a",
+            "same_field_names_as_frozen": 1581,
+            "same_field_positions_as_frozen": 1581,
+            "statistics": {
+              "shape": [
+                128,
+                1582
+              ],
+              "dtype": "float32",
+              "nonzero_rows": 128,
+              "coordinate_mean_quantiles": [
+                -5.945947765838355,
+                0.17943259860294347,
+                215.14062499999994
+              ],
+              "coordinate_sd_quantiles": [
+                0.0012923347576780562,
+                0.3633283803610614,
+                195.62859383462322
+              ],
+              "row_l2_quantiles": [
+                2041.607695825662,
+                6356.96012332659,
+                23596.001581757417
+              ]
+            },
+            "vs_v2": {
+              "mae": 4.817038001716562,
+              "rmse": 112.7229257856055,
+              "maximum_absolute_error": 20024.306640625,
+              "cosine_quantiles": [
+                0.7372414406174481,
+                0.9236820193672983,
+                0.9878778457553591
+              ],
+              "exact_rows": 0,
+              "close_rows": 0
+            },
+            "vs_official": {
+              "mae": 32.42966192449052,
+              "rmse": 271.02487842217,
+              "maximum_absolute_error": 29439.485057115555,
+              "cosine_quantiles": [
+                -0.09554461395896464,
+                0.04522433630036724,
+                0.47618339564782625
+              ],
+              "exact_rows": 0,
+              "close_rows": 0
+            }
+          }
+        }
+      }
+    },
+    "validation": {
+      "full_media_headers": [
+        {
+          "sample_rate_hz": 16000,
+          "channels": 1,
+          "pcm_width_bytes": 2,
+          "compression": "NONE",
+          "rows": 647
+        }
+      ],
+      "role_frozen_source": {
+        "path": "IEMOCAP/audio/validation.npz",
+        "sha256": "10909b23ad8cee6de75ea706bb15ba2d5bb6ea5e98914266c6fb4cf272affc04",
+        "receipt": "IEMOCAP/audio/validation.json",
+        "receipt_sha256": "0db510b9f927f06093ff0625644ff82c9369f6061ecf549758f3e49dccfb2eb3",
+        "shape": [
+          647,
+          1582
+        ],
+        "dtype": "float32",
+        "dialogues": 12,
+        "utterances": 647,
+        "valid": 647,
+        "missing_reasons": {},
+        "supervised_rows": 646,
+        "row_input_hashes_sha256": "ab6ee906920a2b64c8b27886002a67fc7f103687dcc7996ce07659acde4d06b0",
+        "missing_source_hashes": 0,
+        "repeat": {
+          "indices": [
+            0,
+            323,
+            646
+          ],
+          "bitwise_equal": true,
+          "max_absolute_error": 0.0,
+          "mode": "fresh raw source re-extraction on fixed rows"
+        },
+        "frozen_at": "2fc72ca",
+        "execution": {
+          "host": "user23",
+          "device": "CPU",
+          "python": "3.10.20",
+          "numpy": "1.24.3",
+          "tensorflow": null,
+          "frontend_workers": 8,
+          "runtime_seconds": 11.753,
+          "freeze_manifest_sha256": "6e168a380edeed7d645be23f2d47c41e8fc9bf733837033d42183474548d077e",
+          "audio_frozen_repeat_sha256": "280565367a99a5ac1d8bfd6dea25c8661d6b87885a3e74f88a423378855f1661",
+          "profile": "is10",
+          "open_smile_executable_sha256": "17518da14793554b3a524f06340d4d7b79914d60d6aac261ea0d7175fe862b4e",
+          "open_smile_config_sha256": "797eb7c3b912540cb5f8f8d5963151a706a60c00b50de5706a77f1976b96e0f5",
+          "raw_field_sha256": "17a1b9e72fd0f3cef6119b41a4e7f3f7928adbe80d5b02ef4e28c2c9c297636c",
+          "ffmpeg_sha256": "e7e7fb30477f717e6f55f9180a70386c62677ef8a4d4d1a5d948f4098aa3eb99",
+          "weights_sha256": null,
+          "selector_sha256": null,
+          "raw_cache_reused": false,
+          "train_fitting_performed": false,
+          "test_labels_read": false,
+          "driver_sha256": "b9462b08443074767962ae41a93ae8682ca50e9b3b4b0d253c92db3d6356eeae"
+        }
+      },
+      "full_reference": {
+        "shape": [
+          647,
+          1582
+        ],
+        "dtype": "float32",
+        "nonzero_rows": 647,
+        "coordinate_mean_quantiles": [
+          -0.11931691183547793,
+          0.024155859904921716,
+          0.17092211218195436
+        ],
+        "coordinate_sd_quantiles": [
+          0.8648316340377723,
+          0.9862987831444598,
+          1.1545324596195712
+        ],
+        "row_l2_quantiles": [
+          26.227222610289225,
+          36.25641115685765,
+          59.58903888360956
+        ]
+      },
+      "full_frozen": {
+        "shape": [
+          647,
+          1582
+        ],
+        "dtype": "float32",
+        "nonzero_rows": 647,
+        "coordinate_mean_quantiles": [
+          -5.907793862803751,
+          0.1738909990476355,
+          204.35772797527045
+        ],
+        "coordinate_sd_quantiles": [
+          0.0011416039698723555,
+          0.3452905882774167,
+          183.30291512146252
+        ],
+        "row_l2_quantiles": [
+          1972.3782224915142,
+          6024.951159902683,
+          16560.940158551308
+        ]
+      },
+      "full_comparison": {
+        "mae": 29.50930565561136,
+        "rmse": 216.5968849622897,
+        "maximum_absolute_error": 28963.14104938507,
+        "cosine_quantiles": [
+          -0.09062234341529476,
+          0.06036395778787963,
+          0.4801677592526897
+        ],
+        "exact_rows": 0,
+        "close_rows": 0
+      },
+      "full_scale_and_column_diagnostic": {
+        "sd_ratio_official_to_frozen": [
+          0.0047923245200660195,
+          2.7651269214099647,
+          844.663145591339
+        ],
+        "same_index_pearson": [
+          0.9490516606072857,
+          0.9958281593614515,
+          0.9998664240196413
+        ],
+        "connected_nonconstant_fields": 1582
+      },
+      "matched_raw_wav_diagnostic": {
+        "rows": 128,
+        "pcm_audit_sha256": "e8771483605f1b1c4c4862ba49e2e8c7bf8c1d1a3778adb3c45fccf686185b0c",
+        "same_pcm_rows": 128,
+        "same_zero_and_edge_silence_counts": 128,
+        "fully_silent_rows": 0,
+        "candidates": {
+          "frozen_standard_302": {
+            "sha256": "9bdc660b57cccef553cf82e6ce239856002978cd20cb10754f3c4b35fbbb5ea9",
+            "fields_sha256": "17a1b9e72fd0f3cef6119b41a4e7f3f7928adbe80d5b02ef4e28c2c9c297636c",
+            "same_field_names_as_frozen": 1582,
+            "same_field_positions_as_frozen": 1582,
+            "statistics": {
+              "shape": [
+                128,
+                1582
+              ],
+              "dtype": "float32",
+              "nonzero_rows": 128,
+              "coordinate_mean_quantiles": [
+                -5.96060597882606,
+                0.18136713639250956,
+                201.27578124999997
+              ],
+              "coordinate_sd_quantiles": [
+                0.0011523468047496647,
+                0.3502075185493013,
+                183.85630811895535
+              ],
+              "row_l2_quantiles": [
+                2245.174213543558,
+                6388.153027704385,
+                17509.384427284964
+              ]
+            },
+            "vs_v2": {
+              "mae": 0.0,
+              "rmse": 0.0,
+              "maximum_absolute_error": 0.0,
+              "cosine_quantiles": [
+                0.9999999999999998,
+                1.0,
+                1.0000000000000002
+              ],
+              "exact_rows": 128,
+              "close_rows": 128
+            },
+            "vs_official": {
+              "mae": 29.742110708702306,
+              "rmse": 223.7940528275724,
+              "maximum_absolute_error": 21768.19625711441,
+              "cosine_quantiles": [
+                -0.07170020449986443,
+                0.06922061473178942,
+                0.4589947489006718
+              ],
+              "exact_rows": 0,
+              "close_rows": 0
+            }
+          },
+          "native_pcm_standard_302": {
+            "sha256": "9bdc660b57cccef553cf82e6ce239856002978cd20cb10754f3c4b35fbbb5ea9",
+            "fields_sha256": "17a1b9e72fd0f3cef6119b41a4e7f3f7928adbe80d5b02ef4e28c2c9c297636c",
+            "same_field_names_as_frozen": 1582,
+            "same_field_positions_as_frozen": 1582,
+            "statistics": {
+              "shape": [
+                128,
+                1582
+              ],
+              "dtype": "float32",
+              "nonzero_rows": 128,
+              "coordinate_mean_quantiles": [
+                -5.96060597882606,
+                0.18136713639250956,
+                201.27578124999997
+              ],
+              "coordinate_sd_quantiles": [
+                0.0011523468047496647,
+                0.3502075185493013,
+                183.85630811895535
+              ],
+              "row_l2_quantiles": [
+                2245.174213543558,
+                6388.153027704385,
+                17509.384427284964
+              ]
+            },
+            "vs_v2": {
+              "mae": 0.0,
+              "rmse": 0.0,
+              "maximum_absolute_error": 0.0,
+              "cosine_quantiles": [
+                0.9999999999999998,
+                1.0,
+                1.0000000000000002
+              ],
+              "exact_rows": 128,
+              "close_rows": 128
+            },
+            "vs_official": {
+              "mae": 29.742110708702306,
+              "rmse": 223.7940528275724,
+              "maximum_absolute_error": 21768.19625711441,
+              "cosine_quantiles": [
+                -0.07170020449986443,
+                0.06922061473178942,
+                0.4589947489006718
+              ],
+              "exact_rows": 0,
+              "close_rows": 0
+            }
+          },
+          "legacy_compat_302": {
+            "sha256": "9af9606a220fd9fc079081374e7b3c46ac3f0059b088e98da011fea7cf5046c5",
+            "fields_sha256": "4494c8bf8fb393755f1b6316f4f42fc9db539b9d2b863400435c757e000c155a",
+            "same_field_names_as_frozen": 1581,
+            "same_field_positions_as_frozen": 1581,
+            "statistics": {
+              "shape": [
+                128,
+                1582
+              ],
+              "dtype": "float32",
+              "nonzero_rows": 128,
+              "coordinate_mean_quantiles": [
+                -6.173564814520066,
+                0.16904277438879944,
+                201.1121093749998
+              ],
+              "coordinate_sd_quantiles": [
+                0.0016043639652882594,
+                0.34320875648012356,
+                184.17852986393504
+              ],
+              "row_l2_quantiles": [
+                2062.658234499848,
+                8215.056203502845,
+                20900.0658094224
+              ]
+            },
+            "vs_v2": {
+              "mae": 5.1860679146436235,
+              "rmse": 122.68533007473685,
+              "maximum_absolute_error": 23752.13316345215,
+              "cosine_quantiles": [
+                0.777247316510214,
+                0.9302749867494545,
+                0.9872344833733648
+              ],
+              "exact_rows": 0,
+              "close_rows": 0
+            },
+            "vs_official": {
+              "mae": 32.53634413163978,
+              "rmse": 276.79539735003027,
+              "maximum_absolute_error": 24005.688608169556,
+              "cosine_quantiles": [
+                -0.07727447559592088,
+                0.05059113109200651,
+                0.4096023625376036
+              ],
+              "exact_rows": 0,
+              "close_rows": 0
+            }
+          },
+          "standard_300": {
+            "sha256": "5b5213c9d214e14e425915dc1a138322d7f76e3824baf0d4ceed596d791a7ab5",
+            "fields_sha256": "17a1b9e72fd0f3cef6119b41a4e7f3f7928adbe80d5b02ef4e28c2c9c297636c",
+            "same_field_names_as_frozen": 1582,
+            "same_field_positions_as_frozen": 1582,
+            "statistics": {
+              "shape": [
+                128,
+                1582
+              ],
+              "dtype": "float32",
+              "nonzero_rows": 128,
+              "coordinate_mean_quantiles": [
+                -5.960605957487132,
+                0.18204231613162847,
+                201.27578124999997
+              ],
+              "coordinate_sd_quantiles": [
+                0.0011519919748996005,
+                0.35020749702936094,
+                183.85630811895535
+              ],
+              "row_l2_quantiles": [
+                2245.182881151236,
+                6388.186286485414,
+                17509.38122170558
+              ]
+            },
+            "vs_v2": {
+              "mae": 0.05347257890470072,
+              "rmse": 2.3523865177545287,
+              "maximum_absolute_error": 375.0,
+              "cosine_quantiles": [
+                0.9995566175336019,
+                0.9999958291719406,
+                0.9999999999999045
+              ],
+              "exact_rows": 0,
+              "close_rows": 0
+            },
+            "vs_official": {
+              "mae": 29.73309276124845,
+              "rmse": 223.7869486936189,
+              "maximum_absolute_error": 21768.19625711441,
+              "cosine_quantiles": [
+                -0.07289290181855142,
+                0.0692179851567232,
+                0.457872547006714
+              ],
+              "exact_rows": 0,
+              "close_rows": 0
+            }
+          },
+          "legacy_compat_300": {
+            "sha256": "2b3f0437026a6fbcc4c71cddc2eb2b233b8b91022fd61edb7288bcd4fd5fa970",
+            "fields_sha256": "4494c8bf8fb393755f1b6316f4f42fc9db539b9d2b863400435c757e000c155a",
+            "same_field_names_as_frozen": 1581,
+            "same_field_positions_as_frozen": 1581,
+            "statistics": {
+              "shape": [
+                128,
+                1582
+              ],
+              "dtype": "float32",
+              "nonzero_rows": 128,
+              "coordinate_mean_quantiles": [
+                -6.173564810416426,
+                0.1702666514320299,
+                201.1121093749998
+              ],
+              "coordinate_sd_quantiles": [
+                0.0016217968100589748,
+                0.34320885690158653,
+                184.17852986393504
+              ],
+              "row_l2_quantiles": [
+                2062.658255140503,
+                8215.038757990274,
+                20900.06557824723
+              ]
+            },
+            "vs_v2": {
+              "mae": 5.1856380748290976,
+              "rmse": 122.68187681625733,
+              "maximum_absolute_error": 23752.13316345215,
+              "cosine_quantiles": [
+                0.7772616570154474,
+                0.9301408527313189,
+                0.9872345271235845
+              ],
+              "exact_rows": 0,
+              "close_rows": 0
+            },
+            "vs_official": {
+              "mae": 32.53732595951804,
+              "rmse": 276.7934747952128,
+              "maximum_absolute_error": 24005.688608169556,
+              "cosine_quantiles": [
+                -0.07727444787108834,
+                0.05061886080050783,
+                0.4089249518617035
+              ],
+              "exact_rows": 0,
+              "close_rows": 0
+            }
+          }
+        }
+      }
+    }
+  },
+  "test_media_and_labels_used": false,
+  "canonical_sha256": "f691929b5daf2ddce560ce7533dfdea4f005725a5b5427a113100024a0a867e2",
+  "signed_input_sha256": "bcd3646310056cc6a2eb9b3a5e3c9ddeb8bb329677eeee82eb92fb107e3ee271",
+  "published_audio_slot": 4,
+  "published_sha256": "ceb5cc9a45d1792998438e27f86a12642320aa6315546e4425316140ea503fb3",
+  "frozen_v2_manifest_sha256": "bc4df148bd613ef9146096a69aaf6846ab46749ca029ec9576461d770ed5ee78",
+  "driver_sha256": "3f134af9c599c741b3d3e82d95368900085e13470a12c7e768e697f3b353508e",
+  "tool_provenance": {
+    "frozen": {
+      "release_archive_sha256": "416da04a28fde4c7a3fc624bc7aa49901870e39b365b4c64e04e9923564938b9",
+      "complete_tool_receipt_sha256": "5c04b073964ce8e81a0af9a72cf9146924ad4a41c1eec70c933a4555cf24affa",
+      "binary": [
+        "openSMILE version 3.0.1 (Rev. unknown)",
+        "Build date: 2023-10-19T14:14:02Z"
+      ],
+      "ffmpeg_version": "ffmpeg version 7.0.2-static https://johnvansickle.com/ffmpeg/  Copyright (c) 2000-2024 the FFmpeg developers",
+      "ffmpeg_sha256": "e7e7fb30477f717e6f55f9180a70386c62677ef8a4d4d1a5d948f4098aa3eb99",
+      "sha256": {
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64.zip": "416da04a28fde4c7a3fc624bc7aa49901870e39b365b4c64e04e9923564938b9",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/bin/SMILExtract": "17518da14793554b3a524f06340d4d7b79914d60d6aac261ea0d7175fe862b4e",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/audiovisual/arff_targets_age.conf": "cf2dd6232a6da854e96946ecaf2ba5e2606af81f947b728d5292da7bd81ff1be",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/audiovisual/audio.conf": "8bae1979bc5173e276885d496d75da4335a634d4bd337c49c3d67a6a35050edf",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/audiovisual/audiovideo.conf": "d334b62e0ce5ca78bda9f07531d8f3180a305a1179bae78c5d51a8a62f808067",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/audiovisual/video.conf": "2db21ac8dee62fa6daee6f21bb97e6edea80867bdf439c09497bbd012167c02a",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/audspec/audspec.conf": "c4900e5078b95d56895e9cdfd878238fa7938963ce08e3af558d357c86e8aa3d",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/audspec/audspec_compat.conf": "c1aa6112f505d6f640cef572478cf390dafce5b146fff0365baf25f21e9365cc",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/avec11-14/avec2011.conf": "f569a7da48f76ec1443ce51c24b1fe23319ea729f52706ebc22344c61071bdd1",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/avec11-14/avec2012.readme": "7a1a3ccdf2e6adb88d66835b493c9d645daa6a398fb2e646819249b06b41c1ac",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/avec11-14/avec2013.conf": "cb00d2ae7faed3b2a6c487956a0c13a360bdf9a5d885eca8cc9d996a40e27196",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/avec11-14/avec2013_functionals_core.conf.inc": "32644e1af70542a83ad6293f80555c582281ec6b8807cd8eba537e454f749e0e",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/avec11-14/avec2013_functionals_frame_mode.conf.inc": "b02feb9e636de87a83f60b16144d6b29cc60fb980f31a55c0c09f9fb00f33fac",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/avec11-14/avec2013_lld_core.conf.inc": "f938615e73d9074eb408f3defff6867cfe3f1f28506af3a5a10ca40605256fd4",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/avec11-14/avec2014.readme": "ce9f144f9f82887cb8efd5756e0d95f54afc94086a2a0fb3ce9d28bc6e561f38",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/chroma/chroma_fft.conf": "863f1021c0757e320004214d84f84698040a259530cb8e921ef48771c459614e",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/chroma/chroma_filt.conf": "23d782419aca8065384b4d801d16c0652efd2ac5aa801775afbcb9d78e02cd5b",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/compare16/ComParE_2016.conf": "4baf8b75324db30e632a2935ab469058d54cd1c7b1806d5cc220dc7b124c454c",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/compare16/ComParE_2016_core.func.conf.inc": "c0dc62f1285ee0e7cd055571cc722634877958a702e8f40450283289c0b1d468",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/compare16/ComParE_2016_core.lld.conf.inc": "aa58f4733990ea9ede4508f76cf38fe00d9bfd5b99e2bd9c0b5139a1cbee5b34",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/demo/audioplayer.conf": "da5872a3f55f62aa4565493afea9e4f6266adb4a38ee19455ce3ed5cf884f62e",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/demo/audiorecorder-android.conf": "b59e3d3f1087b49c2b3ace5f7c48589aec87c5c5f486995bcb74cb1fa082d91d",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/demo/audiorecorder.conf": "ddf2c80c6f712ca2918fda30abde7b924e83ea95dcace6501e3884b6eee9b5a3",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/demo/demo1_energy.conf": "0feb0a956a29c6ec1469b653b672fdd3b02c53125b2239a55e1b0378447e94c6",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/demo/signalGenerator.conf": "5bac17c11422f09b145baa9740238520000196d2e6adfb8d0860aad0d67d5852",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/egemaps/CHANGES.txt": "05a4ef940192213b622eb671c784359b49a2fbfca10b3bec313d8735e62a1408",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/egemaps/v01a/eGeMAPSv01a.conf": "9869cf41cd230273e85d5006dc1b25b2d70cb2141584e665f6000b036f68abfd",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/egemaps/v01a/eGeMAPSv01a_core.func.conf.inc": "8ef181f0af4e64c86475183a11764812980f1722a04f1f268698085c411f3f35",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/egemaps/v01a/eGeMAPSv01a_core.lld.conf.inc": "41906d3c04550e9102f3a6d49f6741c48e37311df5b4d7035f16f7c55b8918f9",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/egemaps/v01b/eGeMAPSv01b.conf": "5aa3b3f39ec99ebe2aaeba0c2a2338bcb186350e0b93bf12fd440b4b29aa11ab",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/egemaps/v01b/eGeMAPSv01b_core.func.conf.inc": "9709217ced41f4106c128ea22399ca45f6ce71d165cfca848cb38dc6ed39b2c8",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/egemaps/v01b/eGeMAPSv01b_core.lld.conf.inc": "caa2f73755d8f75beb7e89e5749ba4daee7a0b0ce8b4ea029da83611c026ff9d",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/egemaps/v02/eGeMAPSv02.conf": "2ce8e6802396f5510633f3c1ce7fe09f7a6697fda6051cc2df2d36776a009f99",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/egemaps/v02/eGeMAPSv02_core.func.conf.inc": "4ab5c5d2ce46810f289d8b78df0ee19a39728dd190da4a9428d14aef117973ca",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/egemaps/v02/eGeMAPSv02_core.lld.conf.inc": "ad96301a35ea97e14370bb6f5275826ffbf96bad47e80816e5130df072686309",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/emobase/emobase.conf": "1e5faa100f1a8ddfb6156e8694cef5641438bb69447a68cf9939eb7e501dd059",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/emobase/emobase2010.conf": "e8550e5b49f7ed26457bafddd1752cd978f0d04685d4f6fdb14257ef72fe4fe7",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/emobase/emobase_live4.conf": "bf93ff2c65d2a24adfced7569f2979960d158921caee7a33714505e7dd24e2f3",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/emobase/emobase_live4_batch.conf": "8a8944fa25e3f0a204f20b9d79efa414d076ef968814476b544b4f954f4edeb3",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/emobase/emobase_live4_batch_single.conf": "84373c175a0ef126c3490f4690d3bd738833ce73bef64ec4009d0c6cbd82e4af",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/gemaps/CHANGES.txt": "164272f8deaac9f1189cb3559dfa9f43b18b4cb4f06a2097646702c1a608f973",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/gemaps/v01a/GeMAPSv01a.conf": "90514dbc2922b516a3c75b8f230529284a404b4508c91acc77b4f249bc002504",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/gemaps/v01a/GeMAPSv01a_core.func.conf.inc": "2362133dd98564ca359e36f7d85458a0612195ea85ecc4f97d3797cb3a9d7dbe",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/gemaps/v01a/GeMAPSv01a_core.lld.conf.inc": "1fe789d394a21dc7793f49da3c6762caf5f0e329f7274dcb7468fbc06e4a4cf0",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/gemaps/v01b/GeMAPSv01b.conf": "a1d81fcf850ec3796da54380478ea14edd57d2d09c37e5ae562c72a5452de29c",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/gemaps/v01b/GeMAPSv01b_core.func.conf.inc": "94d360b32295a1c910979e732e662665bea2f1732f39107d924a238565a2ff4e",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/gemaps/v01b/GeMAPSv01b_core.lld.conf.inc": "ab6bb6981305af2e758f4f084b206755d7207728d50e1980e07cfdc35d487421",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/gui/visgui.conf": "a04a805b8471eaecc095d026b68da08607a04e90df6f488b0eb3437ca1dd6898",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/gui/visgui_cepstr.conf": "b402d6264ec5aae2d10c629ebecc6b063aeb07ba04830e7711950e45136884ef",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/gui/visgui_chroma.conf": "0effcd904ec5ffff95e46ce6c1dc25f8592a6d7470ccb09d79dd131abaa0940b",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/gui/visgui_melspec.conf": "e160b2656188e0d45d8df21a7245ae731099a6763f5cece09b9d728451a750dd",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/gui/visgui_mfcc.conf": "227f0834c71b9701a94d4f6e1392d045dab86ad9d6c394a8ceebe7914e18eace",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/gui/visgui_pitch.conf": "283dc87ee5c411fce36ee7ec29dc8be8b8cc0bbb3dcc548e0e0e443d71b9cf55",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/gui/visgui_pitch_funct.conf": "283dc87ee5c411fce36ee7ec29dc8be8b8cc0bbb3dcc548e0e0e443d71b9cf55",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/gui/visgui_semitone.conf": "1d30803bad32012685e945734d52aeae3b1b1ed984b3a92e79255b2c8c3265c8",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/gui/visgui_spect.conf": "ec7eefdfba393fe670bd946cb425df2f8da8d9efd5df21dfe0871aa2d3a0eb28",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/is09-13/IS09_emotion.conf": "32bd1620918f49e1c0d8fb97eb27783efc9f98419b206c528a70873982a295ad",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/is09-13/IS09_emotion_core.func.conf.inc": "888bb780d8f7835e30818a66da6b6f331a9926f8545b6bc4f235ece8e115fafb",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/is09-13/IS09_emotion_core.lld.conf.inc": "3143cbc85582599f47487c244164e901b076fb12ad8c005802110b7b640d63de",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/is09-13/IS10_paraling.conf": "797eb7c3b912540cb5f8f8d5963151a706a60c00b50de5706a77f1976b96e0f5",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/is09-13/IS10_paraling_compat.conf": "75e28f7ad5de545fa68b9e392aa3def37f10aa8e8c4e736883ab8a14dd107973",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/is09-13/IS10_paraling_core.func.conf.inc": "ac45cdbc3a928c513254d85262da80e767fb32064f7d5c3268a3fad87429aa3f",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/is09-13/IS10_paraling_core.lld.conf.inc": "8179a9725904ee334ecd0f3f5c8d4cadc1655ff06ca10c67e15da585a1d9a4d7",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/is09-13/IS11_speaker_state.conf": "d9c761f208f1020cf3a2fb89884c4fe21e0f3a791d31460b5844778719a12981",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/is09-13/IS12_speaker_trait.conf": "5dfbcbc37814720a676af606f34769387503edc90e5de8826c0b672e87b9feae",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/is09-13/IS12_speaker_trait_compat.conf": "7190ea3d7938f777a80c8ff4be5ece859ee652fa1fc4c475b86126da845ea966",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/is09-13/IS13_ComParE.conf": "c3550ca81e7d7c32194e05b61c9a36427b302832e29cc894cc24706c44de51f2",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/is09-13/IS13_ComParE_Voc.conf": "1146f0f9c78679af23f689448635371801c8bc2908ef6df63aa37a4f27497845",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/is09-13/IS13_ComParE_core.func.conf.inc": "a5d467afabd45054ff8dc760884c79764c32ea3a7fab1881e4e07b2396c16ce6",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/is09-13/IS13_ComParE_core.lld.conf.inc": "5c4af86d06b6529fee177939167ad2d6738029b52bd6bab75c7795194a93443a",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/mediaeval12/MediaEval_Audio_IS12based_subwin2.conf": "80876d0c50312f032e524901928c2cfe575423f14cef7de5e7ead036770a8f76",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/mediaeval12/MediaEval_Audio_IS12based_subwin2_step0.5.conf": "f0e53ed826746ada1b3047b964c67b6a0336c169cea228ebde0e3cfb54c1f70b",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/mediaeval12/MediaEval_VideoFunctionals.conf": "0952dac8137839f7d34cfb5068f3870484a1b487084436538ffc3ec341f741be",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/mediaeval12/MediaEval_VideoFunctionals_subwin.conf": "bc0908e4fee013c229648d762a35ebbd40af1c12ee63ee3efbb4449cd0bb3df3",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/mfcc/MFCC12_0_D_A.conf": "678d928b4ed68b114f16d7907555027d076dff26247ecde85f43e92933dc4501",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/mfcc/MFCC12_0_D_A_Z.conf": "fc16da3d9b4490eb574bd93d8fbc59b21f2602d8d5330096f008ed7514e1c2dc",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/mfcc/MFCC12_E_D_A.conf": "fffe85de866ff9f8c0db753fb7cf60b98f015ffe23817341b0fd9d99aa8126e4",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/mfcc/MFCC12_E_D_A_Z.conf": "db057a374c5debcde4e0ceb01cb6df59b8a36b480ee767899a9cd0e87b907cce",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/misc/emo_large.conf": "5e6f52cadeec9c7d86c12ce15263ece329471b5158c627bbc90d8b800a411048",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/misc/list_audio_devices.conf": "e05045cea9eece0790238647c3ff329cbbbddf45f3b58231549548fc5b0a53bc",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/plp/PLP_0_D_A.conf": "74d03c48275962cd2f2d3b568125ba940a23414869bf17e81bfb515c0b3a7537",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/plp/PLP_0_D_A_Z.conf": "e800bb7dfd0d9d522df578c194944c4259235d88814901d6e910a7afbaf45ce5",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/plp/PLP_E_D_A.conf": "65c0f92fa5e3a9277ed4dc5b8914470fe78f5b7e4fb9756fe1ad56fedea0108f",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/plp/PLP_E_D_A_Z.conf": "db261f2cfd53b2379a1ee4295c9ae2cac96695ef03504f588b29c63e6615f6d8",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/prosody/liveProsodyAcf.conf": "1be66997bf98bda47bc498c6f5f860cb9ecb4cb352ac1c1c340437ec05857563",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/prosody/prosodyAcf.conf": "c18df6d7c1e8ca3e48e6f6e0cf76d31b42b3893869b12d6c4bc547fe50a6c7cc",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/prosody/prosodyShs.conf": "32344a29b8b5f9dd8706496733e9b8e816da09b4c3d578adee1483d10476473c",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/prosody/prosodyShsViterbiLoudness.conf": "220a0704038cde08e4f88b6ff3085f08531e01a8e4b2086b5005e07c21e38faa",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/prosody/smileF0.conf": "3aced1aa207786934a70d813a1f60ebd573e49b7621e8e506178ebd3d494d4ee",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/prosody/smileF0_base.conf.inc": "a959788adca8b5436ea185f04c2c99b79c6605ebc17a10b01fbe297333bd75de",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/prosody/smileF0_mean.conf": "6cd46571466d297267a6ede1ee7b5c6c0404e5d713055462ad40992228985d03",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/shared/BufferMode.conf.inc": "cada3a58949ec8c7bd1a76900da58fad507b49f87c847064722ad301448d18dd",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/shared/BufferModeLive.conf.inc": "7d4723a6ab69126f6ffce62ade1d641fcbd4befe3fa93d41f849cbb6ddf243bf",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/shared/BufferModeRb.conf.inc": "ea9fa31166fef969d7d7c77e8c545994ce9f04238ace225ba4d068d982ea3ac8",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/shared/BufferModeRbLag.conf.inc": "5f91c78aca4b1b167750806d7e730a0419626977f6d86704451a92a5f3fa1110",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/shared/FrameModeFunctionals.conf.inc": "fcf898b98f3a424135c1325c3acd18326606bb56887dabc76878c8102a3e23db",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/shared/FrameModeFunctionalsLive.conf.inc": "58132781ef58f17b7498bd021a41c2b9495e68418cbbbeb906a110825a7a0c60",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/shared/arff_targets.conf": "26a60904c1d7295cb5217d48a7b98779ff157409f62f896054a871c0da0427c9",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/shared/arff_targets.conf.inc": "4f6ab0af1ddd17a8924386434586c7eae8c0e6a611d4b23b0b29a1dd90393c23",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/shared/standard_data_output.conf.inc": "901c26e20f6926506548feda693150e7c63e02ddfb6da278b0446e84888d504d",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/shared/standard_data_output_lldonly.conf.inc": "5880f6058b94b4f2f17099b965da875d3350b09c620606422af46c297af077fb",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/shared/standard_data_output_no_lld_de.conf.inc": "df023a836b81f435b0d98122ec27a211179df40092a4fd484f1bdbe17cd95360",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/shared/standard_liveaudio_input.conf.inc": "14b8bc5fc983e7f69813ddecf8c679cbc0cc52258cae6b0138ca209d75f7c20f",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/shared/standard_result_output.conf.inc": "4fdf66b533b3490c344de467a40679590e93240ad7dba199eaeca6bf3aef9c7e",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/shared/standard_wave_input.conf.inc": "f7d3be1bd36c434e0681219f8c9be584f189028638cfeaecec39de50b1caef75",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/spectrum/spectrogram.conf": "63d9eb5554b6879e98c4eca49e6bddc09188052c1dc67b4de04a5077882f65ec",
+        "/home/yangbin/miniconda3/envs/multimodalerc310/lib/python3.10/site-packages/imageio_ffmpeg/binaries/ffmpeg-linux-x86_64-v7.0.2": "e7e7fb30477f717e6f55f9180a70386c62677ef8a4d4d1a5d948f4098aa3eb99"
+      }
+    },
+    "older": {
+      "url": "https://github.com/audeering/opensmile/releases/tag/v3.0.0",
+      "github_asset_id": 27310206,
+      "archive_bytes": 14746735,
+      "archive_sha256": "3bcf2cf063f2e9ebc5abd95c013424df968f3c57e2680275fac69ace8ef53591",
+      "binary_sha256": "c62113aa7b35f974673227a3da930b2aeac6340562d69f4646ab54d36458ae01",
+      "binary": [
+        "openSMILE version 3.0.0 (Rev. e882501)",
+        "Build date: 2020-10-21T11:43:30Z"
+      ],
+      "config_include_tree_sha256": {
+        "config/audiovisual/arff_targets_age.conf": "cf2dd6232a6da854e96946ecaf2ba5e2606af81f947b728d5292da7bd81ff1be",
+        "config/audiovisual/audio.conf": "8bae1979bc5173e276885d496d75da4335a634d4bd337c49c3d67a6a35050edf",
+        "config/audiovisual/audiovideo.conf": "d334b62e0ce5ca78bda9f07531d8f3180a305a1179bae78c5d51a8a62f808067",
+        "config/audiovisual/video.conf": "2db21ac8dee62fa6daee6f21bb97e6edea80867bdf439c09497bbd012167c02a",
+        "config/audspec/audspec.conf": "c4900e5078b95d56895e9cdfd878238fa7938963ce08e3af558d357c86e8aa3d",
+        "config/audspec/audspec_compat.conf": "c1aa6112f505d6f640cef572478cf390dafce5b146fff0365baf25f21e9365cc",
+        "config/avec11-14/avec2011.conf": "f569a7da48f76ec1443ce51c24b1fe23319ea729f52706ebc22344c61071bdd1",
+        "config/avec11-14/avec2012.readme": "7a1a3ccdf2e6adb88d66835b493c9d645daa6a398fb2e646819249b06b41c1ac",
+        "config/avec11-14/avec2013.conf": "cb00d2ae7faed3b2a6c487956a0c13a360bdf9a5d885eca8cc9d996a40e27196",
+        "config/avec11-14/avec2013_functionals_core.conf.inc": "32644e1af70542a83ad6293f80555c582281ec6b8807cd8eba537e454f749e0e",
+        "config/avec11-14/avec2013_functionals_frame_mode.conf.inc": "b02feb9e636de87a83f60b16144d6b29cc60fb980f31a55c0c09f9fb00f33fac",
+        "config/avec11-14/avec2013_lld_core.conf.inc": "f938615e73d9074eb408f3defff6867cfe3f1f28506af3a5a10ca40605256fd4",
+        "config/avec11-14/avec2014.readme": "ce9f144f9f82887cb8efd5756e0d95f54afc94086a2a0fb3ce9d28bc6e561f38",
+        "config/chroma/chroma_fft.conf": "863f1021c0757e320004214d84f84698040a259530cb8e921ef48771c459614e",
+        "config/chroma/chroma_filt.conf": "23d782419aca8065384b4d801d16c0652efd2ac5aa801775afbcb9d78e02cd5b",
+        "config/compare16/ComParE_2016.conf": "4baf8b75324db30e632a2935ab469058d54cd1c7b1806d5cc220dc7b124c454c",
+        "config/compare16/ComParE_2016_core.func.conf.inc": "c0dc62f1285ee0e7cd055571cc722634877958a702e8f40450283289c0b1d468",
+        "config/compare16/ComParE_2016_core.lld.conf.inc": "aa58f4733990ea9ede4508f76cf38fe00d9bfd5b99e2bd9c0b5139a1cbee5b34",
+        "config/demo/audioplayer.conf": "da5872a3f55f62aa4565493afea9e4f6266adb4a38ee19455ce3ed5cf884f62e",
+        "config/demo/audiorecorder-android.conf": "b59e3d3f1087b49c2b3ace5f7c48589aec87c5c5f486995bcb74cb1fa082d91d",
+        "config/demo/audiorecorder.conf": "ddf2c80c6f712ca2918fda30abde7b924e83ea95dcace6501e3884b6eee9b5a3",
+        "config/demo/demo1_energy.conf": "0feb0a956a29c6ec1469b653b672fdd3b02c53125b2239a55e1b0378447e94c6",
+        "config/demo/signalGenerator.conf": "5bac17c11422f09b145baa9740238520000196d2e6adfb8d0860aad0d67d5852",
+        "config/egemaps/CHANGES.txt": "b84bbf939004c31aea46c26c9bb283517d61eac2107162fa1ce8014fa4fd2c40",
+        "config/egemaps/v01a/eGeMAPSv01a.conf": "8707de53c9399b946d34dcdf425a73c1d4f59b42638c0979d1b0be31c2539545",
+        "config/egemaps/v01a/eGeMAPSv01a_core.func.conf.inc": "8ef181f0af4e64c86475183a11764812980f1722a04f1f268698085c411f3f35",
+        "config/egemaps/v01a/eGeMAPSv01a_core.lld.conf.inc": "41906d3c04550e9102f3a6d49f6741c48e37311df5b4d7035f16f7c55b8918f9",
+        "config/egemaps/v01b/eGeMAPSv01b.conf": "c2ac3c1f93b7ac9d3c8e78036ea00b772c60bfbc34268c20c53200a52423083d",
+        "config/egemaps/v01b/eGeMAPSv01b_core.func.conf.inc": "9709217ced41f4106c128ea22399ca45f6ce71d165cfca848cb38dc6ed39b2c8",
+        "config/egemaps/v01b/eGeMAPSv01b_core.lld.conf.inc": "caa2f73755d8f75beb7e89e5749ba4daee7a0b0ce8b4ea029da83611c026ff9d",
+        "config/emobase/emobase.conf": "1e5faa100f1a8ddfb6156e8694cef5641438bb69447a68cf9939eb7e501dd059",
+        "config/emobase/emobase2010.conf": "e8550e5b49f7ed26457bafddd1752cd978f0d04685d4f6fdb14257ef72fe4fe7",
+        "config/emobase/emobase_live4.conf": "bf93ff2c65d2a24adfced7569f2979960d158921caee7a33714505e7dd24e2f3",
+        "config/emobase/emobase_live4_batch.conf": "8a8944fa25e3f0a204f20b9d79efa414d076ef968814476b544b4f954f4edeb3",
+        "config/emobase/emobase_live4_batch_single.conf": "84373c175a0ef126c3490f4690d3bd738833ce73bef64ec4009d0c6cbd82e4af",
+        "config/gemaps/CHANGES.txt": "164272f8deaac9f1189cb3559dfa9f43b18b4cb4f06a2097646702c1a608f973",
+        "config/gemaps/v01a/GeMAPSv01a.conf": "e3ce80b997c86fb88a7dfc69beb90cd5eb9367f0db398188cb8e52a59a94ae4c",
+        "config/gemaps/v01a/GeMAPSv01a_core.func.conf.inc": "2362133dd98564ca359e36f7d85458a0612195ea85ecc4f97d3797cb3a9d7dbe",
+        "config/gemaps/v01a/GeMAPSv01a_core.lld.conf.inc": "1fe789d394a21dc7793f49da3c6762caf5f0e329f7274dcb7468fbc06e4a4cf0",
+        "config/gemaps/v01b/GeMAPSv01b.conf": "76e067c863e890500c93d290d8bd3461992485e0f3c3135a351b0ec3f662a2a1",
+        "config/gemaps/v01b/GeMAPSv01b_core.func.conf.inc": "94d360b32295a1c910979e732e662665bea2f1732f39107d924a238565a2ff4e",
+        "config/gemaps/v01b/GeMAPSv01b_core.lld.conf.inc": "ab6bb6981305af2e758f4f084b206755d7207728d50e1980e07cfdc35d487421",
+        "config/gui/visgui.conf": "a04a805b8471eaecc095d026b68da08607a04e90df6f488b0eb3437ca1dd6898",
+        "config/gui/visgui_cepstr.conf": "b402d6264ec5aae2d10c629ebecc6b063aeb07ba04830e7711950e45136884ef",
+        "config/gui/visgui_chroma.conf": "0effcd904ec5ffff95e46ce6c1dc25f8592a6d7470ccb09d79dd131abaa0940b",
+        "config/gui/visgui_melspec.conf": "e160b2656188e0d45d8df21a7245ae731099a6763f5cece09b9d728451a750dd",
+        "config/gui/visgui_mfcc.conf": "227f0834c71b9701a94d4f6e1392d045dab86ad9d6c394a8ceebe7914e18eace",
+        "config/gui/visgui_pitch.conf": "283dc87ee5c411fce36ee7ec29dc8be8b8cc0bbb3dcc548e0e0e443d71b9cf55",
+        "config/gui/visgui_pitch_funct.conf": "283dc87ee5c411fce36ee7ec29dc8be8b8cc0bbb3dcc548e0e0e443d71b9cf55",
+        "config/gui/visgui_semitone.conf": "1d30803bad32012685e945734d52aeae3b1b1ed984b3a92e79255b2c8c3265c8",
+        "config/gui/visgui_spect.conf": "ec7eefdfba393fe670bd946cb425df2f8da8d9efd5df21dfe0871aa2d3a0eb28",
+        "config/is09-13/IS09_emotion.conf": "32bd1620918f49e1c0d8fb97eb27783efc9f98419b206c528a70873982a295ad",
+        "config/is09-13/IS09_emotion_core.func.conf.inc": "888bb780d8f7835e30818a66da6b6f331a9926f8545b6bc4f235ece8e115fafb",
+        "config/is09-13/IS09_emotion_core.lld.conf.inc": "3143cbc85582599f47487c244164e901b076fb12ad8c005802110b7b640d63de",
+        "config/is09-13/IS10_paraling.conf": "797eb7c3b912540cb5f8f8d5963151a706a60c00b50de5706a77f1976b96e0f5",
+        "config/is09-13/IS10_paraling_compat.conf": "75e28f7ad5de545fa68b9e392aa3def37f10aa8e8c4e736883ab8a14dd107973",
+        "config/is09-13/IS10_paraling_core.func.conf.inc": "ac45cdbc3a928c513254d85262da80e767fb32064f7d5c3268a3fad87429aa3f",
+        "config/is09-13/IS10_paraling_core.lld.conf.inc": "8179a9725904ee334ecd0f3f5c8d4cadc1655ff06ca10c67e15da585a1d9a4d7",
+        "config/is09-13/IS11_speaker_state.conf": "d9c761f208f1020cf3a2fb89884c4fe21e0f3a791d31460b5844778719a12981",
+        "config/is09-13/IS12_speaker_trait.conf": "5dfbcbc37814720a676af606f34769387503edc90e5de8826c0b672e87b9feae",
+        "config/is09-13/IS12_speaker_trait_compat.conf": "7190ea3d7938f777a80c8ff4be5ece859ee652fa1fc4c475b86126da845ea966",
+        "config/is09-13/IS13_ComParE.conf": "c3550ca81e7d7c32194e05b61c9a36427b302832e29cc894cc24706c44de51f2",
+        "config/is09-13/IS13_ComParE_Voc.conf": "1146f0f9c78679af23f689448635371801c8bc2908ef6df63aa37a4f27497845",
+        "config/is09-13/IS13_ComParE_core.func.conf.inc": "a5d467afabd45054ff8dc760884c79764c32ea3a7fab1881e4e07b2396c16ce6",
+        "config/is09-13/IS13_ComParE_core.lld.conf.inc": "5c4af86d06b6529fee177939167ad2d6738029b52bd6bab75c7795194a93443a",
+        "config/mediaeval12/MediaEval_Audio_IS12based_subwin2.conf": "80876d0c50312f032e524901928c2cfe575423f14cef7de5e7ead036770a8f76",
+        "config/mediaeval12/MediaEval_Audio_IS12based_subwin2_step0.5.conf": "f0e53ed826746ada1b3047b964c67b6a0336c169cea228ebde0e3cfb54c1f70b",
+        "config/mediaeval12/MediaEval_VideoFunctionals.conf": "0952dac8137839f7d34cfb5068f3870484a1b487084436538ffc3ec341f741be",
+        "config/mediaeval12/MediaEval_VideoFunctionals_subwin.conf": "bc0908e4fee013c229648d762a35ebbd40af1c12ee63ee3efbb4449cd0bb3df3",
+        "config/mfcc/MFCC12_0_D_A.conf": "678d928b4ed68b114f16d7907555027d076dff26247ecde85f43e92933dc4501",
+        "config/mfcc/MFCC12_0_D_A_Z.conf": "fc16da3d9b4490eb574bd93d8fbc59b21f2602d8d5330096f008ed7514e1c2dc",
+        "config/mfcc/MFCC12_E_D_A.conf": "fffe85de866ff9f8c0db753fb7cf60b98f015ffe23817341b0fd9d99aa8126e4",
+        "config/mfcc/MFCC12_E_D_A_Z.conf": "db057a374c5debcde4e0ceb01cb6df59b8a36b480ee767899a9cd0e87b907cce",
+        "config/misc/emo_large.conf": "5e6f52cadeec9c7d86c12ce15263ece329471b5158c627bbc90d8b800a411048",
+        "config/misc/list_audio_devices.conf": "e05045cea9eece0790238647c3ff329cbbbddf45f3b58231549548fc5b0a53bc",
+        "config/plp/PLP_0_D_A.conf": "74d03c48275962cd2f2d3b568125ba940a23414869bf17e81bfb515c0b3a7537",
+        "config/plp/PLP_0_D_A_Z.conf": "e800bb7dfd0d9d522df578c194944c4259235d88814901d6e910a7afbaf45ce5",
+        "config/plp/PLP_E_D_A.conf": "65c0f92fa5e3a9277ed4dc5b8914470fe78f5b7e4fb9756fe1ad56fedea0108f",
+        "config/plp/PLP_E_D_A_Z.conf": "db261f2cfd53b2379a1ee4295c9ae2cac96695ef03504f588b29c63e6615f6d8",
+        "config/prosody/liveProsodyAcf.conf": "1be66997bf98bda47bc498c6f5f860cb9ecb4cb352ac1c1c340437ec05857563",
+        "config/prosody/prosodyAcf.conf": "c18df6d7c1e8ca3e48e6f6e0cf76d31b42b3893869b12d6c4bc547fe50a6c7cc",
+        "config/prosody/prosodyShs.conf": "32344a29b8b5f9dd8706496733e9b8e816da09b4c3d578adee1483d10476473c",
+        "config/prosody/prosodyShsViterbiLoudness.conf": "220a0704038cde08e4f88b6ff3085f08531e01a8e4b2086b5005e07c21e38faa",
+        "config/prosody/smileF0.conf": "3aced1aa207786934a70d813a1f60ebd573e49b7621e8e506178ebd3d494d4ee",
+        "config/prosody/smileF0_base.conf.inc": "a959788adca8b5436ea185f04c2c99b79c6605ebc17a10b01fbe297333bd75de",
+        "config/prosody/smileF0_mean.conf": "6cd46571466d297267a6ede1ee7b5c6c0404e5d713055462ad40992228985d03",
+        "config/shared/BufferMode.conf.inc": "cada3a58949ec8c7bd1a76900da58fad507b49f87c847064722ad301448d18dd",
+        "config/shared/BufferModeLive.conf.inc": "7d4723a6ab69126f6ffce62ade1d641fcbd4befe3fa93d41f849cbb6ddf243bf",
+        "config/shared/BufferModeRb.conf.inc": "ea9fa31166fef969d7d7c77e8c545994ce9f04238ace225ba4d068d982ea3ac8",
+        "config/shared/BufferModeRbLag.conf.inc": "5f91c78aca4b1b167750806d7e730a0419626977f6d86704451a92a5f3fa1110",
+        "config/shared/FrameModeFunctionals.conf.inc": "fcf898b98f3a424135c1325c3acd18326606bb56887dabc76878c8102a3e23db",
+        "config/shared/FrameModeFunctionalsLive.conf.inc": "58132781ef58f17b7498bd021a41c2b9495e68418cbbbeb906a110825a7a0c60",
+        "config/shared/arff_targets.conf": "26a60904c1d7295cb5217d48a7b98779ff157409f62f896054a871c0da0427c9",
+        "config/shared/arff_targets.conf.inc": "4f6ab0af1ddd17a8924386434586c7eae8c0e6a611d4b23b0b29a1dd90393c23",
+        "config/shared/standard_data_output.conf.inc": "901c26e20f6926506548feda693150e7c63e02ddfb6da278b0446e84888d504d",
+        "config/shared/standard_data_output_lldonly.conf.inc": "5880f6058b94b4f2f17099b965da875d3350b09c620606422af46c297af077fb",
+        "config/shared/standard_liveaudio_input.conf.inc": "14b8bc5fc983e7f69813ddecf8c679cbc0cc52258cae6b0138ca209d75f7c20f",
+        "config/shared/standard_result_output.conf.inc": "4fdf66b533b3490c344de467a40679590e93240ad7dba199eaeca6bf3aef9c7e",
+        "config/shared/standard_wave_input.conf.inc": "f7d3be1bd36c434e0681219f8c9be584f189028638cfeaecec39de50b1caef75",
+        "config/spectrum/spectrogram.conf": "63d9eb5554b6879e98c4eca49e6bddc09188052c1dc67b4de04a5077882f65ec"
+      }
+    }
+  },
+  "sampling": "deterministic equal-duration-rank sampling, same input and original identity for every candidate",
+  "appendix_is13_interface_only": {
+    "shape": [
+      6373
+    ],
+    "fields_sha256": "a34ab231ba418263fe385d9cf18aa2d5ef2227a4a55a3e8e761debe319a9c3bb",
+    "raw_wav_sha256": "be3cc5840beb3833acac511c09c9219e777ad7a4049bec5dd48570f48990d1ce",
+    "ranked_as_cmerc_candidate": false
+  },
+  "coordinated_scale_diagnostic": {
+    "fit_role": "train",
+    "assessment_role": "validation",
+    "assignment_same_index_fields": 1582,
+    "fields": 1582,
+    "train_affine_slope_quantiles": [
+      0.004789305091866588,
+      2.7477816264650734,
+      809.8647724586564
+    ],
+    "validation_after_train_affine_diagnostic_only": {
+      "mae": 0.016085238066314487,
+      "rmse": 0.16073100208484387,
+      "maximum_absolute_error": 13.476903662618454,
+      "cosine_quantiles": [
+        0.983846985958657,
+        0.9979516991033889,
+        0.9997625968435001
+      ],
+      "exact_rows": 0,
+      "close_rows": 0
+    }
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "canonical_sha256": "f691929b5daf2ddce560ce7533dfdea4f005725a5b5427a113100024a0a867e2",
+  "matcher_source_sha256": "a8b19250c9cc55110d3f6b25076a4dfa536c75603a633a65b00eaecb36c23622",
+  "assets_sha256": {
+    "meld_matcher_frozen_config": "a41995247051d5ac5c9fe0a56ba891d3e81c5f0525fc8b06b4212933684728e8",
+    "meld_matcher_templates": "c37a4651d545b1d1680e8f8c57f89d896d0d14a16412eb4ae29ffe17dce4988b",
+    "meld_matcher_sface": "0ba9fbfa01b5270c96627c4ef784da859931e02f04419c829e83484087c34e79",
+    "meld_matcher_yunet": "8f2383e4dd3cfbb4553ea8718107fc0423210dc964f9f4280604804ed2552fa4",
+    "meld_matcher_source": "14a16e7b016967cd396a1e030c217429c41e60b267ecd8d9b03ee85f6df4839f",
+    "meld_matcher_protocol": "66267385a623cb938d0e97f8f207077d64a2b206f706bb6c575211a4761cb0b4",
+    "meld_matcher_inference": "475698e82699cf37c41f7b7152410a93d4e48318859926756d59838d11f0b12c",
+    "meld_visual_weights": "6cd1876ef2bcc9872a5213dede6a6f077a42f74cf8039a6922f0aade5fad6c39",
+    "meld_visual_config": "fa0dfcbdacbce3e9f04b402e4d1636c8ac70e4ae295dbc5a23a2d16752e452e6",
+    "meld_visual_encoder_source": "ce1127abb2d58d26e3b7966d0b8b14e5cbc6e9652525d48c309424cf89a1b54f"
+  },
+  "decoding": {
+    "fps": 8,
+    "width": 512,
+    "height": 288
+  },
+  "matcher_thresholds": {
+    "v2": {
+      "minimum_target_cosine": 0.45,
+      "minimum_role_margin": 0.12,
+      "minimum_av_correlation": 0.15
+    },
+    "role_margin_005": {
+      "minimum_target_cosine": 0.45,
+      "minimum_role_margin": 0.05,
+      "minimum_av_correlation": 0.15
+    },
+    "finite_sync_010": {
+      "minimum_target_cosine": 0.45,
+      "minimum_role_margin": 0.12,
+      "minimum_av_correlation": 0.1
+    }
+  },
+  "media_override_sha256": null,
+  "rows_sha256": "51f28dc7043f0d5aeb1274f7e0adfaa6260f043c4d7b79163fac496f96123c46",
+  "split": "validation",
+  "role_count": 1109,
+  "chunks": [
+    {
+      "file": "000000.json",
+      "sha256": "389efbd7cfc59b0b629080835a8778a7e9316afc1e2aff6397a5071356abe4c7"
+    },
+    {
+      "file": "000128.json",
+      "sha256": "7f55ce430e3c088e0a73951835de14f74f4b1bbcfeaf34fbe507217703fff713"
+    },
+    {
+      "file": "000256.json",
+      "sha256": "64432fb674ae93107b1f993397781606f14fdbdfd19d2e5a9ed5f856364ca1e6"
+    },
+    {
+      "file": "000384.json",
+      "sha256": "65f1a3206f53d5a7813a17bafb2fd4a8f717036ae1aff97ac1f7e2afc840773e"
+    },
+    {
+      "file": "000512.json",
+      "sha256": "994e7f2a9e8380aa74e9ebc383b20ea2d5b7160b090d63ad84b6bae4d9f2efea"
+    },
+    {
+      "file": "000640.json",
+      "sha256": "8428ffc7a879788620b43a4694a45aac6437b7aa8ee804819c7d2f6dcc350dc9"
+    },
+    {
+      "file": "000768.json",
+      "sha256": "494e12e3c6769791b228785bd8348394283c11204a570ba7938277f9b21effc5"
+    },
+    {
+      "file": "000896.json",
+      "sha256": "56c77105c453b50b6c59977876fae37f251f850cef413f8a1cedb8214414172c"
+    },
+    {
+      "file": "001024.json",
+      "sha256": "27909f303a9b6a4769ea40327e387b8ade05af025f286c33d4657a0ebf6277e0"
+    }
+  ],
+  "counts": {
+    "decoded_frames": 27569,
+    "detection_checked_frames": 27569,
+    "detected_frames": 27103,
+    "aligned_frames": 26716,
+    "shot_boundaries": 307,
+    "stable_tracks": 2325
+  },
+  "checked_clips": 1108,
+  "detected_clips": 1105,
+  "policies": {
+    "v2": {
+      "accepted": 445,
+      "missing_reasons": {
+        "NO_VERIFIED_SPEAKER_SHOT": 452,
+        "CANONICAL_ROLE_WITHOUT_TRAIN_IDENTITIES": 156,
+        "NO_STABLE_FACE": 55,
+        "MISSING_OR_EMPTY_VIDEO": 1
+      },
+      "track_decisions": {
+        "ROLE_NOT_VERIFIED": 1194,
+        "INSUFFICIENT_AUDIOVISUAL_SYNC": 310,
+        "ACCEPTED": 461,
+        "INSUFFICIENT_MOUTH_ACTIVITY": 9,
+        "ROLE_MOTION_AND_SYNC_VERIFIED": 4,
+        "AMBIGUOUS_TRACK_IN_SHOT": 6
+      }
+    },
+    "role_margin_005": {
+      "accepted": 451,
+      "missing_reasons": {
+        "NO_VERIFIED_SPEAKER_SHOT": 446,
+        "CANONICAL_ROLE_WITHOUT_TRAIN_IDENTITIES": 156,
+        "NO_STABLE_FACE": 55,
+        "MISSING_OR_EMPTY_VIDEO": 1
+      },
+      "track_decisions": {
+        "ROLE_NOT_VERIFIED": 1184,
+        "INSUFFICIENT_AUDIOVISUAL_SYNC": 314,
+        "ACCEPTED": 467,
+        "INSUFFICIENT_MOUTH_ACTIVITY": 9,
+        "ROLE_MOTION_AND_SYNC_VERIFIED": 4,
+        "AMBIGUOUS_TRACK_IN_SHOT": 6
+      }
+    },
+    "finite_sync_010": {
+      "accepted": 500,
+      "missing_reasons": {
+        "NO_VERIFIED_SPEAKER_SHOT": 397,
+        "CANONICAL_ROLE_WITHOUT_TRAIN_IDENTITIES": 156,
+        "NO_STABLE_FACE": 55,
+        "MISSING_OR_EMPTY_VIDEO": 1
+      },
+      "track_decisions": {
+        "ROLE_NOT_VERIFIED": 1194,
+        "INSUFFICIENT_AUDIOVISUAL_SYNC": 253,
+        "ACCEPTED": 518,
+        "INSUFFICIENT_MOUTH_ACTIVITY": 9,
+        "ROLE_MOTION_AND_SYNC_VERIFIED": 4,
+        "AMBIGUOUS_TRACK_IN_SHOT": 6
+      }
+    }
+  }
+}

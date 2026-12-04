@@ -1,0 +1,83 @@
+{
+  "dataset": "IEMOCAP",
+  "split": "validation",
+  "rows": 647,
+  "dialogues": 12,
+  "valid": 602,
+  "missing_reasons": {
+    "INSUFFICIENT_TARGET_TRACK_SUPPORT": 23,
+    "AMBIGUOUS_PANEL_FACE_TRACKS": 22
+  },
+  "utterances_with_detection": 647,
+  "utterances_with_plausible_detection": 647,
+  "frame_counts": {
+    "sampled": 22155,
+    "candidate": 22076,
+    "plausible": 21249,
+    "direct": 19608,
+    "interpolated": 223
+  },
+  "canonical_sha256": "f691929b5daf2ddce560ce7533dfdea4f005725a5b5427a113100024a0a867e2",
+  "inference_input_sha256": "bcd3646310056cc6a2eb9b3a5e3c9ddeb8bb329677eeee82eb92fb107e3ee271",
+  "media_overrides_sha256": null,
+  "output_sha256": "76cc794f5ceb8cfa715120a69669af48a06839099bd0dd31505809d86562e5f4",
+  "feature_sha256": "76cc794f5ceb8cfa715120a69669af48a06839099bd0dd31505809d86562e5f4",
+  "code_sha256": "778b4cb3ddc1ae27f0670212e232ac5aefcb02ff4b534c49a7876ffd26cd634b",
+  "shape": [
+    647,
+    342
+  ],
+  "dtype": "float32",
+  "stage": "raw_video_to_canonical_denseface",
+  "encoder": {
+    "mmin_commit": "69a45fedff66fa0da74205ad425440c1ee8f6d1f",
+    "weights_origin": "LYX FER+ V2, epoch 24, frozen by deduplicated FER+ Validation Macro-F1",
+    "weight_sha256": "6cd1876ef2bcc9872a5213dede6a6f077a42f74cf8039a6922f0aade5fad6c39",
+    "model_source_sha256": "ce1127abb2d58d26e3b7966d0b8b14e5cbc6e9652525d48c309424cf89a1b54f",
+    "shared_encoder_source_sha256": "25497b73a3a3ba2a92301cc58e210d4b2233902dd9888043cf5c2cb09166eabc",
+    "gray_mean": 131.0754,
+    "gray_std": 47.858177,
+    "frame_batch_size": 32,
+    "torch": "1.13.1+cu117",
+    "device": "cuda:0",
+    "device_name": "NVIDIA TITAN Xp",
+    "precision": "float32"
+  },
+  "weight_sha256": "6cd1876ef2bcc9872a5213dede6a6f077a42f74cf8039a6922f0aade5fad6c39",
+  "front_end_sha256": {
+    "face_pipeline": "4e62b1f3166a77ec6927c859dd2a3e57682b9ae0dcc9885b9d013f51b85ae6be",
+    "reference": "9fdf939cf0096f1a37ba34789c55bc7da46d89b09697be6b7edc980ada30cd01",
+    "decoder": "afc397c6bd91aaf7d72cb50d2eed12f438a2229c745899b2176cc6ad46e093b1",
+    "ffmpeg": "e7e7fb30477f717e6f55f9180a70386c62677ef8a4d4d1a5d948f4098aa3eb99",
+    "detector": "8f2383e4dd3cfbb4553ea8718107fc0423210dc964f9f4280604804ed2552fa4"
+  },
+  "front_end": {
+    "panel": {
+      "seam_max_intensity": 40,
+      "seam_min_contrast": 12,
+      "seam_min_frame_share": 0.75,
+      "seam_crop_margin_fraction": 0.02,
+      "vertical_crop_fraction": [
+        0.18,
+        0.82
+      ]
+    },
+    "video": {
+      "decode_width": 512,
+      "decode_height": 288,
+      "fps": 8,
+      "crop_size": 64
+    }
+  },
+  "cuda_visible_devices": "GPU-7ff18ebb-100e-98fe-038b-a98bd4f94248",
+  "gpu_peak_memory_allocated_bytes": 91962880,
+  "crop": "B face-only affine from the target actor's verified panel, 64px, RGB to grayscale",
+  "aggregation": "float64 mean of directly observed aligned frame activations, save float32",
+  "repeat": {
+    "first_dialogue": "Ses04F_script02_1",
+    "rows": 50,
+    "bitwise_equal": true
+  },
+  "test_labels_accessed": false,
+  "seconds": 391.208
+}

@@ -1,0 +1,3512 @@
+{
+  "chosen_matcher": "v2",
+  "validation_only": true,
+  "test_accessed": false,
+  "reviewer": "One assistant visually inspected the prediction-blind frame contact sheets",
+  "review_evidence": "Manual visual judgments on still frames, no external human rater or clip-lip-reading test",
+  "roster_sha256": "1ba6ac90a91d56dde18a339bdf63476d15a7ff52aca3a715dcc66fe3468ee1b6",
+  "annotations_sha256": "bf0d231a491d6253650af841972a74d733e776f01854d5dd17268561f6c137b3",
+  "assets_sha256": {
+    "meld_matcher_frozen_config": "a41995247051d5ac5c9fe0a56ba891d3e81c5f0525fc8b06b4212933684728e8",
+    "meld_matcher_templates": "c37a4651d545b1d1680e8f8c57f89d896d0d14a16412eb4ae29ffe17dce4988b",
+    "meld_matcher_sface": "0ba9fbfa01b5270c96627c4ef784da859931e02f04419c829e83484087c34e79",
+    "meld_matcher_yunet": "8f2383e4dd3cfbb4553ea8718107fc0423210dc964f9f4280604804ed2552fa4",
+    "meld_matcher_source": "14a16e7b016967cd396a1e030c217429c41e60b267ecd8d9b03ee85f6df4839f",
+    "meld_matcher_protocol": "66267385a623cb938d0e97f8f207077d64a2b206f706bb6c575211a4761cb0b4",
+    "meld_matcher_inference": "475698e82699cf37c41f7b7152410a93d4e48318859926756d59838d11f0b12c",
+    "meld_visual_weights": "6cd1876ef2bcc9872a5213dede6a6f077a42f74cf8039a6922f0aade5fad6c39",
+    "meld_visual_config": "fa0dfcbdacbce3e9f04b402e4d1636c8ac70e4ae295dbc5a23a2d16752e452e6",
+    "meld_visual_encoder_source": "ce1127abb2d58d26e3b7966d0b8b14e5cbc6e9652525d48c309424cf89a1b54f"
+  },
+  "policy_thresholds": {
+    "v2": {
+      "minimum_target_cosine": 0.45,
+      "minimum_role_margin": 0.12,
+      "minimum_av_correlation": 0.15
+    },
+    "role_margin_005": {
+      "minimum_target_cosine": 0.45,
+      "minimum_role_margin": 0.05,
+      "minimum_av_correlation": 0.15
+    },
+    "finite_sync_010": {
+      "minimum_target_cosine": 0.45,
+      "minimum_role_margin": 0.12,
+      "minimum_av_correlation": 0.1
+    }
+  },
+  "selection_rule": "Prefer unchanged V2 unless a candidate adds correctly accepted validation clips, with zero audited wrong matches, no increase in unscorable accepts and no loss of scored anchors",
+  "summary": {
+    "train": {
+      "v2": {
+        "reviewed": 12,
+        "any_detector": 12,
+        "accepted": 6,
+        "scorable_accepted": 6,
+        "all_anchors_correct_accepted": 6,
+        "incorrect_accepted": 0,
+        "unscorable_accepted": 0,
+        "scored_anchors": 16,
+        "correct_anchors": 16,
+        "rejected_visible_target": 5
+      },
+      "role_margin_005": {
+        "reviewed": 12,
+        "any_detector": 12,
+        "accepted": 6,
+        "scorable_accepted": 6,
+        "all_anchors_correct_accepted": 6,
+        "incorrect_accepted": 0,
+        "unscorable_accepted": 0,
+        "scored_anchors": 16,
+        "correct_anchors": 16,
+        "rejected_visible_target": 5
+      },
+      "finite_sync_010": {
+        "reviewed": 12,
+        "any_detector": 12,
+        "accepted": 6,
+        "scorable_accepted": 6,
+        "all_anchors_correct_accepted": 6,
+        "incorrect_accepted": 0,
+        "unscorable_accepted": 0,
+        "scored_anchors": 16,
+        "correct_anchors": 16,
+        "rejected_visible_target": 5
+      }
+    },
+    "validation": {
+      "v2": {
+        "reviewed": 12,
+        "any_detector": 12,
+        "accepted": 4,
+        "scorable_accepted": 4,
+        "all_anchors_correct_accepted": 4,
+        "incorrect_accepted": 0,
+        "unscorable_accepted": 0,
+        "scored_anchors": 9,
+        "correct_anchors": 9,
+        "rejected_visible_target": 8
+      },
+      "role_margin_005": {
+        "reviewed": 12,
+        "any_detector": 12,
+        "accepted": 4,
+        "scorable_accepted": 4,
+        "all_anchors_correct_accepted": 4,
+        "incorrect_accepted": 0,
+        "unscorable_accepted": 0,
+        "scored_anchors": 9,
+        "correct_anchors": 9,
+        "rejected_visible_target": 8
+      },
+      "finite_sync_010": {
+        "reviewed": 12,
+        "any_detector": 12,
+        "accepted": 5,
+        "scorable_accepted": 5,
+        "all_anchors_correct_accepted": 5,
+        "incorrect_accepted": 0,
+        "unscorable_accepted": 0,
+        "scored_anchors": 12,
+        "correct_anchors": 12,
+        "rejected_visible_target": 7
+      }
+    }
+  },
+  "cases": {
+    "train_Chandler_short": {
+      "frame_counts": [
+        6,
+        6,
+        6,
+        6,
+        0,
+        1
+      ],
+      "policies": {
+        "v2": {
+          "accepted": false,
+          "decision": "NO_VERIFIED_SPEAKER_SHOT",
+          "hits": [],
+          "track_evidence": [
+            {
+              "track": 0,
+              "shot": 0,
+              "frames": 6,
+              "expected_role": "Chandler",
+              "nearest_role": "Chandler",
+              "target_cosine": 0.45702821016311646,
+              "target_margin": 0.05599965155124664,
+              "identity_agreement": 0.0,
+              "mouth_activity": 19.091664388243334,
+              "av_sync": 0.6545005075798437,
+              "av_sync_pairs": 5,
+              "av_lag_frames": 0,
+              "decision": "ROLE_NOT_VERIFIED"
+            }
+          ]
+        },
+        "role_margin_005": {
+          "accepted": false,
+          "decision": "NO_VERIFIED_SPEAKER_SHOT",
+          "hits": [],
+          "track_evidence": [
+            {
+              "track": 0,
+              "shot": 0,
+              "frames": 6,
+              "expected_role": "Chandler",
+              "nearest_role": "Chandler",
+              "target_cosine": 0.45702821016311646,
+              "target_margin": 0.05599965155124664,
+              "identity_agreement": 0.3333333333333333,
+              "mouth_activity": 19.091664388243334,
+              "av_sync": 0.6545005075798437,
+              "av_sync_pairs": 5,
+              "av_lag_frames": 0,
+              "decision": "ROLE_NOT_VERIFIED"
+            }
+          ]
+        },
+        "finite_sync_010": {
+          "accepted": false,
+          "decision": "NO_VERIFIED_SPEAKER_SHOT",
+          "hits": [],
+          "track_evidence": [
+            {
+              "track": 0,
+              "shot": 0,
+              "frames": 6,
+              "expected_role": "Chandler",
+              "nearest_role": "Chandler",
+              "target_cosine": 0.45702821016311646,
+              "target_margin": 0.05599965155124664,
+              "identity_agreement": 0.0,
+              "mouth_activity": 19.091664388243334,
+              "av_sync": 0.6545005075798437,
+              "av_sync_pairs": 5,
+              "av_lag_frames": 0,
+              "decision": "ROLE_NOT_VERIFIED"
+            }
+          ]
+        }
+      }
+    },
+    "train_Chandler_regular": {
+      "frame_counts": [
+        19,
+        19,
+        19,
+        19,
+        1,
+        4
+      ],
+      "policies": {
+        "v2": {
+          "accepted": true,
+          "decision": "SHOT_ROLE_AND_AUDIOVISUAL_SYNC",
+          "hits": [
+            {
+              "frame": 4,
+              "correct": true
+            },
+            {
+              "frame": 9,
+              "correct": true
+            }
+          ],
+          "track_evidence": [
+            {
+              "track": 0,
+              "shot": 0,
+              "frames": 11,
+              "expected_role": "Chandler",
+              "nearest_role": "Chandler",
+              "target_cosine": 0.5664634704589844,
+              "target_margin": 0.20270955562591553,
+              "identity_agreement": 0.7142857142857143,
+              "mouth_activity": 9.80232997265892,
+              "av_sync": 0.281958392832424,
+              "av_sync_pairs": 10,
+              "av_lag_frames": 0,
+              "decision": "ACCEPTED"
+            },
+            {
+              "track": 1,
+              "shot": 0,
+              "frames": 10,
+              "expected_role": "Chandler",
+              "nearest_role": "Ross",
+              "target_cosine": 0.0923660472035408,
+              "target_margin": -0.46854695677757263,
+              "identity_agreement": 0.0,
+              "mouth_activity": 6.827322093111566,
+              "av_sync": 0.5650696369380054,
+              "av_sync_pairs": 9,
+              "av_lag_frames": 1,
+              "decision": "ROLE_NOT_VERIFIED"
+            },
+            {
+              "track": 2,
+              "shot": 1,
+              "frames": 8,
+              "expected_role": "Chandler",
+              "nearest_role": "Phoebe",
+              "target_cosine": 0.13989001512527466,
+              "target_margin": -0.38286739587783813,
+              "identity_agreement": 0.0,
+              "mouth_activity": 2.1157137974807143,
+              "av_sync": -0.017439348162626024,
+              "av_sync_pairs": 6,
+              "av_lag_frames": 1,
+              "decision": "ROLE_NOT_VERIFIED"
+            },
+            {
+              "track": 3,
+              "shot": 1,
+              "frames": 8,
+              "expected_role": "Chandler",
+              "nearest_role": "Monica",
+              "target_cosine": 0.1973477303981781,
+              "target_margin": -0.35802608728408813,
+              "identity_agreement": 0.0,
+              "mouth_activity": 6.235647153598281,
+              "av_sync": -0.32884936609837356,
+              "av_sync_pairs": 7,
+              "av_lag_frames": 0,
+              "decision": "ROLE_NOT_VERIFIED"
+            }
+          ]
+        },
+        "role_margin_005": {
+          "accepted": true,
+          "decision": "SHOT_ROLE_AND_AUDIOVISUAL_SYNC",
+          "hits": [
+            {
+              "frame": 4,
+              "correct": true
+            },
+            {
+              "frame": 9,
+              "correct": true
+            }
+          ],
+          "track_evidence": [
+            {
+              "track": 0,
+              "shot": 0,
+              "frames": 11,
+              "expected_role": "Chandler",
+              "nearest_role": "Chandler",
+              "target_cosine": 0.5664634704589844,
+              "target_margin": 0.20270955562591553,
+              "identity_agreement": 0.7142857142857143,
+              "mouth_activity": 9.80232997265892,
+              "av_sync": 0.281958392832424,
+              "av_sync_pairs": 10,
+              "av_lag_frames": 0,
+              "decision": "ACCEPTED"
+            },
+            {
+              "track": 1,
+              "shot": 0,
+              "frames": 10,
+              "expected_role": "Chandler",
+              "nearest_role": "Ross",
+              "target_cosine": 0.0923660472035408,
+              "target_margin": -0.46854695677757263,
+              "identity_agreement": 0.0,
+              "mouth_activity": 6.827322093111566,
+              "av_sync": 0.5650696369380054,
+              "av_sync_pairs": 9,
+              "av_lag_frames": 1,
+              "decision": "ROLE_NOT_VERIFIED"
+            },
+            {
+              "track": 2,
+              "shot": 1,
+              "frames": 8,
+              "expected_role": "Chandler",
+              "nearest_role": "Phoebe",
+              "target_cosine": 0.13989001512527466,
+              "target_margin": -0.38286739587783813,
+              "identity_agreement": 0.0,
+              "mouth_activity": 2.1157137974807143,
+              "av_sync": -0.017439348162626024,
+              "av_sync_pairs": 6,
+              "av_lag_frames": 1,
+              "decision": "ROLE_NOT_VERIFIED"
+            },
+            {
+              "track": 3,
+              "shot": 1,
+              "frames": 8,
+              "expected_role": "Chandler",
+              "nearest_role": "Monica",
+              "target_cosine": 0.1973477303981781,
+              "target_margin": -0.35802608728408813,
+              "identity_agreement": 0.0,
+              "mouth_activity": 6.235647153598281,
+              "av_sync": -0.32884936609837356,
+              "av_sync_pairs": 7,
+              "av_lag_frames": 0,
+              "decision": "ROLE_NOT_VERIFIED"
+            }
+          ]
+        },
+        "finite_sync_010": {
+          "accepted": true,
+          "decision": "SHOT_ROLE_AND_AUDIOVISUAL_SYNC",
+          "hits": [
+            {
+              "frame": 4,
+              "correct": true
+            },
+            {
+              "frame": 9,
+              "correct": true
+            }
+          ],
+          "track_evidence": [
+            {
+              "track": 0,
+              "shot": 0,
+              "frames": 11,
+              "expected_role": "Chandler",
+              "nearest_role": "Chandler",
+              "target_cosine": 0.5664634704589844,
+              "target_margin": 0.20270955562591553,
+              "identity_agreement": 0.7142857142857143,
+              "mouth_activity": 9.80232997265892,
+              "av_sync": 0.281958392832424,
+              "av_sync_pairs": 10,
+              "av_lag_frames": 0,
+              "decision": "ACCEPTED"
+            },
+            {
+              "track": 1,
+              "shot": 0,
+              "frames": 10,
+              "expected_role": "Chandler",
+              "nearest_role": "Ross",
+              "target_cosine": 0.0923660472035408,
+              "target_margin": -0.46854695677757263,
+              "identity_agreement": 0.0,
+              "mouth_activity": 6.827322093111566,
+              "av_sync": 0.5650696369380054,
+              "av_sync_pairs": 9,
+              "av_lag_frames": 1,
+              "decision": "ROLE_NOT_VERIFIED"
+            },
+            {
+              "track": 2,
+              "shot": 1,
+              "frames": 8,
+              "expected_role": "Chandler",
+              "nearest_role": "Phoebe",
+              "target_cosine": 0.13989001512527466,
+              "target_margin": -0.38286739587783813,
+              "identity_agreement": 0.0,
+              "mouth_activity": 2.1157137974807143,
+              "av_sync": -0.017439348162626024,
+              "av_sync_pairs": 6,
+              "av_lag_frames": 1,
+              "decision": "ROLE_NOT_VERIFIED"
+            },
+            {
+              "track": 3,
+              "shot": 1,
+              "frames": 8,
+              "expected_role": "Chandler",
+              "nearest_role": "Monica",
+              "target_cosine": 0.1973477303981781,
+              "target_margin": -0.35802608728408813,
+              "identity_agreement": 0.0,
+              "mouth_activity": 6.235647153598281,
+              "av_sync": -0.32884936609837356,
+              "av_sync_pairs": 7,
+              "av_lag_frames": 0,
+              "decision": "ROLE_NOT_VERIFIED"
+            }
+          ]
+        }
+      }
+    },
+    "train_Joey_short": {
+      "frame_counts": [
+        8,
+        8,
+        8,
+        8,
+        0,
+        2
+      ],
+      "policies": {
+        "v2": {
+          "accepted": true,
+          "decision": "SHOT_ROLE_AND_AUDIOVISUAL_SYNC",
+          "hits": [
+            {
+              "frame": 1,
+              "correct": true
+            },
+            {
+              "frame": 4,
+              "correct": true
+            },
+            {
+              "frame": 6,
+              "correct": true
+            }
+          ],
+          "track_evidence": [
+            {
+              "track": 0,
+              "shot": 0,
+              "frames": 8,
+              "expected_role": "Joey",
+              "nearest_role": "Joey",
+              "target_cosine": 0.6483886241912842,
+              "target_margin": 0.32832208275794983,
+              "identity_agreement": 1.0,
+              "mouth_activity": 3.4988575334439997,
+              "av_sync": 0.43365051754121275,
+              "av_sync_pairs": 7,
+              "av_lag_frames": 0,
+              "decision": "ACCEPTED"
+            },
+            {
+              "track": 1,
+              "shot": 0,
+              "frames": 8,
+              "expected_role": "Joey",
+              "nearest_role": "Ross",
+              "target_cosine": 0.2129015028476715,
+              "target_margin": -0.09757736325263977,
+              "identity_agreement": 0.0,
+              "mouth_activity": 1.3660653256517914,
+              "av_sync": 0.30724861688489524,
+              "av_sync_pairs": 6,
+              "av_lag_frames": 1,
+              "decision": "ROLE_NOT_VERIFIED"
+            }
+          ]
+        },
+        "role_margin_005": {
+          "accepted": true,
+          "decision": "SHOT_ROLE_AND_AUDIOVISUAL_SYNC",
+          "hits": [
+            {
+              "frame": 1,
+              "correct": true
+            },
+            {
+              "frame": 4,
+              "correct": true
+            },
+            {
+              "frame": 6,
+              "correct": true
+            }
+          ],
+          "track_evidence": [
+            {
+              "track": 0,
+              "shot": 0,
+              "frames": 8,
+              "expected_role": "Joey",
+              "nearest_role": "Joey",
+              "target_cosine": 0.6483886241912842,
+              "target_margin": 0.32832208275794983,
+              "identity_agreement": 1.0,
+              "mouth_activity": 3.4988575334439997,
+              "av_sync": 0.43365051754121275,
+              "av_sync_pairs": 7,
+              "av_lag_frames": 0,
+              "decision": "ACCEPTED"
+            },
+            {
+              "track": 1,
+              "shot": 0,
+              "frames": 8,
+              "expected_role": "Joey",
+              "nearest_role": "Ross",
+              "target_cosine": 0.2129015028476715,
+              "target_margin": -0.09757736325263977,
+              "identity_agreement": 0.0,
+              "mouth_activity": 1.3660653256517914,
+              "av_sync": 0.30724861688489524,
+              "av_sync_pairs": 6,
+              "av_lag_frames": 1,
+              "decision": "ROLE_NOT_VERIFIED"
+            }
+          ]
+        },
+        "finite_sync_010": {
+          "accepted": true,
+          "decision": "SHOT_ROLE_AND_AUDIOVISUAL_SYNC",
+          "hits": [
+            {
+              "frame": 1,
+              "correct": true
+            },
+            {
+              "frame": 4,
+              "correct": true
+            },
+            {
+              "frame": 6,
+              "correct": true
+            }
+          ],
+          "track_evidence": [
+            {
+              "track": 0,
+              "shot": 0,
+              "frames": 8,
+              "expected_role": "Joey",
+              "nearest_role": "Joey",
+              "target_cosine": 0.6483886241912842,
+              "target_margin": 0.32832208275794983,
+              "identity_agreement": 1.0,
+              "mouth_activity": 3.4988575334439997,
+              "av_sync": 0.43365051754121275,
+              "av_sync_pairs": 7,
+              "av_lag_frames": 0,
+              "decision": "ACCEPTED"
+            },
+            {
+              "track": 1,
+              "shot": 0,
+              "frames": 8,
+              "expected_role": "Joey",
+              "nearest_role": "Ross",
+              "target_cosine": 0.2129015028476715,
+              "target_margin": -0.09757736325263977,
+              "identity_agreement": 0.0,
+              "mouth_activity": 1.3660653256517914,
+              "av_sync": 0.30724861688489524,
+              "av_sync_pairs": 6,
+              "av_lag_frames": 1,
+              "decision": "ROLE_NOT_VERIFIED"
+            }
+          ]
+        }
+      }
+    },
+    "train_Joey_regular": {
+      "frame_counts": [
+        20,
+        20,
+        20,
+        20,
+        1,
+        1
+      ],
+      "policies": {
+        "v2": {
+          "accepted": true,
+          "decision": "SHOT_ROLE_AND_AUDIOVISUAL_SYNC",
+          "hits": [
+            {
+              "frame": 4,
+              "correct": true
+            },
+            {
+              "frame": 10,
+              "correct": true
+            },
+            {
+              "frame": 15,
+              "correct": true
+            }
+          ],
+          "track_evidence": [
+            {
+              "track": 0,
+              "shot": 1,
+              "frames": 19,
+              "expected_role": "Joey",
+              "nearest_role": "Joey",
+              "target_cosine": 0.6798622608184814,
+              "target_margin": 0.3092978000640869,
+              "identity_agreement": 1.0,
+              "mouth_activity": 4.613513423710791,
+              "av_sync": 0.19241182388241898,
+              "av_sync_pairs": 17,
+              "av_lag_frames": 1,
+              "decision": "ACCEPTED"
+            }
+          ]
+        },
+        "role_margin_005": {
+          "accepted": true,
+          "decision": "SHOT_ROLE_AND_AUDIOVISUAL_SYNC",
+          "hits": [
+            {
+              "frame": 4,
+              "correct": true
+            },
+            {
+              "frame": 10,
+              "correct": true
+            },
+            {
+              "frame": 15,
+              "correct": true
+            }
+          ],
+          "track_evidence": [
+            {
+              "track": 0,
+              "shot": 1,
+              "frames": 19,
+              "expected_role": "Joey",
+              "nearest_role": "Joey",
+              "target_cosine": 0.6798622608184814,
+              "target_margin": 0.3092978000640869,
+              "identity_agreement": 1.0,
+              "mouth_activity": 4.613513423710791,
+              "av_sync": 0.19241182388241898,
+              "av_sync_pairs": 17,
+              "av_lag_frames": 1,
+              "decision": "ACCEPTED"
+            }
+          ]
+        },
+        "finite_sync_010": {
+          "accepted": true,
+          "decision": "SHOT_ROLE_AND_AUDIOVISUAL_SYNC",
+          "hits": [
+            {
+              "frame": 4,
+              "correct": true
+            },
+            {
+              "frame": 10,
+              "correct": true
+            },
+            {
+              "frame": 15,
+              "correct": true
+            }
+          ],
+          "track_evidence": [
+            {
+              "track": 0,
+              "shot": 1,
+              "frames": 19,
+              "expected_role": "Joey",
+              "nearest_role": "Joey",
+              "target_cosine": 0.6798622608184814,
+              "target_margin": 0.3092978000640869,
+              "identity_agreement": 1.0,
+              "mouth_activity": 4.613513423710791,
+              "av_sync": 0.19241182388241898,
+              "av_sync_pairs": 17,
+              "av_lag_frames": 1,
+              "decision": "ACCEPTED"
+            }
+          ]
+        }
+      }
+    },
+    "train_Monica_short": {
+      "frame_counts": [
+        4,
+        4,
+        4,
+        4,
+        0,
+        2
+      ],
+      "policies": {
+        "v2": {
+          "accepted": false,
+          "decision": "NO_VERIFIED_SPEAKER_SHOT",
+          "hits": [],
+          "track_evidence": [
+            {
+              "track": 0,
+              "shot": 0,
+              "frames": 2,
+              "expected_role": "Monica",
+              "nearest_role": "Ross",
+              "target_cosine": 0.11301161348819733,
+              "target_margin": -0.03064834699034691,
+              "identity_agreement": 0.0,
+              "mouth_activity": 8.958210868079288,
+              "av_sync": null,
+              "av_sync_pairs": 0,
+              "av_lag_frames": null,
+              "decision": "ROLE_NOT_VERIFIED"
+            },
+            {
+              "track": 1,
+              "shot": 0,
+              "frames": 2,
+              "expected_role": "Monica",
+              "nearest_role": "Rachel",
+              "target_cosine": 0.1725648194551468,
+              "target_margin": -0.05850567668676376,
+              "identity_agreement": 0.0,
+              "mouth_activity": 0.0,
+              "av_sync": null,
+              "av_sync_pairs": 0,
+              "av_lag_frames": null,
+              "decision": "ROLE_NOT_VERIFIED"
+            }
+          ]
+        },
+        "role_margin_005": {
+          "accepted": false,
+          "decision": "NO_VERIFIED_SPEAKER_SHOT",
+          "hits": [],
+          "track_evidence": [
+            {
+              "track": 0,
+              "shot": 0,
+              "frames": 2,
+              "expected_role": "Monica",
+              "nearest_role": "Ross",
+              "target_cosine": 0.11301161348819733,
+              "target_margin": -0.03064834699034691,
+              "identity_agreement": 0.0,
+              "mouth_activity": 8.958210868079288,
+              "av_sync": null,
+              "av_sync_pairs": 0,
+              "av_lag_frames": null,
+              "decision": "ROLE_NOT_VERIFIED"
+            },
+            {
+              "track": 1,
+              "shot": 0,
+              "frames": 2,
+              "expected_role": "Monica",
+              "nearest_role": "Rachel",
+              "target_cosine": 0.1725648194551468,
+              "target_margin": -0.05850567668676376,
+              "identity_agreement": 0.0,
+              "mouth_activity": 0.0,
+              "av_sync": null,
+              "av_sync_pairs": 0,
+              "av_lag_frames": null,
+              "decision": "ROLE_NOT_VERIFIED"
+            }
+          ]
+        },
+        "finite_sync_010": {
+          "accepted": false,
+          "decision": "NO_VERIFIED_SPEAKER_SHOT",
+          "hits": [],
+          "track_evidence": [
+            {
+              "track": 0,
+              "shot": 0,
+              "frames": 2,
+              "expected_role": "Monica",
+              "nearest_role": "Ross",
+              "target_cosine": 0.11301161348819733,
+              "target_margin": -0.03064834699034691,
+              "identity_agreement": 0.0,
+              "mouth_activity": 8.958210868079288,
+              "av_sync": null,
+              "av_sync_pairs": 0,
+              "av_lag_frames": null,
+              "decision": "ROLE_NOT_VERIFIED"
+            },
+            {
+              "track": 1,
+              "shot": 0,
+              "frames": 2,
+              "expected_role": "Monica",
+              "nearest_role": "Rachel",
+              "target_cosine": 0.1725648194551468,
+              "target_margin": -0.05850567668676376,
+              "identity_agreement": 0.0,
+              "mouth_activity": 0.0,
+              "av_sync": null,
+              "av_sync_pairs": 0,
+              "av_lag_frames": null,
+              "decision": "ROLE_NOT_VERIFIED"
+            }
+          ]
+        }
+      }
+    },
+    "train_Monica_regular": {
+      "frame_counts": [
+        27,
+        27,
+        27,
+        27,
+        0,
+        1
+      ],
+      "policies": {
+        "v2": {
+          "accepted": false,
+          "decision": "NO_VERIFIED_SPEAKER_SHOT",
+          "hits": [],
+          "track_evidence": [
+            {
+              "track": 0,
+              "shot": 0,
+              "frames": 26,
+              "expected_role": "Monica",
+              "nearest_role": "Rachel",
+              "target_cosine": 0.37077856063842773,
+              "target_margin": -0.05772066116333008,
+              "identity_agreement": 0.0,
+              "mouth_activity": 3.598240943267259,
+              "av_sync": 0.39009721075102205,
+              "av_sync_pairs": 25,
+              "av_lag_frames": 0,
+              "decision": "ROLE_NOT_VERIFIED"
+            }
+          ]
+        },
+        "role_margin_005": {
+          "accepted": false,
+          "decision": "NO_VERIFIED_SPEAKER_SHOT",
+          "hits": [],
+          "track_evidence": [
+            {
+              "track": 0,
+              "shot": 0,
+              "frames": 26,
+              "expected_role": "Monica",
+              "nearest_role": "Rachel",
+              "target_cosine": 0.37077856063842773,
+              "target_margin": -0.05772066116333008,
+              "identity_agreement": 0.0,
+              "mouth_activity": 3.598240943267259,
+              "av_sync": 0.39009721075102205,
+              "av_sync_pairs": 25,
+              "av_lag_frames": 0,
+              "decision": "ROLE_NOT_VERIFIED"
+            }
+          ]
+        },
+        "finite_sync_010": {
+          "accepted": false,
+          "decision": "NO_VERIFIED_SPEAKER_SHOT",
+          "hits": [],
+          "track_evidence": [
+            {
+              "track": 0,
+              "shot": 0,
+              "frames": 26,
+              "expected_role": "Monica",
+              "nearest_role": "Rachel",
+              "target_cosine": 0.37077856063842773,
+              "target_margin": -0.05772066116333008,
+              "identity_agreement": 0.0,
+              "mouth_activity": 3.598240943267259,
+              "av_sync": 0.39009721075102205,
+              "av_sync_pairs": 25,
+              "av_lag_frames": 0,
+              "decision": "ROLE_NOT_VERIFIED"
+            }
+          ]
+        }
+      }
+    },
+    "train_Phoebe_short": {
+      "frame_counts": [
+        8,
+        8,
+        8,
+        8,
+        1,
+        1
+      ],
+      "policies": {
+        "v2": {
+          "accepted": true,
+          "decision": "SHOT_ROLE_AND_AUDIOVISUAL_SYNC",
+          "hits": [
+            {
+              "frame": 1,
+              "correct": true
+            },
+            {
+              "frame": 4,
+              "correct": true
+            },
+            {
+              "frame": 6,
+              "correct": true
+            }
+          ],
+          "track_evidence": [
+            {
+              "track": 0,
+              "shot": 1,
+              "frames": 7,
+              "expected_role": "Phoebe",
+              "nearest_role": "Phoebe",
+              "target_cosine": 0.6406835317611694,
+              "target_margin": 0.28224125504493713,
+              "identity_agreement": 1.0,
+              "mouth_activity": 3.809462576896788,
+              "av_sync": 0.6029736524121144,
+              "av_sync_pairs": 6,
+              "av_lag_frames": 0,
+              "decision": "ACCEPTED"
+            }
+          ]
+        },
+        "role_margin_005": {
+          "accepted": true,
+          "decision": "SHOT_ROLE_AND_AUDIOVISUAL_SYNC",
+          "hits": [
+            {
+              "frame": 1,
+              "correct": true
+            },
+            {
+              "frame": 4,
+              "correct": true
+            },
+            {
+              "frame": 6,
+              "correct": true
+            }
+          ],
+          "track_evidence": [
+            {
+              "track": 0,
+              "shot": 1,
+              "frames": 7,
+              "expected_role": "Phoebe",
+              "nearest_role": "Phoebe",
+              "target_cosine": 0.6406835317611694,
+              "target_margin": 0.28224125504493713,
+              "identity_agreement": 1.0,
+              "mouth_activity": 3.809462576896788,
+              "av_sync": 0.6029736524121144,
+              "av_sync_pairs": 6,
+              "av_lag_frames": 0,
+              "decision": "ACCEPTED"
+            }
+          ]
+        },
+        "finite_sync_010": {
+          "accepted": true,
+          "decision": "SHOT_ROLE_AND_AUDIOVISUAL_SYNC",
+          "hits": [
+            {
+              "frame": 1,
+              "correct": true
+            },
+            {
+              "frame": 4,
+              "correct": true
+            },
+            {
+              "frame": 6,
+              "correct": true
+            }
+          ],
+          "track_evidence": [
+            {
+              "track": 0,
+              "shot": 1,
+              "frames": 7,
+              "expected_role": "Phoebe",
+              "nearest_role": "Phoebe",
+              "target_cosine": 0.6406835317611694,
+              "target_margin": 0.28224125504493713,
+              "identity_agreement": 1.0,
+              "mouth_activity": 3.809462576896788,
+              "av_sync": 0.6029736524121144,
+              "av_sync_pairs": 6,
+              "av_lag_frames": 0,
+              "decision": "ACCEPTED"
+            }
+          ]
+        }
+      }
+    },
+    "train_Phoebe_regular": {
+      "frame_counts": [
+        17,
+        17,
+        17,
+        15,
+        1,
+        2
+      ],
+      "policies": {
+        "v2": {
+          "accepted": false,
+          "decision": "NO_VERIFIED_SPEAKER_SHOT",
+          "hits": [],
+          "track_evidence": [
+            {
+              "track": 0,
+              "shot": 0,
+              "frames": 4,
+              "expected_role": "Phoebe",
+              "nearest_role": "Monica",
+              "target_cosine": 0.12455178797245026,
+              "target_margin": -0.20280903577804565,
+              "identity_agreement": 0.0,
+              "mouth_activity": 6.225364547732968,
+              "av_sync": null,
+              "av_sync_pairs": 0,
+              "av_lag_frames": null,
+              "decision": "ROLE_NOT_VERIFIED"
+            },
+            {
+              "track": 1,
+              "shot": 1,
+              "frames": 9,
+              "expected_role": "Phoebe",
+              "nearest_role": "Monica",
+              "target_cosine": 0.29391202330589294,
+              "target_margin": -0.17231175303459167,
+              "identity_agreement": 0.0,
+              "mouth_activity": 9.592277365491652,
+              "av_sync": -0.2441357607394957,
+              "av_sync_pairs": 7,
+              "av_lag_frames": 0,
+              "decision": "ROLE_NOT_VERIFIED"
+            }
+          ]
+        },
+        "role_margin_005": {
+          "accepted": false,
+          "decision": "NO_VERIFIED_SPEAKER_SHOT",
+          "hits": [],
+          "track_evidence": [
+            {
+              "track": 0,
+              "shot": 0,
+              "frames": 4,
+              "expected_role": "Phoebe",
+              "nearest_role": "Monica",
+              "target_cosine": 0.12455178797245026,
+              "target_margin": -0.20280903577804565,
+              "identity_agreement": 0.0,
+              "mouth_activity": 6.225364547732968,
+              "av_sync": null,
+              "av_sync_pairs": 0,
+              "av_lag_frames": null,
+              "decision": "ROLE_NOT_VERIFIED"
+            },
+            {
+              "track": 1,
+              "shot": 1,
+              "frames": 9,
+              "expected_role": "Phoebe",
+              "nearest_role": "Monica",
+              "target_cosine": 0.29391202330589294,
+              "target_margin": -0.17231175303459167,
+              "identity_agreement": 0.0,
+              "mouth_activity": 9.592277365491652,
+              "av_sync": -0.2441357607394957,
+              "av_sync_pairs": 7,
+              "av_lag_frames": 0,
+              "decision": "ROLE_NOT_VERIFIED"
+            }
+          ]
+        },
+        "finite_sync_010": {
+          "accepted": false,
+          "decision": "NO_VERIFIED_SPEAKER_SHOT",
+          "hits": [],
+          "track_evidence": [
+            {
+              "track": 0,
+              "shot": 0,
+              "frames": 4,
+              "expected_role": "Phoebe",
+              "nearest_role": "Monica",
+              "target_cosine": 0.12455178797245026,
+              "target_margin": -0.20280903577804565,
+              "identity_agreement": 0.0,
+              "mouth_activity": 6.225364547732968,
+              "av_sync": null,
+              "av_sync_pairs": 0,
+              "av_lag_frames": null,
+              "decision": "ROLE_NOT_VERIFIED"
+            },
+            {
+              "track": 1,
+              "shot": 1,
+              "frames": 9,
+              "expected_role": "Phoebe",
+              "nearest_role": "Monica",
+              "target_cosine": 0.29391202330589294,
+              "target_margin": -0.17231175303459167,
+              "identity_agreement": 0.0,
+              "mouth_activity": 9.592277365491652,
+              "av_sync": -0.2441357607394957,
+              "av_sync_pairs": 7,
+              "av_lag_frames": 0,
+              "decision": "ROLE_NOT_VERIFIED"
+            }
+          ]
+        }
+      }
+    },
+    "train_Rachel_short": {
+      "frame_counts": [
+        6,
+        6,
+        6,
+        6,
+        0,
+        2
+      ],
+      "policies": {
+        "v2": {
+          "accepted": true,
+          "decision": "SHOT_ROLE_AND_AUDIOVISUAL_SYNC",
+          "hits": [
+            {
+              "frame": 1,
+              "correct": true
+            },
+            {
+              "frame": 2,
+              "correct": true
+            },
+            {
+              "frame": 4,
+              "correct": true
+            }
+          ],
+          "track_evidence": [
+            {
+              "track": 0,
+              "shot": 0,
+              "frames": 6,
+              "expected_role": "Rachel",
+              "nearest_role": "Monica",
+              "target_cosine": 0.2632754445075989,
+              "target_margin": -0.2619323134422302,
+              "identity_agreement": 0.0,
+              "mouth_activity": 5.018462064251537,
+              "av_sync": 0.9313309129689474,
+              "av_sync_pairs": 5,
+              "av_lag_frames": 0,
+              "decision": "ROLE_NOT_VERIFIED"
+            },
+            {
+              "track": 1,
+              "shot": 0,
+              "frames": 6,
+              "expected_role": "Rachel",
+              "nearest_role": "Rachel",
+              "target_cosine": 0.6896412968635559,
+              "target_margin": 0.3552928864955902,
+              "identity_agreement": 1.0,
+              "mouth_activity": 2.2395283663704713,
+              "av_sync": 0.252318935569339,
+              "av_sync_pairs": 5,
+              "av_lag_frames": -1,
+              "decision": "ACCEPTED"
+            }
+          ]
+        },
+        "role_margin_005": {
+          "accepted": true,
+          "decision": "SHOT_ROLE_AND_AUDIOVISUAL_SYNC",
+          "hits": [
+            {
+              "frame": 1,
+              "correct": true
+            },
+            {
+              "frame": 2,
+              "correct": true
+            },
+            {
+              "frame": 4,
+              "correct": true
+            }
+          ],
+          "track_evidence": [
+            {
+              "track": 0,
+              "shot": 0,
+              "frames": 6,
+              "expected_role": "Rachel",
+              "nearest_role": "Monica",
+              "target_cosine": 0.2632754445075989,
+              "target_margin": -0.2619323134422302,
+              "identity_agreement": 0.0,
+              "mouth_activity": 5.018462064251537,
+              "av_sync": 0.9313309129689474,
+              "av_sync_pairs": 5,
+              "av_lag_frames": 0,
+              "decision": "ROLE_NOT_VERIFIED"
+            },
+            {
+              "track": 1,
+              "shot": 0,
+              "frames": 6,
+              "expected_role": "Rachel",
+              "nearest_role": "Rachel",
+              "target_cosine": 0.6896412968635559,
+              "target_margin": 0.3552928864955902,
+              "identity_agreement": 1.0,
+              "mouth_activity": 2.2395283663704713,
+              "av_sync": 0.252318935569339,
+              "av_sync_pairs": 5,
+              "av_lag_frames": -1,
+              "decision": "ACCEPTED"
+            }
+          ]
+        },
+        "finite_sync_010": {
+          "accepted": true,
+          "decision": "SHOT_ROLE_AND_AUDIOVISUAL_SYNC",
+          "hits": [
+            {
+              "frame": 1,
+              "correct": true
+            },
+            {
+              "frame": 2,
+              "correct": true
+            },
+            {
+              "frame": 4,
+              "correct": true
+            }
+          ],
+          "track_evidence": [
+            {
+              "track": 0,
+              "shot": 0,
+              "frames": 6,
+              "expected_role": "Rachel",
+              "nearest_role": "Monica",
+              "target_cosine": 0.2632754445075989,
+              "target_margin": -0.2619323134422302,
+              "identity_agreement": 0.0,
+              "mouth_activity": 5.018462064251537,
+              "av_sync": 0.9313309129689474,
+              "av_sync_pairs": 5,
+              "av_lag_frames": 0,
+              "decision": "ROLE_NOT_VERIFIED"
+            },
+            {
+              "track": 1,
+              "shot": 0,
+              "frames": 6,
+              "expected_role": "Rachel",
+              "nearest_role": "Rachel",
+              "target_cosine": 0.6896412968635559,
+              "target_margin": 0.3552928864955902,
+              "identity_agreement": 1.0,
+              "mouth_activity": 2.2395283663704713,
+              "av_sync": 0.252318935569339,
+              "av_sync_pairs": 5,
+              "av_lag_frames": -1,
+              "decision": "ACCEPTED"
+            }
+          ]
+        }
+      }
+    },
+    "train_Rachel_regular": {
+      "frame_counts": [
+        19,
+        19,
+        19,
+        19,
+        0,
+        1
+      ],
+      "policies": {
+        "v2": {
+          "accepted": false,
+          "decision": "NO_VERIFIED_SPEAKER_SHOT",
+          "hits": [],
+          "track_evidence": [
+            {
+              "track": 0,
+              "shot": 0,
+              "frames": 15,
+              "expected_role": "Rachel",
+              "nearest_role": "Rachel",
+              "target_cosine": 0.5786037445068359,
+              "target_margin": 0.2766689658164978,
+              "identity_agreement": 0.8571428571428571,
+              "mouth_activity": 5.885065545356899,
+              "av_sync": 0.03838661589540212,
+              "av_sync_pairs": 14,
+              "av_lag_frames": 1,
+              "decision": "INSUFFICIENT_AUDIOVISUAL_SYNC"
+            }
+          ]
+        },
+        "role_margin_005": {
+          "accepted": false,
+          "decision": "NO_VERIFIED_SPEAKER_SHOT",
+          "hits": [],
+          "track_evidence": [
+            {
+              "track": 0,
+              "shot": 0,
+              "frames": 15,
+              "expected_role": "Rachel",
+              "nearest_role": "Rachel",
+              "target_cosine": 0.5786037445068359,
+              "target_margin": 0.2766689658164978,
+              "identity_agreement": 1.0,
+              "mouth_activity": 5.885065545356899,
+              "av_sync": 0.03838661589540212,
+              "av_sync_pairs": 14,
+              "av_lag_frames": 1,
+              "decision": "INSUFFICIENT_AUDIOVISUAL_SYNC"
+            }
+          ]
+        },
+        "finite_sync_010": {
+          "accepted": false,
+          "decision": "NO_VERIFIED_SPEAKER_SHOT",
+          "hits": [],
+          "track_evidence": [
+            {
+              "track": 0,
+              "shot": 0,
+              "frames": 15,
+              "expected_role": "Rachel",
+              "nearest_role": "Rachel",
+              "target_cosine": 0.5786037445068359,
+              "target_margin": 0.2766689658164978,
+              "identity_agreement": 0.8571428571428571,
+              "mouth_activity": 5.885065545356899,
+              "av_sync": 0.03838661589540212,
+              "av_sync_pairs": 14,
+              "av_lag_frames": 1,
+              "decision": "INSUFFICIENT_AUDIOVISUAL_SYNC"
+            }
+          ]
+        }
+      }
+    },
+    "train_Ross_short": {
+      "frame_counts": [
+        8,
+        8,
+        4,
+        4,
+        0,
+        1
+      ],
+      "policies": {
+        "v2": {
+          "accepted": false,
+          "decision": "NO_VERIFIED_SPEAKER_SHOT",
+          "hits": [],
+          "track_evidence": [
+            {
+              "track": 0,
+              "shot": 0,
+              "frames": 4,
+              "expected_role": "Ross",
+              "nearest_role": "Ross",
+              "target_cosine": 0.6705522537231445,
+              "target_margin": 0.45447444915771484,
+              "identity_agreement": 1.0,
+              "mouth_activity": 4.181328320802005,
+              "av_sync": null,
+              "av_sync_pairs": 0,
+              "av_lag_frames": null,
+              "decision": "INSUFFICIENT_AUDIOVISUAL_SYNC"
+            }
+          ]
+        },
+        "role_margin_005": {
+          "accepted": false,
+          "decision": "NO_VERIFIED_SPEAKER_SHOT",
+          "hits": [],
+          "track_evidence": [
+            {
+              "track": 0,
+              "shot": 0,
+              "frames": 4,
+              "expected_role": "Ross",
+              "nearest_role": "Ross",
+              "target_cosine": 0.6705522537231445,
+              "target_margin": 0.45447444915771484,
+              "identity_agreement": 1.0,
+              "mouth_activity": 4.181328320802005,
+              "av_sync": null,
+              "av_sync_pairs": 0,
+              "av_lag_frames": null,
+              "decision": "INSUFFICIENT_AUDIOVISUAL_SYNC"
+            }
+          ]
+        },
+        "finite_sync_010": {
+          "accepted": false,
+          "decision": "NO_VERIFIED_SPEAKER_SHOT",
+          "hits": [],
+          "track_evidence": [
+            {
+              "track": 0,
+              "shot": 0,
+              "frames": 4,
+              "expected_role": "Ross",
+              "nearest_role": "Ross",
+              "target_cosine": 0.6705522537231445,
+              "target_margin": 0.45447444915771484,
+              "identity_agreement": 1.0,
+              "mouth_activity": 4.181328320802005,
+              "av_sync": null,
+              "av_sync_pairs": 0,
+              "av_lag_frames": null,
+              "decision": "INSUFFICIENT_AUDIOVISUAL_SYNC"
+            }
+          ]
+        }
+      }
+    },
+    "train_Ross_regular": {
+      "frame_counts": [
+        19,
+        19,
+        19,
+        19,
+        0,
+        1
+      ],
+      "policies": {
+        "v2": {
+          "accepted": true,
+          "decision": "SHOT_ROLE_AND_AUDIOVISUAL_SYNC",
+          "hits": [
+            {
+              "frame": 4,
+              "correct": true
+            },
+            {
+              "frame": 9,
+              "correct": true
+            }
+          ],
+          "track_evidence": [
+            {
+              "track": 0,
+              "shot": 0,
+              "frames": 13,
+              "expected_role": "Ross",
+              "nearest_role": "Ross",
+              "target_cosine": 0.6855320930480957,
+              "target_margin": 0.431540846824646,
+              "identity_agreement": 1.0,
+              "mouth_activity": 6.553842703349282,
+              "av_sync": 0.3456788675544409,
+              "av_sync_pairs": 12,
+              "av_lag_frames": -1,
+              "decision": "ACCEPTED"
+            }
+          ]
+        },
+        "role_margin_005": {
+          "accepted": true,
+          "decision": "SHOT_ROLE_AND_AUDIOVISUAL_SYNC",
+          "hits": [
+            {
+              "frame": 4,
+              "correct": true
+            },
+            {
+              "frame": 9,
+              "correct": true
+            }
+          ],
+          "track_evidence": [
+            {
+              "track": 0,
+              "shot": 0,
+              "frames": 13,
+              "expected_role": "Ross",
+              "nearest_role": "Ross",
+              "target_cosine": 0.6855320930480957,
+              "target_margin": 0.431540846824646,
+              "identity_agreement": 1.0,
+              "mouth_activity": 6.553842703349282,
+              "av_sync": 0.3456788675544409,
+              "av_sync_pairs": 12,
+              "av_lag_frames": -1,
+              "decision": "ACCEPTED"
+            }
+          ]
+        },
+        "finite_sync_010": {
+          "accepted": true,
+          "decision": "SHOT_ROLE_AND_AUDIOVISUAL_SYNC",
+          "hits": [
+            {
+              "frame": 4,
+              "correct": true
+            },
+            {
+              "frame": 9,
+              "correct": true
+            }
+          ],
+          "track_evidence": [
+            {
+              "track": 0,
+              "shot": 0,
+              "frames": 13,
+              "expected_role": "Ross",
+              "nearest_role": "Ross",
+              "target_cosine": 0.6855320930480957,
+              "target_margin": 0.431540846824646,
+              "identity_agreement": 1.0,
+              "mouth_activity": 6.553842703349282,
+              "av_sync": 0.3456788675544409,
+              "av_sync_pairs": 12,
+              "av_lag_frames": -1,
+              "decision": "ACCEPTED"
+            }
+          ]
+        }
+      }
+    },
+    "validation_Chandler_short": {
+      "frame_counts": [
+        11,
+        11,
+        11,
+        11,
+        0,
+        2
+      ],
+      "policies": {
+        "v2": {
+          "accepted": false,
+          "decision": "NO_VERIFIED_SPEAKER_SHOT",
+          "hits": [],
+          "track_evidence": [
+            {
+              "track": 0,
+              "shot": 0,
+              "frames": 11,
+              "expected_role": "Chandler",
+              "nearest_role": "Chandler",
+              "target_cosine": 0.5158439874649048,
+              "target_margin": 0.12159854173660278,
+              "identity_agreement": 0.5714285714285714,
+              "mouth_activity": 3.0860722829801777,
+              "av_sync": 0.28626846443183573,
+              "av_sync_pairs": 10,
+              "av_lag_frames": -1,
+              "decision": "ROLE_NOT_VERIFIED"
+            },
+            {
+              "track": 1,
+              "shot": 0,
+              "frames": 4,
+              "expected_role": "Chandler",
+              "nearest_role": "Joey",
+              "target_cosine": 0.1446111500263214,
+              "target_margin": -0.17589613795280457,
+              "identity_agreement": 0.0,
+              "mouth_activity": 3.049199703804966,
+              "av_sync": null,
+              "av_sync_pairs": 0,
+              "av_lag_frames": null,
+              "decision": "ROLE_NOT_VERIFIED"
+            }
+          ]
+        },
+        "role_margin_005": {
+          "accepted": false,
+          "decision": "NO_VERIFIED_SPEAKER_SHOT",
+          "hits": [],
+          "track_evidence": [
+            {
+              "track": 0,
+              "shot": 0,
+              "frames": 11,
+              "expected_role": "Chandler",
+              "nearest_role": "Chandler",
+              "target_cosine": 0.5158439874649048,
+              "target_margin": 0.12159854173660278,
+              "identity_agreement": 0.5714285714285714,
+              "mouth_activity": 3.0860722829801777,
+              "av_sync": 0.28626846443183573,
+              "av_sync_pairs": 10,
+              "av_lag_frames": -1,
+              "decision": "ROLE_NOT_VERIFIED"
+            },
+            {
+              "track": 1,
+              "shot": 0,
+              "frames": 4,
+              "expected_role": "Chandler",
+              "nearest_role": "Joey",
+              "target_cosine": 0.1446111500263214,
+              "target_margin": -0.17589613795280457,
+              "identity_agreement": 0.0,
+              "mouth_activity": 3.049199703804966,
+              "av_sync": null,
+              "av_sync_pairs": 0,
+              "av_lag_frames": null,
+              "decision": "ROLE_NOT_VERIFIED"
+            }
+          ]
+        },
+        "finite_sync_010": {
+          "accepted": false,
+          "decision": "NO_VERIFIED_SPEAKER_SHOT",
+          "hits": [],
+          "track_evidence": [
+            {
+              "track": 0,
+              "shot": 0,
+              "frames": 11,
+              "expected_role": "Chandler",
+              "nearest_role": "Chandler",
+              "target_cosine": 0.5158439874649048,
+              "target_margin": 0.12159854173660278,
+              "identity_agreement": 0.5714285714285714,
+              "mouth_activity": 3.0860722829801777,
+              "av_sync": 0.28626846443183573,
+              "av_sync_pairs": 10,
+              "av_lag_frames": -1,
+              "decision": "ROLE_NOT_VERIFIED"
+            },
+            {
+              "track": 1,
+              "shot": 0,
+              "frames": 4,
+              "expected_role": "Chandler",
+              "nearest_role": "Joey",
+              "target_cosine": 0.1446111500263214,
+              "target_margin": -0.17589613795280457,
+              "identity_agreement": 0.0,
+              "mouth_activity": 3.049199703804966,
+              "av_sync": null,
+              "av_sync_pairs": 0,
+              "av_lag_frames": null,
+              "decision": "ROLE_NOT_VERIFIED"
+            }
+          ]
+        }
+      }
+    },
+    "validation_Chandler_regular": {
+      "frame_counts": [
+        29,
+        29,
+        29,
+        29,
+        1,
+        4
+      ],
+      "policies": {
+        "v2": {
+          "accepted": true,
+          "decision": "SHOT_ROLE_AND_AUDIOVISUAL_SYNC",
+          "hits": [
+            {
+              "frame": 14,
+              "correct": true
+            },
+            {
+              "frame": 22,
+              "correct": true
+            }
+          ],
+          "track_evidence": [
+            {
+              "track": 0,
+              "shot": 0,
+              "frames": 13,
+              "expected_role": "Chandler",
+              "nearest_role": "Monica",
+              "target_cosine": 0.05406349152326584,
+              "target_margin": -0.22461700439453125,
+              "identity_agreement": 0.0,
+              "mouth_activity": 6.0585747038049655,
+              "av_sync": 0.6443460658567779,
+              "av_sync_pairs": 12,
+              "av_lag_frames": 0,
+              "decision": "ROLE_NOT_VERIFIED"
+            },
+            {
+              "track": 1,
+              "shot": 1,
+              "frames": 16,
+              "expected_role": "Chandler",
+              "nearest_role": "Chandler",
+              "target_cosine": 0.6264803409576416,
+              "target_margin": 0.26336055994033813,
+              "identity_agreement": 1.0,
+              "mouth_activity": 4.171694007746639,
+              "av_sync": 0.4350399984320129,
+              "av_sync_pairs": 15,
+              "av_lag_frames": 0,
+              "decision": "ACCEPTED"
+            },
+            {
+              "track": 2,
+              "shot": 1,
+              "frames": 16,
+              "expected_role": "Chandler",
+              "nearest_role": "Monica",
+              "target_cosine": 0.12389010190963745,
+              "target_margin": -0.4357393980026245,
+              "identity_agreement": 0.0,
+              "mouth_activity": 2.8875615174299374,
+              "av_sync": 0.3282592148928775,
+              "av_sync_pairs": 15,
+              "av_lag_frames": 0,
+              "decision": "ROLE_NOT_VERIFIED"
+            },
+            {
+              "track": 3,
+              "shot": 1,
+              "frames": 16,
+              "expected_role": "Chandler",
+              "nearest_role": "Phoebe",
+              "target_cosine": 0.249737948179245,
+              "target_margin": -0.07598000764846802,
+              "identity_agreement": 0.0,
+              "mouth_activity": 1.8378998632946,
+              "av_sync": -0.6392893441359752,
+              "av_sync_pairs": 15,
+              "av_lag_frames": -1,
+              "decision": "ROLE_NOT_VERIFIED"
+            }
+          ]
+        },
+        "role_margin_005": {
+          "accepted": true,
+          "decision": "SHOT_ROLE_AND_AUDIOVISUAL_SYNC",
+          "hits": [
+            {
+              "frame": 14,
+              "correct": true
+            },
+            {
+              "frame": 22,
+              "correct": true
+            }
+          ],
+          "track_evidence": [
+            {
+              "track": 0,
+              "shot": 0,
+              "frames": 13,
+              "expected_role": "Chandler",
+              "nearest_role": "Monica",
+              "target_cosine": 0.05406349152326584,
+              "target_margin": -0.22461700439453125,
+              "identity_agreement": 0.0,
+              "mouth_activity": 6.0585747038049655,
+              "av_sync": 0.6443460658567779,
+              "av_sync_pairs": 12,
+              "av_lag_frames": 0,
+              "decision": "ROLE_NOT_VERIFIED"
+            },
+            {
+              "track": 1,
+              "shot": 1,
+              "frames": 16,
+              "expected_role": "Chandler",
+              "nearest_role": "Chandler",
+              "target_cosine": 0.6264803409576416,
+              "target_margin": 0.26336055994033813,
+              "identity_agreement": 1.0,
+              "mouth_activity": 4.171694007746639,
+              "av_sync": 0.4350399984320129,
+              "av_sync_pairs": 15,
+              "av_lag_frames": 0,
+              "decision": "ACCEPTED"
+            },
+            {
+              "track": 2,
+              "shot": 1,
+              "frames": 16,
+              "expected_role": "Chandler",
+              "nearest_role": "Monica",
+              "target_cosine": 0.12389010190963745,
+              "target_margin": -0.4357393980026245,
+              "identity_agreement": 0.0,
+              "mouth_activity": 2.8875615174299374,
+              "av_sync": 0.3282592148928775,
+              "av_sync_pairs": 15,
+              "av_lag_frames": 0,
+              "decision": "ROLE_NOT_VERIFIED"
+            },
+            {
+              "track": 3,
+              "shot": 1,
+              "frames": 16,
+              "expected_role": "Chandler",
+              "nearest_role": "Phoebe",
+              "target_cosine": 0.249737948179245,
+              "target_margin": -0.07598000764846802,
+              "identity_agreement": 0.0,
+              "mouth_activity": 1.8378998632946,
+              "av_sync": -0.6392893441359752,
+              "av_sync_pairs": 15,
+              "av_lag_frames": -1,
+              "decision": "ROLE_NOT_VERIFIED"
+            }
+          ]
+        },
+        "finite_sync_010": {
+          "accepted": true,
+          "decision": "SHOT_ROLE_AND_AUDIOVISUAL_SYNC",
+          "hits": [
+            {
+              "frame": 14,
+              "correct": true
+            },
+            {
+              "frame": 22,
+              "correct": true
+            }
+          ],
+          "track_evidence": [
+            {
+              "track": 0,
+              "shot": 0,
+              "frames": 13,
+              "expected_role": "Chandler",
+              "nearest_role": "Monica",
+              "target_cosine": 0.05406349152326584,
+              "target_margin": -0.22461700439453125,
+              "identity_agreement": 0.0,
+              "mouth_activity": 6.0585747038049655,
+              "av_sync": 0.6443460658567779,
+              "av_sync_pairs": 12,
+              "av_lag_frames": 0,
+              "decision": "ROLE_NOT_VERIFIED"
+            },
+            {
+              "track": 1,
+              "shot": 1,
+              "frames": 16,
+              "expected_role": "Chandler",
+              "nearest_role": "Chandler",
+              "target_cosine": 0.6264803409576416,
+              "target_margin": 0.26336055994033813,
+              "identity_agreement": 1.0,
+              "mouth_activity": 4.171694007746639,
+              "av_sync": 0.4350399984320129,
+              "av_sync_pairs": 15,
+              "av_lag_frames": 0,
+              "decision": "ACCEPTED"
+            },
+            {
+              "track": 2,
+              "shot": 1,
+              "frames": 16,
+              "expected_role": "Chandler",
+              "nearest_role": "Monica",
+              "target_cosine": 0.12389010190963745,
+              "target_margin": -0.4357393980026245,
+              "identity_agreement": 0.0,
+              "mouth_activity": 2.8875615174299374,
+              "av_sync": 0.3282592148928775,
+              "av_sync_pairs": 15,
+              "av_lag_frames": 0,
+              "decision": "ROLE_NOT_VERIFIED"
+            },
+            {
+              "track": 3,
+              "shot": 1,
+              "frames": 16,
+              "expected_role": "Chandler",
+              "nearest_role": "Phoebe",
+              "target_cosine": 0.249737948179245,
+              "target_margin": -0.07598000764846802,
+              "identity_agreement": 0.0,
+              "mouth_activity": 1.8378998632946,
+              "av_sync": -0.6392893441359752,
+              "av_sync_pairs": 15,
+              "av_lag_frames": -1,
+              "decision": "ROLE_NOT_VERIFIED"
+            }
+          ]
+        }
+      }
+    },
+    "validation_Joey_short": {
+      "frame_counts": [
+        11,
+        11,
+        11,
+        11,
+        0,
+        1
+      ],
+      "policies": {
+        "v2": {
+          "accepted": false,
+          "decision": "NO_VERIFIED_SPEAKER_SHOT",
+          "hits": [],
+          "track_evidence": [
+            {
+              "track": 0,
+              "shot": 0,
+              "frames": 11,
+              "expected_role": "Joey",
+              "nearest_role": "Joey",
+              "target_cosine": 0.7382388114929199,
+              "target_margin": 0.3478809595108032,
+              "identity_agreement": 1.0,
+              "mouth_activity": 2.5088174982911826,
+              "av_sync": -0.05801724581868943,
+              "av_sync_pairs": 10,
+              "av_lag_frames": 0,
+              "decision": "INSUFFICIENT_AUDIOVISUAL_SYNC"
+            }
+          ]
+        },
+        "role_margin_005": {
+          "accepted": false,
+          "decision": "NO_VERIFIED_SPEAKER_SHOT",
+          "hits": [],
+          "track_evidence": [
+            {
+              "track": 0,
+              "shot": 0,
+              "frames": 11,
+              "expected_role": "Joey",
+              "nearest_role": "Joey",
+              "target_cosine": 0.7382388114929199,
+              "target_margin": 0.3478809595108032,
+              "identity_agreement": 1.0,
+              "mouth_activity": 2.5088174982911826,
+              "av_sync": -0.05801724581868943,
+              "av_sync_pairs": 10,
+              "av_lag_frames": 0,
+              "decision": "INSUFFICIENT_AUDIOVISUAL_SYNC"
+            }
+          ]
+        },
+        "finite_sync_010": {
+          "accepted": false,
+          "decision": "NO_VERIFIED_SPEAKER_SHOT",
+          "hits": [],
+          "track_evidence": [
+            {
+              "track": 0,
+              "shot": 0,
+              "frames": 11,
+              "expected_role": "Joey",
+              "nearest_role": "Joey",
+              "target_cosine": 0.7382388114929199,
+              "target_margin": 0.3478809595108032,
+              "identity_agreement": 1.0,
+              "mouth_activity": 2.5088174982911826,
+              "av_sync": -0.05801724581868943,
+              "av_sync_pairs": 10,
+              "av_lag_frames": 0,
+              "decision": "INSUFFICIENT_AUDIOVISUAL_SYNC"
+            }
+          ]
+        }
+      }
+    },
+    "validation_Joey_regular": {
+      "frame_counts": [
+        24,
+        24,
+        24,
+        24,
+        0,
+        7
+      ],
+      "policies": {
+        "v2": {
+          "accepted": true,
+          "decision": "SHOT_ROLE_AND_AUDIOVISUAL_SYNC",
+          "hits": [
+            {
+              "frame": 5,
+              "correct": true
+            },
+            {
+              "frame": 12,
+              "correct": true
+            }
+          ],
+          "track_evidence": [
+            {
+              "track": 0,
+              "shot": 0,
+              "frames": 24,
+              "expected_role": "Joey",
+              "nearest_role": "Phoebe",
+              "target_cosine": 0.16209548711776733,
+              "target_margin": -0.29525983333587646,
+              "identity_agreement": 0.0,
+              "mouth_activity": 4.780399491812536,
+              "av_sync": -0.08058241280142713,
+              "av_sync_pairs": 23,
+              "av_lag_frames": -1,
+              "decision": "ROLE_NOT_VERIFIED"
+            },
+            {
+              "track": 1,
+              "shot": 0,
+              "frames": 17,
+              "expected_role": "Joey",
+              "nearest_role": "Joey",
+              "target_cosine": 0.5163447856903076,
+              "target_margin": 0.2536812126636505,
+              "identity_agreement": 0.8571428571428571,
+              "mouth_activity": 3.3184402768284342,
+              "av_sync": 0.20482878442580899,
+              "av_sync_pairs": 16,
+              "av_lag_frames": -1,
+              "decision": "ACCEPTED"
+            },
+            {
+              "track": 2,
+              "shot": 0,
+              "frames": 11,
+              "expected_role": "Joey",
+              "nearest_role": "Rachel",
+              "target_cosine": 0.1530090570449829,
+              "target_margin": -0.21831893920898438,
+              "identity_agreement": 0.0,
+              "mouth_activity": 3.920122180451127,
+              "av_sync": -0.09864738265815651,
+              "av_sync_pairs": 10,
+              "av_lag_frames": -1,
+              "decision": "ROLE_NOT_VERIFIED"
+            },
+            {
+              "track": 3,
+              "shot": 0,
+              "frames": 20,
+              "expected_role": "Joey",
+              "nearest_role": "Monica",
+              "target_cosine": 0.23115485906600952,
+              "target_margin": -0.2045879065990448,
+              "identity_agreement": 0.0,
+              "mouth_activity": 4.143955532771323,
+              "av_sync": -0.20573510721661606,
+              "av_sync_pairs": 18,
+              "av_lag_frames": 0,
+              "decision": "ROLE_NOT_VERIFIED"
+            },
+            {
+              "track": 4,
+              "shot": 0,
+              "frames": 12,
+              "expected_role": "Joey",
+              "nearest_role": "Ross",
+              "target_cosine": 0.25047042965888977,
+              "target_margin": -0.004164844751358032,
+              "identity_agreement": 0.0,
+              "mouth_activity": 1.7963400236127505,
+              "av_sync": 0.47291157771081443,
+              "av_sync_pairs": 11,
+              "av_lag_frames": 1,
+              "decision": "ROLE_NOT_VERIFIED"
+            },
+            {
+              "track": 5,
+              "shot": 0,
+              "frames": 9,
+              "expected_role": "Joey",
+              "nearest_role": "Ross",
+              "target_cosine": 0.2270556539297104,
+              "target_margin": -0.05087783932685852,
+              "identity_agreement": 0.0,
+              "mouth_activity": 0.031710312713602085,
+              "av_sync": 0.5697853606184582,
+              "av_sync_pairs": 7,
+              "av_lag_frames": 1,
+              "decision": "ROLE_NOT_VERIFIED"
+            },
+            {
+              "track": 6,
+              "shot": 0,
+              "frames": 9,
+              "expected_role": "Joey",
+              "nearest_role": "Ross",
+              "target_cosine": 0.20580792427062988,
+              "target_margin": -0.11659294366836548,
+              "identity_agreement": 0.0,
+              "mouth_activity": 3.090966763499658,
+              "av_sync": 0.21222612291950946,
+              "av_sync_pairs": 7,
+              "av_lag_frames": 1,
+              "decision": "ROLE_NOT_VERIFIED"
+            }
+          ]
+        },
+        "role_margin_005": {
+          "accepted": true,
+          "decision": "SHOT_ROLE_AND_AUDIOVISUAL_SYNC",
+          "hits": [
+            {
+              "frame": 5,
+              "correct": true
+            },
+            {
+              "frame": 12,
+              "correct": true
+            }
+          ],
+          "track_evidence": [
+            {
+              "track": 0,
+              "shot": 0,
+              "frames": 24,
+              "expected_role": "Joey",
+              "nearest_role": "Phoebe",
+              "target_cosine": 0.16209548711776733,
+              "target_margin": -0.29525983333587646,
+              "identity_agreement": 0.0,
+              "mouth_activity": 4.780399491812536,
+              "av_sync": -0.08058241280142713,
+              "av_sync_pairs": 23,
+              "av_lag_frames": -1,
+              "decision": "ROLE_NOT_VERIFIED"
+            },
+            {
+              "track": 1,
+              "shot": 0,
+              "frames": 17,
+              "expected_role": "Joey",
+              "nearest_role": "Joey",
+              "target_cosine": 0.5163447856903076,
+              "target_margin": 0.2536812126636505,
+              "identity_agreement": 0.8571428571428571,
+              "mouth_activity": 3.3184402768284342,
+              "av_sync": 0.20482878442580899,
+              "av_sync_pairs": 16,
+              "av_lag_frames": -1,
+              "decision": "ACCEPTED"
+            },
+            {
+              "track": 2,
+              "shot": 0,
+              "frames": 11,
+              "expected_role": "Joey",
+              "nearest_role": "Rachel",
+              "target_cosine": 0.1530090570449829,
+              "target_margin": -0.21831893920898438,
+              "identity_agreement": 0.0,
+              "mouth_activity": 3.920122180451127,
+              "av_sync": -0.09864738265815651,
+              "av_sync_pairs": 10,
+              "av_lag_frames": -1,
+              "decision": "ROLE_NOT_VERIFIED"
+            },
+            {
+              "track": 3,
+              "shot": 0,
+              "frames": 20,
+              "expected_role": "Joey",
+              "nearest_role": "Monica",
+              "target_cosine": 0.23115485906600952,
+              "target_margin": -0.2045879065990448,
+              "identity_agreement": 0.0,
+              "mouth_activity": 4.143955532771323,
+              "av_sync": -0.20573510721661606,
+              "av_sync_pairs": 18,
+              "av_lag_frames": 0,
+              "decision": "ROLE_NOT_VERIFIED"
+            },
+            {
+              "track": 4,
+              "shot": 0,
+              "frames": 12,
+              "expected_role": "Joey",
+              "nearest_role": "Ross",
+              "target_cosine": 0.25047042965888977,
+              "target_margin": -0.004164844751358032,
+              "identity_agreement": 0.0,
+              "mouth_activity": 1.7963400236127505,
+              "av_sync": 0.47291157771081443,
+              "av_sync_pairs": 11,
+              "av_lag_frames": 1,
+              "decision": "ROLE_NOT_VERIFIED"
+            },
+            {
+              "track": 5,
+              "shot": 0,
+              "frames": 9,
+              "expected_role": "Joey",
+              "nearest_role": "Ross",
+              "target_cosine": 0.2270556539297104,
+              "target_margin": -0.05087783932685852,
+              "identity_agreement": 0.0,
+              "mouth_activity": 0.031710312713602085,
+              "av_sync": 0.5697853606184582,
+              "av_sync_pairs": 7,
+              "av_lag_frames": 1,
+              "decision": "ROLE_NOT_VERIFIED"
+            },
+            {
+              "track": 6,
+              "shot": 0,
+              "frames": 9,
+              "expected_role": "Joey",
+              "nearest_role": "Ross",
+              "target_cosine": 0.20580792427062988,
+              "target_margin": -0.11659294366836548,
+              "identity_agreement": 0.0,
+              "mouth_activity": 3.090966763499658,
+              "av_sync": 0.21222612291950946,
+              "av_sync_pairs": 7,
+              "av_lag_frames": 1,
+              "decision": "ROLE_NOT_VERIFIED"
+            }
+          ]
+        },
+        "finite_sync_010": {
+          "accepted": true,
+          "decision": "SHOT_ROLE_AND_AUDIOVISUAL_SYNC",
+          "hits": [
+            {
+              "frame": 5,
+              "correct": true
+            },
+            {
+              "frame": 12,
+              "correct": true
+            }
+          ],
+          "track_evidence": [
+            {
+              "track": 0,
+              "shot": 0,
+              "frames": 24,
+              "expected_role": "Joey",
+              "nearest_role": "Phoebe",
+              "target_cosine": 0.16209548711776733,
+              "target_margin": -0.29525983333587646,
+              "identity_agreement": 0.0,
+              "mouth_activity": 4.780399491812536,
+              "av_sync": -0.08058241280142713,
+              "av_sync_pairs": 23,
+              "av_lag_frames": -1,
+              "decision": "ROLE_NOT_VERIFIED"
+            },
+            {
+              "track": 1,
+              "shot": 0,
+              "frames": 17,
+              "expected_role": "Joey",
+              "nearest_role": "Joey",
+              "target_cosine": 0.5163447856903076,
+              "target_margin": 0.2536812126636505,
+              "identity_agreement": 0.8571428571428571,
+              "mouth_activity": 3.3184402768284342,
+              "av_sync": 0.20482878442580899,
+              "av_sync_pairs": 16,
+              "av_lag_frames": -1,
+              "decision": "ACCEPTED"
+            },
+            {
+              "track": 2,
+              "shot": 0,
+              "frames": 11,
+              "expected_role": "Joey",
+              "nearest_role": "Rachel",
+              "target_cosine": 0.1530090570449829,
+              "target_margin": -0.21831893920898438,
+              "identity_agreement": 0.0,
+              "mouth_activity": 3.920122180451127,
+              "av_sync": -0.09864738265815651,
+              "av_sync_pairs": 10,
+              "av_lag_frames": -1,
+              "decision": "ROLE_NOT_VERIFIED"
+            },
+            {
+              "track": 3,
+              "shot": 0,
+              "frames": 20,
+              "expected_role": "Joey",
+              "nearest_role": "Monica",
+              "target_cosine": 0.23115485906600952,
+              "target_margin": -0.2045879065990448,
+              "identity_agreement": 0.0,
+              "mouth_activity": 4.143955532771323,
+              "av_sync": -0.20573510721661606,
+              "av_sync_pairs": 18,
+              "av_lag_frames": 0,
+              "decision": "ROLE_NOT_VERIFIED"
+            },
+            {
+              "track": 4,
+              "shot": 0,
+              "frames": 12,
+              "expected_role": "Joey",
+              "nearest_role": "Ross",
+              "target_cosine": 0.25047042965888977,
+              "target_margin": -0.004164844751358032,
+              "identity_agreement": 0.0,
+              "mouth_activity": 1.7963400236127505,
+              "av_sync": 0.47291157771081443,
+              "av_sync_pairs": 11,
+              "av_lag_frames": 1,
+              "decision": "ROLE_NOT_VERIFIED"
+            },
+            {
+              "track": 5,
+              "shot": 0,
+              "frames": 9,
+              "expected_role": "Joey",
+              "nearest_role": "Ross",
+              "target_cosine": 0.2270556539297104,
+              "target_margin": -0.05087783932685852,
+              "identity_agreement": 0.0,
+              "mouth_activity": 0.031710312713602085,
+              "av_sync": 0.5697853606184582,
+              "av_sync_pairs": 7,
+              "av_lag_frames": 1,
+              "decision": "ROLE_NOT_VERIFIED"
+            },
+            {
+              "track": 6,
+              "shot": 0,
+              "frames": 9,
+              "expected_role": "Joey",
+              "nearest_role": "Ross",
+              "target_cosine": 0.20580792427062988,
+              "target_margin": -0.11659294366836548,
+              "identity_agreement": 0.0,
+              "mouth_activity": 3.090966763499658,
+              "av_sync": 0.21222612291950946,
+              "av_sync_pairs": 7,
+              "av_lag_frames": 1,
+              "decision": "ROLE_NOT_VERIFIED"
+            }
+          ]
+        }
+      }
+    },
+    "validation_Monica_short": {
+      "frame_counts": [
+        9,
+        9,
+        9,
+        9,
+        0,
+        1
+      ],
+      "policies": {
+        "v2": {
+          "accepted": false,
+          "decision": "NO_VERIFIED_SPEAKER_SHOT",
+          "hits": [],
+          "track_evidence": [
+            {
+              "track": 0,
+              "shot": 0,
+              "frames": 7,
+              "expected_role": "Monica",
+              "nearest_role": "Monica",
+              "target_cosine": 0.34936752915382385,
+              "target_margin": 0.11001132428646088,
+              "identity_agreement": 0.2857142857142857,
+              "mouth_activity": 10.100832194121669,
+              "av_sync": 0.09994608101889049,
+              "av_sync_pairs": 5,
+              "av_lag_frames": -1,
+              "decision": "ROLE_NOT_VERIFIED"
+            }
+          ]
+        },
+        "role_margin_005": {
+          "accepted": false,
+          "decision": "NO_VERIFIED_SPEAKER_SHOT",
+          "hits": [],
+          "track_evidence": [
+            {
+              "track": 0,
+              "shot": 0,
+              "frames": 7,
+              "expected_role": "Monica",
+              "nearest_role": "Monica",
+              "target_cosine": 0.34936752915382385,
+              "target_margin": 0.11001132428646088,
+              "identity_agreement": 0.2857142857142857,
+              "mouth_activity": 10.100832194121669,
+              "av_sync": 0.09994608101889049,
+              "av_sync_pairs": 5,
+              "av_lag_frames": -1,
+              "decision": "ROLE_NOT_VERIFIED"
+            }
+          ]
+        },
+        "finite_sync_010": {
+          "accepted": false,
+          "decision": "NO_VERIFIED_SPEAKER_SHOT",
+          "hits": [],
+          "track_evidence": [
+            {
+              "track": 0,
+              "shot": 0,
+              "frames": 7,
+              "expected_role": "Monica",
+              "nearest_role": "Monica",
+              "target_cosine": 0.34936752915382385,
+              "target_margin": 0.11001132428646088,
+              "identity_agreement": 0.2857142857142857,
+              "mouth_activity": 10.100832194121669,
+              "av_sync": 0.09994608101889049,
+              "av_sync_pairs": 5,
+              "av_lag_frames": -1,
+              "decision": "ROLE_NOT_VERIFIED"
+            }
+          ]
+        }
+      }
+    },
+    "validation_Monica_regular": {
+      "frame_counts": [
+        18,
+        18,
+        18,
+        18,
+        0,
+        2
+      ],
+      "policies": {
+        "v2": {
+          "accepted": false,
+          "decision": "NO_VERIFIED_SPEAKER_SHOT",
+          "hits": [],
+          "track_evidence": [
+            {
+              "track": 0,
+              "shot": 0,
+              "frames": 18,
+              "expected_role": "Monica",
+              "nearest_role": "Monica",
+              "target_cosine": 0.5770993828773499,
+              "target_margin": 0.30671966075897217,
+              "identity_agreement": 1.0,
+              "mouth_activity": 5.145465602508946,
+              "av_sync": 0.11595366638860119,
+              "av_sync_pairs": 17,
+              "av_lag_frames": -1,
+              "decision": "INSUFFICIENT_AUDIOVISUAL_SYNC"
+            },
+            {
+              "track": 1,
+              "shot": 0,
+              "frames": 18,
+              "expected_role": "Monica",
+              "nearest_role": "Chandler",
+              "target_cosine": 0.1698414385318756,
+              "target_margin": -0.4699018895626068,
+              "identity_agreement": 0.0,
+              "mouth_activity": 2.0459993566804715,
+              "av_sync": 0.40662033227865424,
+              "av_sync_pairs": 17,
+              "av_lag_frames": -1,
+              "decision": "ROLE_NOT_VERIFIED"
+            }
+          ]
+        },
+        "role_margin_005": {
+          "accepted": false,
+          "decision": "NO_VERIFIED_SPEAKER_SHOT",
+          "hits": [],
+          "track_evidence": [
+            {
+              "track": 0,
+              "shot": 0,
+              "frames": 18,
+              "expected_role": "Monica",
+              "nearest_role": "Monica",
+              "target_cosine": 0.5770993828773499,
+              "target_margin": 0.30671966075897217,
+              "identity_agreement": 1.0,
+              "mouth_activity": 5.145465602508946,
+              "av_sync": 0.11595366638860119,
+              "av_sync_pairs": 17,
+              "av_lag_frames": -1,
+              "decision": "INSUFFICIENT_AUDIOVISUAL_SYNC"
+            },
+            {
+              "track": 1,
+              "shot": 0,
+              "frames": 18,
+              "expected_role": "Monica",
+              "nearest_role": "Chandler",
+              "target_cosine": 0.1698414385318756,
+              "target_margin": -0.4699018895626068,
+              "identity_agreement": 0.0,
+              "mouth_activity": 2.0459993566804715,
+              "av_sync": 0.40662033227865424,
+              "av_sync_pairs": 17,
+              "av_lag_frames": -1,
+              "decision": "ROLE_NOT_VERIFIED"
+            }
+          ]
+        },
+        "finite_sync_010": {
+          "accepted": true,
+          "decision": "SHOT_ROLE_AND_AUDIOVISUAL_SYNC",
+          "hits": [
+            {
+              "frame": 3,
+              "correct": true
+            },
+            {
+              "frame": 8,
+              "correct": true
+            },
+            {
+              "frame": 14,
+              "correct": true
+            }
+          ],
+          "track_evidence": [
+            {
+              "track": 0,
+              "shot": 0,
+              "frames": 18,
+              "expected_role": "Monica",
+              "nearest_role": "Monica",
+              "target_cosine": 0.5770993828773499,
+              "target_margin": 0.30671966075897217,
+              "identity_agreement": 1.0,
+              "mouth_activity": 5.145465602508946,
+              "av_sync": 0.11595366638860119,
+              "av_sync_pairs": 17,
+              "av_lag_frames": -1,
+              "decision": "ACCEPTED"
+            },
+            {
+              "track": 1,
+              "shot": 0,
+              "frames": 18,
+              "expected_role": "Monica",
+              "nearest_role": "Chandler",
+              "target_cosine": 0.1698414385318756,
+              "target_margin": -0.4699018895626068,
+              "identity_agreement": 0.0,
+              "mouth_activity": 2.0459993566804715,
+              "av_sync": 0.40662033227865424,
+              "av_sync_pairs": 17,
+              "av_lag_frames": -1,
+              "decision": "ROLE_NOT_VERIFIED"
+            }
+          ]
+        }
+      }
+    },
+    "validation_Phoebe_short": {
+      "frame_counts": [
+        12,
+        12,
+        12,
+        12,
+        1,
+        6
+      ],
+      "policies": {
+        "v2": {
+          "accepted": false,
+          "decision": "NO_VERIFIED_SPEAKER_SHOT",
+          "hits": [],
+          "track_evidence": [
+            {
+              "track": 0,
+              "shot": 0,
+              "frames": 7,
+              "expected_role": "Phoebe",
+              "nearest_role": "Ross",
+              "target_cosine": 0.2084597945213318,
+              "target_margin": -0.4491890072822571,
+              "identity_agreement": 0.0,
+              "mouth_activity": 3.6203292321713376,
+              "av_sync": 0.7723519918558084,
+              "av_sync_pairs": 6,
+              "av_lag_frames": 0,
+              "decision": "ROLE_NOT_VERIFIED"
+            },
+            {
+              "track": 1,
+              "shot": 0,
+              "frames": 7,
+              "expected_role": "Phoebe",
+              "nearest_role": "Rachel",
+              "target_cosine": 0.2471296787261963,
+              "target_margin": -0.387726366519928,
+              "identity_agreement": 0.0,
+              "mouth_activity": 1.3228867623604463,
+              "av_sync": 0.21244323709375865,
+              "av_sync_pairs": 5,
+              "av_lag_frames": 1,
+              "decision": "ROLE_NOT_VERIFIED"
+            },
+            {
+              "track": 2,
+              "shot": 0,
+              "frames": 7,
+              "expected_role": "Phoebe",
+              "nearest_role": "Phoebe",
+              "target_cosine": 0.5049273371696472,
+              "target_margin": 0.2855909764766693,
+              "identity_agreement": 1.0,
+              "mouth_activity": 9.380827067669173,
+              "av_sync": -0.11974553066239135,
+              "av_sync_pairs": 6,
+              "av_lag_frames": -1,
+              "decision": "INSUFFICIENT_AUDIOVISUAL_SYNC"
+            },
+            {
+              "track": 3,
+              "shot": 1,
+              "frames": 5,
+              "expected_role": "Phoebe",
+              "nearest_role": "Ross",
+              "target_cosine": 0.1446780562400818,
+              "target_margin": -0.38054436445236206,
+              "identity_agreement": 0.0,
+              "mouth_activity": 0.7428507347915239,
+              "av_sync": 0.916066497082624,
+              "av_sync_pairs": 4,
+              "av_lag_frames": 0,
+              "decision": "ROLE_NOT_VERIFIED"
+            },
+            {
+              "track": 4,
+              "shot": 1,
+              "frames": 5,
+              "expected_role": "Phoebe",
+              "nearest_role": "Rachel",
+              "target_cosine": 0.19072404503822327,
+              "target_margin": -0.0986756980419159,
+              "identity_agreement": 0.0,
+              "mouth_activity": 3.47596975393028,
+              "av_sync": 0.8558964717870838,
+              "av_sync_pairs": 4,
+              "av_lag_frames": -1,
+              "decision": "ROLE_NOT_VERIFIED"
+            },
+            {
+              "track": 5,
+              "shot": 1,
+              "frames": 5,
+              "expected_role": "Phoebe",
+              "nearest_role": "Phoebe",
+              "target_cosine": 0.378915935754776,
+              "target_margin": 0.15787650644779205,
+              "identity_agreement": 0.2,
+              "mouth_activity": 3.6413704716336297,
+              "av_sync": 0.9695518786377938,
+              "av_sync_pairs": 4,
+              "av_lag_frames": 0,
+              "decision": "ROLE_NOT_VERIFIED"
+            }
+          ]
+        },
+        "role_margin_005": {
+          "accepted": false,
+          "decision": "NO_VERIFIED_SPEAKER_SHOT",
+          "hits": [],
+          "track_evidence": [
+            {
+              "track": 0,
+              "shot": 0,
+              "frames": 7,
+              "expected_role": "Phoebe",
+              "nearest_role": "Ross",
+              "target_cosine": 0.2084597945213318,
+              "target_margin": -0.4491890072822571,
+              "identity_agreement": 0.0,
+              "mouth_activity": 3.6203292321713376,
+              "av_sync": 0.7723519918558084,
+              "av_sync_pairs": 6,
+              "av_lag_frames": 0,
+              "decision": "ROLE_NOT_VERIFIED"
+            },
+            {
+              "track": 1,
+              "shot": 0,
+              "frames": 7,
+              "expected_role": "Phoebe",
+              "nearest_role": "Rachel",
+              "target_cosine": 0.2471296787261963,
+              "target_margin": -0.387726366519928,
+              "identity_agreement": 0.0,
+              "mouth_activity": 1.3228867623604463,
+              "av_sync": 0.21244323709375865,
+              "av_sync_pairs": 5,
+              "av_lag_frames": 1,
+              "decision": "ROLE_NOT_VERIFIED"
+            },
+            {
+              "track": 2,
+              "shot": 0,
+              "frames": 7,
+              "expected_role": "Phoebe",
+              "nearest_role": "Phoebe",
+              "target_cosine": 0.5049273371696472,
+              "target_margin": 0.2855909764766693,
+              "identity_agreement": 1.0,
+              "mouth_activity": 9.380827067669173,
+              "av_sync": -0.11974553066239135,
+              "av_sync_pairs": 6,
+              "av_lag_frames": -1,
+              "decision": "INSUFFICIENT_AUDIOVISUAL_SYNC"
+            },
+            {
+              "track": 3,
+              "shot": 1,
+              "frames": 5,
+              "expected_role": "Phoebe",
+              "nearest_role": "Ross",
+              "target_cosine": 0.1446780562400818,
+              "target_margin": -0.38054436445236206,
+              "identity_agreement": 0.0,
+              "mouth_activity": 0.7428507347915239,
+              "av_sync": 0.916066497082624,
+              "av_sync_pairs": 4,
+              "av_lag_frames": 0,
+              "decision": "ROLE_NOT_VERIFIED"
+            },
+            {
+              "track": 4,
+              "shot": 1,
+              "frames": 5,
+              "expected_role": "Phoebe",
+              "nearest_role": "Rachel",
+              "target_cosine": 0.19072404503822327,
+              "target_margin": -0.0986756980419159,
+              "identity_agreement": 0.0,
+              "mouth_activity": 3.47596975393028,
+              "av_sync": 0.8558964717870838,
+              "av_sync_pairs": 4,
+              "av_lag_frames": -1,
+              "decision": "ROLE_NOT_VERIFIED"
+            },
+            {
+              "track": 5,
+              "shot": 1,
+              "frames": 5,
+              "expected_role": "Phoebe",
+              "nearest_role": "Phoebe",
+              "target_cosine": 0.378915935754776,
+              "target_margin": 0.15787650644779205,
+              "identity_agreement": 0.2,
+              "mouth_activity": 3.6413704716336297,
+              "av_sync": 0.9695518786377938,
+              "av_sync_pairs": 4,
+              "av_lag_frames": 0,
+              "decision": "ROLE_NOT_VERIFIED"
+            }
+          ]
+        },
+        "finite_sync_010": {
+          "accepted": false,
+          "decision": "NO_VERIFIED_SPEAKER_SHOT",
+          "hits": [],
+          "track_evidence": [
+            {
+              "track": 0,
+              "shot": 0,
+              "frames": 7,
+              "expected_role": "Phoebe",
+              "nearest_role": "Ross",
+              "target_cosine": 0.2084597945213318,
+              "target_margin": -0.4491890072822571,
+              "identity_agreement": 0.0,
+              "mouth_activity": 3.6203292321713376,
+              "av_sync": 0.7723519918558084,
+              "av_sync_pairs": 6,
+              "av_lag_frames": 0,
+              "decision": "ROLE_NOT_VERIFIED"
+            },
+            {
+              "track": 1,
+              "shot": 0,
+              "frames": 7,
+              "expected_role": "Phoebe",
+              "nearest_role": "Rachel",
+              "target_cosine": 0.2471296787261963,
+              "target_margin": -0.387726366519928,
+              "identity_agreement": 0.0,
+              "mouth_activity": 1.3228867623604463,
+              "av_sync": 0.21244323709375865,
+              "av_sync_pairs": 5,
+              "av_lag_frames": 1,
+              "decision": "ROLE_NOT_VERIFIED"
+            },
+            {
+              "track": 2,
+              "shot": 0,
+              "frames": 7,
+              "expected_role": "Phoebe",
+              "nearest_role": "Phoebe",
+              "target_cosine": 0.5049273371696472,
+              "target_margin": 0.2855909764766693,
+              "identity_agreement": 1.0,
+              "mouth_activity": 9.380827067669173,
+              "av_sync": -0.11974553066239135,
+              "av_sync_pairs": 6,
+              "av_lag_frames": -1,
+              "decision": "INSUFFICIENT_AUDIOVISUAL_SYNC"
+            },
+            {
+              "track": 3,
+              "shot": 1,
+              "frames": 5,
+              "expected_role": "Phoebe",
+              "nearest_role": "Ross",
+              "target_cosine": 0.1446780562400818,
+              "target_margin": -0.38054436445236206,
+              "identity_agreement": 0.0,
+              "mouth_activity": 0.7428507347915239,
+              "av_sync": 0.916066497082624,
+              "av_sync_pairs": 4,
+              "av_lag_frames": 0,
+              "decision": "ROLE_NOT_VERIFIED"
+            },
+            {
+              "track": 4,
+              "shot": 1,
+              "frames": 5,
+              "expected_role": "Phoebe",
+              "nearest_role": "Rachel",
+              "target_cosine": 0.19072404503822327,
+              "target_margin": -0.0986756980419159,
+              "identity_agreement": 0.0,
+              "mouth_activity": 3.47596975393028,
+              "av_sync": 0.8558964717870838,
+              "av_sync_pairs": 4,
+              "av_lag_frames": -1,
+              "decision": "ROLE_NOT_VERIFIED"
+            },
+            {
+              "track": 5,
+              "shot": 1,
+              "frames": 5,
+              "expected_role": "Phoebe",
+              "nearest_role": "Phoebe",
+              "target_cosine": 0.378915935754776,
+              "target_margin": 0.15787650644779205,
+              "identity_agreement": 0.2,
+              "mouth_activity": 3.6413704716336297,
+              "av_sync": 0.9695518786377938,
+              "av_sync_pairs": 4,
+              "av_lag_frames": 0,
+              "decision": "ROLE_NOT_VERIFIED"
+            }
+          ]
+        }
+      }
+    },
+    "validation_Phoebe_regular": {
+      "frame_counts": [
+        20,
+        20,
+        18,
+        17,
+        1,
+        3
+      ],
+      "policies": {
+        "v2": {
+          "accepted": true,
+          "decision": "SHOT_ROLE_AND_AUDIOVISUAL_SYNC",
+          "hits": [
+            {
+              "frame": 10,
+              "correct": true
+            },
+            {
+              "frame": 15,
+              "correct": true
+            }
+          ],
+          "track_evidence": [
+            {
+              "track": 0,
+              "shot": 0,
+              "frames": 8,
+              "expected_role": "Phoebe",
+              "nearest_role": "Phoebe",
+              "target_cosine": 0.5678581595420837,
+              "target_margin": 0.26358142495155334,
+              "identity_agreement": 0.8571428571428571,
+              "mouth_activity": 6.746423689092862,
+              "av_sync": 0.06685003832564346,
+              "av_sync_pairs": 7,
+              "av_lag_frames": 0,
+              "decision": "INSUFFICIENT_AUDIOVISUAL_SYNC"
+            },
+            {
+              "track": 1,
+              "shot": 0,
+              "frames": 10,
+              "expected_role": "Phoebe",
+              "nearest_role": "Chandler",
+              "target_cosine": 0.21509942412376404,
+              "target_margin": -0.014719739556312561,
+              "identity_agreement": 0.0,
+              "mouth_activity": 1.3323934837092728,
+              "av_sync": 0.30969295118440265,
+              "av_sync_pairs": 9,
+              "av_lag_frames": -1,
+              "decision": "ROLE_NOT_VERIFIED"
+            },
+            {
+              "track": 2,
+              "shot": 1,
+              "frames": 7,
+              "expected_role": "Phoebe",
+              "nearest_role": "Phoebe",
+              "target_cosine": 0.6102045774459839,
+              "target_margin": 0.30638185143470764,
+              "identity_agreement": 0.7142857142857143,
+              "mouth_activity": 3.5331809637730687,
+              "av_sync": 0.6547941256930612,
+              "av_sync_pairs": 6,
+              "av_lag_frames": 0,
+              "decision": "ACCEPTED"
+            }
+          ]
+        },
+        "role_margin_005": {
+          "accepted": true,
+          "decision": "SHOT_ROLE_AND_AUDIOVISUAL_SYNC",
+          "hits": [
+            {
+              "frame": 10,
+              "correct": true
+            },
+            {
+              "frame": 15,
+              "correct": true
+            }
+          ],
+          "track_evidence": [
+            {
+              "track": 0,
+              "shot": 0,
+              "frames": 8,
+              "expected_role": "Phoebe",
+              "nearest_role": "Phoebe",
+              "target_cosine": 0.5678581595420837,
+              "target_margin": 0.26358142495155334,
+              "identity_agreement": 0.8571428571428571,
+              "mouth_activity": 6.746423689092862,
+              "av_sync": 0.06685003832564346,
+              "av_sync_pairs": 7,
+              "av_lag_frames": 0,
+              "decision": "INSUFFICIENT_AUDIOVISUAL_SYNC"
+            },
+            {
+              "track": 1,
+              "shot": 0,
+              "frames": 10,
+              "expected_role": "Phoebe",
+              "nearest_role": "Chandler",
+              "target_cosine": 0.21509942412376404,
+              "target_margin": -0.014719739556312561,
+              "identity_agreement": 0.0,
+              "mouth_activity": 1.3323934837092728,
+              "av_sync": 0.30969295118440265,
+              "av_sync_pairs": 9,
+              "av_lag_frames": -1,
+              "decision": "ROLE_NOT_VERIFIED"
+            },
+            {
+              "track": 2,
+              "shot": 1,
+              "frames": 7,
+              "expected_role": "Phoebe",
+              "nearest_role": "Phoebe",
+              "target_cosine": 0.6102045774459839,
+              "target_margin": 0.30638185143470764,
+              "identity_agreement": 0.7142857142857143,
+              "mouth_activity": 3.5331809637730687,
+              "av_sync": 0.6547941256930612,
+              "av_sync_pairs": 6,
+              "av_lag_frames": 0,
+              "decision": "ACCEPTED"
+            }
+          ]
+        },
+        "finite_sync_010": {
+          "accepted": true,
+          "decision": "SHOT_ROLE_AND_AUDIOVISUAL_SYNC",
+          "hits": [
+            {
+              "frame": 10,
+              "correct": true
+            },
+            {
+              "frame": 15,
+              "correct": true
+            }
+          ],
+          "track_evidence": [
+            {
+              "track": 0,
+              "shot": 0,
+              "frames": 8,
+              "expected_role": "Phoebe",
+              "nearest_role": "Phoebe",
+              "target_cosine": 0.5678581595420837,
+              "target_margin": 0.26358142495155334,
+              "identity_agreement": 0.8571428571428571,
+              "mouth_activity": 6.746423689092862,
+              "av_sync": 0.06685003832564346,
+              "av_sync_pairs": 7,
+              "av_lag_frames": 0,
+              "decision": "INSUFFICIENT_AUDIOVISUAL_SYNC"
+            },
+            {
+              "track": 1,
+              "shot": 0,
+              "frames": 10,
+              "expected_role": "Phoebe",
+              "nearest_role": "Chandler",
+              "target_cosine": 0.21509942412376404,
+              "target_margin": -0.014719739556312561,
+              "identity_agreement": 0.0,
+              "mouth_activity": 1.3323934837092728,
+              "av_sync": 0.30969295118440265,
+              "av_sync_pairs": 9,
+              "av_lag_frames": -1,
+              "decision": "ROLE_NOT_VERIFIED"
+            },
+            {
+              "track": 2,
+              "shot": 1,
+              "frames": 7,
+              "expected_role": "Phoebe",
+              "nearest_role": "Phoebe",
+              "target_cosine": 0.6102045774459839,
+              "target_margin": 0.30638185143470764,
+              "identity_agreement": 0.7142857142857143,
+              "mouth_activity": 3.5331809637730687,
+              "av_sync": 0.6547941256930612,
+              "av_sync_pairs": 6,
+              "av_lag_frames": 0,
+              "decision": "ACCEPTED"
+            }
+          ]
+        }
+      }
+    },
+    "validation_Rachel_short": {
+      "frame_counts": [
+        4,
+        4,
+        4,
+        4,
+        0,
+        1
+      ],
+      "policies": {
+        "v2": {
+          "accepted": false,
+          "decision": "NO_VERIFIED_SPEAKER_SHOT",
+          "hits": [],
+          "track_evidence": [
+            {
+              "track": 0,
+              "shot": 0,
+              "frames": 3,
+              "expected_role": "Rachel",
+              "nearest_role": "Rachel",
+              "target_cosine": 0.2689688801765442,
+              "target_margin": 0.04491959512233734,
+              "identity_agreement": 0.0,
+              "mouth_activity": 4.00361842105263,
+              "av_sync": null,
+              "av_sync_pairs": 0,
+              "av_lag_frames": null,
+              "decision": "ROLE_NOT_VERIFIED"
+            }
+          ]
+        },
+        "role_margin_005": {
+          "accepted": false,
+          "decision": "NO_VERIFIED_SPEAKER_SHOT",
+          "hits": [],
+          "track_evidence": [
+            {
+              "track": 0,
+              "shot": 0,
+              "frames": 3,
+              "expected_role": "Rachel",
+              "nearest_role": "Rachel",
+              "target_cosine": 0.2689688801765442,
+              "target_margin": 0.04491959512233734,
+              "identity_agreement": 0.0,
+              "mouth_activity": 4.00361842105263,
+              "av_sync": null,
+              "av_sync_pairs": 0,
+              "av_lag_frames": null,
+              "decision": "ROLE_NOT_VERIFIED"
+            }
+          ]
+        },
+        "finite_sync_010": {
+          "accepted": false,
+          "decision": "NO_VERIFIED_SPEAKER_SHOT",
+          "hits": [],
+          "track_evidence": [
+            {
+              "track": 0,
+              "shot": 0,
+              "frames": 3,
+              "expected_role": "Rachel",
+              "nearest_role": "Rachel",
+              "target_cosine": 0.2689688801765442,
+              "target_margin": 0.04491959512233734,
+              "identity_agreement": 0.0,
+              "mouth_activity": 4.00361842105263,
+              "av_sync": null,
+              "av_sync_pairs": 0,
+              "av_lag_frames": null,
+              "decision": "ROLE_NOT_VERIFIED"
+            }
+          ]
+        }
+      }
+    },
+    "validation_Rachel_regular": {
+      "frame_counts": [
+        30,
+        30,
+        30,
+        30,
+        0,
+        1
+      ],
+      "policies": {
+        "v2": {
+          "accepted": false,
+          "decision": "NO_VERIFIED_SPEAKER_SHOT",
+          "hits": [],
+          "track_evidence": [
+            {
+              "track": 0,
+              "shot": 0,
+              "frames": 30,
+              "expected_role": "Rachel",
+              "nearest_role": "Rachel",
+              "target_cosine": 0.5850172638893127,
+              "target_margin": 0.2503393888473511,
+              "identity_agreement": 1.0,
+              "mouth_activity": 11.002554092912531,
+              "av_sync": -0.056378286998354316,
+              "av_sync_pairs": 29,
+              "av_lag_frames": 0,
+              "decision": "INSUFFICIENT_AUDIOVISUAL_SYNC"
+            }
+          ]
+        },
+        "role_margin_005": {
+          "accepted": false,
+          "decision": "NO_VERIFIED_SPEAKER_SHOT",
+          "hits": [],
+          "track_evidence": [
+            {
+              "track": 0,
+              "shot": 0,
+              "frames": 30,
+              "expected_role": "Rachel",
+              "nearest_role": "Rachel",
+              "target_cosine": 0.5850172638893127,
+              "target_margin": 0.2503393888473511,
+              "identity_agreement": 1.0,
+              "mouth_activity": 11.002554092912531,
+              "av_sync": -0.056378286998354316,
+              "av_sync_pairs": 29,
+              "av_lag_frames": 0,
+              "decision": "INSUFFICIENT_AUDIOVISUAL_SYNC"
+            }
+          ]
+        },
+        "finite_sync_010": {
+          "accepted": false,
+          "decision": "NO_VERIFIED_SPEAKER_SHOT",
+          "hits": [],
+          "track_evidence": [
+            {
+              "track": 0,
+              "shot": 0,
+              "frames": 30,
+              "expected_role": "Rachel",
+              "nearest_role": "Rachel",
+              "target_cosine": 0.5850172638893127,
+              "target_margin": 0.2503393888473511,
+              "identity_agreement": 1.0,
+              "mouth_activity": 11.002554092912531,
+              "av_sync": -0.056378286998354316,
+              "av_sync_pairs": 29,
+              "av_lag_frames": 0,
+              "decision": "INSUFFICIENT_AUDIOVISUAL_SYNC"
+            }
+          ]
+        }
+      }
+    },
+    "validation_Ross_short": {
+      "frame_counts": [
+        7,
+        7,
+        7,
+        7,
+        0,
+        2
+      ],
+      "policies": {
+        "v2": {
+          "accepted": true,
+          "decision": "SHOT_ROLE_AND_AUDIOVISUAL_SYNC",
+          "hits": [
+            {
+              "frame": 1,
+              "correct": true
+            },
+            {
+              "frame": 3,
+              "correct": true
+            },
+            {
+              "frame": 5,
+              "correct": true
+            }
+          ],
+          "track_evidence": [
+            {
+              "track": 0,
+              "shot": 0,
+              "frames": 7,
+              "expected_role": "Ross",
+              "nearest_role": "Monica",
+              "target_cosine": 0.21462596952915192,
+              "target_margin": -0.1259491890668869,
+              "identity_agreement": 0.0,
+              "mouth_activity": 0.028386306675780366,
+              "av_sync": 0.31698067043952843,
+              "av_sync_pairs": 5,
+              "av_lag_frames": 1,
+              "decision": "ROLE_NOT_VERIFIED"
+            },
+            {
+              "track": 1,
+              "shot": 0,
+              "frames": 7,
+              "expected_role": "Ross",
+              "nearest_role": "Ross",
+              "target_cosine": 0.5379337072372437,
+              "target_margin": 0.3139115869998932,
+              "identity_agreement": 1.0,
+              "mouth_activity": 2.6111713943950785,
+              "av_sync": 0.6990730080791572,
+              "av_sync_pairs": 6,
+              "av_lag_frames": 0,
+              "decision": "ACCEPTED"
+            }
+          ]
+        },
+        "role_margin_005": {
+          "accepted": true,
+          "decision": "SHOT_ROLE_AND_AUDIOVISUAL_SYNC",
+          "hits": [
+            {
+              "frame": 1,
+              "correct": true
+            },
+            {
+              "frame": 3,
+              "correct": true
+            },
+            {
+              "frame": 5,
+              "correct": true
+            }
+          ],
+          "track_evidence": [
+            {
+              "track": 0,
+              "shot": 0,
+              "frames": 7,
+              "expected_role": "Ross",
+              "nearest_role": "Monica",
+              "target_cosine": 0.21462596952915192,
+              "target_margin": -0.1259491890668869,
+              "identity_agreement": 0.0,
+              "mouth_activity": 0.028386306675780366,
+              "av_sync": 0.31698067043952843,
+              "av_sync_pairs": 5,
+              "av_lag_frames": 1,
+              "decision": "ROLE_NOT_VERIFIED"
+            },
+            {
+              "track": 1,
+              "shot": 0,
+              "frames": 7,
+              "expected_role": "Ross",
+              "nearest_role": "Ross",
+              "target_cosine": 0.5379337072372437,
+              "target_margin": 0.3139115869998932,
+              "identity_agreement": 1.0,
+              "mouth_activity": 2.6111713943950785,
+              "av_sync": 0.6990730080791572,
+              "av_sync_pairs": 6,
+              "av_lag_frames": 0,
+              "decision": "ACCEPTED"
+            }
+          ]
+        },
+        "finite_sync_010": {
+          "accepted": true,
+          "decision": "SHOT_ROLE_AND_AUDIOVISUAL_SYNC",
+          "hits": [
+            {
+              "frame": 1,
+              "correct": true
+            },
+            {
+              "frame": 3,
+              "correct": true
+            },
+            {
+              "frame": 5,
+              "correct": true
+            }
+          ],
+          "track_evidence": [
+            {
+              "track": 0,
+              "shot": 0,
+              "frames": 7,
+              "expected_role": "Ross",
+              "nearest_role": "Monica",
+              "target_cosine": 0.21462596952915192,
+              "target_margin": -0.1259491890668869,
+              "identity_agreement": 0.0,
+              "mouth_activity": 0.028386306675780366,
+              "av_sync": 0.31698067043952843,
+              "av_sync_pairs": 5,
+              "av_lag_frames": 1,
+              "decision": "ROLE_NOT_VERIFIED"
+            },
+            {
+              "track": 1,
+              "shot": 0,
+              "frames": 7,
+              "expected_role": "Ross",
+              "nearest_role": "Ross",
+              "target_cosine": 0.5379337072372437,
+              "target_margin": 0.3139115869998932,
+              "identity_agreement": 1.0,
+              "mouth_activity": 2.6111713943950785,
+              "av_sync": 0.6990730080791572,
+              "av_sync_pairs": 6,
+              "av_lag_frames": 0,
+              "decision": "ACCEPTED"
+            }
+          ]
+        }
+      }
+    },
+    "validation_Ross_regular": {
+      "frame_counts": [
+        18,
+        18,
+        18,
+        18,
+        0,
+        1
+      ],
+      "policies": {
+        "v2": {
+          "accepted": false,
+          "decision": "NO_VERIFIED_SPEAKER_SHOT",
+          "hits": [],
+          "track_evidence": [
+            {
+              "track": 0,
+              "shot": 0,
+              "frames": 18,
+              "expected_role": "Ross",
+              "nearest_role": "Ross",
+              "target_cosine": 0.7282142639160156,
+              "target_margin": 0.4522884488105774,
+              "identity_agreement": 1.0,
+              "mouth_activity": 6.483688834385429,
+              "av_sync": 0.06901700000573308,
+              "av_sync_pairs": 16,
+              "av_lag_frames": 1,
+              "decision": "INSUFFICIENT_AUDIOVISUAL_SYNC"
+            }
+          ]
+        },
+        "role_margin_005": {
+          "accepted": false,
+          "decision": "NO_VERIFIED_SPEAKER_SHOT",
+          "hits": [],
+          "track_evidence": [
+            {
+              "track": 0,
+              "shot": 0,
+              "frames": 18,
+              "expected_role": "Ross",
+              "nearest_role": "Ross",
+              "target_cosine": 0.7282142639160156,
+              "target_margin": 0.4522884488105774,
+              "identity_agreement": 1.0,
+              "mouth_activity": 6.483688834385429,
+              "av_sync": 0.06901700000573308,
+              "av_sync_pairs": 16,
+              "av_lag_frames": 1,
+              "decision": "INSUFFICIENT_AUDIOVISUAL_SYNC"
+            }
+          ]
+        },
+        "finite_sync_010": {
+          "accepted": false,
+          "decision": "NO_VERIFIED_SPEAKER_SHOT",
+          "hits": [],
+          "track_evidence": [
+            {
+              "track": 0,
+              "shot": 0,
+              "frames": 18,
+              "expected_role": "Ross",
+              "nearest_role": "Ross",
+              "target_cosine": 0.7282142639160156,
+              "target_margin": 0.4522884488105774,
+              "identity_agreement": 1.0,
+              "mouth_activity": 6.483688834385429,
+              "av_sync": 0.06901700000573308,
+              "av_sync_pairs": 16,
+              "av_lag_frames": 1,
+              "decision": "INSUFFICIENT_AUDIOVISUAL_SYNC"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "pre_guard_choice": "finite_sync_010",
+  "historical_guard_sha256": "9043d5dd18aacbda0b22f292886a6ad34a070956864db527b41725136b54db31",
+  "historical_guard_accepts_candidate": true,
+  "historical_guard_rule": "Keep candidate only if archived comparison introduces no additional known wrong or unscorable accepts and no loss of verified accepts.",
+  "pre_confirmation_choice": "finite_sync_010",
+  "confirmation_sha256": "601ccde989afdff136dd1b0f31a6e6a54ddf7fba31d1ca10fd76390368240593",
+  "confirmation_rule": "Require at least six scored added clips and zero observed incorrect accepted clips",
+  "confirmation_passed": false
+}

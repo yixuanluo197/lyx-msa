@@ -1,0 +1,125 @@
+{
+  "fit_role": "train",
+  "fit_rows": 5163,
+  "canonical_sha256": "f691929b5daf2ddce560ce7533dfdea4f005725a5b5427a113100024a0a867e2",
+  "official_cache_sha256": "ceb5cc9a45d1792998438e27f86a12642320aa6315546e4425316140ea503fb3",
+  "fit_raw_shard_sha256": "7f8f5ae1cec5fb5c61d0dfbc7967aa1bea952e3ecdfec69d02ec3eafad4d4b81",
+  "descriptor_fields_sha256": "17a1b9e72fd0f3cef6119b41a4e7f3f7928adbe80d5b02ef4e28c2c9c297636c",
+  "normalizer_sha256": "53ae09a9bb6db01ca7e705eb364449b3fa619358050dbb29eadde17974c32028",
+  "code_sha256": "3f134af9c599c741b3d3e82d95368900085e13470a12c7e768e697f3b353508e",
+  "candidate_recipes": {
+    "affine": {
+      "train": {
+        "role": "train",
+        "dataset": "IEMOCAP",
+        "method": "affine",
+        "fit_role": "train",
+        "normalizer_sha256": "53ae09a9bb6db01ca7e705eb364449b3fa619358050dbb29eadde17974c32028",
+        "raw_shard_sha256": "7f8f5ae1cec5fb5c61d0dfbc7967aa1bea952e3ecdfec69d02ec3eafad4d4b81",
+        "output_sha256": "fe700e0466184917bef70595b0de68b459e450a1e5c749b84c5c6bdc1cdf7dfc",
+        "shape": [
+          5163,
+          1582
+        ],
+        "canonical_sha256": "f691929b5daf2ddce560ce7533dfdea4f005725a5b5427a113100024a0a867e2",
+        "test_labels_accessed": false,
+        "vs_official": {
+          "mae": 0.0102819828782072,
+          "rmse": 0.10385131160763957,
+          "maximum_absolute_error": 50.62948329746723,
+          "cosine_quantiles": [
+            0.9836398145718832,
+            0.9980783933252988,
+            0.9997959605341973
+          ],
+          "exact_rows": 0,
+          "close_rows": 0
+        }
+      },
+      "validation": {
+        "role": "validation",
+        "dataset": "IEMOCAP",
+        "method": "affine",
+        "fit_role": "train",
+        "normalizer_sha256": "53ae09a9bb6db01ca7e705eb364449b3fa619358050dbb29eadde17974c32028",
+        "raw_shard_sha256": "10909b23ad8cee6de75ea706bb15ba2d5bb6ea5e98914266c6fb4cf272affc04",
+        "output_sha256": "2046000a6558f174270bdc93e1092d670fe872851e88c355500ebaa369db9da0",
+        "shape": [
+          647,
+          1582
+        ],
+        "canonical_sha256": "f691929b5daf2ddce560ce7533dfdea4f005725a5b5427a113100024a0a867e2",
+        "test_labels_accessed": false,
+        "vs_official": {
+          "mae": 0.016085238049316244,
+          "rmse": 0.16073100192679396,
+          "maximum_absolute_error": 13.476903676986694,
+          "cosine_quantiles": [
+            0.9838469860174189,
+            0.997951699076669,
+            0.9997625968183916
+          ],
+          "exact_rows": 0,
+          "close_rows": 0
+        }
+      }
+    },
+    "zscore": {
+      "train": {
+        "role": "train",
+        "dataset": "IEMOCAP",
+        "method": "zscore",
+        "fit_role": "train",
+        "normalizer_sha256": "53ae09a9bb6db01ca7e705eb364449b3fa619358050dbb29eadde17974c32028",
+        "raw_shard_sha256": "7f8f5ae1cec5fb5c61d0dfbc7967aa1bea952e3ecdfec69d02ec3eafad4d4b81",
+        "output_sha256": "32359f76a36726945b5c2dd3324d2e9413a5605e9657f6cc38d0b31923e24c1d",
+        "shape": [
+          5163,
+          1582
+        ],
+        "canonical_sha256": "f691929b5daf2ddce560ce7533dfdea4f005725a5b5427a113100024a0a867e2",
+        "test_labels_accessed": false,
+        "vs_official": {
+          "mae": 0.01939055532512019,
+          "rmse": 0.10903086776367027,
+          "maximum_absolute_error": 50.656692795455456,
+          "cosine_quantiles": [
+            0.9817007785741984,
+            0.9979183891438627,
+            0.9997807087461681
+          ],
+          "exact_rows": 0,
+          "close_rows": 0
+        }
+      },
+      "validation": {
+        "role": "validation",
+        "dataset": "IEMOCAP",
+        "method": "zscore",
+        "fit_role": "train",
+        "normalizer_sha256": "53ae09a9bb6db01ca7e705eb364449b3fa619358050dbb29eadde17974c32028",
+        "raw_shard_sha256": "10909b23ad8cee6de75ea706bb15ba2d5bb6ea5e98914266c6fb4cf272affc04",
+        "output_sha256": "d3040c1412d147e53e374c8e5e62717cfa0cddf706a61250deda516f79ecd249",
+        "shape": [
+          647,
+          1582
+        ],
+        "canonical_sha256": "f691929b5daf2ddce560ce7533dfdea4f005725a5b5427a113100024a0a867e2",
+        "test_labels_accessed": false,
+        "vs_official": {
+          "mae": 0.025431252504982994,
+          "rmse": 0.18029573213852532,
+          "maximum_absolute_error": 76.625,
+          "cosine_quantiles": [
+            0.9817224254630561,
+            0.9976990174361695,
+            0.9997458139645029
+          ],
+          "exact_rows": 0,
+          "close_rows": 0
+        }
+      }
+    }
+  },
+  "test_data_and_labels_accessed": false
+}

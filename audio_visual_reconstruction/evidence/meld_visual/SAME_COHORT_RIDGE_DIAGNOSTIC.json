@@ -1,0 +1,193 @@
+{
+  "cohorts": {
+    "train": {
+      "count": 9989,
+      "common_count": 2786,
+      "sources_sha256": {
+        "official": "e49cf7951fa86ea4b9a8b3da6abe0b35c3499b70546bc36d363571d5fe851817",
+        "historical_v2": "720e62498c7b8b7608f4d3afc447ba93922c894157d7c3b337b0e34b2537d28d",
+        "rebuilt": "5b802ba8d0373af1302b2f4f277e4aaad8db4caa5bfeb1eda148425bdfaccb99"
+      },
+      "methods": {
+        "official": {
+          "valid": 6582,
+          "raw_value_mean": 0.09780281897035804,
+          "raw_value_std": 0.2716123330809173,
+          "median_l2": 5.267053080943969
+        },
+        "historical_v2": {
+          "valid": 4012,
+          "raw_value_mean": 0.35499443830337596,
+          "raw_value_std": 0.22713187390593614,
+          "median_l2": 7.674729354648923,
+          "official_pair_cosine_median": 0.30172211440887464,
+          "official_pair_pearson_median": 0.012868294139556568,
+          "historical_pair_cosine_median": 0.9999999999999994
+        },
+        "rebuilt": {
+          "valid": 4012,
+          "raw_value_mean": 0.35499444172514316,
+          "raw_value_std": 0.22713187166447385,
+          "median_l2": 7.6747294364369125,
+          "official_pair_cosine_median": 0.30172212117035546,
+          "official_pair_pearson_median": 0.01286829807730109,
+          "historical_pair_cosine_median": 0.999999999999989
+        }
+      }
+    },
+    "validation": {
+      "count": 1109,
+      "common_count": 421,
+      "sources_sha256": {
+        "official": "991afea2fed012364687de3424cf37d45e489fc5df84229135cdf3e55711aaa7",
+        "historical_v2": "00e3eb366c03a84d268cdf7ebba8f1f8d88cc8ce45fd7447704abab660de03f5",
+        "rebuilt": "a3fb7cb3fce8ecda04303a0b80821497bdba7186e488df26ad8032219b7227e4"
+      },
+      "methods": {
+        "official": {
+          "valid": 1014,
+          "raw_value_mean": 0.0973268331284563,
+          "raw_value_std": 0.2711824076487933,
+          "median_l2": 5.24648765902428
+        },
+        "historical_v2": {
+          "valid": 445,
+          "raw_value_mean": 0.3543137245574453,
+          "raw_value_std": 0.22727653061476863,
+          "median_l2": 7.64224436966669,
+          "official_pair_cosine_median": 0.29511882840676645,
+          "official_pair_pearson_median": -0.002017783184624986,
+          "historical_pair_cosine_median": 0.9999999999999994
+        },
+        "rebuilt": {
+          "valid": 445,
+          "raw_value_mean": 0.3543137277572855,
+          "raw_value_std": 0.22727652829400813,
+          "median_l2": 7.642243975780074,
+          "official_pair_cosine_median": 0.295118833232601,
+          "official_pair_pearson_median": -0.002017779463631306,
+          "historical_pair_cosine_median": 0.9999999999999892
+        }
+      }
+    }
+  },
+  "probe": {
+    "LYX_text_plus_official_audio": {
+      "accuracy": 0.6342042755344418,
+      "weighted_f1": 0.6056446614224499,
+      "macro_f1": 0.4089468773021639,
+      "per_class_f1": [
+        0.7786259541984732,
+        0.5862068965517241,
+        0.0,
+        0.4411764705882353,
+        0.5263157894736842,
+        0.0,
+        0.5303030303030303
+      ]
+    },
+    "official": {
+      "visual": {
+        "accuracy": 0.3847980997624703,
+        "weighted_f1": 0.257144313866931,
+        "macro_f1": 0.10142904425010855,
+        "per_class_f1": [
+          0.5825602968460111,
+          0.0273972602739726,
+          0.0,
+          0.0,
+          0.024096385542168672,
+          0.0,
+          0.0759493670886076
+        ]
+      },
+      "multimodal": {
+        "accuracy": 0.6413301662707839,
+        "weighted_f1": 0.6161779318972056,
+        "macro_f1": 0.4173187401077642,
+        "per_class_f1": [
+          0.7916666666666666,
+          0.5391304347826087,
+          0.0,
+          0.4788732394366197,
+          0.5593220338983051,
+          0.0,
+          0.5522388059701493
+        ]
+      }
+    },
+    "historical_v2": {
+      "visual": {
+        "accuracy": 0.42755344418052255,
+        "weighted_f1": 0.3066225253744422,
+        "macro_f1": 0.1513652802893309,
+        "per_class_f1": [
+          0.593128390596745,
+          0.05714285714285715,
+          0.0,
+          0.12,
+          0.11428571428571428,
+          0.0,
+          0.175
+        ]
+      },
+      "multimodal": {
+        "accuracy": 0.6389548693586699,
+        "weighted_f1": 0.6102402779057335,
+        "macro_f1": 0.41354974975724534,
+        "per_class_f1": [
+          0.7786259541984732,
+          0.5614035087719299,
+          0.0,
+          0.4411764705882353,
+          0.5614035087719298,
+          0.0,
+          0.5522388059701493
+        ]
+      }
+    },
+    "rebuilt": {
+      "visual": {
+        "accuracy": 0.42755344418052255,
+        "weighted_f1": 0.3066225253744422,
+        "macro_f1": 0.1513652802893309,
+        "per_class_f1": [
+          0.593128390596745,
+          0.05714285714285715,
+          0.0,
+          0.12,
+          0.11428571428571428,
+          0.0,
+          0.175
+        ]
+      },
+      "multimodal": {
+        "accuracy": 0.6389548693586699,
+        "weighted_f1": 0.6102402779057335,
+        "macro_f1": 0.41354974975724534,
+        "per_class_f1": [
+          0.7786259541984732,
+          0.5614035087719299,
+          0.0,
+          0.4411764705882353,
+          0.5614035087719298,
+          0.0,
+          0.5522388059701493
+        ]
+      }
+    }
+  },
+  "class_order": [
+    "neutral",
+    "surprise",
+    "fear",
+    "sadness",
+    "joy",
+    "disgust",
+    "anger"
+  ],
+  "alignment": "Role, dialogue ID, utterance ID and both indices checked against the signed MELD identity index",
+  "fit": "Train only on valid intersection for all three visual representations",
+  "test_accessed": false,
+  "estimator": "Ridge alpha=1 solver=lsqr after train-only StandardScaler per modality and sqrt(width) normalization"
+}
