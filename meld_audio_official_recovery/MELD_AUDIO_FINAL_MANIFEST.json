@@ -1,0 +1,893 @@
+{
+  "official_compatible": {
+    "raw_wav_status": "blocked_historical_selector_unrecovered",
+    "cache_to_300_status": "verified_train_validation",
+    "historical_asset_sha256": {
+      "selected": "0cda206983988ab61de5b30ec32b8ac652e133f84cda4d3d8105a2db8fea363e",
+      "embeddings": "1507cb7a8b78d58ece92d5e31fba85fddd219efd490407a8e566985be6eeca73",
+      "hdf5": "2f5a006d853ea6b2e2a7b40750005963e6dd59f16b1072c468e702c84632b2da",
+      "cmerc": "d043b3ec1813c8917e2067af01e933ff0892d33d19d93595098aaf88c4b200b0"
+    },
+    "replay": {
+      "path": "meld_audio_official_recovery/evidence/replay_receipt.json",
+      "sha256": "cecb63aeda6afccbaa3ad198040695469077d6f1b7e7f96f1ed3edb251ff0b0d",
+      "bytes": 10890
+    },
+    "coordinate_check": {
+      "path": "meld_audio_official_recovery/evidence/COORDINATE_RECHECK.json",
+      "sha256": "a7b7e0f7dc4106e6b50c8b62f90fadb1911df1016d328bad76fbc93a12041b34",
+      "bytes": 3990
+    },
+    "upstream_inventory": {
+      "path": "meld_audio_official_recovery/evidence/upstream_selector_inventory.json",
+      "sha256": "a4727c1b89d67206adc32917445ef4c425d07e98284e38b3f50746292b8e00ce",
+      "bytes": 9231
+    }
+  },
+  "minimal_l2": {
+    "status": "frozen_verified_raw_wav",
+    "production_dimensions": [
+      6373,
+      1611,
+      300
+    ],
+    "gru_steps": 33,
+    "gru_directions": [
+      150,
+      150
+    ],
+    "encoder": {
+      "path": "features_reconstructed_v2/meld_audio_official_recovery_20261204/minimal/encoder.npz",
+      "sha256": "0fc6b6d794353e3fd9ee82cfe42565f373c57f46d7588d5f10c4839c46be7ca8",
+      "bytes": 6530668
+    },
+    "fit_receipt": {
+      "path": "features_reconstructed_v2/meld_audio_official_recovery_20261204/minimal/encoder.json",
+      "sha256": "9ee86af9cec0c63cce1049e8fd581bf98bc3376ebb169bdd4d3f4b3c96e73cf3",
+      "bytes": 4594
+    },
+    "downstream_input_export": {
+      "path": "features_reconstructed_v2/meld_audio_official_recovery_20261204/minimal/MINIMAL_AUDIO_RECEIPT.json",
+      "sha256": "29cb28731f97b985b68dcb490f77154dbd13ca7aaaa03ec06438bfac8aca3b6b",
+      "bytes": 2558
+    },
+    "publication_export": {
+      "path": "features_reconstructed_v2/meld_audio_official_recovery_20261204/minimal/final_source_recheck/MINIMAL_AUDIO_RECEIPT.json",
+      "sha256": "9b3971e965773c0c0bbd60fe542ce250260aac666c44a3ed11d758190afe3262",
+      "bytes": 2600
+    },
+    "wav_equivalence": {
+      "path": "features_reconstructed_v2/meld_audio_official_recovery_20261204/minimal/final_source_recheck/WAV_EQUIVALENCE.json",
+      "sha256": "6391d6ea3541810d40aa96ef89fa7ba763175b3cbf793297a3d37e79831d15e0",
+      "bytes": 1301
+    },
+    "full_raw_train_validation_replay": {
+      "path": "features_reconstructed_v2/meld_audio_official_recovery_20261204/full_raw_wav_pipeline/FULL_RAW_PARITY.json",
+      "sha256": "e25c11965a6dfb73d00a026ce852420ab3ea0392717f3086a68476da27a40572",
+      "bytes": 1039
+    },
+    "shards_and_repeat": {
+      "train": {
+        "path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_audio_official_recovery_20261204/minimal/final_source_recheck/train.npz",
+        "sha256": "101a593d4ff71265c5534f80ffa868eb410f25378395a63511b275adc1156728",
+        "shape": [
+          9989,
+          300
+        ],
+        "valid": 9988,
+        "missing_reasons": {
+          "missing_audio_source": 1
+        },
+        "masked_real_steps_with_context_before_export": 1,
+        "repeated_inference_bitwise_equal": true
+      },
+      "validation": {
+        "path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_audio_official_recovery_20261204/minimal/final_source_recheck/validation.npz",
+        "sha256": "83ef8262974710a1348018e18e70f67be83c8ee9ac7aeb4d408a2c43adba0544",
+        "shape": [
+          1109,
+          300
+        ],
+        "valid": 1108,
+        "missing_reasons": {
+          "missing_audio_source": 1
+        },
+        "masked_real_steps_with_context_before_export": 1,
+        "repeated_inference_bitwise_equal": true
+      }
+    },
+    "native_audio_head_validation": {
+      "scored": 1108,
+      "accuracy": 0.4232851985559567,
+      "weighted_f1": 0.3834271645139368,
+      "macro_f1": 0.22794530218149026,
+      "per_class_f1_canonical_order": [
+        0.6065857885615252,
+        0.23346303501945526,
+        0.04444444444444445,
+        0.16793893129770993,
+        0.18028169014084505,
+        0.0,
+        0.3629032258064516
+      ]
+    },
+    "selector_sha256": "23f95604a7794c035c02daa77c6e93dbf7ee5ea3b93e66a12ed5c4f1acf69af9",
+    "selector_receipt_sha256": "c4541532666711e8569100ff3ab2bbd203ea857ab6807d1c4b62f148560d0478",
+    "frontend_field_sha256": "a34ab231ba418263fe385d9cf18aa2d5ef2227a4a55a3e8e761debe319a9c3bb",
+    "raw_train_and_validation_sha256": {
+      "train": "198c3c3deef3350d0daa23ec0b536de087b2d498849a6d3528e379a84ee1ae0d",
+      "validation": "cea0761357d0cad5c34bfe2d2930b4befcff4df29738bfcb5505675cd9b66163"
+    },
+    "frozen_inference_environment": {
+      "tensorflow": "2.14.0",
+      "CUDA_VISIBLE_DEVICES": "-1",
+      "TF_ENABLE_ONEDNN_OPTS": "0",
+      "TF_NUM_INTRAOP_THREADS": "2",
+      "TF_NUM_INTEROP_THREADS": "1"
+    },
+    "frozen_frontend": {
+      "path": "extractor_reconstruction_v2/formal/V2_EXTRACTOR_FREEZE_MANIFEST.json",
+      "sha256": "6e168a380edeed7d645be23f2d47c41e8fc9bf733837033d42183474548d077e",
+      "bytes": 29376
+    }
+  },
+  "schema": "lyx_meld_official_method_recovery_v1",
+  "dataset": "MELD",
+  "base_revision": "82cc74a",
+  "status": "READY_FOR_SHARED_CLEAN_CORRUPTED_AUDIO",
+  "roles_used": [
+    "train",
+    "validation"
+  ],
+  "test_inference_or_evaluation_performed": false,
+  "canonical_sha256": "f691929b5daf2ddce560ce7533dfdea4f005725a5b5427a113100024a0a867e2",
+  "runtime_directory": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_audio_official_recovery_20261204",
+  "validation_csv": {
+    "path": "meld_audio_official_recovery/MELD_AUDIO_VALIDATION_COMPARISON.csv",
+    "sha256": "d5527590ecb29eef6efbe12362ca0de5455a924de51a31752d2ba4993c2cf3a9",
+    "bytes": 11941
+  },
+  "comparison": {
+    "canonical_sha256": "f691929b5daf2ddce560ce7533dfdea4f005725a5b5427a113100024a0a867e2",
+    "train_and_validation_inputs": {
+      "train": {
+        "dialogues": 1038,
+        "all_rows": 9989,
+        "audio_only_rows": 9987,
+        "audio": {
+          "rows": 9989,
+          "official_valid": 9988,
+          "rebuilt_valid": 9988,
+          "common_valid": 9987,
+          "common_keys_sha256": "e2d04d137ebbee82def3ca85aa251f0be2dc3be3eac3d0f19824dfafe6593f6d"
+        },
+        "visual": {
+          "rows": 9989,
+          "official_valid": 6582,
+          "rebuilt_valid": 4012,
+          "common_valid": 2786,
+          "common_keys_sha256": "f9a6ea47938e6133866d7ada0853b18ba7773dcbb4b6beb5383ef2528d1bbe40"
+        }
+      },
+      "validation": {
+        "dialogues": 114,
+        "all_rows": 1109,
+        "audio_only_rows": 1108,
+        "audio": {
+          "rows": 1109,
+          "official_valid": 1109,
+          "rebuilt_valid": 1108,
+          "common_valid": 1108,
+          "common_keys_sha256": "da35596e7c0e1ab064e37f0ffcafe23ca26a23e6b8a97c19400bdc8175f9e85d"
+        },
+        "visual": {
+          "rows": 1109,
+          "official_valid": 1014,
+          "rebuilt_valid": 445,
+          "common_valid": 421,
+          "common_keys_sha256": "07bb28995ca8db841b777d9e796efb358df53a87edbf0925b936585f007a13c8"
+        }
+      }
+    },
+    "reference": {
+      "path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/hybrid_text_20261204/aligned/HYBRID_FEATURE_MANIFEST.json",
+      "sha256": "aa1c64cd27ecbf1b9a7ddd1cfdc9486e1bb7181197fff7f1f9ea0e8a5357bf9c"
+    },
+    "visual_inputs": {
+      "train": {
+        "path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/full_generation/MELD/visual/train.npz",
+        "sha256": "720e62498c7b8b7608f4d3afc447ba93922c894157d7c3b337b0e34b2537d28d"
+      },
+      "validation": {
+        "path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/full_generation/MELD/visual/validation.npz",
+        "sha256": "00e3eb366c03a84d268cdf7ebba8f1f8d88cc8ce45fd7447704abab660de03f5"
+      }
+    },
+    "minimum_audio_inputs": {
+      "train": {
+        "path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_audio_official_recovery_20261204/minimal/train.npz",
+        "sha256": "101a593d4ff71265c5534f80ffa868eb410f25378395a63511b275adc1156728"
+      },
+      "validation": {
+        "path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_audio_official_recovery_20261204/minimal/validation.npz",
+        "sha256": "83ef8262974710a1348018e18e70f67be83c8ee9ac7aeb4d408a2c43adba0544"
+      }
+    },
+    "both_share_text_visual_speaker_label_and_availability": true,
+    "test_data_used": false,
+    "audio_only": {
+      "C": {
+        "num_samples": 1108,
+        "accuracy": 43.682310469314075,
+        "weighted_f1": 37.45744857764435,
+        "macro_f1": 20.49690748787823,
+        "per_class": [
+          {
+            "class_id": 0,
+            "class_name": "neutral",
+            "precision": 51.65467625899281,
+            "recall": 76.54584221748401,
+            "f1": 61.68384879725085,
+            "support": 469
+          },
+          {
+            "class_id": 1,
+            "class_name": "surprise",
+            "precision": 33.33333333333333,
+            "recall": 15.333333333333332,
+            "f1": 21.00456621004566,
+            "support": 150
+          },
+          {
+            "class_id": 2,
+            "class_name": "fear",
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 40
+          },
+          {
+            "class_id": 3,
+            "class_name": "sadness",
+            "precision": 12.5,
+            "recall": 0.9009009009009009,
+            "f1": 1.680672268907563,
+            "support": 111
+          },
+          {
+            "class_id": 4,
+            "class_name": "joy",
+            "precision": 22.88135593220339,
+            "recall": 16.56441717791411,
+            "f1": 19.217081850533805,
+            "support": 163
+          },
+          {
+            "class_id": 5,
+            "class_name": "disgust",
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 22
+          },
+          {
+            "class_id": 6,
+            "class_name": "anger",
+            "precision": 33.94495412844037,
+            "recall": 48.36601307189542,
+            "f1": 39.892183288409704,
+            "support": 153
+          }
+        ],
+        "confusion_matrix": [
+          [
+            359,
+            23,
+            0,
+            2,
+            35,
+            0,
+            50
+          ],
+          [
+            74,
+            23,
+            0,
+            3,
+            28,
+            0,
+            22
+          ],
+          [
+            16,
+            3,
+            0,
+            0,
+            7,
+            0,
+            14
+          ],
+          [
+            82,
+            6,
+            0,
+            1,
+            3,
+            0,
+            19
+          ],
+          [
+            92,
+            10,
+            0,
+            1,
+            27,
+            0,
+            33
+          ],
+          [
+            11,
+            2,
+            0,
+            0,
+            3,
+            0,
+            6
+          ],
+          [
+            61,
+            2,
+            0,
+            1,
+            15,
+            0,
+            74
+          ]
+        ]
+      },
+      "D": {
+        "num_samples": 1108,
+        "accuracy": 40.974729241877256,
+        "weighted_f1": 36.665121200123494,
+        "macro_f1": 20.72898964995366,
+        "per_class": [
+          {
+            "class_id": 0,
+            "class_name": "neutral",
+            "precision": 50.43988269794721,
+            "recall": 73.34754797441366,
+            "f1": 59.77410947002606,
+            "support": 469
+          },
+          {
+            "class_id": 1,
+            "class_name": "surprise",
+            "precision": 24.761904761904763,
+            "recall": 17.333333333333336,
+            "f1": 20.392156862745097,
+            "support": 150
+          },
+          {
+            "class_id": 2,
+            "class_name": "fear",
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 40
+          },
+          {
+            "class_id": 3,
+            "class_name": "sadness",
+            "precision": 42.857142857142854,
+            "recall": 8.108108108108109,
+            "f1": 13.636363636363638,
+            "support": 111
+          },
+          {
+            "class_id": 4,
+            "class_name": "joy",
+            "precision": 15.706806282722512,
+            "recall": 18.404907975460123,
+            "f1": 16.94915254237288,
+            "support": 163
+          },
+          {
+            "class_id": 5,
+            "class_name": "disgust",
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 22
+          },
+          {
+            "class_id": 6,
+            "class_name": "anger",
+            "precision": 41.284403669724774,
+            "recall": 29.411764705882355,
+            "f1": 34.35114503816794,
+            "support": 153
+          }
+        ],
+        "confusion_matrix": [
+          [
+            344,
+            30,
+            0,
+            7,
+            66,
+            0,
+            22
+          ],
+          [
+            74,
+            26,
+            0,
+            0,
+            35,
+            0,
+            15
+          ],
+          [
+            23,
+            6,
+            0,
+            1,
+            7,
+            0,
+            3
+          ],
+          [
+            67,
+            7,
+            0,
+            9,
+            22,
+            0,
+            6
+          ],
+          [
+            96,
+            21,
+            0,
+            2,
+            30,
+            0,
+            14
+          ],
+          [
+            10,
+            0,
+            0,
+            0,
+            8,
+            0,
+            4
+          ],
+          [
+            68,
+            15,
+            0,
+            2,
+            23,
+            0,
+            45
+          ]
+        ]
+      }
+    },
+    "audio_only_diagnostic": "Train StandardScaler then Ridge alpha=1 lsqr",
+    "five_downstream_seeds": [
+      20261203,
+      20261204,
+      20261205,
+      20261206,
+      20261207
+    ],
+    "models": {
+      "C/m3net/20261203": {
+        "checkpoint_sha256": "dcb6c2d9acf2e313db1d26e94235a1dd757f6ce65628ee8fcbf0ad2dc87b5ed4",
+        "selection_sha256": "f29a9fb81fbd3f36eafbeebf5e2c5d7797b90e8f90e4640533eca9b06138aacc",
+        "last_checkpoint_sha256": "e985814ef120ff3e942fae2ae72ffd6362cde30fbe490728a4a079c866857edf",
+        "epochs_sha256": "f57082dfd3fd2a560e4fd0644b431614e8cc2963f5f58aeaab16f9ad3084b29e",
+        "selected_epoch": 7,
+        "effective_config_sha256": "2b8eab260dde2eaf8e44574d52ccd742dbeddfad6ef268e7b68bb18b7c01db95",
+        "difficulty": null,
+        "validation_receipt_sha256": "fc450c030204a3b96b83c9537c1b664dc00c183b921f4db9dbeb64f4107d9857",
+        "validation_predictions_sha256": "c72bbf29cec71a9896edd67aa4a13b1bd184bb57b6c27b396e47c80347dd46b6",
+        "validation_keys_sha256": "7fad4a5a11a6f488cd9d2fafa6a38febcffb56c89e0fb5970274f86a1a270cca",
+        "validation_known_keys_sha256": "7fad4a5a11a6f488cd9d2fafa6a38febcffb56c89e0fb5970274f86a1a270cca",
+        "validation_common_visual_keys_sha256": "07bb28995ca8db841b777d9e796efb358df53a87edbf0925b936585f007a13c8",
+        "checkpoint": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_audio_official_recovery_20261204/arm_C/C/runs/m3net_MELD_20261203/checkpoint_best.pt",
+        "validation_metrics": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_audio_official_recovery_20261204/arm_C/pretest/C/m3net_MELD_20261203/validation_metrics.json",
+        "epochs_completed": 40
+      },
+      "C/m3net/20261204": {
+        "checkpoint_sha256": "36e16899f9a353c329546ba90bc12d9b72b916e5321d8d469c41d01bbf340074",
+        "selection_sha256": "0df0362260a3f5f8464304a18e03b9c517df484647729cee734500a84410ee8e",
+        "last_checkpoint_sha256": "c51dcc1605bf8fe7004b14e23d2e45137497857563e36e3b49ef7f07d45ef45e",
+        "epochs_sha256": "1dd6a3787ec2ca662659ce8e5165a57f6fd738fdc033f053d47fce38c80b58fa",
+        "selected_epoch": 19,
+        "effective_config_sha256": "b3ae49f2b6d1a76602fd829743c63772b12f42c64e2813f91b3ace271e5618ef",
+        "difficulty": null,
+        "validation_receipt_sha256": "34d37c51ea8c05b323b1353298a801254b873921ae6ad43b9d6ae7cb232d7969",
+        "validation_predictions_sha256": "161d045aa6760ce31c41d3f5f5069b50742b7bbddeb5be0a1e3c2db94d4a60c4",
+        "validation_keys_sha256": "7fad4a5a11a6f488cd9d2fafa6a38febcffb56c89e0fb5970274f86a1a270cca",
+        "validation_known_keys_sha256": "7fad4a5a11a6f488cd9d2fafa6a38febcffb56c89e0fb5970274f86a1a270cca",
+        "validation_common_visual_keys_sha256": "07bb28995ca8db841b777d9e796efb358df53a87edbf0925b936585f007a13c8",
+        "checkpoint": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_audio_official_recovery_20261204/arm_C/C/runs/m3net_MELD_20261204/checkpoint_best.pt",
+        "validation_metrics": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_audio_official_recovery_20261204/arm_C/pretest/C/m3net_MELD_20261204/validation_metrics.json",
+        "epochs_completed": 40
+      },
+      "C/m3net/20261205": {
+        "checkpoint_sha256": "b49f44048e372090140724547d4ed6708024659ba24ddced848d9edcb895ff01",
+        "selection_sha256": "2acceb2059289eac7a97fca8e406b64d9cde4cd173ddc5eb2195ef1028327532",
+        "last_checkpoint_sha256": "6174389d7fc8a729f892dd20333bf8797742e4512b31f02b9e74d452eb19e422",
+        "epochs_sha256": "06f344acaff367472da40ca717eff9f2c2f17107692ba306f6c33745a85ecb96",
+        "selected_epoch": 7,
+        "effective_config_sha256": "849478fbea6022e921a09aeca0e45d2dbceb5b5c9caef8a5737adb18a101894b",
+        "difficulty": null,
+        "validation_receipt_sha256": "3468982d19c437840549925b88aecb625cd866ecc7686c57c0049927e7dcdc60",
+        "validation_predictions_sha256": "fe129e5bb3a10de8cb57231398c2f2d7e6b1a1d761e126926107a63d59096843",
+        "validation_keys_sha256": "7fad4a5a11a6f488cd9d2fafa6a38febcffb56c89e0fb5970274f86a1a270cca",
+        "validation_known_keys_sha256": "7fad4a5a11a6f488cd9d2fafa6a38febcffb56c89e0fb5970274f86a1a270cca",
+        "validation_common_visual_keys_sha256": "07bb28995ca8db841b777d9e796efb358df53a87edbf0925b936585f007a13c8",
+        "checkpoint": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_audio_official_recovery_20261204/arm_C/C/runs/m3net_MELD_20261205/checkpoint_best.pt",
+        "validation_metrics": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_audio_official_recovery_20261204/arm_C/pretest/C/m3net_MELD_20261205/validation_metrics.json",
+        "epochs_completed": 40
+      },
+      "C/m3net/20261206": {
+        "checkpoint_sha256": "e9c00036585aa4b8d9a00f080d58180aafb89e6712f32dddf53730ef65985f9d",
+        "selection_sha256": "e9a6a0873d6312aebe7cf614048994d5c3dfba5cbb690c960910ba7d1c6581c1",
+        "last_checkpoint_sha256": "15c54b6974b8d28f7f896976757769bfce3ef0bbbc7b4b52f32d9f4fee0e3ac3",
+        "epochs_sha256": "b2fa896e076251591ebfd70c25c27447918c0440f57f6b083fc8759c55d2fa90",
+        "selected_epoch": 14,
+        "effective_config_sha256": "9dfdd2385c5498788b588846ddadf6643ea8d77a9addd2f80414fac1b954fe0b",
+        "difficulty": null,
+        "validation_receipt_sha256": "dc7f758d4dfb452b0d271cc3df7e03af1a5ed3530813785846b02819b00c3be6",
+        "validation_predictions_sha256": "9f2d57ea2e958e618d107c381393e03b9308e7f974e6e9d31345b0e723bb37a7",
+        "validation_keys_sha256": "7fad4a5a11a6f488cd9d2fafa6a38febcffb56c89e0fb5970274f86a1a270cca",
+        "validation_known_keys_sha256": "7fad4a5a11a6f488cd9d2fafa6a38febcffb56c89e0fb5970274f86a1a270cca",
+        "validation_common_visual_keys_sha256": "07bb28995ca8db841b777d9e796efb358df53a87edbf0925b936585f007a13c8",
+        "checkpoint": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_audio_official_recovery_20261204/arm_C/C/runs/m3net_MELD_20261206/checkpoint_best.pt",
+        "validation_metrics": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_audio_official_recovery_20261204/arm_C/pretest/C/m3net_MELD_20261206/validation_metrics.json",
+        "epochs_completed": 40
+      },
+      "C/m3net/20261207": {
+        "checkpoint_sha256": "a79614af84f2a89f86d972032a93e46e12140aefbfd264b62d3755a03782d5ca",
+        "selection_sha256": "046f9c677146fe5bdb8268d305b2185eeb63e5d91fbe0381f4073d9b6a8e36fd",
+        "last_checkpoint_sha256": "7c0c4f00c3841d165a7d16679e224b014fbd13e5845046daaf8211a53b170325",
+        "epochs_sha256": "90f398b2f97ee0cfe5963a4a9a50f7b8a1126696989a37cb8d5417a82ffe21b2",
+        "selected_epoch": 6,
+        "effective_config_sha256": "d4d6917bc441ca04922a6129740717ffa2349a958d3b73c84792515f9c1b3359",
+        "difficulty": null,
+        "validation_receipt_sha256": "004276892536cb00421f36ea92e2b7a4ffcab32b474bdc59ab140425fa789c9d",
+        "validation_predictions_sha256": "350ff749848c66f55fc70db828419efa63d8c10390d98789deacf43504794da0",
+        "validation_keys_sha256": "7fad4a5a11a6f488cd9d2fafa6a38febcffb56c89e0fb5970274f86a1a270cca",
+        "validation_known_keys_sha256": "7fad4a5a11a6f488cd9d2fafa6a38febcffb56c89e0fb5970274f86a1a270cca",
+        "validation_common_visual_keys_sha256": "07bb28995ca8db841b777d9e796efb358df53a87edbf0925b936585f007a13c8",
+        "checkpoint": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_audio_official_recovery_20261204/arm_C/C/runs/m3net_MELD_20261207/checkpoint_best.pt",
+        "validation_metrics": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_audio_official_recovery_20261204/arm_C/pretest/C/m3net_MELD_20261207/validation_metrics.json",
+        "epochs_completed": 40
+      },
+      "C/cmerc/20261203": {
+        "checkpoint_sha256": "f33b66bb26f0a0ed44fbca6689938914c8df9870e1040bac7420fff6bf99fceb",
+        "selection_sha256": "7160cfd6395d816ff8e279a917676a0777249b4516a9b827f444e465efbe9333",
+        "last_checkpoint_sha256": "628a173bfef238f02c69b29cbd5bbb4e12366dd34ea3dc7ce49e37af5fa05920",
+        "epochs_sha256": "b52fcde198cc395cf486ba322215162300339d574203a368cfee7ae5263e413d",
+        "selected_epoch": 7,
+        "effective_config_sha256": "c3d2e684e617f401aa827907a6275bc050cf05309ada4de02d560d326d55db6b",
+        "difficulty": {
+          "sha256": "11a054ec6b91c7cc035f90c44fb6271afbdd4c1fa8b6793489c95459f6eac720",
+          "teacher_sha256": "dcb6c2d9acf2e313db1d26e94235a1dd757f6ce65628ee8fcbf0ad2dc87b5ed4"
+        },
+        "validation_receipt_sha256": "012e338343971ef23881655c10b6f18ff1bb5a8b8901d26695acdd8d4d1869f8",
+        "validation_predictions_sha256": "385b6dcb83138029d156a991e1269502b5cd917f4b4c4b17ed3220e13daf4ff4",
+        "validation_keys_sha256": "7fad4a5a11a6f488cd9d2fafa6a38febcffb56c89e0fb5970274f86a1a270cca",
+        "validation_known_keys_sha256": "7fad4a5a11a6f488cd9d2fafa6a38febcffb56c89e0fb5970274f86a1a270cca",
+        "validation_common_visual_keys_sha256": "07bb28995ca8db841b777d9e796efb358df53a87edbf0925b936585f007a13c8",
+        "checkpoint": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_audio_official_recovery_20261204/arm_C/C/runs/cmerc_MELD_20261203/checkpoint_best.pt",
+        "validation_metrics": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_audio_official_recovery_20261204/arm_C/pretest/C/cmerc_MELD_20261203/validation_metrics.json",
+        "epochs_completed": 40
+      },
+      "C/cmerc/20261204": {
+        "checkpoint_sha256": "89fae40f94796ef56642e354db0951629bb4e0ef76c1e1f21747ce0efa056c63",
+        "selection_sha256": "06f43f0bd1b87ed180f048df792e161c0e971e19b74fb574f29c05f9584ad264",
+        "last_checkpoint_sha256": "f4365f16101f6090a8c8bac5fc7953706fe8d4c14327fa0373ef6921517c1e8b",
+        "epochs_sha256": "7fb83de9399f3d8cce2e571b7d1a7a1657ccf444e1c08817045cc3e93e5ca8c6",
+        "selected_epoch": 9,
+        "effective_config_sha256": "35fa62daba4c782d79c2bd9204ea6deb9ce4090ed02bc374772ca3609cd5cd4f",
+        "difficulty": {
+          "sha256": "c27ed7fb47444b54d3cd28de404e6c53155fd083885396225c63be87d4881b5e",
+          "teacher_sha256": "36e16899f9a353c329546ba90bc12d9b72b916e5321d8d469c41d01bbf340074"
+        },
+        "validation_receipt_sha256": "78bc55d84820430fc2e2433fc8758091c48c3d793fb84761e8a8f1c28e72b028",
+        "validation_predictions_sha256": "61ca399a497a96c40ae8edf5a01982072b7493535742bdfc5105800aec482b20",
+        "validation_keys_sha256": "7fad4a5a11a6f488cd9d2fafa6a38febcffb56c89e0fb5970274f86a1a270cca",
+        "validation_known_keys_sha256": "7fad4a5a11a6f488cd9d2fafa6a38febcffb56c89e0fb5970274f86a1a270cca",
+        "validation_common_visual_keys_sha256": "07bb28995ca8db841b777d9e796efb358df53a87edbf0925b936585f007a13c8",
+        "checkpoint": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_audio_official_recovery_20261204/arm_C/C/runs/cmerc_MELD_20261204/checkpoint_best.pt",
+        "validation_metrics": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_audio_official_recovery_20261204/arm_C/pretest/C/cmerc_MELD_20261204/validation_metrics.json",
+        "epochs_completed": 40
+      },
+      "C/cmerc/20261205": {
+        "checkpoint_sha256": "6c75d916e25596cb85819114bbce9700ba8a36703a4289ff1093426711b4e49e",
+        "selection_sha256": "621bf089ff6c471822f5008f2ab7f8669be5d1e1b5644d781f788e497a4e9908",
+        "last_checkpoint_sha256": "c5aafbd9b3c791e18230df1e00a90eee40b6c8fbb16cc77ab5d224e2f07f982e",
+        "epochs_sha256": "db285821bae6791b0dfc2901d8f99bbb52e2e0a1af59da2c00aa5a0da770e06a",
+        "selected_epoch": 14,
+        "effective_config_sha256": "2dc9a11bece7b76703fd1ee035e5860ee0032d25ebc164ca12d23d05d483ac9c",
+        "difficulty": {
+          "sha256": "4d437e96e8f90f1d518dd8417cac3c7387f163e17dcf0c3abdde61d392949a62",
+          "teacher_sha256": "b49f44048e372090140724547d4ed6708024659ba24ddced848d9edcb895ff01"
+        },
+        "validation_receipt_sha256": "16e1102cf3a0a03084f9a27fccb90d8e6edad66f65e4e49bf75bf8f99d647f60",
+        "validation_predictions_sha256": "d709417d904a8487958a0c666521800cc4afd49f463152a4658ce9bcaa674276",
+        "validation_keys_sha256": "7fad4a5a11a6f488cd9d2fafa6a38febcffb56c89e0fb5970274f86a1a270cca",
+        "validation_known_keys_sha256": "7fad4a5a11a6f488cd9d2fafa6a38febcffb56c89e0fb5970274f86a1a270cca",
+        "validation_common_visual_keys_sha256": "07bb28995ca8db841b777d9e796efb358df53a87edbf0925b936585f007a13c8",
+        "checkpoint": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_audio_official_recovery_20261204/arm_C/C/runs/cmerc_MELD_20261205/checkpoint_best.pt",
+        "validation_metrics": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_audio_official_recovery_20261204/arm_C/pretest/C/cmerc_MELD_20261205/validation_metrics.json",
+        "epochs_completed": 40
+      },
+      "C/cmerc/20261206": {
+        "checkpoint_sha256": "9d8bc82989a14cddf9bec8c02b6685f3e936544289a105aafa0834e73f52de3c",
+        "selection_sha256": "1de99a57ef2025a0000d2018866e5bdf2ab3d71a0d7937b50484833985dd03da",
+        "last_checkpoint_sha256": "f51af2b723f3ad0b7bb6f5cb6158fead74987d163b49b9c7251a78b19b6c52bc",
+        "epochs_sha256": "d404b3184eb5c7878cce06b3d02a98b8bf92d3e30829ef4ac5f7c9381d4c62d2",
+        "selected_epoch": 5,
+        "effective_config_sha256": "2b5572b143dccbef74f973c2dd0ba42d507976b34a52374e4276c1c41c46fc4b",
+        "difficulty": {
+          "sha256": "c82166aa378896c11c4d6a2f3b955d109212329aac24a98e80c297ce636e83e8",
+          "teacher_sha256": "e9c00036585aa4b8d9a00f080d58180aafb89e6712f32dddf53730ef65985f9d"
+        },
+        "validation_receipt_sha256": "cea8799c99cb300f8d654072b9eca92f19af6eaa85945728fa717624a5957177",
+        "validation_predictions_sha256": "b79601c0439af60910dde0e7757a26013718691fcd9095a748912b108cc64e07",
+        "validation_keys_sha256": "7fad4a5a11a6f488cd9d2fafa6a38febcffb56c89e0fb5970274f86a1a270cca",
+        "validation_known_keys_sha256": "7fad4a5a11a6f488cd9d2fafa6a38febcffb56c89e0fb5970274f86a1a270cca",
+        "validation_common_visual_keys_sha256": "07bb28995ca8db841b777d9e796efb358df53a87edbf0925b936585f007a13c8",
+        "checkpoint": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_audio_official_recovery_20261204/arm_C/C/runs/cmerc_MELD_20261206/checkpoint_best.pt",
+        "validation_metrics": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_audio_official_recovery_20261204/arm_C/pretest/C/cmerc_MELD_20261206/validation_metrics.json",
+        "epochs_completed": 40
+      },
+      "C/cmerc/20261207": {
+        "checkpoint_sha256": "fa239cf006084d4cce8edacfd1e5e233ae7dec593daa941cc8c47e0335e6d86e",
+        "selection_sha256": "d1fb92c01036aaf83c50322eca8efc76b3c2375461f1909099747cda4b94a47d",
+        "last_checkpoint_sha256": "91d1e641d8968be9da809f33489dceec230deadc05d86a91bb20ff8c24e701e0",
+        "epochs_sha256": "9ebf15583d14f7fcfcb513412771767aee2c99cb7fe4600e411d52ca5e4bac4c",
+        "selected_epoch": 7,
+        "effective_config_sha256": "df90af19796833b601295cc70d7e4e151ccbb04954642e13cb9e5990947a1b14",
+        "difficulty": {
+          "sha256": "f9ec2696147d8ab801ea11d0a9bfd3e460e43fd96843b769efe1c180b2f9cce0",
+          "teacher_sha256": "a79614af84f2a89f86d972032a93e46e12140aefbfd264b62d3755a03782d5ca"
+        },
+        "validation_receipt_sha256": "55b21d6a93058987330eda6e1c8efb3233092a9a5b927178b1664f3431629d45",
+        "validation_predictions_sha256": "1984d72c6e4e0fdda8f55794dc566b99efeacc22558d63f98368c37fdc5e8023",
+        "validation_keys_sha256": "7fad4a5a11a6f488cd9d2fafa6a38febcffb56c89e0fb5970274f86a1a270cca",
+        "validation_known_keys_sha256": "7fad4a5a11a6f488cd9d2fafa6a38febcffb56c89e0fb5970274f86a1a270cca",
+        "validation_common_visual_keys_sha256": "07bb28995ca8db841b777d9e796efb358df53a87edbf0925b936585f007a13c8",
+        "checkpoint": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_audio_official_recovery_20261204/arm_C/C/runs/cmerc_MELD_20261207/checkpoint_best.pt",
+        "validation_metrics": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_audio_official_recovery_20261204/arm_C/pretest/C/cmerc_MELD_20261207/validation_metrics.json",
+        "epochs_completed": 40
+      },
+      "D/m3net/20261203": {
+        "checkpoint_sha256": "ba58aae848f47a22cae0aea9d2c2b1a243cc138ff5d8f0bd0747c45f6d5d5338",
+        "selection_sha256": "f0339f4e47ef7fe99867f0bbfe62a8268ebe90018770e73db69ed0df9241d6d4",
+        "last_checkpoint_sha256": "45cd0dc4690ccdd900c55cf5c79f8af98fa21a8d50c34b506c761a44ad95a239",
+        "epochs_sha256": "4eb931a3b4bbc38e69d472d3784655ff7696de43113b08d9d37a9d2c29bbcb03",
+        "selected_epoch": 3,
+        "effective_config_sha256": "9c5c455760160c72ae6bbbf7837085abc030d19733d37ffc7b4531c6f4d3d414",
+        "difficulty": null,
+        "validation_receipt_sha256": "642b02bacc6c6ad13f793fb24f822d7db946c0ce8fc76275045166aa0913c615",
+        "validation_predictions_sha256": "6ac34238fe3195954532132a3593eba5712d7f70c0989dfd3778ff80e1e6f3e8",
+        "validation_keys_sha256": "7fad4a5a11a6f488cd9d2fafa6a38febcffb56c89e0fb5970274f86a1a270cca",
+        "validation_known_keys_sha256": "7fad4a5a11a6f488cd9d2fafa6a38febcffb56c89e0fb5970274f86a1a270cca",
+        "validation_common_visual_keys_sha256": "07bb28995ca8db841b777d9e796efb358df53a87edbf0925b936585f007a13c8",
+        "checkpoint": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_audio_official_recovery_20261204/arm_D/D/runs/m3net_MELD_20261203/checkpoint_best.pt",
+        "validation_metrics": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_audio_official_recovery_20261204/arm_D/pretest/D/m3net_MELD_20261203/validation_metrics.json",
+        "epochs_completed": 40
+      },
+      "D/m3net/20261204": {
+        "checkpoint_sha256": "0839b1536be16c491d9199a1bb56e6a6882badfbcff060e051445f210989f20e",
+        "selection_sha256": "60444499865d39de895245f5932311f1481fe79dc4c84dce8eefdb12967f2e81",
+        "last_checkpoint_sha256": "ead9a5779593b7d04204232633e64bf9b8970d5d5917c957ec34269d24c9331b",
+        "epochs_sha256": "b4bf56944089b6cc7366c2bb476271603615bad8e0728a0939947f4131206c7c",
+        "selected_epoch": 2,
+        "effective_config_sha256": "4a7e41bac9f58fc6934387e37c1ec4c3b3402f9b65eae4367b2e99941318d8d1",
+        "difficulty": null,
+        "validation_receipt_sha256": "dec08e0283f5677a06511fa64412218307db00acf91adee669f000d8325b2532",
+        "validation_predictions_sha256": "1cd2fa73bdf5fa40fd52f4174ebc3cd3381338aea1236a9eb793bd04a06688be",
+        "validation_keys_sha256": "7fad4a5a11a6f488cd9d2fafa6a38febcffb56c89e0fb5970274f86a1a270cca",
+        "validation_known_keys_sha256": "7fad4a5a11a6f488cd9d2fafa6a38febcffb56c89e0fb5970274f86a1a270cca",
+        "validation_common_visual_keys_sha256": "07bb28995ca8db841b777d9e796efb358df53a87edbf0925b936585f007a13c8",
+        "checkpoint": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_audio_official_recovery_20261204/arm_D/D/runs/m3net_MELD_20261204/checkpoint_best.pt",
+        "validation_metrics": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_audio_official_recovery_20261204/arm_D/pretest/D/m3net_MELD_20261204/validation_metrics.json",
+        "epochs_completed": 40
+      },
+      "D/m3net/20261205": {
+        "checkpoint_sha256": "2078fcb66487533b4809a61719ab5bb65483818c62514543580b4fc2f23b8fe3",
+        "selection_sha256": "26aa778b7b7bad273eda9026d9df652eb4d820f30166112991d23cc20dc7e07a",
+        "last_checkpoint_sha256": "90defa47178e8b384ff44232857798d14eafbd25692b3c76eba3110dbebbadb7",
+        "epochs_sha256": "3b16cfb137854ba5b3c3aad06d1f4828149e92db993ccbd6824fae2b270a7dd0",
+        "selected_epoch": 4,
+        "effective_config_sha256": "bd6a11a657f5abe6ce1af8147f865ab40342fec3304ca93bf77fa2df66751b05",
+        "difficulty": null,
+        "validation_receipt_sha256": "acae3974fdadfe2adb197a81e5fd01bf9cf1a1d4dda19636d058835ef7e88301",
+        "validation_predictions_sha256": "8bf32b526ed6bf0f19c7faefea087779a0a4cb0add03552b8c4bb50412b21fd6",
+        "validation_keys_sha256": "7fad4a5a11a6f488cd9d2fafa6a38febcffb56c89e0fb5970274f86a1a270cca",
+        "validation_known_keys_sha256": "7fad4a5a11a6f488cd9d2fafa6a38febcffb56c89e0fb5970274f86a1a270cca",
+        "validation_common_visual_keys_sha256": "07bb28995ca8db841b777d9e796efb358df53a87edbf0925b936585f007a13c8",
+        "checkpoint": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_audio_official_recovery_20261204/arm_D/D/runs/m3net_MELD_20261205/checkpoint_best.pt",
+        "validation_metrics": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_audio_official_recovery_20261204/arm_D/pretest/D/m3net_MELD_20261205/validation_metrics.json",
+        "epochs_completed": 40
+      },
+      "D/m3net/20261206": {
+        "checkpoint_sha256": "3a4c37cc7994516c67b1d4cbce83274f2bf04298f565e574d4e1812537d29323",
+        "selection_sha256": "7058f6df6ad2f074d31a3ae92f05b666aeb78d5c1a65efdcf97d42416174a320",
+        "last_checkpoint_sha256": "2b24d0ff9d70a8ab1f9dc8824143b15b01e18dea585d097ddf06939e3b98eb15",
+        "epochs_sha256": "9257a3ea0d266274aba742ec1da4c140e93fe8ed617f64e5dd6dc28560dd9bbc",
+        "selected_epoch": 3,
+        "effective_config_sha256": "2106f4662612660bd3c84c514f567525211d469795e677eae026171ebac41389",
+        "difficulty": null,
+        "validation_receipt_sha256": "3546e62c57027fba9487a59367db4f4a74115880916bc7f5e43ad97d1d5c1b67",
+        "validation_predictions_sha256": "6b9ead92ae142886ebb4c38deb8979b11dfe37343d1a876d3b8588a538fea516",
+        "validation_keys_sha256": "7fad4a5a11a6f488cd9d2fafa6a38febcffb56c89e0fb5970274f86a1a270cca",
+        "validation_known_keys_sha256": "7fad4a5a11a6f488cd9d2fafa6a38febcffb56c89e0fb5970274f86a1a270cca",
+        "validation_common_visual_keys_sha256": "07bb28995ca8db841b777d9e796efb358df53a87edbf0925b936585f007a13c8",
+        "checkpoint": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_audio_official_recovery_20261204/arm_D/D/runs/m3net_MELD_20261206/checkpoint_best.pt",
+        "validation_metrics": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_audio_official_recovery_20261204/arm_D/pretest/D/m3net_MELD_20261206/validation_metrics.json",
+        "epochs_completed": 40
+      },
+      "D/m3net/20261207": {
+        "checkpoint_sha256": "97964b7e583b82e13ca05615e35f51b9c1326479269a7f67a7c9b69d28d34e77",
+        "selection_sha256": "5f0bcf72c363611a8e82fa1b587009efa883761571fef41d98666a6342e7b6be",
+        "last_checkpoint_sha256": "9ee574e0b809e03818fcd2d68f11d6198ffddf8ccafd7fd118b31f2fe79e9af5",
+        "epochs_sha256": "df9f147d6a6e8e84abb111853d20ce6243e78fc153f7595184fa72fc8447a306",
+        "selected_epoch": 3,
+        "effective_config_sha256": "745a2579222c4a4165df387f76600fef34256b73c07eebc1bdad9f88d3ebdc1e",
+        "difficulty": null,
+        "validation_receipt_sha256": "225d8008824da0f47e12832e993a5e2decda6b0b14db457c4f97b72e12b997fd",
+        "validation_predictions_sha256": "f58b6776396e465d485298117b7a1aee2a0c34aa07800f543adf5e47a4c74ec6",
+        "validation_keys_sha256": "7fad4a5a11a6f488cd9d2fafa6a38febcffb56c89e0fb5970274f86a1a270cca",
+        "validation_known_keys_sha256": "7fad4a5a11a6f488cd9d2fafa6a38febcffb56c89e0fb5970274f86a1a270cca",
+        "validation_common_visual_keys_sha256": "07bb28995ca8db841b777d9e796efb358df53a87edbf0925b936585f007a13c8",
+        "checkpoint": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_audio_official_recovery_20261204/arm_D/D/runs/m3net_MELD_20261207/checkpoint_best.pt",
+        "validation_metrics": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_audio_official_recovery_20261204/arm_D/pretest/D/m3net_MELD_20261207/validation_metrics.json",
+        "epochs_completed": 40
+      },
+      "D/cmerc/20261203": {
+        "checkpoint_sha256": "77f1b75a7c4a68a588142e9186c5cdd068678b66ed7a47fb5362cf177c9d4525",
+        "selection_sha256": "5dab2812b06681ca23ff270bdd1861b23b351a40b6d8c2b4333378fa18c1fcf1",
+        "last_checkpoint_sha256": "ca4d8a798457e4a2af750792394e8a54dc74783ad62afec11b11f79e8f6aa042",
+        "epochs_sha256": "f0fa0519729bb253103dee842fa90ac5b45903d98de07aab18177262ca91b426",
+        "selected_epoch": 3,
+        "effective_config_sha256": "46e466d85cff272c594ae98d779dd49a3877e1625ac384ea9422194fa1b2c824",
+        "difficulty": {
+          "sha256": "9ebd40610268f189d97a097d2734a5ceaeef55e3c21d1daecc4741fcbe1b10c4",
+          "teacher_sha256": "ba58aae848f47a22cae0aea9d2c2b1a243cc138ff5d8f0bd0747c45f6d5d5338"
+        },
+        "validation_receipt_sha256": "6ba474e5abd503138e23f272d55ad430dcf1e074fd39451bf7331f355bda02a9",
+        "validation_predictions_sha256": "b6e63bd856baae43b8ed4c3edcb689e44add3c5cc0b565fbc45dbddaacde4311",
+        "validation_keys_sha256": "7fad4a5a11a6f488cd9d2fafa6a38febcffb56c89e0fb5970274f86a1a270cca",
+        "validation_known_keys_sha256": "7fad4a5a11a6f488cd9d2fafa6a38febcffb56c89e0fb5970274f86a1a270cca",
+        "validation_common_visual_keys_sha256": "07bb28995ca8db841b777d9e796efb358df53a87edbf0925b936585f007a13c8",
+        "checkpoint": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_audio_official_recovery_20261204/arm_D/D/runs/cmerc_MELD_20261203/checkpoint_best.pt",
+        "validation_metrics": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_audio_official_recovery_20261204/arm_D/pretest/D/cmerc_MELD_20261203/validation_metrics.json",
+        "epochs_completed": 40
+      },
+      "D/cmerc/20261204": {
+        "checkpoint_sha256": "17faf34ef5a9c9fb1ace6c60a14c1bef56543d5450f8523a572c940312992da9",
+        "selection_sha256": "9cfcc2bce9e097533fd28267e71a7029dd988417a18ecd295077b84624328ed7",
+        "last_checkpoint_sha256": "515da9375ce7255aa94118071f1bbcb725e92bf9ec210abe1c341b3df5fc5e6c",
+        "epochs_sha256": "179f2280b264fbbe6d9b61dd954cc9027b7355592928ad6a98dee3b832c8baf2",
+        "selected_epoch": 4,
+        "effective_config_sha256": "88833a49a0d82b1ed3379249b3dbdacf2f19c7749b288e0fa9f82855c7134306",
+        "difficulty": {
+          "sha256": "c487f4d4f692a910009b08072d679b01ff3b7f3e7681a3d7b3a1b8194d44e37a",
+          "teacher_sha256": "0839b1536be16c491d9199a1bb56e6a6882badfbcff060e051445f210989f20e"
+        },
+        "validation_receipt_sha256": "f3570948000c98db282d0b824f439432a980a4fb794e77a75007afe6506ce2ab",
+        "validation_predictions_sha256": "5cbacd92f3cfd8d29ba77b608cd0866ef03cdb68f471379801ff09a43c8a5c49",
+        "validation_keys_sha256": "7fad4a5a11a6f488cd9d2fafa6a38febcffb56c89e0fb5970274f86a1a270cca",
+        "validation_known_keys_sha256": "7fad4a5a11a6f488cd9d2fafa6a38febcffb56c89e0fb5970274f86a1a270cca",
+        "validation_common_visual_keys_sha256": "07bb28995ca8db841b777d9e796efb358df53a87edbf0925b936585f007a13c8",
+        "checkpoint": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_audio_official_recovery_20261204/arm_D/D/runs/cmerc_MELD_20261204/checkpoint_best.pt",
+        "validation_metrics": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_audio_official_recovery_20261204/arm_D/pretest/D/cmerc_MELD_20261204/validation_metrics.json",
+        "epochs_completed": 40
+      },
+      "D/cmerc/20261205": {
+        "checkpoint_sha256": "ae99ff88ad9bf002f018aeb1bfb919a325b62c33cb71f91382cf3bd569131944",
+        "selection_sha256": "cd86ca64c46da72bf75ae20dff2f42853b0ef517c63d9c0c2bf5190c844fc570",
+        "last_checkpoint_sha256": "3dc354781640b2f4f0e071df6426e869ad7b5e7005cdd5c20bca2bc122f5c125",
+        "epochs_sha256": "7f9e78b5133fa07792cb3c8d14a018b8c764612ea349d05b3bebcfcc43f4fe12",
+        "selected_epoch": 7,
+        "effective_config_sha256": "3c955f2a2d877b0e7b034ffca3b1a972ec4b736814228476abc7fd1364dbd9f7",
+        "difficulty": {
+          "sha256": "0238c2b24af148598de4e0e7031dcf37ab79a4967bf835fce6190b8c106afa35",
+          "teacher_sha256": "2078fcb66487533b4809a61719ab5bb65483818c62514543580b4fc2f23b8fe3"
+        },
+        "validation_receipt_sha256": "72c82a5fbc27f5458fbb92ae0b88fbd60cd2151aacd1ae9a28da346f14342b7f",
+        "validation_predictions_sha256": "0c0ad2a29eb5392bac406cdaa9d5a12819b86f669f095bb7ffec486ac63fd320",
+        "validation_keys_sha256": "7fad4a5a11a6f488cd9d2fafa6a38febcffb56c89e0fb5970274f86a1a270cca",
+        "validation_known_keys_sha256": "7fad4a5a11a6f488cd9d2fafa6a38febcffb56c89e0fb5970274f86a1a270cca",
+        "validation_common_visual_keys_sha256": "07bb28995ca8db841b777d9e796efb358df53a87edbf0925b936585f007a13c8",
+        "checkpoint": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_audio_official_recovery_20261204/arm_D/D/runs/cmerc_MELD_20261205/checkpoint_best.pt",
+        "validation_metrics": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_audio_official_recovery_20261204/arm_D/pretest/D/cmerc_MELD_20261205/validation_metrics.json",
+        "epochs_completed": 40
+      },
+      "D/cmerc/20261206": {
+        "checkpoint_sha256": "e04326fb29be94586ee2c6ad11bcd06909c2ba3dbe6de47780e4819ccb152eee",
+        "selection_sha256": "cbda4db0509a04beccdccac748d7b926a33c36b9f88aeef028232933e8d109a3",
+        "last_checkpoint_sha256": "233262a54979bbfcb7b6e0a3dc8ef1e83931f8e145898373fb070d088d284f03",
+        "epochs_sha256": "1d1c79d975b4ab729c86486034921d879e932915caa2520c37ceb1b424236504",
+        "selected_epoch": 5,
+        "effective_config_sha256": "17339c84714676aace655cda0f3fe51b2cf0dd81cac259ac907d75f20bee40b6",
+        "difficulty": {
+          "sha256": "0e8dd06cfb12be37d6d8919c0bbdb81eb51ee21fb7bd2b58f3b42d787d59ff71",
+          "teacher_sha256": "3a4c37cc7994516c67b1d4cbce83274f2bf04298f565e574d4e1812537d29323"
+        },
+        "validation_receipt_sha256": "27db5a337496e635d1353d5271b93bfedc1cd1d7c3a1c5e20fb18217c2fdbe90",
+        "validation_predictions_sha256": "d7543344ad7fb0091370315fb023c6726a6f4aa473e80c50902dd9053208830f",
+        "validation_keys_sha256": "7fad4a5a11a6f488cd9d2fafa6a38febcffb56c89e0fb5970274f86a1a270cca",
+        "validation_known_keys_sha256": "7fad4a5a11a6f488cd9d2fafa6a38febcffb56c89e0fb5970274f86a1a270cca",
+        "validation_common_visual_keys_sha256": "07bb28995ca8db841b777d9e796efb358df53a87edbf0925b936585f007a13c8",
+        "checkpoint": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_audio_official_recovery_20261204/arm_D/D/runs/cmerc_MELD_20261206/checkpoint_best.pt",
+        "validation_metrics": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_audio_official_recovery_20261204/arm_D/pretest/D/cmerc_MELD_20261206/validation_metrics.json",
+        "epochs_completed": 40
+      },
+      "D/cmerc/20261207": {
+        "checkpoint_sha256": "8bed680e561780765ee1e99f3d362ad82edb136a8f95374f82f006ed5ec5e928",
+        "selection_sha256": "e60b55c42a7e0b721293d0d2271fbcfa401b4464f1aa4a7b18d27c6c6660523a",
+        "last_checkpoint_sha256": "3a6c1d50b69463b03d56afef0420c90bd16a9917e8ae0ef9572ad68ef8259d55",
+        "epochs_sha256": "0120bb1fc594cecc2503990a37e8db62be264981163764bb4ebb61a2387eb31d",
+        "selected_epoch": 4,
+        "effective_config_sha256": "2305ccb1ee92e1d256a81a14d90f25ffaaca27d219edef75218d81f7c9077631",
+        "difficulty": {
+          "sha256": "0cf7e24f0ff03db33eff6e217eb747dc2883c4d4f282e2dffa8acf09978c6009",
+          "teacher_sha256": "97964b7e583b82e13ca05615e35f51b9c1326479269a7f67a7c9b69d28d34e77"
+        },
+        "validation_receipt_sha256": "e9513bfd41d7e1bc5c5b8377afc40103c221d56930b76f75a328894efef46f58",
+        "validation_predictions_sha256": "84a4dfda65809573ebdc829415c81c682d3e7e8769ef5771becf5fcad3025f3a",
+        "validation_keys_sha256": "7fad4a5a11a6f488cd9d2fafa6a38febcffb56c89e0fb5970274f86a1a270cca",
+        "validation_known_keys_sha256": "7fad4a5a11a6f488cd9d2fafa6a38febcffb56c89e0fb5970274f86a1a270cca",
+        "validation_common_visual_keys_sha256": "07bb28995ca8db841b777d9e796efb358df53a87edbf0925b936585f007a13c8",
+        "checkpoint": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_audio_official_recovery_20261204/arm_D/D/runs/cmerc_MELD_20261207/checkpoint_best.pt",
+        "validation_metrics": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_audio_official_recovery_20261204/arm_D/pretest/D/cmerc_MELD_20261207/validation_metrics.json",
+        "epochs_completed": 40
+      }
+    },
+    "comparison_sha256": "d5527590ecb29eef6efbe12362ca0de5455a924de51a31752d2ba4993c2cf3a9"
+  },
+  "comparison_receipt": {
+    "path": "features_reconstructed_v2/meld_audio_official_recovery_20261204/VALIDATION_COMPARISON_RECEIPT.json",
+    "sha256": "b6d6e401131e7634844faf75e94848c1b389af50a45827441457125a3d708d7e",
+    "bytes": 39308
+  },
+  "published_sha256": {
+    "MELD_AUDIO_FINAL_RECONSTRUCTION_DECISION.md": "ca5c899a0dc66733d868cc51ca72594ed0bdb396a5df9b7077fe3653bcad596a",
+    "MELD_AUDIO_PIPELINE_DIFFERENCE_AUDIT.md": "d63a698d334f7cd58e0802ee29b00577c37e58fc731e7f9cee65da80226c190b",
+    "MELD_AUDIO_VALIDATION_COMPARISON.csv": "d5527590ecb29eef6efbe12362ca0de5455a924de51a31752d2ba4993c2cf3a9",
+    "MELD_L2_SELECTOR_RECONSTRUCTION.md": "d76304a5f71d5a6bafd4216af1832776e47cee65477abbfd48147a752fa4eaf7",
+    "MELD_ORIGINAL_BIGRU_REPLAY.md": "ca72231a7507295dc4802e67f00d614037d0801bf192901776e6d7603fe31982",
+    "MELD_ORIGINAL_SELECTOR_RECOVERY.md": "19bd8b50dfed8fde6849c8a87a642294a34b53a775f8b112f217d81d50c52f3c",
+    "compare.py": "c3c0d419c29e2894ff2919d3023a6cd4e1835aa38f7df1e3d5b44c86bf6ea3a1",
+    "coordinate_check.py": "e64b5004729db0478d01cb6baf1cc5b9fe23cd8f327cf4876f6ca6de53f096eb",
+    "evidence/COORDINATE_RECHECK.json": "a7b7e0f7dc4106e6b50c8b62f90fadb1911df1016d328bad76fbc93a12041b34",
+    "evidence/DOWNSTREAM_VALIDATION_RECEIPT.json": "b6d6e401131e7634844faf75e94848c1b389af50a45827441457125a3d708d7e",
+    "evidence/FULL_RAW_CROSS_THREAD_DIAGNOSTIC.json": "9434b9cae93c75e2c4928c4d7c852f0e6bda1eadc5c0fba3106d105335cd3441",
+    "evidence/FULL_RAW_TRAIN_VALIDATION_PARITY.json": "e25c11965a6dfb73d00a026ce852420ab3ea0392717f3086a68476da27a40572",
+    "evidence/minimal_audio_receipt.json": "9b3971e965773c0c0bbd60fe542ce250260aac666c44a3ed11d758190afe3262",
+    "evidence/minimal_fit_receipt.json": "9ee86af9cec0c63cce1049e8fd581bf98bc3376ebb169bdd4d3f4b3c96e73cf3",
+    "evidence/minimal_selector_fit.json": "19096a4071df6b644f6d7f9116cf13f9e71ee1813cc4d3650d50d5fab2629e72",
+    "evidence/minimal_wav_equivalence.json": "6391d6ea3541810d40aa96ef89fa7ba763175b3cbf793297a3d37e79831d15e0",
+    "evidence/minimal_waveform_cli_check.json": "291504ddbb598061817e7e9a402a9aabb1c777df69f18b65f935aaf81fa072c6",
+    "evidence/replay_receipt.json": "cecb63aeda6afccbaa3ad198040695469077d6f1b7e7f96f1ed3edb251ff0b0d",
+    "evidence/upstream_endpoint_probe.json": "dbc3fa73386449555266d4dcea8c032c69b826924a6fcde74bbfee5f16adf650",
+    "evidence/upstream_endpoint_probe.py": "612b170b0b94de9367aec1e6d0bd76064078faa7808e24b94ce91dc4a7a595eb",
+    "evidence/upstream_selector_inventory.json": "a4727c1b89d67206adc32917445ef4c425d07e98284e38b3f50746292b8e00ce",
+    "finalize.py": "e9f439ec4bbec36b1fa3c0e9159a547d20100c675bb32246d7fb247a6c4cfab4",
+    "minimal.py": "69657a04a0bb7a6c5e9fe9257def296f82ad641091a01375d1367a93fe5d1e5d",
+    "minimal_apply.py": "618e44d267e4f98d9c7daf3821d55bf1858a22ec66f929705d6fa4e2c615e289",
+    "replay.py": "da1b1b5d10c23896855c1f8870005f2000469a8e665fb903e77df1b2859fd850",
+    "validation.py": "7b84493a7ec1a8cfb2a1471ce2ebf23e78569bd3bc5d81ff4ad222b3e3902a8c"
+  }
+}

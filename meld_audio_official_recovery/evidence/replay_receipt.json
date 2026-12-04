@@ -1,0 +1,367 @@
+{
+  "status": "VERIFIED_RELEASE_COORDINATES_TO_300",
+  "phase": "official_hdf5_replay",
+  "roles": [
+    "train",
+    "validation"
+  ],
+  "test_rows_indexed": false,
+  "test_audio_or_labels_accessed": false,
+  "pickle_container_scope": "Pinned aggregate pickles are deserialized for Train and Validation roles only. Some containers share layout with other roles; no Test slot is indexed, exported, or scored.",
+  "canonical_sha256": "f691929b5daf2ddce560ce7533dfdea4f005725a5b5427a113100024a0a867e2",
+  "historical_shas": {
+    "selected": "0cda206983988ab61de5b30ec32b8ac652e133f84cda4d3d8105a2db8fea363e",
+    "embeddings": "1507cb7a8b78d58ece92d5e31fba85fddd219efd490407a8e566985be6eeca73",
+    "hdf5": "2f5a006d853ea6b2e2a7b40750005963e6dd59f16b1072c468e702c84632b2da",
+    "cmerc": "d043b3ec1813c8917e2067af01e933ff0892d33d19d93595098aaf88c4b200b0"
+  },
+  "source_sha256": {
+    "replay": "da1b1b5d10c23896855c1f8870005f2000469a8e665fb903e77df1b2859fd850",
+    "historical_helper": "39fe33f7a5c96113d88e8f84c2ec3418a60a99c69a51eb2dee001f59db8bc90d"
+  },
+  "atol_and_rtol": 1e-05,
+  "architecture": {
+    "keras_version": "2.2.0",
+    "backend": "tensorflow",
+    "input_shape": [
+      33,
+      1611
+    ],
+    "layers": [
+      {
+        "name": "input_1",
+        "class_name": "InputLayer",
+        "config": {
+          "batch_input_shape": [
+            null,
+            33,
+            1611
+          ],
+          "dtype": "float32",
+          "sparse": false,
+          "name": "input_1"
+        },
+        "inbound_nodes": []
+      },
+      {
+        "name": "masking_1",
+        "class_name": "Masking",
+        "config": {
+          "name": "masking_1",
+          "trainable": true,
+          "mask_value": 0
+        },
+        "inbound_nodes": [
+          [
+            [
+              "input_1",
+              0,
+              0,
+              {}
+            ]
+          ]
+        ]
+      },
+      {
+        "name": "utter",
+        "class_name": "Bidirectional",
+        "config": {
+          "name": "utter",
+          "trainable": true,
+          "layer": {
+            "class_name": "GRU",
+            "config": {
+              "name": "gru_1",
+              "trainable": true,
+              "return_sequences": true,
+              "return_state": false,
+              "go_backwards": false,
+              "stateful": false,
+              "unroll": false,
+              "units": 150,
+              "activation": "tanh",
+              "recurrent_activation": "hard_sigmoid",
+              "use_bias": true,
+              "kernel_initializer": {
+                "class_name": "VarianceScaling",
+                "config": {
+                  "scale": 1.0,
+                  "mode": "fan_avg",
+                  "distribution": "uniform",
+                  "seed": null
+                }
+              },
+              "recurrent_initializer": {
+                "class_name": "Orthogonal",
+                "config": {
+                  "gain": 1.0,
+                  "seed": null
+                }
+              },
+              "bias_initializer": {
+                "class_name": "Zeros",
+                "config": {}
+              },
+              "kernel_regularizer": null,
+              "recurrent_regularizer": null,
+              "bias_regularizer": null,
+              "activity_regularizer": null,
+              "kernel_constraint": null,
+              "recurrent_constraint": null,
+              "bias_constraint": null,
+              "dropout": 0.5,
+              "recurrent_dropout": 0.0,
+              "implementation": 1,
+              "reset_after": false
+            }
+          },
+          "merge_mode": "concat"
+        },
+        "inbound_nodes": [
+          [
+            [
+              "masking_1",
+              0,
+              0,
+              {}
+            ]
+          ]
+        ]
+      },
+      {
+        "name": "time_distributed_1",
+        "class_name": "TimeDistributed",
+        "config": {
+          "name": "time_distributed_1",
+          "trainable": true,
+          "layer": {
+            "class_name": "Dense",
+            "config": {
+              "name": "dense_1",
+              "trainable": true,
+              "units": 150,
+              "activation": "relu",
+              "use_bias": true,
+              "kernel_initializer": {
+                "class_name": "VarianceScaling",
+                "config": {
+                  "scale": 1.0,
+                  "mode": "fan_avg",
+                  "distribution": "uniform",
+                  "seed": null
+                }
+              },
+              "bias_initializer": {
+                "class_name": "Zeros",
+                "config": {}
+              },
+              "kernel_regularizer": null,
+              "bias_regularizer": null,
+              "activity_regularizer": null,
+              "kernel_constraint": null,
+              "bias_constraint": null
+            }
+          }
+        },
+        "inbound_nodes": [
+          [
+            [
+              "utter",
+              0,
+              0,
+              {}
+            ]
+          ]
+        ]
+      },
+      {
+        "name": "dropout_1",
+        "class_name": "Dropout",
+        "config": {
+          "name": "dropout_1",
+          "trainable": true,
+          "rate": 0.1,
+          "noise_shape": null,
+          "seed": null
+        },
+        "inbound_nodes": [
+          [
+            [
+              "time_distributed_1",
+              0,
+              0,
+              {}
+            ]
+          ]
+        ]
+      },
+      {
+        "name": "time_distributed_2",
+        "class_name": "TimeDistributed",
+        "config": {
+          "name": "time_distributed_2",
+          "trainable": true,
+          "layer": {
+            "class_name": "Dense",
+            "config": {
+              "name": "dense_2",
+              "trainable": true,
+              "units": 7,
+              "activation": "softmax",
+              "use_bias": true,
+              "kernel_initializer": {
+                "class_name": "VarianceScaling",
+                "config": {
+                  "scale": 1.0,
+                  "mode": "fan_avg",
+                  "distribution": "uniform",
+                  "seed": null
+                }
+              },
+              "bias_initializer": {
+                "class_name": "Zeros",
+                "config": {}
+              },
+              "kernel_regularizer": null,
+              "bias_regularizer": null,
+              "activity_regularizer": null,
+              "kernel_constraint": null,
+              "bias_constraint": null
+            }
+          }
+        },
+        "inbound_nodes": [
+          [
+            [
+              "dropout_1",
+              0,
+              0,
+              {}
+            ]
+          ]
+        ]
+      }
+    ],
+    "training_config": {
+      "optimizer_config": {
+        "class_name": "Adam",
+        "config": {
+          "lr": 0.0010000000474974513,
+          "beta_1": 0.8999999761581421,
+          "beta_2": 0.9990000128746033,
+          "decay": 0.0,
+          "epsilon": 1e-07,
+          "amsgrad": false
+        }
+      },
+      "loss": "categorical_crossentropy",
+      "metrics": [],
+      "sample_weight_mode": "temporal",
+      "loss_weights": null
+    }
+  },
+  "keras_emulation_runtime": "2.14.0",
+  "independent_equations": "old Keras clip(0.2*x+0.5, 0, 1), reset-gate before recurrent proposal product; mask carries previous hidden state in each direction, and backward outputs restore chronological order",
+  "results": {
+    "train": {
+      "rows": 9989,
+      "dialogues": 1038,
+      "shape": [
+        9989,
+        300
+      ],
+      "keras_vs_release_300": {
+        "rows": 9989,
+        "mae": 4.2803099894918285e-08,
+        "rmse": 9.121803474560432e-08,
+        "max_abs": 1.6540288925170898e-06,
+        "max_abs_our_nonzero_pair": 1.6540288925170898e-06,
+        "mean_cosine": 0.9999999999999898,
+        "cosine_rows": 9988,
+        "median_same_position_pearson": 0.9999999999997907,
+        "pearson_columns": 178,
+        "rows_allclose_1e-5": 9989
+      },
+      "numpy_vs_release_300": {
+        "rows": 9989,
+        "mae": 4.285810985820251e-08,
+        "rmse": 8.370863939821663e-08,
+        "max_abs": 2.086162567138672e-06,
+        "max_abs_our_nonzero_pair": 2.086162567138672e-06,
+        "mean_cosine": 0.9999999999999917,
+        "cosine_rows": 9988,
+        "median_same_position_pearson": 0.9999999999998337,
+        "pearson_columns": 178,
+        "rows_allclose_1e-5": 9989
+      },
+      "numpy_vs_keras": {
+        "rows": 9989,
+        "mae": 4.4127459275153616e-08,
+        "rmse": 8.661523779609089e-08,
+        "max_abs": 1.564621925354004e-06,
+        "max_abs_our_nonzero_pair": 1.564621925354004e-06,
+        "mean_cosine": 0.9999999999999909,
+        "cosine_rows": 9988,
+        "median_same_position_pearson": 0.9999999999998317,
+        "pearson_columns": 178,
+        "rows_allclose_1e-5": 9989
+      },
+      "released_1611_zero_rows": 3,
+      "contextual_output_nonzero_on_zero_input_rows": 2,
+      "artifact": {
+        "name": "historical_replayed_train.npz",
+        "sha256": "d1f135a7750b22412e7c01acd6c6b76e7a3d0071f91e015618cfc2ff377a3f21"
+      }
+    },
+    "validation": {
+      "rows": 1109,
+      "dialogues": 114,
+      "shape": [
+        1109,
+        300
+      ],
+      "keras_vs_release_300": {
+        "rows": 1109,
+        "mae": 4.32809471775704e-08,
+        "rmse": 9.233318101629377e-08,
+        "max_abs": 1.4007091522216797e-06,
+        "max_abs_our_nonzero_pair": 1.4007091522216797e-06,
+        "mean_cosine": 0.9999999999999896,
+        "cosine_rows": 1109,
+        "median_same_position_pearson": 0.9999999999997898,
+        "pearson_columns": 177,
+        "rows_allclose_1e-5": 1109
+      },
+      "numpy_vs_release_300": {
+        "rows": 1109,
+        "mae": 4.40254969426254e-08,
+        "rmse": 8.685887752010105e-08,
+        "max_abs": 1.3709068298339844e-06,
+        "max_abs_our_nonzero_pair": 1.3709068298339844e-06,
+        "mean_cosine": 0.9999999999999908,
+        "cosine_rows": 1109,
+        "median_same_position_pearson": 0.999999999999834,
+        "pearson_columns": 177,
+        "rows_allclose_1e-5": 1109
+      },
+      "numpy_vs_keras": {
+        "rows": 1109,
+        "mae": 4.409249354263079e-08,
+        "rmse": 8.654921958618149e-08,
+        "max_abs": 1.4379620552062988e-06,
+        "max_abs_our_nonzero_pair": 1.4379620552062988e-06,
+        "mean_cosine": 0.999999999999991,
+        "cosine_rows": 1109,
+        "median_same_position_pearson": 0.9999999999998365,
+        "pearson_columns": 177,
+        "rows_allclose_1e-5": 1109
+      },
+      "released_1611_zero_rows": 1,
+      "contextual_output_nonzero_on_zero_input_rows": 1,
+      "artifact": {
+        "name": "historical_replayed_validation.npz",
+        "sha256": "bec9c24803c06160e4b63710e5eebc88af1fb24f3fc18c93bb762e7394327133"
+      }
+    }
+  }
+}

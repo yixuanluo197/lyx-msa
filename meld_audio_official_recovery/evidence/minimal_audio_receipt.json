@@ -1,0 +1,70 @@
+{
+  "canonical_sha256": "f691929b5daf2ddce560ce7533dfdea4f005725a5b5427a113100024a0a867e2",
+  "fit_sha256": "0fc6b6d794353e3fd9ee82cfe42565f373c57f46d7588d5f10c4839c46be7ca8",
+  "fit_receipt_sha256": "9ee86af9cec0c63cce1049e8fd581bf98bc3376ebb169bdd4d3f4b3c96e73cf3",
+  "selector_sha256": "23f95604a7794c035c02daa77c6e93dbf7ee5ea3b93e66a12ed5c4f1acf69af9",
+  "model_source_sha256": "69657a04a0bb7a6c5e9fe9257def296f82ad641091a01375d1367a93fe5d1e5d",
+  "export_source_sha256": "618e44d267e4f98d9c7daf3821d55bf1858a22ec66f929705d6fa4e2c615e289",
+  "frontend_fields_sha256": "a34ab231ba418263fe385d9cf18aa2d5ef2227a4a55a3e8e761debe319a9c3bb",
+  "raw_cache_sha256": {
+    "train": "198c3c3deef3350d0daa23ec0b536de087b2d498849a6d3528e379a84ee1ae0d",
+    "validation": "cea0761357d0cad5c34bfe2d2930b4befcff4df29738bfcb5505675cd9b66163"
+  },
+  "tensorflow_cpu": "2.14.0",
+  "test_accessed": false,
+  "seed": 67137,
+  "steps": 33,
+  "selected": {
+    "epoch": 10,
+    "train_loss": 0.6920276871094337,
+    "validation_weighted_f1": 0.3834271645139368,
+    "validation_accuracy": 0.4232851985559567,
+    "validation_macro_f1": 0.22794530218149017,
+    "elapsed_seconds": 153.26779607497156
+  },
+  "roles": {
+    "train": {
+      "path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_audio_official_recovery_20261204/minimal/final_source_recheck/train.npz",
+      "sha256": "101a593d4ff71265c5534f80ffa868eb410f25378395a63511b275adc1156728",
+      "shape": [
+        9989,
+        300
+      ],
+      "valid": 9988,
+      "missing_reasons": {
+        "missing_audio_source": 1
+      },
+      "masked_real_steps_with_context_before_export": 1,
+      "repeated_inference_bitwise_equal": true
+    },
+    "validation": {
+      "path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_audio_official_recovery_20261204/minimal/final_source_recheck/validation.npz",
+      "sha256": "83ef8262974710a1348018e18e70f67be83c8ee9ac7aeb4d408a2c43adba0544",
+      "shape": [
+        1109,
+        300
+      ],
+      "valid": 1108,
+      "missing_reasons": {
+        "missing_audio_source": 1
+      },
+      "masked_real_steps_with_context_before_export": 1,
+      "repeated_inference_bitwise_equal": true
+    }
+  },
+  "validation_audio_head": {
+    "scored": 1108,
+    "accuracy": 0.4232851985559567,
+    "weighted_f1": 0.3834271645139368,
+    "macro_f1": 0.22794530218149026,
+    "per_class_f1_canonical_order": [
+      0.6065857885615252,
+      0.23346303501945526,
+      0.04444444444444445,
+      0.16793893129770993,
+      0.18028169014084505,
+      0.0,
+      0.3629032258064516
+    ]
+  }
+}

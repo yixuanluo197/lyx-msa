@@ -1,0 +1,118 @@
+{
+  "canonical_sha256": "f691929b5daf2ddce560ce7533dfdea4f005725a5b5427a113100024a0a867e2",
+  "fit_role": "train",
+  "comparison_role": "validation",
+  "test_media_or_label_values_used": false,
+  "key": "Canonical Dialogue_ID and original Utterance_ID",
+  "rows": {
+    "train": 9985,
+    "validation": 1108
+  },
+  "atol": 1e-05,
+  "rtol": 1e-05,
+  "released_selected_sha256": "0cda206983988ab61de5b30ec32b8ac652e133f84cda4d3d8105a2db8fea363e",
+  "raw_input_sha256": {
+    "train": "198c3c3deef3350d0daa23ec0b536de087b2d498849a6d3528e379a84ee1ae0d",
+    "validation": "cea0761357d0cad5c34bfe2d2930b4befcff4df29738bfcb5505675cd9b66163"
+  },
+  "standard_l2_sha256": "23f95604a7794c035c02daa77c6e93dbf7ee5ea3b93e66a12ed5c4f1acf69af9",
+  "original_order": "compare release-coordinate positions without remapping",
+  "l2_direct": {
+    "rows": 1108,
+    "mae": 0.8301006288766191,
+    "rmse": 1.1443829161563297,
+    "max_abs": 251.40062374392414,
+    "max_abs_our_nonzero_pair": 251.40062374392414,
+    "mean_cosine": 0.02479681454923337,
+    "cosine_rows": 1108,
+    "median_same_position_pearson": 0.025908989884196643,
+    "pearson_columns": 1611,
+    "rows_allclose_1e-5": 0,
+    "columns_allclose": 0
+  },
+  "l2_train_affine_remapping_diagnostic": {
+    "nonconstant_release_columns": 1611,
+    "unique_source_columns": 734,
+    "best_train_abs_pearson_quantiles": [
+      0.07155166566371918,
+      0.4919484108686447,
+      0.6505422592163086,
+      0.8554998636245728,
+      0.9775978624820709,
+      0.9966604888439179,
+      0.9988531470298767
+    ],
+    "train_columns_abs_pearson_ge_0.999": 0,
+    "validation_columns_allclose_1e-5": 0,
+    "validation_active_coordinate_comparison": {
+      "rows": 1108,
+      "mae": 0.10577015445387697,
+      "rmse": 0.15607789149977433,
+      "max_abs": 1.589887193297794,
+      "max_abs_our_nonzero_pair": 1.589887193297794,
+      "mean_cosine": 0.9524624443221624,
+      "cosine_rows": 1108,
+      "median_same_position_pearson": 0.6481303898874553,
+      "pearson_columns": 1611,
+      "rows_allclose_1e-5": 0
+    }
+  },
+  "any_6373_column_train_affine_remapping_diagnostic": {
+    "nonconstant_release_columns": 1611,
+    "unique_source_columns": 1567,
+    "best_train_abs_pearson_quantiles": [
+      0.09071437269449234,
+      0.786532461643219,
+      0.9066914916038513,
+      0.9592034816741943,
+      0.994109034538269,
+      0.9976945161819458,
+      0.9988530874252319
+    ],
+    "train_columns_abs_pearson_ge_0.999": 0,
+    "validation_columns_allclose_1e-5": 0,
+    "validation_active_coordinate_comparison": {
+      "rows": 1108,
+      "mae": 0.06918350522411774,
+      "rmse": 0.11654642920636317,
+      "max_abs": 2.3198756051791003,
+      "max_abs_our_nonzero_pair": 2.3198756051791003,
+      "mean_cosine": 0.973590296906228,
+      "cosine_rows": 1108,
+      "median_same_position_pearson": 0.899436561504782,
+      "pearson_columns": 1611,
+      "rows_allclose_1e-5": 0
+    }
+  },
+  "previous_pca_audit_only": {
+    "receipt_sha256": "934482b04df87077195fbe6a6caaf0d2fc7029bc84197c585a424d22f3476fa2",
+    "metrics": {
+      "nonconstant_release_columns": 1611,
+      "unique_source_columns": 79,
+      "best_train_abs_pearson_quantiles": [
+        0.03925640508532524,
+        0.24983598291873932,
+        0.35411161184310913,
+        0.4565232992172241,
+        0.6083077788352966,
+        0.7082504153251649,
+        0.7659218907356262
+      ],
+      "train_columns_abs_pearson_ge_0.999": 0,
+      "validation_columns_allclose_1e-5": 0,
+      "validation_active_coordinate_comparison": {
+        "rows": 1108,
+        "mae": 0.1360184411230502,
+        "rmse": 0.18398470778068593,
+        "max_abs": 1.8529280387912264,
+        "max_abs_our_nonzero_pair": 1.8529280387912264,
+        "mean_cosine": 0.9336194500393956,
+        "cosine_rows": 1108,
+        "median_same_position_pearson": 0.3774013832779585,
+        "pearson_columns": 1611,
+        "rows_allclose_1e-5": 0
+      }
+    }
+  },
+  "old_hdf5_invoked": false
+}
