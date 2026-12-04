@@ -1,0 +1,890 @@
+{
+  "status": "READY_FOR_UNIFIED_CLEAN_GENERATION",
+  "provenance_base": "df2272d5bad9144925d7b4b111a3b418e096984a",
+  "cosmic_upstream_commit": "6128ca20e9c736605cce7e99d5d95db0356c35f5",
+  "canonical_sha256": "f691929b5daf2ddce560ce7533dfdea4f005725a5b5427a113100024a0a867e2",
+  "freeze": {
+    "name": "text_forward_freeze.json",
+    "size_bytes": 861,
+    "sha256": "5ebca3c3bd355c786734e980b65070f27f53b5922d0816778556b5bea9eabbdb"
+  },
+  "non_text_freeze_audit_sha256": "9f7d9daeed847702973a8775f35b405c9119a936dcc547d40da1cf3add804591",
+  "full_text_verification": {
+    "name": "VERIFIED_TEXT_EXPORTS.json",
+    "size_bytes": 4785,
+    "sha256": "f98c5a55ebd922b2faae46694e21ccd97dca12a874916a4cfc6f57ccd461f185"
+  },
+  "test_labels_used": false,
+  "datasets": {
+    "IEMOCAP": {
+      "completed_epochs": 30,
+      "selection_metric": "validation_accuracy",
+      "selection_tie_rule": "Fairseq overwrites the best checkpoint on an exact metric tie",
+      "runtime_directory": "biggpu:~/lyx_cosmic_official_20261204/runs/IEMOCAP/",
+      "base_model_sha256": "cd20a511b2f1ad1efc68b6e0d47c7a9bd611becf26b24f04f3378848e3c03801",
+      "official_source_sha256": {
+        "roberta_train_iemocap.sh": "6f818931875b96904aea9822d58123ed99411cceb0ee5eadaf8a3e7d96ac74bc",
+        "train.py": "4d394f3c0b873cb5fdd920d4e43837abc8a8179f699d484c914c8544d570a655"
+      },
+      "preparation_receipt_sha256": "f3f35595e3c536f1b77620d3316adfbcd984e840b8d474542cd64ca744b379a5",
+      "data_bin_sha256": {
+        "input0/dict.txt": "2c31c5b236661067fe8626775eb995ef5fe808ac87d2ad4a6ddbef68550f5cc6",
+        "input0/preprocess.log": "125be4b79fd366ded3702587c63ca21d98230d5b599152d8bae43dad33f29861",
+        "input0/train.bin": "fb6fb5c0d788134c69d1db447839c389515f293baedb8a493d68fab91d81696c",
+        "input0/train.idx": "abc15a9c90b79f1a5edd4917568f4d5077cf5a1ab7ede50d158f7f362f91309a",
+        "input0/valid.bin": "71cae832e1b01a1288f7c7fe9a6a2bdb12153eb9c855e7e7726c27170fd751e5",
+        "input0/valid.idx": "26864a43ddd767bfe7c6862daddaf017cc1ffd3ea89b5618e7cd3d8ae30d108f",
+        "label/dict.txt": "de5ba7ce91869ddbdb594790815e183fd124e62f9b800bb9d8eb40fd69ac7fb5",
+        "label/preprocess.log": "b38dd116d9bd541f1d18e1692d771359f5c756ee3a1f463f6043ff7345587f4b",
+        "label/train.bin": "aa0f98ac7d524247c0be0a078ab8a145aa9daa428e63eeb59c98ddd89dc07217",
+        "label/train.idx": "6c41481adff6e15a9af1c3e786fba359b2e2db147a94f2bd7e830535838878d4",
+        "label/valid.bin": "f9c7eaeea17cd5200236cf052324b7ea14ff0d327725d0c7b29559adc6bc09fc",
+        "label/valid.idx": "f08f980e1fc624c8de13fb7adeb68725ce832ae62ae6ef8cccf58f9b7d518c19"
+      },
+      "launcher_snapshot_sha256": "a5be8f15fe68329353078d07886248de139d0b4422206d1f6243dc52b8c3a0b5",
+      "scheduler": {
+        "upstream_total_num_updates": 4840,
+        "upstream_warmup_updates": 290,
+        "total_num_updates": 4800,
+        "warmup_updates": 288
+      },
+      "iterator": {
+        "torch_version": "1.13.1+cu117",
+        "supervised_rows": {
+          "train": 5112,
+          "valid": 646
+        },
+        "microbatches_per_epoch": 639,
+        "updates_per_epoch": 160,
+        "max_actual_padded_tokens": "896"
+      },
+      "training_environment": {
+        "host": "user22",
+        "python": "3.10.13 | packaged by conda-forge | (main, Dec 23 2023, 15:36:39) [GCC 12.3.0]",
+        "packages": {
+          "fairseq": "0.12.2",
+          "torch": "1.13.1+cu117",
+          "hydra-core": "1.0.7",
+          "omegaconf": "2.0.6",
+          "numpy": "1.26.4"
+        }
+      },
+      "attempts": [
+        {
+          "gpu": {
+            "index": 2,
+            "uuid": "GPU-a8bb25f8-e771-1975-ef10-fdc0679488a4",
+            "pci": "00000000:8C:00.0",
+            "name": "Tesla V100-SXM2-32GB",
+            "free_mib_before_launch": 14723,
+            "total_mib": 32768
+          },
+          "resume": false,
+          "returncode": 0,
+          "seconds": 4193.109064102173,
+          "script_sha256": "5c245f336b675d2e10bfb8ec7a1ed2435201e57d8cfd38c7a290fd09573e40ac",
+          "log_sha256": "b1c005c22f8c74fc891e51319cfcd7ebeeb98c579852af56633ed9bfcf664488"
+        }
+      ],
+      "training_logs": [
+        {
+          "name": "training-01.log",
+          "size_bytes": 103298,
+          "sha256": "b1c005c22f8c74fc891e51319cfcd7ebeeb98c579852af56633ed9bfcf664488"
+        }
+      ],
+      "validation_by_epoch": [
+        {
+          "epoch": 1,
+          "accuracy_percent": 21.8,
+          "loss": 2.566,
+          "updates": 160
+        },
+        {
+          "epoch": 2,
+          "accuracy_percent": 24.8,
+          "loss": 2.547,
+          "updates": 320
+        },
+        {
+          "epoch": 3,
+          "accuracy_percent": 24.8,
+          "loss": 2.551,
+          "updates": 480
+        },
+        {
+          "epoch": 4,
+          "accuracy_percent": 25.4,
+          "loss": 2.517,
+          "updates": 640
+        },
+        {
+          "epoch": 5,
+          "accuracy_percent": 24.9,
+          "loss": 2.489,
+          "updates": 800
+        },
+        {
+          "epoch": 6,
+          "accuracy_percent": 27.6,
+          "loss": 2.432,
+          "updates": 960
+        },
+        {
+          "epoch": 7,
+          "accuracy_percent": 31.1,
+          "loss": 2.334,
+          "updates": 1120
+        },
+        {
+          "epoch": 8,
+          "accuracy_percent": 37.6,
+          "loss": 2.224,
+          "updates": 1280
+        },
+        {
+          "epoch": 9,
+          "accuracy_percent": 40.6,
+          "loss": 2.11,
+          "updates": 1440
+        },
+        {
+          "epoch": 10,
+          "accuracy_percent": 43.2,
+          "loss": 2.07,
+          "updates": 1600
+        },
+        {
+          "epoch": 11,
+          "accuracy_percent": 46.1,
+          "loss": 2.009,
+          "updates": 1760
+        },
+        {
+          "epoch": 12,
+          "accuracy_percent": 45.5,
+          "loss": 1.983,
+          "updates": 1920
+        },
+        {
+          "epoch": 13,
+          "accuracy_percent": 46.6,
+          "loss": 1.977,
+          "updates": 2080
+        },
+        {
+          "epoch": 14,
+          "accuracy_percent": 46.4,
+          "loss": 1.952,
+          "updates": 2240
+        },
+        {
+          "epoch": 15,
+          "accuracy_percent": 47.5,
+          "loss": 1.92,
+          "updates": 2400
+        },
+        {
+          "epoch": 16,
+          "accuracy_percent": 48.1,
+          "loss": 1.935,
+          "updates": 2560
+        },
+        {
+          "epoch": 17,
+          "accuracy_percent": 48.6,
+          "loss": 1.911,
+          "updates": 2720
+        },
+        {
+          "epoch": 18,
+          "accuracy_percent": 48.9,
+          "loss": 1.897,
+          "updates": 2880
+        },
+        {
+          "epoch": 19,
+          "accuracy_percent": 48.9,
+          "loss": 1.898,
+          "updates": 3040
+        },
+        {
+          "epoch": 20,
+          "accuracy_percent": 49.1,
+          "loss": 1.897,
+          "updates": 3200
+        },
+        {
+          "epoch": 21,
+          "accuracy_percent": 49.2,
+          "loss": 1.897,
+          "updates": 3360
+        },
+        {
+          "epoch": 22,
+          "accuracy_percent": 49.5,
+          "loss": 1.874,
+          "updates": 3520
+        },
+        {
+          "epoch": 23,
+          "accuracy_percent": 50.0,
+          "loss": 1.867,
+          "updates": 3680
+        },
+        {
+          "epoch": 24,
+          "accuracy_percent": 49.7,
+          "loss": 1.872,
+          "updates": 3840
+        },
+        {
+          "epoch": 25,
+          "accuracy_percent": 50.2,
+          "loss": 1.873,
+          "updates": 4000
+        },
+        {
+          "epoch": 26,
+          "accuracy_percent": 50.6,
+          "loss": 1.867,
+          "updates": 4160
+        },
+        {
+          "epoch": 27,
+          "accuracy_percent": 50.2,
+          "loss": 1.871,
+          "updates": 4320
+        },
+        {
+          "epoch": 28,
+          "accuracy_percent": 50.0,
+          "loss": 1.87,
+          "updates": 4480
+        },
+        {
+          "epoch": 29,
+          "accuracy_percent": 50.3,
+          "loss": 1.871,
+          "updates": 4640
+        },
+        {
+          "epoch": 30,
+          "accuracy_percent": 50.3,
+          "loss": 1.87,
+          "updates": 4800
+        }
+      ],
+      "checkpoints": {
+        "best": {
+          "name": "checkpoint_best.pt",
+          "size_bytes": 5683998332,
+          "sha256": "f415402874cff27d8fe3d7d34869af59486913758873589ac887b64200bb6ddb",
+          "epoch": 26,
+          "resume_iterator": {
+            "version": 2,
+            "epoch": 27,
+            "iterations_in_epoch": 0,
+            "shuffle": true
+          },
+          "updates": 4160,
+          "validation_accuracy_percent": 50.6,
+          "best_validation_accuracy_percent": 50.6,
+          "optimizer_state_saved": true
+        },
+        "last": {
+          "name": "checkpoint_last.pt",
+          "size_bytes": 5683996272,
+          "sha256": "1247d8e8503177c726076daa419fc6fcb778c285094a3dc538218703298d0037",
+          "epoch": 30,
+          "resume_iterator": {
+            "version": 2,
+            "epoch": 31,
+            "iterations_in_epoch": 0,
+            "shuffle": true
+          },
+          "updates": 4800,
+          "validation_accuracy_percent": 50.3,
+          "best_validation_accuracy_percent": 50.6,
+          "optimizer_state_saved": true
+        }
+      },
+      "receipt_files": [
+        {
+          "name": "TRAINING_CONFIG.json",
+          "size_bytes": 16855,
+          "sha256": "63176137e20badaf43b74b59670d9a3e1a91fe0dd43159b00a5b83d0f266208c"
+        },
+        {
+          "name": "TRAINING_RECEIPT.json",
+          "size_bytes": 10028,
+          "sha256": "399b1dad26e09c8cda73f497778d2d53072f1d49f485b3a540f79944ad7c4f3b"
+        },
+        {
+          "name": "checkpoint_verification.json",
+          "size_bytes": 39034,
+          "sha256": "3fb5d7b9d72c5cd1299b0cdc793fbd211c72a6af826800b59f5388d2cbb78a1d"
+        },
+        {
+          "name": "TRAINING_ATTEMPTS.json",
+          "size_bytes": 674,
+          "sha256": "3b9998eb0df93ae4ad3fc06496945647bbc8d69b8c7adeb7abfe26e8bbf709b0"
+        },
+        {
+          "name": "UPSTREAM_COMPATIBILITY.patch",
+          "size_bytes": 1253,
+          "sha256": "3a5f8440c078d8aedc1440bdf505a9e7b7ffe2c7ad3efeff1688897d52504051"
+        },
+        {
+          "name": "roberta_train_iemocap.sh",
+          "size_bytes": 1459,
+          "sha256": "5c245f336b675d2e10bfb8ec7a1ed2435201e57d8cfd38c7a290fd09573e40ac"
+        }
+      ],
+      "text_export": {
+        "receipt": {
+          "name": "BOS_EXPORT_RECEIPT.json",
+          "size_bytes": 4099,
+          "sha256": "3ec1547923c97c94c6ebbdcbd1215e1ca5253bed332c4ea67454641f2a7a0326"
+        },
+        "roles": {
+          "train": {
+            "dialogues": 108,
+            "utterances": 5163,
+            "supervision_disabled_rows": 51,
+            "truncated_utterances": 0,
+            "shape": [
+              5163,
+              4,
+              1024
+            ],
+            "dtype": "float32",
+            "repeat_dialogue_id": "Ses03F_impro06",
+            "repeat_utterances": 53,
+            "repeat_bitwise_equal": true,
+            "repeat_max_absolute_error": 0.0,
+            "file": "train.npz",
+            "sha256": "b605751024d0e0246f3f7006681bc4c9500e38a9f905bd6e7a1d268278a76e5e",
+            "size_bytes": 79115099,
+            "key_order_and_source_hashes_verified": true
+          },
+          "validation": {
+            "dialogues": 12,
+            "utterances": 647,
+            "supervision_disabled_rows": 1,
+            "truncated_utterances": 0,
+            "shape": [
+              647,
+              4,
+              1024
+            ],
+            "dtype": "float32",
+            "repeat_dialogue_id": "Ses03M_impro02",
+            "repeat_utterances": 64,
+            "repeat_bitwise_equal": true,
+            "repeat_max_absolute_error": 0.0,
+            "file": "validation.npz",
+            "sha256": "31578a9d2f61f1a5b3214ebde9c9c2580f82f4f8ec78a2f0940705d317730225",
+            "size_bytes": 9918161,
+            "key_order_and_source_hashes_verified": true
+          },
+          "test": {
+            "dialogues": 31,
+            "utterances": 1623,
+            "supervision_disabled_rows": 1623,
+            "truncated_utterances": 0,
+            "shape": [
+              1623,
+              4,
+              1024
+            ],
+            "dtype": "float32",
+            "repeat_dialogue_id": "Ses05M_impro03",
+            "repeat_utterances": 58,
+            "repeat_bitwise_equal": true,
+            "repeat_max_absolute_error": 0.0,
+            "file": "test.npz",
+            "sha256": "2e988a56dba2ef2642e35a9e72a05cf6ac804d698fa97b143616501beec3eb59",
+            "size_bytes": 24792921,
+            "key_order_and_source_hashes_verified": true
+          }
+        },
+        "runtime_directory": "biggpu:~/lyx_cosmic_official_20261204/text_stage1/full/IEMOCAP/",
+        "execution": {
+          "device": "cuda",
+          "dtype": "float32",
+          "threads": 4,
+          "parameters_frozen": true,
+          "layers": [
+            -1,
+            -2,
+            -3,
+            -4
+          ],
+          "position": "BOS",
+          "max_positions": 512,
+          "pad_index": 1,
+          "batching": "one complete canonical dialogue per forward, as in official COSMIC",
+          "sample_selection": "first canonical dialogue except first IEMOCAP Validation dialogue with an unknown label",
+          "preprocessing": "canonical source, line breaks as spaces, strip, MELD ASCII ignore, cap tokens and keep final EOS",
+          "repeat": "two independent complete padded forward calls with the same frozen model",
+          "roles": [
+            "train",
+            "validation",
+            "test"
+          ],
+          "mode": "full"
+        },
+        "tokenizer_and_upstream_extraction_sha256": {
+          "dict.txt": "2c31c5b236661067fe8626775eb995ef5fe808ac87d2ad4a6ddbef68550f5cc6",
+          "encoder.json": "196139668be63f3b5d6574427317ae82f612a97c5d1cdaf36ed2256dbf636783",
+          "vocab.bpe": "1ce1664773c50f3e0cc8842619a93edc4624525b728b188a9e0be33b7726adc5",
+          "roberta_feature_extract_iemocap.py": "f995e79b32182416330903056354a9a73ece111cd2c88c285800abda33d08481"
+        },
+        "input_sha256": {
+          "data-bin/input0/dict.txt": "2c31c5b236661067fe8626775eb995ef5fe808ac87d2ad4a6ddbef68550f5cc6",
+          "data-bin/label/dict.txt": "de5ba7ce91869ddbdb594790815e183fd124e62f9b800bb9d8eb40fd69ac7fb5",
+          "train.inference.jsonl": "005eb1c864612f99277515087f638e5da4a023a57dd40b3594c3880057881aa0",
+          "valid.inference.jsonl": "4a8469b9386afab2777687477a7499e9cbefa032fd7bfb0aab2af511a14431ee",
+          "V2/inference_inputs.jsonl": "bcd3646310056cc6a2eb9b3a5e3c9ddeb8bb329677eeee82eb92fb107e3ee271"
+        },
+        "exporter_sha256": "e64959b517a471aa280948b8df154b7a46cc9a3edd62378897742e3496796278"
+      }
+    },
+    "MELD": {
+      "completed_epochs": 30,
+      "selection_metric": "validation_accuracy",
+      "selection_tie_rule": "Fairseq overwrites the best checkpoint on an exact metric tie",
+      "runtime_directory": "biggpu:~/lyx_cosmic_official_20261204/runs/MELD/",
+      "base_model_sha256": "cd20a511b2f1ad1efc68b6e0d47c7a9bd611becf26b24f04f3378848e3c03801",
+      "official_source_sha256": {
+        "roberta_train_meld.sh": "a0224f410d31365a85be59ef672aee7b4486b1a28dd19d9904faa407db40a6dc",
+        "train.py": "4d394f3c0b873cb5fdd920d4e43837abc8a8179f699d484c914c8544d570a655"
+      },
+      "preparation_receipt_sha256": "6752a7d6611def9c97031b6a6a069f4b01649b6f186e33cddb3584fa560f7da8",
+      "data_bin_sha256": {
+        "input0/dict.txt": "2c31c5b236661067fe8626775eb995ef5fe808ac87d2ad4a6ddbef68550f5cc6",
+        "input0/preprocess.log": "7e359db46a47d226f295626e330e5fd177a9a62c106deb0d52a5adab697fd63c",
+        "input0/train.bin": "ad2f0ca72c44bb2557bf6e5d0e6e9db109b40a7d9e50f7eab8cd1520c70b871e",
+        "input0/train.idx": "fe9b0e255436f283aa972a5da9a89968b198c83bf2070107adbb21bd559fbf80",
+        "input0/valid.bin": "e8d05ab09a734ceef19e4adcb921d09be26c236a6561daa8fea334f007a91a93",
+        "input0/valid.idx": "53c8044157fd0cd4c0b34488b100dc8a7618faa9264ef7a487cb27b6b2db7d59",
+        "label/dict.txt": "aff56e5982daa936cdb258ee8a194ba62a7f0effb40d3f848ad72162f3c641cc",
+        "label/preprocess.log": "cc0ad490bbc78b2991280b893734aff3ac5a1b6b4af263fff1b593d3abc99353",
+        "label/train.bin": "9082dec261533421c64729e7f0162947b2d835f8a8f33205fb7df7713534d16c",
+        "label/train.idx": "37957cc7b9b5972600f1b8bc01d2c9a81764c53e93089941e194156c9d59201f",
+        "label/valid.bin": "0e9dbb654d00a20bd19d3b0689848517f5b2d7b880dc6eedd68d7febd1d537ff",
+        "label/valid.idx": "13c615d6c134b2fa2569e29938b136a1affd48bb8f75958a7ba4ff8e1f82a52b"
+      },
+      "launcher_snapshot_sha256": "a5be8f15fe68329353078d07886248de139d0b4422206d1f6243dc52b8c3a0b5",
+      "scheduler": {
+        "upstream_total_num_updates": 9364,
+        "upstream_warmup_updates": 562,
+        "total_num_updates": 9390,
+        "warmup_updates": 563
+      },
+      "iterator": {
+        "torch_version": "1.13.1+cu117",
+        "supervised_rows": {
+          "train": 9989,
+          "valid": 1109
+        },
+        "microbatches_per_epoch": 1249,
+        "updates_per_epoch": 313,
+        "max_actual_padded_tokens": "736"
+      },
+      "training_environment": {
+        "host": "user22",
+        "python": "3.10.13 | packaged by conda-forge | (main, Dec 23 2023, 15:36:39) [GCC 12.3.0]",
+        "packages": {
+          "fairseq": "0.12.2",
+          "torch": "1.13.1+cu117",
+          "hydra-core": "1.0.7",
+          "omegaconf": "2.0.6",
+          "numpy": "1.26.4"
+        }
+      },
+      "attempts": [
+        {
+          "gpu": {
+            "index": 3,
+            "uuid": "GPU-cab071a3-de66-5a82-35d8-9f8b5b731e7a",
+            "pci": "00000000:8D:00.0",
+            "name": "Tesla V100-SXM2-32GB",
+            "free_mib_before_launch": 14723,
+            "total_mib": 32768
+          },
+          "resume": false,
+          "returncode": 0,
+          "seconds": 6859.86412858963,
+          "script_sha256": "a56c295a53a19a718b82d9459b9898ad969fac451e151215e0f49b65f1ad0b90",
+          "log_sha256": "91a4c277a2b3a9306d593f431f9c758ead612282c387bdc65ef7bf76564a9c98"
+        }
+      ],
+      "training_logs": [
+        {
+          "name": "training-01.log",
+          "size_bytes": 116918,
+          "sha256": "91a4c277a2b3a9306d593f431f9c758ead612282c387bdc65ef7bf76564a9c98"
+        }
+      ],
+      "validation_by_epoch": [
+        {
+          "epoch": 1,
+          "accuracy_percent": 50.5,
+          "loss": 2.055,
+          "updates": 313
+        },
+        {
+          "epoch": 2,
+          "accuracy_percent": 60.8,
+          "loss": 1.687,
+          "updates": 626
+        },
+        {
+          "epoch": 3,
+          "accuracy_percent": 63.9,
+          "loss": 1.533,
+          "updates": 939
+        },
+        {
+          "epoch": 4,
+          "accuracy_percent": 63.3,
+          "loss": 1.527,
+          "updates": 1252
+        },
+        {
+          "epoch": 5,
+          "accuracy_percent": 63.2,
+          "loss": 1.606,
+          "updates": 1565
+        },
+        {
+          "epoch": 6,
+          "accuracy_percent": 62.3,
+          "loss": 1.758,
+          "updates": 1878
+        },
+        {
+          "epoch": 7,
+          "accuracy_percent": 61.3,
+          "loss": 1.917,
+          "updates": 2191
+        },
+        {
+          "epoch": 8,
+          "accuracy_percent": 61.0,
+          "loss": 2.101,
+          "updates": 2504
+        },
+        {
+          "epoch": 9,
+          "accuracy_percent": 59.6,
+          "loss": 2.174,
+          "updates": 2817
+        },
+        {
+          "epoch": 10,
+          "accuracy_percent": 62.7,
+          "loss": 2.343,
+          "updates": 3130
+        },
+        {
+          "epoch": 11,
+          "accuracy_percent": 60.3,
+          "loss": 2.498,
+          "updates": 3443
+        },
+        {
+          "epoch": 12,
+          "accuracy_percent": 59.4,
+          "loss": 2.678,
+          "updates": 3756
+        },
+        {
+          "epoch": 13,
+          "accuracy_percent": 59.1,
+          "loss": 2.771,
+          "updates": 4069
+        },
+        {
+          "epoch": 14,
+          "accuracy_percent": 60.1,
+          "loss": 2.765,
+          "updates": 4382
+        },
+        {
+          "epoch": 15,
+          "accuracy_percent": 60.7,
+          "loss": 2.848,
+          "updates": 4695
+        },
+        {
+          "epoch": 16,
+          "accuracy_percent": 59.8,
+          "loss": 2.987,
+          "updates": 5008
+        },
+        {
+          "epoch": 17,
+          "accuracy_percent": 60.7,
+          "loss": 2.968,
+          "updates": 5321
+        },
+        {
+          "epoch": 18,
+          "accuracy_percent": 61.7,
+          "loss": 3.128,
+          "updates": 5634
+        },
+        {
+          "epoch": 19,
+          "accuracy_percent": 61.6,
+          "loss": 3.369,
+          "updates": 5947
+        },
+        {
+          "epoch": 20,
+          "accuracy_percent": 60.1,
+          "loss": 3.257,
+          "updates": 6260
+        },
+        {
+          "epoch": 21,
+          "accuracy_percent": 60.0,
+          "loss": 3.248,
+          "updates": 6573
+        },
+        {
+          "epoch": 22,
+          "accuracy_percent": 59.7,
+          "loss": 3.339,
+          "updates": 6886
+        },
+        {
+          "epoch": 23,
+          "accuracy_percent": 60.8,
+          "loss": 3.309,
+          "updates": 7199
+        },
+        {
+          "epoch": 24,
+          "accuracy_percent": 59.3,
+          "loss": 3.385,
+          "updates": 7512
+        },
+        {
+          "epoch": 25,
+          "accuracy_percent": 61.2,
+          "loss": 3.376,
+          "updates": 7825
+        },
+        {
+          "epoch": 26,
+          "accuracy_percent": 61.1,
+          "loss": 3.472,
+          "updates": 8138
+        },
+        {
+          "epoch": 27,
+          "accuracy_percent": 60.7,
+          "loss": 3.413,
+          "updates": 8451
+        },
+        {
+          "epoch": 28,
+          "accuracy_percent": 59.6,
+          "loss": 3.514,
+          "updates": 8764
+        },
+        {
+          "epoch": 29,
+          "accuracy_percent": 60.1,
+          "loss": 3.512,
+          "updates": 9077
+        },
+        {
+          "epoch": 30,
+          "accuracy_percent": 59.8,
+          "loss": 3.506,
+          "updates": 9390
+        }
+      ],
+      "checkpoints": {
+        "best": {
+          "name": "checkpoint_best.pt",
+          "size_bytes": 5684010556,
+          "sha256": "96438bd97b881eb2c8a363e6405e4bdeee34aa519aa9965cd4b904732f467b58",
+          "epoch": 3,
+          "resume_iterator": {
+            "version": 2,
+            "epoch": 4,
+            "iterations_in_epoch": 0,
+            "shuffle": true
+          },
+          "updates": 939,
+          "validation_accuracy_percent": 63.9,
+          "best_validation_accuracy_percent": 63.9,
+          "optimizer_state_saved": true
+        },
+        "last": {
+          "name": "checkpoint_last.pt",
+          "size_bytes": 5684010620,
+          "sha256": "31a442e40056d19f64d46a0027116b178500a82e1d8801554216afdae695570d",
+          "epoch": 30,
+          "resume_iterator": {
+            "version": 2,
+            "epoch": 31,
+            "iterations_in_epoch": 0,
+            "shuffle": true
+          },
+          "updates": 9390,
+          "validation_accuracy_percent": 59.8,
+          "best_validation_accuracy_percent": 63.9,
+          "optimizer_state_saved": true
+        }
+      },
+      "receipt_files": [
+        {
+          "name": "TRAINING_CONFIG.json",
+          "size_bytes": 16839,
+          "sha256": "492d0524cf49608821ba787988a659411c266a935f671e840385fa5dd30985d1"
+        },
+        {
+          "name": "TRAINING_RECEIPT.json",
+          "size_bytes": 10021,
+          "sha256": "68194022659d0ad99b0d972ea84c2efd2fd8351948aeb73519128b1bf581a821"
+        },
+        {
+          "name": "checkpoint_verification.json",
+          "size_bytes": 39012,
+          "sha256": "0c00460729f528d82ceb69cc9c94c70484623fe67c74ba0b9c0d708f21f466ed"
+        },
+        {
+          "name": "TRAINING_ATTEMPTS.json",
+          "size_bytes": 668,
+          "sha256": "d9dce5ee8d27ac20675e8bb9069609d04934d9806704891e676a7dc25daf8bfa"
+        },
+        {
+          "name": "UPSTREAM_COMPATIBILITY.patch",
+          "size_bytes": 1225,
+          "sha256": "1d2edbed74c0c73d0caad4e58386f373b7f8b8091c7a04b9ba0c22b14b571d90"
+        },
+        {
+          "name": "roberta_train_meld.sh",
+          "size_bytes": 1449,
+          "sha256": "a56c295a53a19a718b82d9459b9898ad969fac451e151215e0f49b65f1ad0b90"
+        }
+      ],
+      "text_export": {
+        "receipt": {
+          "name": "BOS_EXPORT_RECEIPT.json",
+          "size_bytes": 4055,
+          "sha256": "fcccdc209bb367472c3a8978d9c4bd114dfcfe00e93904454da0dc2bac71ad2d"
+        },
+        "roles": {
+          "train": {
+            "dialogues": 1038,
+            "utterances": 9989,
+            "supervision_disabled_rows": 0,
+            "truncated_utterances": 0,
+            "shape": [
+              9989,
+              4,
+              1024
+            ],
+            "dtype": "float32",
+            "repeat_dialogue_id": 0,
+            "repeat_utterances": 14,
+            "repeat_bitwise_equal": true,
+            "repeat_max_absolute_error": 0.0,
+            "file": "train.npz",
+            "sha256": "dc9c4e40509a65a028387a9b8f966e9d58cf81e18c9e4195c6ac8a30c450b5e4",
+            "size_bytes": 152780321,
+            "key_order_and_source_hashes_verified": true
+          },
+          "validation": {
+            "dialogues": 114,
+            "utterances": 1109,
+            "supervision_disabled_rows": 0,
+            "truncated_utterances": 0,
+            "shape": [
+              1109,
+              4,
+              1024
+            ],
+            "dtype": "float32",
+            "repeat_dialogue_id": 1039,
+            "repeat_utterances": 2,
+            "repeat_bitwise_equal": true,
+            "repeat_max_absolute_error": 0.0,
+            "file": "validation.npz",
+            "sha256": "16762cca2680f797073683289bd156bca04dac50437605c0d9a547f8fbccac8e",
+            "size_bytes": 16959131,
+            "key_order_and_source_hashes_verified": true
+          },
+          "test": {
+            "dialogues": 280,
+            "utterances": 2610,
+            "supervision_disabled_rows": 2610,
+            "truncated_utterances": 0,
+            "shape": [
+              2610,
+              4,
+              1024
+            ],
+            "dtype": "float32",
+            "repeat_dialogue_id": 1153,
+            "repeat_utterances": 3,
+            "repeat_bitwise_equal": true,
+            "repeat_max_absolute_error": 0.0,
+            "file": "test.npz",
+            "sha256": "1199fa5ccf07ede858c181df29192094b3f248c1102e648dce4fd70d15f7f51d",
+            "size_bytes": 39838645,
+            "key_order_and_source_hashes_verified": true
+          }
+        },
+        "runtime_directory": "biggpu:~/lyx_cosmic_official_20261204/text_stage1/full/MELD/",
+        "execution": {
+          "device": "cuda",
+          "dtype": "float32",
+          "threads": 4,
+          "parameters_frozen": true,
+          "layers": [
+            -1,
+            -2,
+            -3,
+            -4
+          ],
+          "position": "BOS",
+          "max_positions": 512,
+          "pad_index": 1,
+          "batching": "one complete canonical dialogue per forward, as in official COSMIC",
+          "sample_selection": "first canonical dialogue except first IEMOCAP Validation dialogue with an unknown label",
+          "preprocessing": "canonical source, line breaks as spaces, strip, MELD ASCII ignore, cap tokens and keep final EOS",
+          "repeat": "two independent complete padded forward calls with the same frozen model",
+          "roles": [
+            "train",
+            "validation",
+            "test"
+          ],
+          "mode": "full"
+        },
+        "tokenizer_and_upstream_extraction_sha256": {
+          "dict.txt": "2c31c5b236661067fe8626775eb995ef5fe808ac87d2ad4a6ddbef68550f5cc6",
+          "encoder.json": "196139668be63f3b5d6574427317ae82f612a97c5d1cdaf36ed2256dbf636783",
+          "vocab.bpe": "1ce1664773c50f3e0cc8842619a93edc4624525b728b188a9e0be33b7726adc5",
+          "roberta_feature_extract_meld.py": "733e109e72ed22b7ca34a8ca488b30229c8e17d6c3f95b3828646f2469f5f5d4"
+        },
+        "input_sha256": {
+          "data-bin/input0/dict.txt": "2c31c5b236661067fe8626775eb995ef5fe808ac87d2ad4a6ddbef68550f5cc6",
+          "data-bin/label/dict.txt": "aff56e5982daa936cdb258ee8a194ba62a7f0effb40d3f848ad72162f3c641cc",
+          "train.inference.jsonl": "0b07c34ae2a0b3af848c8b22b05400cf6612a3671fbeef3fd55ae560f6a5533e",
+          "valid.inference.jsonl": "5839baf2b461d1a6a78b22cc4b40a5cf165aca256c2cc986a6ea356599945739",
+          "V2/inference_inputs.jsonl": "bcd3646310056cc6a2eb9b3a5e3c9ddeb8bb329677eeee82eb92fb107e3ee271"
+        },
+        "exporter_sha256": "e64959b517a471aa280948b8df154b7a46cc9a3edd62378897742e3496796278"
+      }
+    }
+  }
+}
