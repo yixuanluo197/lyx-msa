@@ -50,4 +50,4 @@ CUDA_DEVICE_ORDER=PCI_BUS_ID CUDA_VISIBLE_DEVICES="$GPU" \
 "$TORCH_PYTHON" -B -m pytest -q -p no:cacheprovider text_adjective_masking_pilot/tests
 ```
 
-每条本地预测记录含完整概率、原 Top-1 类概率、最大概率、margin、正确性、冻结 E1 概率及身份/版本。按上述 `analysis` 命令生成分组比较。双人标签保持性审核填写各库本地 `*_HUMAN_REVIEW.csv`，尤其检查否定、程度、对话指代和相反情绪线索。不确定样本留作待审。
+每条本地预测记录含完整概率、原 Top-1 类概率、最大概率、margin、正确性、冻结 E1 概率及身份/版本。按上述 `analysis` 命令生成分组比较。双人标签保持性审核填写各库本地 `*_HUMAN_REVIEW.csv`，尤其检查否定、程度、对话指代和相反情绪线索。不确定样本留作待审。 [逐行审核步骤、示例与双人合并规则](HUMAN_REVIEW_GUIDE.md)
