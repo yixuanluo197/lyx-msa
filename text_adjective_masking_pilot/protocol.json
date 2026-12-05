@@ -1,0 +1,21 @@
+{
+  "parent": "9eec3c17906459dc623189dde2042afef4fba46e",
+  "role": "validation",
+  "seeds": [20261203, 20261204, 20261205, 20261206, 20261207],
+  "technical_seed": 20261203,
+  "models": ["m3net", "cmerc"],
+  "datasets": ["IEMOCAP", "MELD"],
+  "selection_seed": 2026120501,
+  "targets_per_dataset": 50,
+  "selection": "Round-robin known emotion classes, preferentially unused dialogues, seeded SHA-256 tie break; requires visible adjective and valid text",
+  "mild_max_distinct_versions": 5,
+  "truncation": "Reject variants from a source beyond the frozen 512-token EOS-preserving budget",
+  "perturbation": "One genuine frozen Fairseq mask ID per spaCy ADJ surface span; preserve every other source token",
+  "protection": "Exclude negation, adverbial dependents and lexical degree markers even if POS labels them ADJ; no emotion-word exclusions",
+  "control_scope": "Same utterance, same span count, non-adjective content POS, prefer nearest match in source byte-BPE pieces",
+  "absolute_tolerance": {"text": 0.0001, "log_probabilities": 0.0005, "probabilities": 0.0001},
+  "ranking_diagnostics": {"js_visible_nats": 0.01, "near_static_max_confidence_change": 0.01},
+  "human_review_default": "PENDING_HUMAN_REVIEW",
+  "calibrator_sha256": "0d6b134cd392852a04c6e64ea2f5ba53d3eae3cf46b7e5fffbd908c9dc262e39",
+  "test_opened": false
+}
