@@ -1,0 +1,228 @@
+{
+  "parent_commit": "7c178d65f4bc5b7e4372b7d1139cb34133ac4153",
+  "role": "validation",
+  "test_inputs_opened": false,
+  "noise_pairs": 0,
+  "private_stage": {
+    "layer_sha256": "390f47e5219d960579074ccea610a6140f26a46c27415bb5d16d81d09bfa694d",
+    "layer_receipt": {
+      "role": "validation",
+      "test_inputs_opened": false,
+      "seeded_wavs_reextracted": 316,
+      "analysis_groups": {
+        "pitch_m1": 47,
+        "pitch_p1": 46,
+        "pitch_m2": 46,
+        "pitch_p2": 44,
+        "pitch_m3": 45,
+        "pitch_p3": 44,
+        "timbre_strong": 28,
+        "timbre_mild": 16
+      },
+      "objective_qc_exclusions": {
+        "pitch_m1/pitch_outside_target_tolerance": 3,
+        "pitch_m2/pitch_outside_target_tolerance": 4,
+        "pitch_m3/pitch_outside_target_tolerance": 5,
+        "pitch_p1/pitch_outside_target_tolerance": 4,
+        "pitch_p2/pitch_outside_target_tolerance": 6,
+        "pitch_p3/pitch_outside_target_tolerance": 6,
+        "timbre_mild/timbre_f0_not_preserved": 12,
+        "timbre_mild/timbre_formant_shift_unverified": 22,
+        "timbre_strong/timbre_f0_not_preserved": 8,
+        "timbre_strong/timbre_formant_shift_unverified": 14
+      },
+      "clean_target_wav_replay_bitwise": true,
+      "peer_descriptors_reused_bitwise": true,
+      "full_dialogue_embeddings_recomputed": true,
+      "bigru_archive_max_abs_difference": 8.195638656616211e-07,
+      "clean_compare_validation_sha256": "cea0761357d0cad5c34bfe2d2930b4befcff4df29738bfcb5505675cd9b66163",
+      "frontend": {
+        "profile": "IS13 ComParE",
+        "dimensions": [
+          6373,
+          1611,
+          300
+        ],
+        "fixed_context_steps": 33,
+        "selector_sha256": "23f95604a7794c035c02daa77c6e93dbf7ee5ea3b93e66a12ed5c4f1acf69af9",
+        "scaler_sha256": "4afa7534387277b5505005ef06d3050e5ec260befbf8c10e62f5a5c2a9de7ae5",
+        "encoder_sha256": "cd19000ab160405221dfed18ffc94931808f80b9dfaba44b4e214f1271f188d1",
+        "fit_role": "train",
+        "field_order_sha256": "a34ab231ba418263fe385d9cf18aa2d5ef2227a4a55a3e8e761debe319a9c3bb",
+        "ffmpeg_sha256": "e7e7fb30477f717e6f55f9180a70386c62677ef8a4d4d1a5d948f4098aa3eb99",
+        "opensmile_sha256": "17518da14793554b3a524f06340d4d7b79914d60d6aac261ea0d7175fe862b4e"
+      },
+      "signed_pilot_feature_index_sha256": "ae3c73fa8b4e48736528289da8e9704350e950979a3f39f20e5d3bf994f4a56a"
+    },
+    "number_of_models_replayed": 2,
+    "num_paired_predictions": 3160,
+    "downstream_replay": [
+      {
+        "role": "validation",
+        "test_inputs_opened": false,
+        "pairs": 632,
+        "seed": 20261203,
+        "archived_probabilities_max_abs_delta": {
+          "m3net": 1.0936779915038386e-07,
+          "cmerc": 1.425451163772351e-07
+        },
+        "dialogue_logits_digest_equivalent": {
+          "m3net_clean": 3,
+          "m3net_edited": 3,
+          "cmerc_clean": 3,
+          "cmerc_edited": 3
+        },
+        "artifact_sha256": "b15ca11bc296e74f60ac7c2f0553c364c1bf39e4febbf283295487047938a265",
+        "original_prediction_sha256": "044c6fd0174f619e3a4e8aded0885d10f2f71f84cc827eed29fd8085f1a1d3ab",
+        "gpu_type": "NVIDIA TITAN Xp",
+        "non_audio_and_masks_bitwise": true
+      },
+      {
+        "role": "validation",
+        "test_inputs_opened": false,
+        "pairs": 632,
+        "seed": 20261204,
+        "archived_probabilities_max_abs_delta": {
+          "m3net": 1.0337033318208455e-07,
+          "cmerc": 1.7593345214006462e-07
+        },
+        "dialogue_logits_digest_equivalent": {
+          "m3net_clean": 3,
+          "m3net_edited": 3,
+          "cmerc_clean": 3,
+          "cmerc_edited": 3
+        },
+        "artifact_sha256": "67f66f92cadcf76c81ece06d3951ec1dc25f7548f0d9341d3855932240b77362",
+        "original_prediction_sha256": "8feac0ef16462c518788dc868382436281fbe0c5c193794eb0b177cfb7ed34f4",
+        "gpu_type": "NVIDIA TITAN Xp",
+        "non_audio_and_masks_bitwise": true
+      },
+      {
+        "role": "validation",
+        "test_inputs_opened": false,
+        "pairs": 632,
+        "seed": 20261205,
+        "archived_probabilities_max_abs_delta": {
+          "m3net": 1.2219928635648358e-07,
+          "cmerc": 1.54891024783943e-07
+        },
+        "dialogue_logits_digest_equivalent": {
+          "m3net_clean": 3,
+          "m3net_edited": 3,
+          "cmerc_clean": 3,
+          "cmerc_edited": 3
+        },
+        "artifact_sha256": "36526a11bc7eecb8d89297fc4efad05d055424ef4f0b1232978d0f2d1600e64d",
+        "original_prediction_sha256": "d190e68a9b966e0773c5da5025208c29c1130c779c92dfbab0c28493036553bc",
+        "gpu_type": "NVIDIA TITAN Xp",
+        "non_audio_and_masks_bitwise": true
+      },
+      {
+        "role": "validation",
+        "test_inputs_opened": false,
+        "pairs": 632,
+        "seed": 20261206,
+        "archived_probabilities_max_abs_delta": {
+          "m3net": 1.2790585823818645e-07,
+          "cmerc": 1.5655447860307703e-07
+        },
+        "dialogue_logits_digest_equivalent": {
+          "m3net_clean": 3,
+          "m3net_edited": 3,
+          "cmerc_clean": 3,
+          "cmerc_edited": 3
+        },
+        "artifact_sha256": "71c7326913d9e1b6b2a6c9007bacb13850740e9df2f7e40383c30628094b376d",
+        "original_prediction_sha256": "0a60216f2037ee281242834159befcf35c79f85b0cb48ea94d917739331bd0e9",
+        "gpu_type": "NVIDIA TITAN Xp",
+        "non_audio_and_masks_bitwise": true
+      },
+      {
+        "role": "validation",
+        "test_inputs_opened": false,
+        "pairs": 632,
+        "seed": 20261207,
+        "archived_probabilities_max_abs_delta": {
+          "m3net": 1.2660026249555756e-07,
+          "cmerc": 1.7011906361386053e-07
+        },
+        "dialogue_logits_digest_equivalent": {
+          "m3net_clean": 3,
+          "m3net_edited": 3,
+          "cmerc_clean": 3,
+          "cmerc_edited": 3
+        },
+        "artifact_sha256": "544485e58cacab5a63d3196b9ce69696fd39ea55f720e928e29a7ceb54454d0e",
+        "original_prediction_sha256": "796667a2268c826c79a3d593db5ce3a5d3edb6c7f205cf3e820e8bdaedb2f588",
+        "gpu_type": "NVIDIA TITAN Xp",
+        "non_audio_and_masks_bitwise": true
+      }
+    ]
+  },
+  "report_and_source_files": {
+    "meld_audio_feature_diagnosis/README.md": {
+      "bytes": 1990,
+      "sha256": "3a1f2387999615ddfbcce24f89778d161972a5c0d0be337c3ae80558f5dd43c6"
+    },
+    "meld_audio_feature_diagnosis/.gitignore": {
+      "bytes": 35,
+      "sha256": "d007f1476c2f6b1ed0f59b9c19c7974b369c17a557132347bf38906523385e44"
+    },
+    "meld_audio_feature_diagnosis/diagnose.py": {
+      "bytes": 19708,
+      "sha256": "f1adb2144bbe1eed040b573352ec45953be8eeea582e8677162b51c72dfe8991"
+    },
+    "meld_audio_feature_diagnosis/replay.py": {
+      "bytes": 10524,
+      "sha256": "e3d8e65fc4b1e91ddb569272d1d95067f5d6d6405633f9e53e2d2a7e7387e8af"
+    },
+    "meld_audio_feature_diagnosis/report.py": {
+      "bytes": 23225,
+      "sha256": "bc52d423113f28600a6693376dbe38e8c23f7f1542b6812e53e29a72113abb51"
+    },
+    "meld_audio_feature_diagnosis/tests/test_diagnosis.py": {
+      "bytes": 2484,
+      "sha256": "f56b51e88d5246ec0cd3d816ebccfd5e57a2dee21ea04e6b232844fc168a6245"
+    },
+    "reports/meld_audio_feature_diagnosis/ACOUSTIC_QC_SUMMARY.csv": {
+      "bytes": 2782,
+      "sha256": "96447d17c700870be063daf860f99d873c6cc8c71cd1ea21d2363f8807ae0080"
+    },
+    "reports/meld_audio_feature_diagnosis/CALIDIST_DESCRIPTIVE.csv": {
+      "bytes": 1242,
+      "sha256": "d524db9687528dd2f497860b99c96637a5764bb17ec50d8e174cf71688c339f0"
+    },
+    "reports/meld_audio_feature_diagnosis/COMPARE_6373_FIELD_CHANGES.csv": {
+      "bytes": 1481660,
+      "sha256": "00198a6e2ff92724cc70f67cfd6979aa208e8659c0d4cd9c10cb141de8d60603"
+    },
+    "reports/meld_audio_feature_diagnosis/FINAL_DECISION.md": {
+      "bytes": 1907,
+      "sha256": "bf23f4729aef58d139bf3c0a9ca53bbe7642dfb3b13d65f71e669ca5b9b2da8d"
+    },
+    "reports/meld_audio_feature_diagnosis/LAYER_CHANGE_SUMMARY.csv": {
+      "bytes": 7579,
+      "sha256": "80a0b74c72bbd4d2b2390c1df92e9d9d543eb160c9d80c97a022b5136c82b547"
+    },
+    "reports/meld_audio_feature_diagnosis/MELD_DOWNSTREAM_RESPONSE.md": {
+      "bytes": 2270,
+      "sha256": "5e2d63a87fbf632a559c7d7268d08c6c365047efdf02ffb6d33ebefb001aea4c"
+    },
+    "reports/meld_audio_feature_diagnosis/MELD_LAYER_TRACE.md": {
+      "bytes": 4342,
+      "sha256": "c22e1d491ff4b649c1812aa8dd323c7c00745ea3a81738bb1075bab61856753c"
+    },
+    "reports/meld_audio_feature_diagnosis/RESPONSE_FIVE_SEEDS.csv": {
+      "bytes": 12781,
+      "sha256": "c9fdce3d43547b2293f831ca13a91ff5eaaf2455cb84a246f1aacc2445d390e5"
+    },
+    "reports/meld_audio_feature_diagnosis/RESPONSE_PER_SEED.csv": {
+      "bytes": 29132,
+      "sha256": "a0ffe88bb0e4d6c7fbb7afa50f08e19898701523a2fb02ef4aead8fec3dcc20c"
+    },
+    "reports/meld_audio_feature_diagnosis/SOFTMAX_CLASS_SUMMARY.csv": {
+      "bytes": 21985,
+      "sha256": "2417bd1713ffb59bf2dacb6efb55764eface42923a24ddf8e819a3bf3832038d"
+    }
+  }
+}

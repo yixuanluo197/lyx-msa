@@ -1,0 +1,18 @@
+{
+  "parent": "7c178d65f4bc5b7e4372b7d1139cb34133ac4153",
+  "role": "validation",
+  "datasets": ["IEMOCAP", "MELD"],
+  "models": ["m3net", "cmerc"],
+  "seeds": [20261203, 20261204, 20261205, 20261206, 20261207],
+  "technical_seed": 20261203,
+  "selection_seed": 20261203,
+  "targets_per_dataset": 50,
+  "conditions": ["occlusion_10", "occlusion_20", "occlusion_30", "blur_sigma1", "blur_sigma2", "blur_sigma3"],
+  "selection": "Signed Clean visual and downstream-common mask, known emotion label, balanced label and Dialogue coverage. Reproduce original Clean pixel-to-DenseFace path before pairing.",
+  "edit_point": "64x64 grayscale target-speaker crops after frozen Clean tracking and before frozen DenseFace",
+  "pixel_rules": "Nested lower-face masks with nearest pixel count and frozen gray mean; Gaussian sigma in crop pixels. Identical parameters across all frames of a target.",
+  "clean_e1_sha256": "0d6b134cd392852a04c6e64ea2f5ba53d3eae3cf46b7e5fffbd908c9dc262e39",
+  "absolute_tolerance": {"visual": 0.00001, "log_probabilities": 0.0005, "probabilities": 0.0001},
+  "human_review": "PENDING_HUMAN_REVIEW",
+  "test_opened": false
+}

@@ -1,0 +1,453 @@
+{
+  "role": "validation",
+  "test_inputs_opened": false,
+  "status": "TECHNICAL_PAIRING_PASSED",
+  "human_review": "PENDING_HUMAN_REVIEW",
+  "runs": 20,
+  "prediction_pairs": 6000,
+  "private_predictions_sha256": "900e6caf77e58ace448483d496a5c97e32f12163425879a048ea025c4eca4d62",
+  "protocol_sha256": "4b9ecf83a20bb1fd039b9556469f8ba8e3571d563ce2db88bcfd5f26aaa0f399",
+  "clean_e1_sha256": "0d6b134cd392852a04c6e64ea2f5ba53d3eae3cf46b7e5fffbd908c9dc262e39",
+  "datasets": {
+    "IEMOCAP": {
+      "targets": 50,
+      "admitted_edits": 300,
+      "count_per_condition": {
+        "occlusion_10": 50,
+        "occlusion_20": 50,
+        "occlusion_30": 50,
+        "blur_sigma1": 50,
+        "blur_sigma2": 50,
+        "blur_sigma3": 50
+      },
+      "visual_index_sha256": "2bd0eb1cb0c26f0734d7260140cb31ed71e072f9efe6a49864ed46716c0fbe8d",
+      "feature_archive_sha256": "582cb2ef4a9fd641d93f8a5763ac8ca554c7b18742328134fdc50baf50b73c44",
+      "softmax_recompute_max_abs_error": 1.4233571643540444e-07,
+      "inference": [
+        {
+          "dataset": "IEMOCAP",
+          "role": "validation",
+          "seed": 20261203,
+          "test_inputs_opened": false,
+          "models": {
+            "m3net": {
+              "pairs": 300,
+              "clean_top1_matches_archive": true,
+              "repeated_corrupted_top1": true,
+              "peer_visual_text_audio_masks_unchanged": true,
+              "checkpoint_sha256": "12cf55ff31d8353e986f73d38cd1c0ed738c7530ee20f6bd4766de0322cb4457",
+              "validation_predictions_sha256": "ca0ffdbb29e393143adaa44a45416f306ba9b1b06b84c317df6c471b99424668",
+              "max_clean_log_probability_abs_error": 1.9073486328125e-06,
+              "max_clean_probability_abs_error": 2.234538143408571e-07,
+              "repeat_log_probability_error": 9.5367431640625e-07,
+              "repeat_probability_error": 1.4450716045999457e-07
+            },
+            "cmerc": {
+              "pairs": 300,
+              "clean_top1_matches_archive": true,
+              "repeated_corrupted_top1": true,
+              "peer_visual_text_audio_masks_unchanged": true,
+              "checkpoint_sha256": "4684c4a73a6f45568c30413a4e8d56233991ebba2b3af935aa4eb8e7f473fded",
+              "validation_predictions_sha256": "0f48a47a3b4d2cff0cb2be58f77a4639406279f4994825b131cb53325ab1c7e8",
+              "max_clean_log_probability_abs_error": 2.86102294921875e-06,
+              "max_clean_probability_abs_error": 2.206884454070135e-07,
+              "repeat_log_probability_error": 9.5367431640625e-07,
+              "repeat_probability_error": 1.7434257071347048e-07
+            }
+          },
+          "visual_index_sha256": "2bd0eb1cb0c26f0734d7260140cb31ed71e072f9efe6a49864ed46716c0fbe8d",
+          "protocol_sha256": "4b9ecf83a20bb1fd039b9556469f8ba8e3571d563ce2db88bcfd5f26aaa0f399",
+          "max_clean_feature_error": 0.0,
+          "prediction_sha256": "8a8ab49e73bc3697805baaabbeb67dfa119a4449e10bedbfce028617da744d30",
+          "cuda_version": "11.7",
+          "gpu_name": "NVIDIA TITAN Xp",
+          "torch_version": "1.13.1+cu117"
+        },
+        {
+          "dataset": "IEMOCAP",
+          "role": "validation",
+          "seed": 20261204,
+          "test_inputs_opened": false,
+          "models": {
+            "m3net": {
+              "pairs": 300,
+              "clean_top1_matches_archive": true,
+              "repeated_corrupted_top1": true,
+              "peer_visual_text_audio_masks_unchanged": true,
+              "checkpoint_sha256": "424e199e49ecb7e9ea44d44ad08dea14dcc53d7fc3c439d146ed24fbba91724e",
+              "validation_predictions_sha256": "b43198a18fff54999029c02025192278a171088ff1ee1fe376351af433ac2452",
+              "max_clean_log_probability_abs_error": 2.86102294921875e-06,
+              "max_clean_probability_abs_error": 3.092078574296053e-07,
+              "repeat_log_probability_error": 1.9073486328125e-06,
+              "repeat_probability_error": 1.0772516506607488e-07
+            },
+            "cmerc": {
+              "pairs": 300,
+              "clean_top1_matches_archive": true,
+              "repeated_corrupted_top1": true,
+              "peer_visual_text_audio_masks_unchanged": true,
+              "checkpoint_sha256": "efefe554596d3afcad09fe85634578fb756e2e4e625d18e7e428886865c883f2",
+              "validation_predictions_sha256": "2df1fc258c67df6978686a00965e2d6c26d7ca993548aeb1aeb25130fd3a518d",
+              "max_clean_log_probability_abs_error": 1.9073486328125e-06,
+              "max_clean_probability_abs_error": 2.1534875949136278e-07,
+              "repeat_log_probability_error": 1.430511474609375e-06,
+              "repeat_probability_error": 1.1809033900744836e-07
+            }
+          },
+          "visual_index_sha256": "2bd0eb1cb0c26f0734d7260140cb31ed71e072f9efe6a49864ed46716c0fbe8d",
+          "protocol_sha256": "4b9ecf83a20bb1fd039b9556469f8ba8e3571d563ce2db88bcfd5f26aaa0f399",
+          "max_clean_feature_error": 0.0,
+          "prediction_sha256": "5ea7279964ba8a98147d356bbf0265fec091ee4fcc4acfa77e1f2be1950419ad",
+          "cuda_version": "11.7",
+          "gpu_name": "NVIDIA TITAN Xp",
+          "torch_version": "1.13.1+cu117"
+        },
+        {
+          "dataset": "IEMOCAP",
+          "role": "validation",
+          "seed": 20261205,
+          "test_inputs_opened": false,
+          "models": {
+            "m3net": {
+              "pairs": 300,
+              "clean_top1_matches_archive": true,
+              "repeated_corrupted_top1": true,
+              "peer_visual_text_audio_masks_unchanged": true,
+              "checkpoint_sha256": "ef95a10bc44514f5a89432656f2c866c81e4b044a34c62c098a1039e013c547d",
+              "validation_predictions_sha256": "77de0cecd8f07a666876fdd1942e4294afa6ad64d99860537a79d640d966e3d0",
+              "max_clean_log_probability_abs_error": 3.814697265625e-06,
+              "max_clean_probability_abs_error": 2.296499332921087e-07,
+              "repeat_log_probability_error": 9.5367431640625e-07,
+              "repeat_probability_error": 1.3029943057851767e-07
+            },
+            "cmerc": {
+              "pairs": 300,
+              "clean_top1_matches_archive": true,
+              "repeated_corrupted_top1": true,
+              "peer_visual_text_audio_masks_unchanged": true,
+              "checkpoint_sha256": "d46cbbde40d0b28c9f258cacf7957d076a5f1d992a199e41de837ea32b98ac14",
+              "validation_predictions_sha256": "d0821a485ffff64e5b2f74ff3030bc378a2011935cad279913e829fa5073b083",
+              "max_clean_log_probability_abs_error": 1.9073486328125e-06,
+              "max_clean_probability_abs_error": 2.1488293028282257e-07,
+              "repeat_log_probability_error": 9.5367431640625e-07,
+              "repeat_probability_error": 1.61993881975242e-07
+            }
+          },
+          "visual_index_sha256": "2bd0eb1cb0c26f0734d7260140cb31ed71e072f9efe6a49864ed46716c0fbe8d",
+          "protocol_sha256": "4b9ecf83a20bb1fd039b9556469f8ba8e3571d563ce2db88bcfd5f26aaa0f399",
+          "max_clean_feature_error": 0.0,
+          "prediction_sha256": "113382cc6e55a64da722505e9ad89a1f2aaae09ee92a64027684f9ad65406cab",
+          "cuda_version": "11.7",
+          "gpu_name": "NVIDIA TITAN Xp",
+          "torch_version": "1.13.1+cu117"
+        },
+        {
+          "dataset": "IEMOCAP",
+          "role": "validation",
+          "seed": 20261206,
+          "test_inputs_opened": false,
+          "models": {
+            "m3net": {
+              "pairs": 300,
+              "clean_top1_matches_archive": true,
+              "repeated_corrupted_top1": true,
+              "peer_visual_text_audio_masks_unchanged": true,
+              "checkpoint_sha256": "34f562f594e317e01d83fe4f7486fce0954def73ab50d6b8ec8b6afba25fbd35",
+              "validation_predictions_sha256": "372ac75526f1804fc592dab5ff1cd536277fb231d087d678b869f3995e01398e",
+              "max_clean_log_probability_abs_error": 2.86102294921875e-06,
+              "max_clean_probability_abs_error": 3.5155970945499604e-07,
+              "repeat_log_probability_error": 1.9073486328125e-06,
+              "repeat_probability_error": 1.392440662772998e-07
+            },
+            "cmerc": {
+              "pairs": 300,
+              "clean_top1_matches_archive": true,
+              "repeated_corrupted_top1": true,
+              "peer_visual_text_audio_masks_unchanged": true,
+              "checkpoint_sha256": "fbab88a0b9818fa5f871a8eab46cb27d61cecd0b32ee68571921ff1e2d906c3c",
+              "validation_predictions_sha256": "3ff3d71388f32b98e8135e1c4e3c58d803fb407d02b68563b5f8047ca74e9955",
+              "max_clean_log_probability_abs_error": 1.9073486328125e-06,
+              "max_clean_probability_abs_error": 4.19055627420839e-07,
+              "repeat_log_probability_error": 9.5367431640625e-07,
+              "repeat_probability_error": 1.4053894431542702e-07
+            }
+          },
+          "visual_index_sha256": "2bd0eb1cb0c26f0734d7260140cb31ed71e072f9efe6a49864ed46716c0fbe8d",
+          "protocol_sha256": "4b9ecf83a20bb1fd039b9556469f8ba8e3571d563ce2db88bcfd5f26aaa0f399",
+          "max_clean_feature_error": 0.0,
+          "prediction_sha256": "8a980e69a1ae72ad121f2c5c85613d83c666f73175843a376c04b99ada869249",
+          "cuda_version": "11.7",
+          "gpu_name": "NVIDIA TITAN Xp",
+          "torch_version": "1.13.1+cu117"
+        },
+        {
+          "dataset": "IEMOCAP",
+          "role": "validation",
+          "seed": 20261207,
+          "test_inputs_opened": false,
+          "models": {
+            "m3net": {
+              "pairs": 300,
+              "clean_top1_matches_archive": true,
+              "repeated_corrupted_top1": true,
+              "peer_visual_text_audio_masks_unchanged": true,
+              "checkpoint_sha256": "9020f96242d31629c78c679461f467e93217b0643118edb35ab628029c809161",
+              "validation_predictions_sha256": "c4fa8dc81f2390d5f21a98f6bebce59e9345cf27bda2ee39698a89aca0652257",
+              "max_clean_log_probability_abs_error": 1.9073486328125e-06,
+              "max_clean_probability_abs_error": 2.491618318334332e-07,
+              "repeat_log_probability_error": 9.5367431640625e-07,
+              "repeat_probability_error": 6.684710457394161e-08
+            },
+            "cmerc": {
+              "pairs": 300,
+              "clean_top1_matches_archive": true,
+              "repeated_corrupted_top1": true,
+              "peer_visual_text_audio_masks_unchanged": true,
+              "checkpoint_sha256": "7edc28431b9dc4ddc86efad475d19c8521aa4bdbec4f30b86c5bde0bdb2d7129",
+              "validation_predictions_sha256": "8e301d5cec2e8b96d934a813087b0dc8317f41100920d927c8a4d5b768f91fc8",
+              "max_clean_log_probability_abs_error": 2.86102294921875e-06,
+              "max_clean_probability_abs_error": 2.433816820857082e-07,
+              "repeat_log_probability_error": 1.9073486328125e-06,
+              "repeat_probability_error": 1.5452442714281034e-07
+            }
+          },
+          "visual_index_sha256": "2bd0eb1cb0c26f0734d7260140cb31ed71e072f9efe6a49864ed46716c0fbe8d",
+          "protocol_sha256": "4b9ecf83a20bb1fd039b9556469f8ba8e3571d563ce2db88bcfd5f26aaa0f399",
+          "max_clean_feature_error": 0.0,
+          "prediction_sha256": "62285ad4406d19a4c0b539ea85dcd68c21886bf189bc7326699f013cf8ce5419",
+          "cuda_version": "11.7",
+          "gpu_name": "NVIDIA TITAN Xp",
+          "torch_version": "1.13.1+cu117"
+        }
+      ],
+      "pixels": {
+        "clean_crop_sha256": "800ae20666e5ae12f8015d54eac2312172355c945bf70125b35350995a5f7ccb",
+        "edited_crop_sha256": "0771efa076eef3b8780f4917b63ba25f5525911d54c7465284795a2545bf2251",
+        "same_frame_grid": true,
+        "bitwise_replayed_pixel_pairs": 300,
+        "protected_human_review_sha256": "acc52c77a2d20f1bcac7c8a549ea56a2542b262c4526aa150a49cbaa2dbfdf05",
+        "pending_review_rows": 300
+      }
+    },
+    "MELD": {
+      "targets": 50,
+      "admitted_edits": 300,
+      "count_per_condition": {
+        "occlusion_10": 50,
+        "occlusion_20": 50,
+        "occlusion_30": 50,
+        "blur_sigma1": 50,
+        "blur_sigma2": 50,
+        "blur_sigma3": 50
+      },
+      "visual_index_sha256": "54569a42300e95fd196cf2a3eeaed86220708ad786c8b8f1baff04b3c5dce29d",
+      "feature_archive_sha256": "995e9390a5f47ad685392b86d1608b916f7a5a6e64e0084e7ccbca4f4acc3e83",
+      "softmax_recompute_max_abs_error": 1.0908567660283808e-07,
+      "inference": [
+        {
+          "dataset": "MELD",
+          "role": "validation",
+          "seed": 20261203,
+          "test_inputs_opened": false,
+          "models": {
+            "m3net": {
+              "pairs": 300,
+              "clean_top1_matches_archive": true,
+              "repeated_corrupted_top1": true,
+              "peer_visual_text_audio_masks_unchanged": true,
+              "checkpoint_sha256": "b72f3035d555fd3cba44fb6cbb061faae8eb040da70b82442386cdc3722e0e8c",
+              "validation_predictions_sha256": "06dbaa3054b4ed91f0b5fec8a0db79e7b6a5d5b46216fecd34e6d80be2b6d65b",
+              "max_clean_log_probability_abs_error": 4.76837158203125e-07,
+              "max_clean_probability_abs_error": 1.5316605594950516e-07,
+              "repeat_log_probability_error": 4.76837158203125e-07,
+              "repeat_probability_error": 4.306350193106212e-08
+            },
+            "cmerc": {
+              "pairs": 300,
+              "clean_top1_matches_archive": true,
+              "repeated_corrupted_top1": true,
+              "peer_visual_text_audio_masks_unchanged": true,
+              "checkpoint_sha256": "62ba60a93d93602b4557f3691c1ab4c298156b16a9c89b18ba69833873082ff8",
+              "validation_predictions_sha256": "38647b4e90d3a1633e9c5edd9f9a698531302cd3f127094ef40d04a2b931eae8",
+              "max_clean_log_probability_abs_error": 4.76837158203125e-07,
+              "max_clean_probability_abs_error": 1.3743212334826893e-07,
+              "repeat_log_probability_error": 2.384185791015625e-07,
+              "repeat_probability_error": 1.1025465218583719e-07
+            }
+          },
+          "visual_index_sha256": "54569a42300e95fd196cf2a3eeaed86220708ad786c8b8f1baff04b3c5dce29d",
+          "protocol_sha256": "4b9ecf83a20bb1fd039b9556469f8ba8e3571d563ce2db88bcfd5f26aaa0f399",
+          "max_clean_feature_error": 2.384185791015625e-07,
+          "prediction_sha256": "ccf59b6ae3489c880697e7003b7679a24b724f86a427a02d57de0ac9d24acfd5",
+          "cuda_version": "11.7",
+          "gpu_name": "NVIDIA TITAN Xp",
+          "torch_version": "1.13.1+cu117"
+        },
+        {
+          "dataset": "MELD",
+          "role": "validation",
+          "seed": 20261204,
+          "test_inputs_opened": false,
+          "models": {
+            "m3net": {
+              "pairs": 300,
+              "clean_top1_matches_archive": true,
+              "repeated_corrupted_top1": true,
+              "peer_visual_text_audio_masks_unchanged": true,
+              "checkpoint_sha256": "c3f8405546639245d6ace922ed9fa293a9b291bc0eb55a766cec2886e8c78bcc",
+              "validation_predictions_sha256": "9254a8e4bdcb3dbb1d78dba837b1171dd3b1115d46e6b896b0ac5f62cf60b4d6",
+              "max_clean_log_probability_abs_error": 4.76837158203125e-07,
+              "max_clean_probability_abs_error": 1.2814588146170536e-07,
+              "repeat_log_probability_error": 4.76837158203125e-07,
+              "repeat_probability_error": 6.820112435912407e-08
+            },
+            "cmerc": {
+              "pairs": 300,
+              "clean_top1_matches_archive": true,
+              "repeated_corrupted_top1": true,
+              "peer_visual_text_audio_masks_unchanged": true,
+              "checkpoint_sha256": "87fe7046508a200efa9771cf002d84db3d4204e4382854debf775210db027ad4",
+              "validation_predictions_sha256": "bc6b6dd194d3fafe16ab79e0cf7d9fdedf40267e60f402310c66e5ee74e1d185",
+              "max_clean_log_probability_abs_error": 9.5367431640625e-07,
+              "max_clean_probability_abs_error": 1.8320459460596794e-07,
+              "repeat_log_probability_error": 4.76837158203125e-07,
+              "repeat_probability_error": 7.179070915519503e-08
+            }
+          },
+          "visual_index_sha256": "54569a42300e95fd196cf2a3eeaed86220708ad786c8b8f1baff04b3c5dce29d",
+          "protocol_sha256": "4b9ecf83a20bb1fd039b9556469f8ba8e3571d563ce2db88bcfd5f26aaa0f399",
+          "max_clean_feature_error": 2.384185791015625e-07,
+          "prediction_sha256": "88186de303679c2b8472a1dc261580b6bd32aad01eddf659d768d776b017b56b",
+          "cuda_version": "11.7",
+          "gpu_name": "NVIDIA TITAN Xp",
+          "torch_version": "1.13.1+cu117"
+        },
+        {
+          "dataset": "MELD",
+          "role": "validation",
+          "seed": 20261205,
+          "test_inputs_opened": false,
+          "models": {
+            "m3net": {
+              "pairs": 300,
+              "clean_top1_matches_archive": true,
+              "repeated_corrupted_top1": true,
+              "peer_visual_text_audio_masks_unchanged": true,
+              "checkpoint_sha256": "915652046941ac6e73bc88fe71b188b24158a497aebe4f9573c54e71e87a3a08",
+              "validation_predictions_sha256": "775d472b49c6f7a247a5262d6edf02b7b8c52811c79f26c37dd63826ae544930",
+              "max_clean_log_probability_abs_error": 4.76837158203125e-07,
+              "max_clean_probability_abs_error": 1.432740037721203e-07,
+              "repeat_log_probability_error": 4.76837158203125e-07,
+              "repeat_probability_error": 9.376023135665434e-08
+            },
+            "cmerc": {
+              "pairs": 300,
+              "clean_top1_matches_archive": true,
+              "repeated_corrupted_top1": true,
+              "peer_visual_text_audio_masks_unchanged": true,
+              "checkpoint_sha256": "eb9eb79602e15cdeec944b1c0f637c5bfb1da5be119cbfa92600a6784d68b985",
+              "validation_predictions_sha256": "e9dd42c9a1e5781152e2e5a0e0ff14420b1f9e6ae0ed0f507ce3117b7e96235f",
+              "max_clean_log_probability_abs_error": 9.5367431640625e-07,
+              "max_clean_probability_abs_error": 1.7118199824306402e-07,
+              "repeat_log_probability_error": 4.76837158203125e-07,
+              "repeat_probability_error": 1.300567559758825e-07
+            }
+          },
+          "visual_index_sha256": "54569a42300e95fd196cf2a3eeaed86220708ad786c8b8f1baff04b3c5dce29d",
+          "protocol_sha256": "4b9ecf83a20bb1fd039b9556469f8ba8e3571d563ce2db88bcfd5f26aaa0f399",
+          "max_clean_feature_error": 2.384185791015625e-07,
+          "prediction_sha256": "b7d74b9ab4f4a2510f53a01daa097e60e74286ef4d37beb9b24af17b010455f6",
+          "cuda_version": "11.7",
+          "gpu_name": "NVIDIA TITAN Xp",
+          "torch_version": "1.13.1+cu117"
+        },
+        {
+          "dataset": "MELD",
+          "role": "validation",
+          "seed": 20261206,
+          "test_inputs_opened": false,
+          "models": {
+            "m3net": {
+              "pairs": 300,
+              "clean_top1_matches_archive": true,
+              "repeated_corrupted_top1": true,
+              "peer_visual_text_audio_masks_unchanged": true,
+              "checkpoint_sha256": "6e521db34e144e8073b8a0a92a3ba5817d2157e3a7395a70de4d0c3059648d32",
+              "validation_predictions_sha256": "e66ab511e151d8c139d280db9bc057f5a4ece1a8d48dd1b26f64205f6ae9120b",
+              "max_clean_log_probability_abs_error": 4.76837158203125e-07,
+              "max_clean_probability_abs_error": 1.300579394181156e-07,
+              "repeat_log_probability_error": 4.76837158203125e-07,
+              "repeat_probability_error": 1.1810249339605505e-07
+            },
+            "cmerc": {
+              "pairs": 300,
+              "clean_top1_matches_archive": true,
+              "repeated_corrupted_top1": true,
+              "peer_visual_text_audio_masks_unchanged": true,
+              "checkpoint_sha256": "c6c2bd8fd8f1df103e7fd1dfb3d3484b85426e57b2df34bd14d8821e27d3ef93",
+              "validation_predictions_sha256": "93b365bfb269174d8fff223514eac581d80f19a7156590e0d5da77aea36f64c2",
+              "max_clean_log_probability_abs_error": 7.152557373046875e-07,
+              "max_clean_probability_abs_error": 1.4792604263735853e-07,
+              "repeat_log_probability_error": 4.76837158203125e-07,
+              "repeat_probability_error": 1.0908898118167087e-07
+            }
+          },
+          "visual_index_sha256": "54569a42300e95fd196cf2a3eeaed86220708ad786c8b8f1baff04b3c5dce29d",
+          "protocol_sha256": "4b9ecf83a20bb1fd039b9556469f8ba8e3571d563ce2db88bcfd5f26aaa0f399",
+          "max_clean_feature_error": 2.384185791015625e-07,
+          "prediction_sha256": "51d443586613bdfe7dbc544605c8ec4df8aa327fdfd73b937a59de1a866c8e21",
+          "cuda_version": "11.7",
+          "gpu_name": "NVIDIA TITAN Xp",
+          "torch_version": "1.13.1+cu117"
+        },
+        {
+          "dataset": "MELD",
+          "role": "validation",
+          "seed": 20261207,
+          "test_inputs_opened": false,
+          "models": {
+            "m3net": {
+              "pairs": 300,
+              "clean_top1_matches_archive": true,
+              "repeated_corrupted_top1": true,
+              "peer_visual_text_audio_masks_unchanged": true,
+              "checkpoint_sha256": "6436524fca23ad2c15b4c88cbfabc2ce061218387dd49f1ff60225a4acdee511",
+              "validation_predictions_sha256": "c70808861e469d7ce297009885e1495ab4543152f8a36fe1117d7eb4059afc3b",
+              "max_clean_log_probability_abs_error": 4.76837158203125e-07,
+              "max_clean_probability_abs_error": 1.8821244152089633e-07,
+              "repeat_log_probability_error": 2.384185791015625e-07,
+              "repeat_probability_error": 6.561015453154795e-08
+            },
+            "cmerc": {
+              "pairs": 300,
+              "clean_top1_matches_archive": true,
+              "repeated_corrupted_top1": true,
+              "peer_visual_text_audio_masks_unchanged": true,
+              "checkpoint_sha256": "d43491c4feda127c5b0d23087546fb4491e8d40b002df65ab509347d17d4b7b2",
+              "validation_predictions_sha256": "a86ae31899d9940d00e6ab9a733f02b754875206029e3332791600f5be8c4fb2",
+              "max_clean_log_probability_abs_error": 4.76837158203125e-07,
+              "max_clean_probability_abs_error": 1.3832086454002024e-07,
+              "repeat_log_probability_error": 4.76837158203125e-07,
+              "repeat_probability_error": 7.388212264203275e-08
+            }
+          },
+          "visual_index_sha256": "54569a42300e95fd196cf2a3eeaed86220708ad786c8b8f1baff04b3c5dce29d",
+          "protocol_sha256": "4b9ecf83a20bb1fd039b9556469f8ba8e3571d563ce2db88bcfd5f26aaa0f399",
+          "max_clean_feature_error": 2.384185791015625e-07,
+          "prediction_sha256": "d16e102e1a2cba7d7c8594fb6d3a32585323e8e78985bfceaa12c38f9ce402f6",
+          "cuda_version": "11.7",
+          "gpu_name": "NVIDIA TITAN Xp",
+          "torch_version": "1.13.1+cu117"
+        }
+      ],
+      "pixels": {
+        "clean_crop_sha256": "6a78e023deba50ab1f81fe6b9f27f6308622645f896ed6cda092df5b3ace2527",
+        "edited_crop_sha256": "960b4c4c1a736bbcfdbeb023a998e579e640f4381980d8dd0d8bf131cbf5e31f",
+        "same_frame_grid": true,
+        "bitwise_replayed_pixel_pairs": 300,
+        "protected_human_review_sha256": "d0d0a0fef265ce2e71358523becd9ec59cd7feaa9abde90e3ccacf8ca4b0a40c",
+        "pending_review_rows": 300
+      }
+    }
+  }
+}
