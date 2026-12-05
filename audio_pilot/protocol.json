@@ -1,0 +1,20 @@
+{
+  "parent": "31c66a43cd41d3f9d35ee6acabf170032d24f788",
+  "role": "validation",
+  "datasets": ["IEMOCAP", "MELD"],
+  "models": ["m3net", "cmerc"],
+  "seeds": [20261203, 20261204, 20261205, 20261206, 20261207],
+  "technical_seed": 20261203,
+  "targets_per_dataset": 50,
+  "selection_seed": 20261203,
+  "selection": "Valid original audio and known supervision, ordered by class and dialogue coverage with deterministic hash tie-break before transforms or inference",
+  "pitch_semitones": [-3, -2, -1, 1, 2, 3],
+  "timbre_formant_ratios": [1.05, 1.12],
+  "noise_snr_db": [30, 20, 10],
+  "noise_type": "seeded additive white Gaussian; one realization per target, scaled separately to each SNR",
+  "clean_e1_sha256": "0d6b134cd392852a04c6e64ea2f5ba53d3eae3cf46b7e5fffbd908c9dc262e39",
+  "absolute_tolerance": {"audio": 0.00002, "log_probabilities": 0.0005, "probabilities": 0.0001},
+  "physical_pair_scope": "For each eligible target and audio setting, reuse frozen text, visual, and availability. Recompute MELD audio for the whole dialogue and downstream inference for the original dialogue batch.",
+  "human_review": "PENDING_HUMAN_REVIEW",
+  "final_evaluation": false
+}

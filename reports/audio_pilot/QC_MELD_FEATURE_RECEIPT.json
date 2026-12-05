@@ -1,0 +1,77 @@
+{
+  "dataset": "MELD",
+  "role": "validation",
+  "test_inputs_opened": false,
+  "source_manifest_sha256": "9626e63140da747a670f6d252d4ceddb81de0d3493d4f9e423eb0764b88aacc0",
+  "signed_validation_audio_sha256": "95ecee29fb95dc9c2f96c5bdf3051e04cf4b7cab003019db3759f971766dd8cf",
+  "feature_receipts": {
+    "profile": "IS13 ComParE",
+    "dimensions": [
+      6373,
+      1611,
+      300
+    ],
+    "fixed_context_steps": 33,
+    "selector_sha256": "23f95604a7794c035c02daa77c6e93dbf7ee5ea3b93e66a12ed5c4f1acf69af9",
+    "scaler_sha256": "4afa7534387277b5505005ef06d3050e5ec260befbf8c10e62f5a5c2a9de7ae5",
+    "encoder_sha256": "cd19000ab160405221dfed18ffc94931808f80b9dfaba44b4e214f1271f188d1",
+    "fit_role": "train",
+    "field_order_sha256": "a34ab231ba418263fe385d9cf18aa2d5ef2227a4a55a3e8e761debe319a9c3bb",
+    "ffmpeg_sha256": "e7e7fb30477f717e6f55f9180a70386c62677ef8a4d4d1a5d948f4098aa3eb99",
+    "opensmile_sha256": "17518da14793554b3a524f06340d4d7b79914d60d6aac261ea0d7175fe862b4e"
+  },
+  "target_utterances": 50,
+  "passed_frontend_variants": {
+    "pitch_m1": 47,
+    "pitch_p1": 46,
+    "pitch_m2": 46,
+    "pitch_p2": 44,
+    "pitch_m3": 45,
+    "pitch_p3": 44,
+    "timbre_strong": 28,
+    "noise_30db": 50,
+    "noise_20db": 50,
+    "noise_10db": 50,
+    "timbre_mild": 16
+  },
+  "attempted_variants": {
+    "pitch_m1": 50,
+    "pitch_p1": 50,
+    "pitch_m2": 50,
+    "pitch_p2": 50,
+    "pitch_m3": 50,
+    "pitch_p3": 50,
+    "timbre_mild": 50,
+    "timbre_strong": 50,
+    "noise_30db": 50,
+    "noise_20db": 50,
+    "noise_10db": 50
+  },
+  "frontend_exclusions_after_passing_signal_qc": {},
+  "maximum_clean_audio_feature_error": 4.6193599700927734e-07,
+  "clean_canonical_wav_equals_original_source_descriptors_bitwise": true,
+  "repeat_feature_run_bitwise": true,
+  "variant_context_files": 50,
+  "independent_unbatched_replays": {
+    "pitch": {
+      "variant_id": "pitch_m1",
+      "max_abs_delta": 5.513429641723633e-07
+    },
+    "timbre": {
+      "variant_id": "timbre_strong",
+      "max_abs_delta": 5.364418029785156e-07
+    },
+    "noise": {
+      "variant_id": "noise_30db",
+      "max_abs_delta": 5.960464477539062e-07
+    }
+  },
+  "modified_context_pairs": 5234,
+  "maximum_context_peers_changed": 21,
+  "variants_with_changed_context_peers": 466,
+  "peer_context_pairs_with_change_above_1e_6": 5234,
+  "variants_with_peer_change_above_1e_6": 466,
+  "raw_target_only_reextraction": true,
+  "full_dialogue_bidirectional_context": true,
+  "private_feature_index_sha256": "ae3c73fa8b4e48736528289da8e9704350e950979a3f39f20e5d3bf994f4a56a"
+}

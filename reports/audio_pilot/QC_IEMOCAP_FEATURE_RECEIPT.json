@@ -1,0 +1,72 @@
+{
+  "dataset": "IEMOCAP",
+  "role": "validation",
+  "test_inputs_opened": false,
+  "source_manifest_sha256": "a54ec91dc3783219b2ceea664a0fb4db3b988797f0a7a84ef0899880c483b429",
+  "signed_validation_audio_sha256": "d3040c1412d147e53e374c8e5e62717cfa0cddf706a61250deda516f79ecd249",
+  "feature_receipts": {
+    "profile": "IS10",
+    "dimensions": [
+      1582
+    ],
+    "zscore_sha256": "53ae09a9bb6db01ca7e705eb364449b3fa619358050dbb29eadde17974c32028",
+    "fit_role": "train",
+    "field_order_sha256": "17a1b9e72fd0f3cef6119b41a4e7f3f7928adbe80d5b02ef4e28c2c9c297636c",
+    "ffmpeg_sha256": "e7e7fb30477f717e6f55f9180a70386c62677ef8a4d4d1a5d948f4098aa3eb99",
+    "opensmile_sha256": "17518da14793554b3a524f06340d4d7b79914d60d6aac261ea0d7175fe862b4e"
+  },
+  "target_utterances": 50,
+  "passed_frontend_variants": {
+    "pitch_m1": 48,
+    "pitch_p1": 46,
+    "pitch_m2": 48,
+    "pitch_p2": 48,
+    "pitch_m3": 45,
+    "pitch_p3": 46,
+    "timbre_mild": 26,
+    "timbre_strong": 36,
+    "noise_30db": 50,
+    "noise_20db": 50,
+    "noise_10db": 50
+  },
+  "attempted_variants": {
+    "pitch_m1": 50,
+    "pitch_p1": 50,
+    "pitch_m2": 50,
+    "pitch_p2": 50,
+    "pitch_m3": 50,
+    "pitch_p3": 50,
+    "timbre_mild": 50,
+    "timbre_strong": 50,
+    "noise_30db": 50,
+    "noise_20db": 50,
+    "noise_10db": 50
+  },
+  "frontend_exclusions_after_passing_signal_qc": {},
+  "maximum_clean_audio_feature_error": 0.0,
+  "clean_canonical_wav_equals_original_source_descriptors_bitwise": true,
+  "repeat_feature_run_bitwise": true,
+  "variant_context_files": 12,
+  "independent_unbatched_replays": {
+    "pitch": {
+      "variant_id": "pitch_m1",
+      "max_abs_delta": 0.0
+    },
+    "timbre": {
+      "variant_id": "timbre_mild",
+      "max_abs_delta": 0.0
+    },
+    "noise": {
+      "variant_id": "noise_30db",
+      "max_abs_delta": 0.0
+    }
+  },
+  "modified_context_pairs": 0,
+  "maximum_context_peers_changed": 0,
+  "variants_with_changed_context_peers": 0,
+  "peer_context_pairs_with_change_above_1e_6": 0,
+  "variants_with_peer_change_above_1e_6": 0,
+  "raw_target_only_reextraction": true,
+  "full_dialogue_bidirectional_context": false,
+  "private_feature_index_sha256": "d6091ec6207fae278bf93a7c49bf759045a56a90f9ab3ca6b15130c8e6a37053"
+}
