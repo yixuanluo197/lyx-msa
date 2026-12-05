@@ -1,0 +1,99 @@
+{
+  "schema": "lyx_raw_input_pair_v1",
+  "dataset": "MELD",
+  "role": "validation",
+  "dialogue_id": 0,
+  "condition": "T",
+  "condition_modalities": [
+    "text"
+  ],
+  "rows": [
+    {
+      "source_utterance_index": 0,
+      "utterance_id": 0,
+      "modality": "text",
+      "clean": {
+        "path": "synthetic/source.txt",
+        "sha256": "1111111111111111111111111111111111111111111111111111111111111111"
+      },
+      "corrupted": {
+        "path": "synthetic/edited.txt",
+        "sha256": "4444444444444444444444444444444444444444444444444444444444444444"
+      },
+      "perturbation": {
+        "type": "drop_last_whitespace_token",
+        "parameters": {}
+      },
+      "input_qc": {
+        "clean": "verified",
+        "corrupted": "verified"
+      },
+      "feature_availability": {
+        "clean": {
+          "valid": true,
+          "missing_reason": ""
+        },
+        "corrupted": {
+          "valid": true,
+          "missing_reason": ""
+        }
+      }
+    },
+    {
+      "source_utterance_index": 0,
+      "utterance_id": 0,
+      "modality": "audio",
+      "clean": {
+        "path": "synthetic/source.wav",
+        "sha256": "2222222222222222222222222222222222222222222222222222222222222222"
+      },
+      "corrupted": {
+        "path": "synthetic/source.wav",
+        "sha256": "2222222222222222222222222222222222222222222222222222222222222222"
+      },
+      "perturbation": null,
+      "input_qc": {
+        "clean": "verified",
+        "corrupted": "verified"
+      },
+      "feature_availability": {
+        "clean": {
+          "valid": true,
+          "missing_reason": ""
+        },
+        "corrupted": {
+          "valid": true,
+          "missing_reason": ""
+        }
+      }
+    },
+    {
+      "source_utterance_index": 0,
+      "utterance_id": 0,
+      "modality": "visual",
+      "clean": {
+        "path": "synthetic/source.mp4",
+        "sha256": "3333333333333333333333333333333333333333333333333333333333333333"
+      },
+      "corrupted": {
+        "path": "synthetic/source.mp4",
+        "sha256": "3333333333333333333333333333333333333333333333333333333333333333"
+      },
+      "perturbation": null,
+      "input_qc": {
+        "clean": "verified",
+        "corrupted": "verified"
+      },
+      "feature_availability": {
+        "clean": {
+          "valid": true,
+          "missing_reason": ""
+        },
+        "corrupted": {
+          "valid": true,
+          "missing_reason": ""
+        }
+      }
+    }
+  ]
+}

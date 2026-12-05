@@ -1,0 +1,52 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "LYX Raw Paired Input",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema", "dataset", "role", "dialogue_id", "condition", "condition_modalities", "rows"],
+  "properties": {
+    "schema": {"const": "lyx_raw_input_pair_v1"},
+    "dataset": {"enum": ["IEMOCAP", "MELD"]},
+    "role": {"enum": ["train", "validation", "test"]},
+    "dialogue_id": {"type": ["string", "integer"]},
+    "condition": {"type": "string", "minLength": 1},
+    "condition_modalities": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"$ref": "#/$defs/modality"}},
+    "rows": {"type": "array", "minItems": 3, "items": {"$ref": "#/$defs/row"}}
+  },
+  "$defs": {
+    "modality": {"enum": ["text", "audio", "visual"]},
+    "file": {
+      "type": ["object", "null"],
+      "properties": {"path": {"type": "string", "minLength": 1}, "sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"}},
+      "required": ["path", "sha256"],
+      "additionalProperties": false
+    },
+    "observation": {
+      "type": "object",
+      "required": ["valid", "missing_reason"],
+      "properties": {"valid": {"type": "boolean"}, "missing_reason": {"type": "string"}},
+      "additionalProperties": false
+    },
+    "row": {
+      "type": "object",
+      "required": ["source_utterance_index", "utterance_id", "modality", "clean", "corrupted", "perturbation", "input_qc", "feature_availability"],
+      "properties": {
+        "source_utterance_index": {"type": "integer", "minimum": 0},
+        "utterance_id": {"type": ["string", "integer"]},
+        "modality": {"$ref": "#/$defs/modality"},
+        "clean": {"$ref": "#/$defs/file"},
+        "corrupted": {"$ref": "#/$defs/file"},
+        "perturbation": {"type": ["object", "null"], "required": ["type", "parameters"],
+                         "properties": {"type": {"type": "string"}, "parameters": {"type": "object"}},
+                         "additionalProperties": false},
+        "input_qc": {"type": "object", "required": ["clean", "corrupted"], "properties": {
+          "clean": {"enum": ["verified", "missing"]}, "corrupted": {"enum": ["verified", "missing"]}},
+          "additionalProperties": false},
+        "feature_availability": {"type": "object", "required": ["clean", "corrupted"], "properties": {
+          "clean": {"$ref": "#/$defs/observation"}, "corrupted": {"$ref": "#/$defs/observation"}},
+          "additionalProperties": false}
+      },
+      "additionalProperties": false
+    }
+  }
+}
