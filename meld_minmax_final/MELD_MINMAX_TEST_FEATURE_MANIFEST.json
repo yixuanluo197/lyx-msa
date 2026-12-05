@@ -1,0 +1,282 @@
+{
+  "schema": "lyx_meld_test_audio_1",
+  "dataset": "MELD",
+  "role": "test",
+  "canonical_sha256": "f691929b5daf2ddce560ce7533dfdea4f005725a5b5427a113100024a0a867e2",
+  "dialogues": 280,
+  "utterances": 2610,
+  "dimensions": [
+    6373,
+    1611,
+    300
+  ],
+  "fixed_right_padding_steps": 33,
+  "context_order": "numeric Utterance ID in each complete conversation",
+  "output_order": "signed Canonical source row order",
+  "frozen_context": {
+    "masking": 0,
+    "directions": [
+      150,
+      150
+    ],
+    "reset_after": false,
+    "activation": "tanh",
+    "recurrent_activation": "Keras 2.2.0 hard_sigmoid"
+  },
+  "test_labels_read": false,
+  "test_used_for_fitting": false,
+  "fit_scope": "train",
+  "clip": false,
+  "label_mask": "all false in source feature shards, pending locked independent evaluation supervision",
+  "raw_observed": 2610,
+  "raw_missing_reasons": {},
+  "raw_descriptor_sha256": "9381696a156f7fadb479f5da38ca8c55f1071fb13014921db6749fcce211b551",
+  "raw_input_hashes_sha256": "90eaa9b8bafe4c4506ca452f3e025a2c3c9ff01100de16892f22c0673101e90e",
+  "independent_source_replay_rows": [
+    0,
+    1305,
+    2609
+  ],
+  "independent_source_replay_bitwise_equal": true,
+  "frontend_files": {
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64.zip": "416da04a28fde4c7a3fc624bc7aa49901870e39b365b4c64e04e9923564938b9",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/bin/SMILExtract": "17518da14793554b3a524f06340d4d7b79914d60d6aac261ea0d7175fe862b4e",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/audiovisual/arff_targets_age.conf": "cf2dd6232a6da854e96946ecaf2ba5e2606af81f947b728d5292da7bd81ff1be",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/audiovisual/audio.conf": "8bae1979bc5173e276885d496d75da4335a634d4bd337c49c3d67a6a35050edf",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/audiovisual/audiovideo.conf": "d334b62e0ce5ca78bda9f07531d8f3180a305a1179bae78c5d51a8a62f808067",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/audiovisual/video.conf": "2db21ac8dee62fa6daee6f21bb97e6edea80867bdf439c09497bbd012167c02a",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/audspec/audspec.conf": "c4900e5078b95d56895e9cdfd878238fa7938963ce08e3af558d357c86e8aa3d",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/audspec/audspec_compat.conf": "c1aa6112f505d6f640cef572478cf390dafce5b146fff0365baf25f21e9365cc",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/avec11-14/avec2011.conf": "f569a7da48f76ec1443ce51c24b1fe23319ea729f52706ebc22344c61071bdd1",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/avec11-14/avec2012.readme": "7a1a3ccdf2e6adb88d66835b493c9d645daa6a398fb2e646819249b06b41c1ac",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/avec11-14/avec2013.conf": "cb00d2ae7faed3b2a6c487956a0c13a360bdf9a5d885eca8cc9d996a40e27196",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/avec11-14/avec2013_functionals_core.conf.inc": "32644e1af70542a83ad6293f80555c582281ec6b8807cd8eba537e454f749e0e",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/avec11-14/avec2013_functionals_frame_mode.conf.inc": "b02feb9e636de87a83f60b16144d6b29cc60fb980f31a55c0c09f9fb00f33fac",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/avec11-14/avec2013_lld_core.conf.inc": "f938615e73d9074eb408f3defff6867cfe3f1f28506af3a5a10ca40605256fd4",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/avec11-14/avec2014.readme": "ce9f144f9f82887cb8efd5756e0d95f54afc94086a2a0fb3ce9d28bc6e561f38",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/chroma/chroma_fft.conf": "863f1021c0757e320004214d84f84698040a259530cb8e921ef48771c459614e",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/chroma/chroma_filt.conf": "23d782419aca8065384b4d801d16c0652efd2ac5aa801775afbcb9d78e02cd5b",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/compare16/ComParE_2016.conf": "4baf8b75324db30e632a2935ab469058d54cd1c7b1806d5cc220dc7b124c454c",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/compare16/ComParE_2016_core.func.conf.inc": "c0dc62f1285ee0e7cd055571cc722634877958a702e8f40450283289c0b1d468",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/compare16/ComParE_2016_core.lld.conf.inc": "aa58f4733990ea9ede4508f76cf38fe00d9bfd5b99e2bd9c0b5139a1cbee5b34",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/demo/audioplayer.conf": "da5872a3f55f62aa4565493afea9e4f6266adb4a38ee19455ce3ed5cf884f62e",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/demo/audiorecorder-android.conf": "b59e3d3f1087b49c2b3ace5f7c48589aec87c5c5f486995bcb74cb1fa082d91d",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/demo/audiorecorder.conf": "ddf2c80c6f712ca2918fda30abde7b924e83ea95dcace6501e3884b6eee9b5a3",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/demo/demo1_energy.conf": "0feb0a956a29c6ec1469b653b672fdd3b02c53125b2239a55e1b0378447e94c6",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/demo/signalGenerator.conf": "5bac17c11422f09b145baa9740238520000196d2e6adfb8d0860aad0d67d5852",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/egemaps/CHANGES.txt": "05a4ef940192213b622eb671c784359b49a2fbfca10b3bec313d8735e62a1408",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/egemaps/v01a/eGeMAPSv01a.conf": "9869cf41cd230273e85d5006dc1b25b2d70cb2141584e665f6000b036f68abfd",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/egemaps/v01a/eGeMAPSv01a_core.func.conf.inc": "8ef181f0af4e64c86475183a11764812980f1722a04f1f268698085c411f3f35",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/egemaps/v01a/eGeMAPSv01a_core.lld.conf.inc": "41906d3c04550e9102f3a6d49f6741c48e37311df5b4d7035f16f7c55b8918f9",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/egemaps/v01b/eGeMAPSv01b.conf": "5aa3b3f39ec99ebe2aaeba0c2a2338bcb186350e0b93bf12fd440b4b29aa11ab",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/egemaps/v01b/eGeMAPSv01b_core.func.conf.inc": "9709217ced41f4106c128ea22399ca45f6ce71d165cfca848cb38dc6ed39b2c8",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/egemaps/v01b/eGeMAPSv01b_core.lld.conf.inc": "caa2f73755d8f75beb7e89e5749ba4daee7a0b0ce8b4ea029da83611c026ff9d",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/egemaps/v02/eGeMAPSv02.conf": "2ce8e6802396f5510633f3c1ce7fe09f7a6697fda6051cc2df2d36776a009f99",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/egemaps/v02/eGeMAPSv02_core.func.conf.inc": "4ab5c5d2ce46810f289d8b78df0ee19a39728dd190da4a9428d14aef117973ca",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/egemaps/v02/eGeMAPSv02_core.lld.conf.inc": "ad96301a35ea97e14370bb6f5275826ffbf96bad47e80816e5130df072686309",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/emobase/emobase.conf": "1e5faa100f1a8ddfb6156e8694cef5641438bb69447a68cf9939eb7e501dd059",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/emobase/emobase2010.conf": "e8550e5b49f7ed26457bafddd1752cd978f0d04685d4f6fdb14257ef72fe4fe7",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/emobase/emobase_live4.conf": "bf93ff2c65d2a24adfced7569f2979960d158921caee7a33714505e7dd24e2f3",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/emobase/emobase_live4_batch.conf": "8a8944fa25e3f0a204f20b9d79efa414d076ef968814476b544b4f954f4edeb3",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/emobase/emobase_live4_batch_single.conf": "84373c175a0ef126c3490f4690d3bd738833ce73bef64ec4009d0c6cbd82e4af",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/gemaps/CHANGES.txt": "164272f8deaac9f1189cb3559dfa9f43b18b4cb4f06a2097646702c1a608f973",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/gemaps/v01a/GeMAPSv01a.conf": "90514dbc2922b516a3c75b8f230529284a404b4508c91acc77b4f249bc002504",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/gemaps/v01a/GeMAPSv01a_core.func.conf.inc": "2362133dd98564ca359e36f7d85458a0612195ea85ecc4f97d3797cb3a9d7dbe",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/gemaps/v01a/GeMAPSv01a_core.lld.conf.inc": "1fe789d394a21dc7793f49da3c6762caf5f0e329f7274dcb7468fbc06e4a4cf0",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/gemaps/v01b/GeMAPSv01b.conf": "a1d81fcf850ec3796da54380478ea14edd57d2d09c37e5ae562c72a5452de29c",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/gemaps/v01b/GeMAPSv01b_core.func.conf.inc": "94d360b32295a1c910979e732e662665bea2f1732f39107d924a238565a2ff4e",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/gemaps/v01b/GeMAPSv01b_core.lld.conf.inc": "ab6bb6981305af2e758f4f084b206755d7207728d50e1980e07cfdc35d487421",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/gui/visgui.conf": "a04a805b8471eaecc095d026b68da08607a04e90df6f488b0eb3437ca1dd6898",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/gui/visgui_cepstr.conf": "b402d6264ec5aae2d10c629ebecc6b063aeb07ba04830e7711950e45136884ef",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/gui/visgui_chroma.conf": "0effcd904ec5ffff95e46ce6c1dc25f8592a6d7470ccb09d79dd131abaa0940b",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/gui/visgui_melspec.conf": "e160b2656188e0d45d8df21a7245ae731099a6763f5cece09b9d728451a750dd",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/gui/visgui_mfcc.conf": "227f0834c71b9701a94d4f6e1392d045dab86ad9d6c394a8ceebe7914e18eace",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/gui/visgui_pitch.conf": "283dc87ee5c411fce36ee7ec29dc8be8b8cc0bbb3dcc548e0e0e443d71b9cf55",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/gui/visgui_pitch_funct.conf": "283dc87ee5c411fce36ee7ec29dc8be8b8cc0bbb3dcc548e0e0e443d71b9cf55",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/gui/visgui_semitone.conf": "1d30803bad32012685e945734d52aeae3b1b1ed984b3a92e79255b2c8c3265c8",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/gui/visgui_spect.conf": "ec7eefdfba393fe670bd946cb425df2f8da8d9efd5df21dfe0871aa2d3a0eb28",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/is09-13/IS09_emotion.conf": "32bd1620918f49e1c0d8fb97eb27783efc9f98419b206c528a70873982a295ad",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/is09-13/IS09_emotion_core.func.conf.inc": "888bb780d8f7835e30818a66da6b6f331a9926f8545b6bc4f235ece8e115fafb",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/is09-13/IS09_emotion_core.lld.conf.inc": "3143cbc85582599f47487c244164e901b076fb12ad8c005802110b7b640d63de",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/is09-13/IS10_paraling.conf": "797eb7c3b912540cb5f8f8d5963151a706a60c00b50de5706a77f1976b96e0f5",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/is09-13/IS10_paraling_compat.conf": "75e28f7ad5de545fa68b9e392aa3def37f10aa8e8c4e736883ab8a14dd107973",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/is09-13/IS10_paraling_core.func.conf.inc": "ac45cdbc3a928c513254d85262da80e767fb32064f7d5c3268a3fad87429aa3f",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/is09-13/IS10_paraling_core.lld.conf.inc": "8179a9725904ee334ecd0f3f5c8d4cadc1655ff06ca10c67e15da585a1d9a4d7",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/is09-13/IS11_speaker_state.conf": "d9c761f208f1020cf3a2fb89884c4fe21e0f3a791d31460b5844778719a12981",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/is09-13/IS12_speaker_trait.conf": "5dfbcbc37814720a676af606f34769387503edc90e5de8826c0b672e87b9feae",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/is09-13/IS12_speaker_trait_compat.conf": "7190ea3d7938f777a80c8ff4be5ece859ee652fa1fc4c475b86126da845ea966",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/is09-13/IS13_ComParE.conf": "c3550ca81e7d7c32194e05b61c9a36427b302832e29cc894cc24706c44de51f2",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/is09-13/IS13_ComParE_Voc.conf": "1146f0f9c78679af23f689448635371801c8bc2908ef6df63aa37a4f27497845",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/is09-13/IS13_ComParE_core.func.conf.inc": "a5d467afabd45054ff8dc760884c79764c32ea3a7fab1881e4e07b2396c16ce6",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/is09-13/IS13_ComParE_core.lld.conf.inc": "5c4af86d06b6529fee177939167ad2d6738029b52bd6bab75c7795194a93443a",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/mediaeval12/MediaEval_Audio_IS12based_subwin2.conf": "80876d0c50312f032e524901928c2cfe575423f14cef7de5e7ead036770a8f76",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/mediaeval12/MediaEval_Audio_IS12based_subwin2_step0.5.conf": "f0e53ed826746ada1b3047b964c67b6a0336c169cea228ebde0e3cfb54c1f70b",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/mediaeval12/MediaEval_VideoFunctionals.conf": "0952dac8137839f7d34cfb5068f3870484a1b487084436538ffc3ec341f741be",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/mediaeval12/MediaEval_VideoFunctionals_subwin.conf": "bc0908e4fee013c229648d762a35ebbd40af1c12ee63ee3efbb4449cd0bb3df3",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/mfcc/MFCC12_0_D_A.conf": "678d928b4ed68b114f16d7907555027d076dff26247ecde85f43e92933dc4501",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/mfcc/MFCC12_0_D_A_Z.conf": "fc16da3d9b4490eb574bd93d8fbc59b21f2602d8d5330096f008ed7514e1c2dc",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/mfcc/MFCC12_E_D_A.conf": "fffe85de866ff9f8c0db753fb7cf60b98f015ffe23817341b0fd9d99aa8126e4",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/mfcc/MFCC12_E_D_A_Z.conf": "db057a374c5debcde4e0ceb01cb6df59b8a36b480ee767899a9cd0e87b907cce",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/misc/emo_large.conf": "5e6f52cadeec9c7d86c12ce15263ece329471b5158c627bbc90d8b800a411048",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/misc/list_audio_devices.conf": "e05045cea9eece0790238647c3ff329cbbbddf45f3b58231549548fc5b0a53bc",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/plp/PLP_0_D_A.conf": "74d03c48275962cd2f2d3b568125ba940a23414869bf17e81bfb515c0b3a7537",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/plp/PLP_0_D_A_Z.conf": "e800bb7dfd0d9d522df578c194944c4259235d88814901d6e910a7afbaf45ce5",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/plp/PLP_E_D_A.conf": "65c0f92fa5e3a9277ed4dc5b8914470fe78f5b7e4fb9756fe1ad56fedea0108f",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/plp/PLP_E_D_A_Z.conf": "db261f2cfd53b2379a1ee4295c9ae2cac96695ef03504f588b29c63e6615f6d8",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/prosody/liveProsodyAcf.conf": "1be66997bf98bda47bc498c6f5f860cb9ecb4cb352ac1c1c340437ec05857563",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/prosody/prosodyAcf.conf": "c18df6d7c1e8ca3e48e6f6e0cf76d31b42b3893869b12d6c4bc547fe50a6c7cc",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/prosody/prosodyShs.conf": "32344a29b8b5f9dd8706496733e9b8e816da09b4c3d578adee1483d10476473c",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/prosody/prosodyShsViterbiLoudness.conf": "220a0704038cde08e4f88b6ff3085f08531e01a8e4b2086b5005e07c21e38faa",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/prosody/smileF0.conf": "3aced1aa207786934a70d813a1f60ebd573e49b7621e8e506178ebd3d494d4ee",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/prosody/smileF0_base.conf.inc": "a959788adca8b5436ea185f04c2c99b79c6605ebc17a10b01fbe297333bd75de",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/prosody/smileF0_mean.conf": "6cd46571466d297267a6ede1ee7b5c6c0404e5d713055462ad40992228985d03",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/shared/BufferMode.conf.inc": "cada3a58949ec8c7bd1a76900da58fad507b49f87c847064722ad301448d18dd",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/shared/BufferModeLive.conf.inc": "7d4723a6ab69126f6ffce62ade1d641fcbd4befe3fa93d41f849cbb6ddf243bf",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/shared/BufferModeRb.conf.inc": "ea9fa31166fef969d7d7c77e8c545994ce9f04238ace225ba4d068d982ea3ac8",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/shared/BufferModeRbLag.conf.inc": "5f91c78aca4b1b167750806d7e730a0419626977f6d86704451a92a5f3fa1110",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/shared/FrameModeFunctionals.conf.inc": "fcf898b98f3a424135c1325c3acd18326606bb56887dabc76878c8102a3e23db",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/shared/FrameModeFunctionalsLive.conf.inc": "58132781ef58f17b7498bd021a41c2b9495e68418cbbbeb906a110825a7a0c60",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/shared/arff_targets.conf": "26a60904c1d7295cb5217d48a7b98779ff157409f62f896054a871c0da0427c9",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/shared/arff_targets.conf.inc": "4f6ab0af1ddd17a8924386434586c7eae8c0e6a611d4b23b0b29a1dd90393c23",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/shared/standard_data_output.conf.inc": "901c26e20f6926506548feda693150e7c63e02ddfb6da278b0446e84888d504d",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/shared/standard_data_output_lldonly.conf.inc": "5880f6058b94b4f2f17099b965da875d3350b09c620606422af46c297af077fb",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/shared/standard_data_output_no_lld_de.conf.inc": "df023a836b81f435b0d98122ec27a211179df40092a4fd484f1bdbe17cd95360",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/shared/standard_liveaudio_input.conf.inc": "14b8bc5fc983e7f69813ddecf8c679cbc0cc52258cae6b0138ca209d75f7c20f",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/shared/standard_result_output.conf.inc": "4fdf66b533b3490c344de467a40679590e93240ad7dba199eaeca6bf3aef9c7e",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/shared/standard_wave_input.conf.inc": "f7d3be1bd36c434e0681219f8c9be584f189028638cfeaecec39de50b1caef75",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/opensmile-3.0.2-linux-x86_64/config/spectrum/spectrogram.conf": "63d9eb5554b6879e98c4eca49e6bddc09188052c1dc67b4de04a5077882f65ec",
+    "/home/yangbin/miniconda3/envs/multimodalerc310/lib/python3.10/site-packages/imageio_ffmpeg/binaries/ffmpeg-linux-x86_64-v7.0.2": "e7e7fb30477f717e6f55f9180a70386c62677ef8a4d4d1a5d948f4098aa3eb99"
+  },
+  "frontend_ffmpeg_version": "ffmpeg version 7.0.2-static https://johnvansickle.com/ffmpeg/  Copyright (c) 2000-2024 the FFmpeg developers",
+  "frontend_profile": "compare",
+  "field_order_sha256": "a34ab231ba418263fe385d9cf18aa2d5ef2227a4a55a3e8e761debe319a9c3bb",
+  "frontend_pcm": {
+    "sample_rate_hz": 16000,
+    "channels": 1,
+    "format": "pcm_s16le",
+    "source_audio_track": "0:a:0"
+  },
+  "minmax_out_of_range": {
+    "below_zero": 254,
+    "above_one": 776,
+    "minimum": -0.8836431503295898,
+    "maximum": 31.256885528564453,
+    "valid_utterance_zero_mask_conflicts": 0
+  },
+  "assets": {
+    "l2_and_standard_scaler": {
+      "path": "features_reconstructed_v2/formal/audio/runs_20261201/standard_selector/selector_1611.npz",
+      "sha256": "23f95604a7794c035c02daa77c6e93dbf7ee5ea3b93e66a12ed5c4f1acf69af9",
+      "bytes": 26558
+    },
+    "l2_receipt": {
+      "path": "features_reconstructed_v2/formal/audio/runs_20261201/standard_selector/selector_1611.json",
+      "sha256": "c4541532666711e8569100ff3ab2bbd203ea857ab6807d1c4b62f148560d0478",
+      "bytes": 1020
+    },
+    "minmax_scaler": {
+      "path": "features_reconstructed_v2/meld_scaler_ablation_20261204/minmax/scaler.npz",
+      "sha256": "4afa7534387277b5505005ef06d3050e5ec260befbf8c10e62f5a5c2a9de7ae5",
+      "bytes": 33238
+    },
+    "minmax_fit_receipt": {
+      "path": "features_reconstructed_v2/meld_scaler_ablation_20261204/minmax/scaler.json",
+      "sha256": "cee0d7d52bac1ec3ccd788706b9d87c2cfdf5b7f1abf12a9fe5afd652b1e6ccd",
+      "bytes": 2132
+    },
+    "minmax_encoder": {
+      "path": "features_reconstructed_v2/meld_scaler_ablation_20261204/minmax/encoder.npz",
+      "sha256": "cd19000ab160405221dfed18ffc94931808f80b9dfaba44b4e214f1271f188d1",
+      "bytes": 6530668
+    },
+    "minmax_encoder_receipt": {
+      "path": "features_reconstructed_v2/meld_scaler_ablation_20261204/minmax/encoder.json",
+      "sha256": "c6bc1fcf224412cd914c1300c7b258b5e14449aec728b581d8fa194eb4103e5c",
+      "bytes": 6393
+    },
+    "standard_encoder": {
+      "path": "features_reconstructed_v2/meld_audio_official_recovery_20261204/minimal/encoder.npz",
+      "sha256": "0fc6b6d794353e3fd9ee82cfe42565f373c57f46d7588d5f10c4839c46be7ca8",
+      "bytes": 6530668
+    },
+    "standard_encoder_receipt": {
+      "path": "features_reconstructed_v2/meld_audio_official_recovery_20261204/minimal/encoder.json",
+      "sha256": "9ee86af9cec0c63cce1049e8fd581bf98bc3376ebb169bdd4d3f4b3c96e73cf3",
+      "bytes": 4594
+    },
+    "redacted_input_manifest": {
+      "path": "features_reconstructed_v2/full_generation/inference_inputs.jsonl",
+      "sha256": "bcd3646310056cc6a2eb9b3a5e3c9ddeb8bb329677eeee82eb92fb107e3ee271",
+      "bytes": 20252455
+    },
+    "redacted_input_preflight": {
+      "path": "features_reconstructed_v2/full_generation/preflight.json",
+      "sha256": "0e98f332a00ad50af59bcb375cf222cd1c3fd583789360a7ae7eb4db2294997e",
+      "bytes": 27168
+    },
+    "frozen_reference_audio_receipt": {
+      "path": "features_reconstructed_v2/full_generation/MELD/audio/test.json",
+      "sha256": "0b3b071e4e7292325c59d75a13fea7bd68f72bdf3995dc72b47c7fc538211a8a",
+      "bytes": 7307
+    },
+    "source_extraction_code": {
+      "path": "meld_minmax_final/audio.py",
+      "sha256": "45f2e1f053148a1942f2171e62804d483aa53d424b168815e94fa624b11493b8",
+      "bytes": 10598
+    }
+  },
+  "outputs": {
+    "standard_a": {
+      "path": "features_reconstructed_v2/meld_minmax_final_20261205/audio/standard_a.npz",
+      "sha256": "ffdb955717717591391e2ca29d4aef6ecde4968cf346fa19c1b4bdab2437bd49",
+      "shape": [
+        2610,
+        300
+      ],
+      "valid": 2610,
+      "missing_reasons": {},
+      "masked_real_steps_with_context_before_export": 0,
+      "bytes": 4559388,
+      "features_dtype": "float32",
+      "features_sha256": "36dd3e85cf8c9e1b9ef19c41aa911fb80ee1dd62480754b1554ccf3ffd55d4d9",
+      "valid_sha256": "13b3d75f161ca7d3236063477d93b91e3c916e01261289d3d98b3eb0e426424b",
+      "input_sha256_column_digest": "90eaa9b8bafe4c4506ca452f3e025a2c3c9ff01100de16892f22c0673101e90e",
+      "source_keys_sha256": "93a63ae17b0bb67e2ec464597dfd9c3cdd667322a7508356b7c7a8ff84544227",
+      "label_mask_populated": false,
+      "repeated_inference_bitwise_equal": true
+    },
+    "minmax_b": {
+      "path": "features_reconstructed_v2/meld_minmax_final_20261205/audio/minmax_b.npz",
+      "sha256": "2eceec2949a6cdef90ceee4abfa68a5634cb4f3bd05751a52a9c7f946ebbdf04",
+      "shape": [
+        2610,
+        300
+      ],
+      "valid": 2610,
+      "missing_reasons": {},
+      "masked_real_steps_with_context_before_export": 0,
+      "bytes": 4559388,
+      "features_dtype": "float32",
+      "features_sha256": "badf638db03ec5969e9244c4642311da0ab054c308f45f8ef1db7544003357d2",
+      "valid_sha256": "13b3d75f161ca7d3236063477d93b91e3c916e01261289d3d98b3eb0e426424b",
+      "input_sha256_column_digest": "90eaa9b8bafe4c4506ca452f3e025a2c3c9ff01100de16892f22c0673101e90e",
+      "source_keys_sha256": "93a63ae17b0bb67e2ec464597dfd9c3cdd667322a7508356b7c7a8ff84544227",
+      "label_mask_populated": false,
+      "repeated_inference_bitwise_equal": true
+    }
+  },
+  "environment": {
+    "CUDA_VISIBLE_DEVICES": "-1",
+    "TF_ENABLE_ONEDNN_OPTS": "0",
+    "TF_NUM_INTRAOP_THREADS": "2",
+    "TF_NUM_INTEROP_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "tensorflow": "2.14.0",
+    "python": "3.10.20",
+    "numpy": "1.24.3",
+    "workers": 8,
+    "host": "user23"
+  },
+  "elapsed_seconds": 102.702
+}
