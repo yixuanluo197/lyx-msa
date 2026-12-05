@@ -1,0 +1,35 @@
+{
+  "experiment": "Clean Baseline V1",
+  "scope": "clean_original_top1_confidence",
+  "parent_revision": "f5c182dcaffcec08decf10ab33a937640081199f",
+  "asset_revisions": {
+    "iemocap_d": "82cc74aa8f7533fbb91e77319f9c1e9064a7e9af",
+    "meld_minmax_b": "d38b868d3ac9d16fc3c52089da3bfe3f187d49e3",
+    "meld_test": "d0c3c401cb407eafdd64db2bfa8e70c9c76c0353"
+  },
+  "states": ["E0", "E1"],
+  "seeds": [20261203, 20261204, 20261205, 20261206, 20261207],
+  "models": ["m3net", "cmerc"],
+  "selection": "original_validation_selected",
+  "predictor": "raw_top1_softmax_confidence",
+  "target": "original_top1_class_equals_known_label",
+  "method": "binary_logistic_correctness",
+  "fit_role": "validation",
+  "evaluation_role": "test",
+  "oof": "leave_one_dialogue_out",
+  "oof_missing_class": "record_fold_without_prediction",
+  "logistic_regression": {
+    "penalty": "l2",
+    "C": 1.0,
+    "solver": "lbfgs",
+    "fit_intercept": true,
+    "class_weight": null,
+    "max_iter": 2000,
+    "tol": 1e-10
+  },
+  "bins": {"count": 15, "type": "equal_width", "interval": "(lower, upper], first includes zero"},
+  "nll": {"epsilon": 1e-15, "rule": "clip only for Binary NLL to [epsilon, 1 - epsilon], then log or log1p"},
+  "evaluation_units": "correctness probabilities and their calibration metrics use fraction units; classification metrics follow archived percentages",
+  "test_access_rule": "Seal all 20 parameter records and the config before loading Test prediction arrays or private targets",
+  "reuse_rule": "Apply the same frozen intercept and slope to future inputs for the same dataset, model and seed"
+}
