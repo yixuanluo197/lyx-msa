@@ -17,6 +17,21 @@ Use `--model-source-root` if original signed CMERC Validation prediction archive
 
 [Current six-weight results](../reports/cmerc_behavioral_reliability_calibration/six_weight_revision/FINAL_REPORT.md)
 
+## Bidirectional CaliDist follow-up
+
+This experiment adds one standardized CaliDist reliability term to the Clean logit. Signed and absolute confidence change are fitted separately. The primary incremental comparison uses the matched Brier Bias-only calibration, and the existing E1 OOF scores provide the Clean-only performance benchmark on the same evaluation utterances.
+
+```sh
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -B -m cmerc_behavioral_reliability_calibration.bidirectional_calidist_run \
+  --stage /path/to/signed/formal/validation \
+  --workers 6 \
+  --output /path/to/empty/report-directory
+```
+
+Use the original signed asset layout with NumPy and SciPy. The runner authenticates the original CMERC Validation archives, replays the pinned Bias-only fits, and reuses the E1 and original CaliDist aggregates. It saves aggregate metrics and Dialogue fold parameters.
+
+[Bidirectional CaliDist results](../reports/cmerc_behavioral_reliability_calibration/bidirectional_calidist/FINAL_REPORT.md)
+
 ## Historical experiment
 
 The original `run` entry point and already signed reports below are retained for reproduction of commit `9484d8371997d728bf6fee9454cd462996c2ba07`.
