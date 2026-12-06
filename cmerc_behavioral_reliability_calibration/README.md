@@ -2,6 +2,25 @@
 
 `PRIMARY_MODEL=CMERC` · `PENDING_HUMAN_REVIEW`
 
+The current design runs six standardized JS/D coefficients (two per single modality), without an outer modality weighting layer. Both the full model and the featureless bias baseline minimize Brier on the training dialogues. Existing Clean-E1 OOF scores enter the report after the new fits are complete.
+
+```sh
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -B -m cmerc_behavioral_reliability_calibration.six_weight_run \
+  --stage /path/to/signed/formal/validation \
+  --e1-dir /path/to/clean_e1/local \
+  --raw-roster /path/to/signed/train_validation_input_manifest.jsonl \
+  --workers 4 \
+  --output /path/to/empty/report-directory
+```
+
+Use `--model-source-root` if original signed CMERC Validation prediction archives were relocated. Keep the original repository-relative archive paths recorded in the signed source registry under that root.
+
+[Current six-weight results](../reports/cmerc_behavioral_reliability_calibration/six_weight_revision/FINAL_REPORT.md)
+
+## Historical experiment
+
+The original `run` entry point and already signed reports below are retained for reproduction of commit `9484d8371997d728bf6fee9454cd462996c2ba07`.
+
 The target is original Clean Top-1 correctness. All calibrators use Clean confidence as their adjustment target and derive behavioral indicators from previously signed Validation interventions. The existing Clean-E1 Validation OOF is paired by identity and compared independently.
 
 ```sh
