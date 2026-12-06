@@ -1,0 +1,28 @@
+{
+  "base_commit": "21e3c0b64a64ab41855c3c74bc40b56a16e04b02",
+  "role": "validation",
+  "seeds": [20261203, 20261204, 20261205, 20261206, 20261207],
+  "models": ["m3net", "cmerc"],
+  "datasets": ["IEMOCAP", "MELD"],
+  "single": {
+    "text": ["mild", "strong"],
+    "audio": ["pitch_p1", "pitch_m1", "pitch_p2", "pitch_m2", "timbre_mild", "timbre_strong"],
+    "visual": ["occlusion_10", "occlusion_20", "occlusion_30", "blur_sigma1", "blur_sigma2", "blur_sigma3"]
+  },
+  "joint": {
+    "TA": {"text": "mild", "audio": "pitch_p1"},
+    "TV": {"text": "mild", "visual": "occlusion_20"},
+    "AV": {"audio": "pitch_p1", "visual": "occlusion_20"},
+    "TAV": {"text": "mild", "audio": "pitch_p1", "visual": "occlusion_20"}
+  },
+  "joint_cohort": "exact_intersection_of_technically_valid_anchor_components",
+  "joint_component_draw": "minimum SHA-256 of a validation-only version namespace and each admitted input digest",
+  "smoke_limit_per_dataset": 10,
+  "smoke_seed": 20261203,
+  "absolute_tolerance": {"text": 0.0001, "audio": 0.00002, "visual": 0.00001, "log_probabilities": 0.0005, "probabilities": 0.0001},
+  "clean_e1_sha256": "0d6b134cd392852a04c6e64ea2f5ba53d3eae3cf46b7e5fffbd908c9dc262e39",
+  "supervision": "PENDING_HUMAN_REVIEW",
+  "inherited_correctness": "PROVISIONAL",
+  "test_assets_allowed": false,
+  "e2_training_allowed": false
+}
