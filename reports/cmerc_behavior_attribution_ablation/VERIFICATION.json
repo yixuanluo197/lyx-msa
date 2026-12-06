@@ -1,0 +1,93 @@
+{
+  "human_review_status": "PENDING_HUMAN_REVIEW",
+  "scope": "All active source unit suites; archived experiment/checkpoint/report source snapshots excluded",
+  "active_suites": [
+    "tests",
+    "audio_pilot",
+    "cmerc_behavior_attribution_ablation",
+    "cmerc_behavior_indicator_screening",
+    "cmerc_behavioral_reliability_calibration",
+    "cmerc_test_selection_diagnostic",
+    "confidence_calibration",
+    "downstream_v2",
+    "extractor_reconstruction_v2",
+    "formal_modality_interference",
+    "meld_audio_feature_diagnosis",
+    "paired_inference",
+    "text_adjective_masking_pilot",
+    "visual_pilot"
+  ],
+  "full_unit_suite": {
+    "passed": 794,
+    "failed": 0,
+    "skipped": 5,
+    "subtests_passed": 11,
+    "torch_group": {
+      "passed": 776,
+      "skipped": 5,
+      "seconds": 36.76,
+      "python": "3.10.20",
+      "torch": "2.2.2+cu121",
+      "numpy": "1.24.3",
+      "scipy": "1.15.3",
+      "pytest": "9.1.1",
+      "device": "CPU"
+    },
+    "document_render_group": {
+      "passed": 18,
+      "failed": 0,
+      "seconds": 5.9,
+      "python": "3.13.11",
+      "modules": [
+        "tests/test_high_confidence_followup_reports.py",
+        "tests/test_render_calibration_experiment.py",
+        "tests/test_render_meld_comparison.py",
+        "tests/test_render_official_reliability.py",
+        "tests/test_render_public_m3net_comparison.py"
+      ]
+    },
+    "skips": [
+      "Four CUDA-only tests skipped in CPU verification",
+      "One audio signal module skipped: existing environments lack parselmouth"
+    ],
+    "warning": "Existing HypergraphConv.py:97 invalid escape sequence \\m",
+    "dependency_installations": 0,
+    "environment_reuse": "Torch environment used existing base-environment pure-Python pytest via appended sys.path; document rendering used existing base environment with lxml/docx",
+    "pytest_options": [
+      "--import-mode=importlib",
+      "-p no:cacheprovider",
+      "CPU single thread",
+      "existing dependencies only"
+    ],
+    "actual_test_data_accessed": false,
+    "data_guard": "Source tests audited; temporary/mock data only; audit hook rejected real Test feature/prediction file access; hook never triggered"
+  },
+  "focused_final_regression": {
+    "passed": 66,
+    "failed": 0,
+    "seconds": 5.28,
+    "command": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -m pytest cmerc_behavior_attribution_ablation cmerc_behavioral_reliability_calibration cmerc_behavior_indicator_screening -q"
+  },
+  "static_checks": {
+    "compileall": "passed",
+    "git_diff_check": "passed",
+    "dedicated_linter_or_typechecker": "No repository configuration or existing ruff/pyflakes found; no dependency added"
+  },
+  "run": {
+    "completed_metrics": 300,
+    "anonymous_fold_records": 11580,
+    "not_estimable_metrics": 0,
+    "baseline_replay_max_absolute_metric_difference": 0.0,
+    "all_frozen_input_signatures_verified": true,
+    "rosters_changed": false,
+    "real_test_data_accessed": false
+  },
+  "private_evidence_sha256": {
+    "cmerc-active-suite.log": "bd19e66e4424c53f8460b23dc6405d3573ec1f22f290760e25e98d2c7a42778c",
+    "cmerc-render-suite.log": "2edb1d23a7255ec121d9240e772614d1f302fcaa717bd9a36c70b1e73ec2fb48",
+    "cmerc_full_active_suite.py": "5a9b52d4edd529b01d916746cd058dbd62f3533080b99fe89285c075bbb0548c",
+    "cmerc_render_suite.py": "9d6fcd7ed0622ec6f4171299e3da507cd1c62f98f0fb101328f61118eada41b2",
+    "cmerc-attribution-20261206.log": "95bd808553f732d49b2150b6b4e9d64084b77c0442b4ca1dccfdd9bcfccebc56",
+    "cmerc-attribution-final-tests.log": "82919e1d6c2b20577a802c9d2bf0a4992cc78e99aac18180a9e4cda6c82d8197"
+  }
+}
