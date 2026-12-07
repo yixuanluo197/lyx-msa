@@ -1,0 +1,2383 @@
+{
+  "schema": "meld_denseface_consistency_audit_v1",
+  "base_commit": "3a94eb112ae40c26fb183f85b199325e9dc98f52",
+  "run_status": "completed_feature_audit_pending_human_review",
+  "allowed_splits": [
+    "train",
+    "validation"
+  ],
+  "source_provenance": {
+    "base_commit": "3a94eb112ae40c26fb183f85b199325e9dc98f52",
+    "dataset": "MELD",
+    "allowed_splits": [
+      "train",
+      "validation"
+    ],
+    "human_review_status": "PENDING_HUMAN_REVIEW",
+    "public_hybrid_manifest_sha256": "aa1c64cd27ecbf1b9a7ddd1cfdc9486e1bb7181197fff7f1f9ea0e8a5357bf9c",
+    "official_visual": {
+      "train": {
+        "sha256": "e49cf7951fa86ea4b9a8b3da6abe0b35c3499b70546bc36d363571d5fe851817",
+        "array_fields_read": [
+          "dialogue_id",
+          "utterance_id",
+          "source_utterance_index",
+          "visual",
+          "visual_valid"
+        ],
+        "shape": [
+          9989,
+          342
+        ],
+        "dtype": "float64",
+        "valid_vectors": 6582,
+        "canonical_key_digest": "28f69eb978c93c50357cf4246dc2de9ed5e29dc7821fea624c2d5a19c5100e6b",
+        "row_order_reindex_count": 0,
+        "numeric_values_preserved_without_cast": true,
+        "non_visual_arrays_decompressed": false,
+        "path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/hybrid_text_20261204/aligned/MELD/train.npz"
+      },
+      "validation": {
+        "sha256": "991afea2fed012364687de3424cf37d45e489fc5df84229135cdf3e55711aaa7",
+        "array_fields_read": [
+          "dialogue_id",
+          "utterance_id",
+          "source_utterance_index",
+          "visual",
+          "visual_valid"
+        ],
+        "shape": [
+          1109,
+          342
+        ],
+        "dtype": "float64",
+        "valid_vectors": 1014,
+        "canonical_key_digest": "7fad4a5a11a6f488cd9d2fafa6a38febcffb56c89e0fb5970274f86a1a270cca",
+        "row_order_reindex_count": 0,
+        "numeric_values_preserved_without_cast": true,
+        "non_visual_arrays_decompressed": false,
+        "path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/hybrid_text_20261204/aligned/MELD/validation.npz"
+      }
+    },
+    "label_provenance": {
+      "roster_sha256": "6bdbc9da4ac0899b5f4a23dc8bafe5459d5c3e2a973a833550c1ba1d1c8f0e09",
+      "classes_in_integer_order": [
+        "neutral",
+        "surprise",
+        "fear",
+        "sadness",
+        "joy",
+        "disgust",
+        "anger"
+      ],
+      "splits": {
+        "train": {
+          "rows": 9989,
+          "known_label_rows": 9989,
+          "source_csv": "/data2/yb/paper/feature_sources/mmalign_20261017/train_sent_emo.csv",
+          "source_csv_sha256": "d2fa2d6529cf03cac2989efec05c9b27d8fd2f4c8fc5974c7ae88aa537fa02db",
+          "source_type": "original MELD emotion CSV",
+          "columns_used": [
+            "Dialogue_ID",
+            "Utterance_ID",
+            "Emotion",
+            "Speaker"
+          ],
+          "join": "raw_dialogue_id + utterance_id to original CSV; final vector follows full Canonical source keys",
+          "csv_label_and_speaker_checks": 9989,
+          "canonical_key_digest": "28f69eb978c93c50357cf4246dc2de9ed5e29dc7821fea624c2d5a19c5100e6b"
+        },
+        "validation": {
+          "rows": 1109,
+          "known_label_rows": 1109,
+          "source_csv": "/data2/yb/paper/feature_sources/mmalign_20261017/dev_sent_emo.csv",
+          "source_csv_sha256": "2e89c6f8aa182d6f62f8c6331aece905ac7273ca4999660bfb5213e1d0370c1c",
+          "source_type": "original MELD emotion CSV",
+          "columns_used": [
+            "Dialogue_ID",
+            "Utterance_ID",
+            "Emotion",
+            "Speaker"
+          ],
+          "join": "raw_dialogue_id + utterance_id to original CSV; final vector follows full Canonical source keys",
+          "csv_label_and_speaker_checks": 1109,
+          "canonical_key_digest": "7fad4a5a11a6f488cd9d2fafa6a38febcffb56c89e0fb5970274f86a1a270cca"
+        }
+      },
+      "scope": "Authorized MELD Train/Validation linear diagnostics only",
+      "labels_or_raw_text_publicly_exported_by_loader": false
+    },
+    "base_asset_provenance": {
+      "base_commit": "0a910b3",
+      "dataset": "MELD",
+      "allowed_splits": [
+        "train",
+        "validation"
+      ],
+      "human_review_status": "PENDING_HUMAN_REVIEW",
+      "test_accessed_by_loader": false,
+      "supervision_returned": false,
+      "rows_projected_to": [
+        "dialogue_id",
+        "utterance_id",
+        "source_utterance_index",
+        "utterance_index",
+        "dataset",
+        "split",
+        "speaker",
+        "video_path",
+        "video_sha256",
+        "media_start_seconds",
+        "media_end_seconds"
+      ],
+      "source_sha256": {
+        "git:0a910b3:canonical_split/canonical_split_manifest.json": "f691929b5daf2ddce560ce7533dfdea4f005725a5b5427a113100024a0a867e2",
+        "git:0a910b3:extractor_reconstruction_v2/formal/V2_EXTRACTOR_FREEZE_MANIFEST.json": "6e168a380edeed7d645be23f2d47c41e8fc9bf733837033d42183474548d077e",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/train_validation_input_manifest.jsonl": "6bdbc9da4ac0899b5f4a23dc8bafe5459d5c3e2a973a833550c1ba1d1c8f0e09",
+        "/data2/yb/paper/.lyx-meld-denseface-audit/extractor_reconstruction_v2/formal/speaker/frozen_matching.json": "a41995247051d5ac5c9fe0a56ba891d3e81c5f0525fc8b06b4212933684728e8",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/formal/speaker/run_02/identity_templates.npz": "c37a4651d545b1d1680e8f8c57f89d896d0d14a16412eb4ae29ffe17dce4988b",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/formal/speaker/assets/face_recognition_sface_2021dec.onnx": "0ba9fbfa01b5270c96627c4ef784da859931e02f04419c829e83484087c34e79",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/visual/face_detection_yunet_2023mar.onnx": "8f2383e4dd3cfbb4553ea8718107fc0423210dc964f9f4280604804ed2552fa4",
+        "/data2/yb/paper/.lyx-meld-denseface-audit/extractor_reconstruction_v2/formal/speaker/matcher.py": "14a16e7b016967cd396a1e030c217429c41e60b267ecd8d9b03ee85f6df4839f",
+        "/data2/yb/paper/.lyx-meld-denseface-audit/extractor_reconstruction_v2/formal/speaker/protocol.json": "66267385a623cb938d0e97f8f207077d64a2b206f706bb6c575211a4761cb0b4",
+        "/data2/yb/paper/.lyx-meld-denseface-audit/extractor_reconstruction_v2/formal/speaker/inference.py": "475698e82699cf37c41f7b7152410a93d4e48318859926756d59838d11f0b12c",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/formal/meld/run_seed42/denseface_ferplus_frozen.npz": "6cd1876ef2bcc9872a5213dede6a6f077a42f74cf8039a6922f0aade5fad6c39",
+        "/data2/yb/paper/.lyx-meld-denseface-audit/extractor_reconstruction_v2/formal/meld/train_config.json": "fa0dfcbdacbce3e9f04b402e4d1636c8ac70e4ae295dbc5a23a2d16752e452e6",
+        "/data2/yb/paper/.lyx-meld-denseface-audit/extractor_reconstruction_v2/meld/denseface.py": "ce1127abb2d58d26e3b7966d0b8b14e5cbc6e9652525d48c309424cf89a1b54f",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/visual/visual_extractor_config.json": "868c62086851336a2ced807fc308e1687d35bc75489e9a5a090281ce40c21744",
+        "git:0a910b3:extractor_reconstruction_v2/full_generation/V2_FEATURE_MANIFEST.json": "bc4df148bd613ef9146096a69aaf6846ab46749ca029ec9576461d770ed5ee78",
+        "git:0a910b3:hybrid_feature_reproduction/HYBRID_FEATURE_MANIFEST.json": "aa1c64cd27ecbf1b9a7ddd1cfdc9486e1bb7181197fff7f1f9ea0e8a5357bf9c",
+        "git:0a910b3:audio_visual_reconstruction/evidence/meld_visual/TRAIN_RAW_RECEIPT.json": "6a2beec114274007f500a6611fe6335a33ab6a73c27f614a784d75fb3f986bb1",
+        "git:0a910b3:audio_visual_reconstruction/evidence/meld_visual/TRAIN_HISTORICAL_PARITY.json": "1a0532b4a7a1ae316df743a842c880db0cf80c4a2a37c27e8f5297da09b21d86",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/receipt.json": "6a2beec114274007f500a6611fe6335a33ab6a73c27f614a784d75fb3f986bb1",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/000000.json": "c57a7f8d67e684a06ceb2d686cf766b9d0cd19bced1660cc178131f1b4a21aad",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/v2/000000.npz": "7b1f94cffd1094c19da5fd6426e4fde0befb3cfe2c67f9fb8db4909a6117bd2d",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/000128.json": "031e7b63ac61cc9af68032efd9ad426847ce7efd6f58b34db1f5e2a6e8796511",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/v2/000128.npz": "5bb0d14aae34f704ea9fbba659e64071b596b86a5124e24399664631a1de894d",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/000256.json": "a7a73a76158c34d07a0208cbce8207eac7596936f41fa75f8143cca6f5d5a88f",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/v2/000256.npz": "d55cd32235ccd87280ecd9444d2888b81907feeb69b820f22cb2579f337f8490",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/000384.json": "43c9909dcc3b701114acfedf29ff4854b855dc39537eb9fe3143fdd7ef822494",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/v2/000384.npz": "2709e9e750b6107a483b18b993656790a7d0065dc360492cb88b489b7a11c5e9",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/000512.json": "1612658277efbe993b593f1da9168e5951c945f15e2cae89429052060f9fa971",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/v2/000512.npz": "d08ccfd5d7fbf8c95720d14f69696d533fef97aace0edbc9c3bfcc4c951f40ab",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/000640.json": "ba7ee4754d2700ee76321d90e7244f8c63e3f8a56a073ec5f760710d2712c646",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/v2/000640.npz": "fca945234bbaf0fce18ec6b5eb9a5342008e16c9db80d784715a5d289f201583",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/000768.json": "dddf17c866235fe66fc7ed07f739a873f4b4fef2ba2c58a4c66c26a3d15cf01a",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/v2/000768.npz": "c3128b47ee1eddff18ba3d77ac3c9912d5eae9f502135f508c47a60839e2305f",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/000896.json": "6c963b5404b4e132c8f8eba552d3cc226930a9cdcf7336e8e635acc92224600c",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/v2/000896.npz": "a2e7b9f48b0c289dd1e31a1610a6cdc8b9f40be48e7f617d2fec054a8c778765",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/001024.json": "2943bc6fe8e8f553a71b077abe7ede70ea769e951e96f06befab44aeb76460ad",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/v2/001024.npz": "5cd562ef5154591017b0eebe2f5f08c811634070c06cbe75497cc08924553028",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/001152.json": "62698e29e6e0c95533ca2b8c28970cfed50eda9463feb83506e671e94ebeffc6",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/v2/001152.npz": "0372464ac57bdf189bd892279e245988111f93f9df78a7a249425c8b1644f64c",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/001280.json": "52a8abb08c880cfa1b09c686986d7c227c7caaf22e43effb5313980c494afdb2",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/v2/001280.npz": "dc9f810838b592b9ab34ddce0fe90479cc7ba600d4927f29746665bdd7b0682f",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/001408.json": "639a5d8c5d72a8ad2bfc37b1c3e2a6015473fc544083ace3e59e1f60d98b0598",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/v2/001408.npz": "74684ab3cb2a71e0c814a055f185d3687c5d341165a5a0551373afa78106ce19",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/001536.json": "0a26cf0b446c043df2029810ba156c5e04235ebfa03f58d4e0ccc53cc37de526",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/v2/001536.npz": "d886061c430c399e4a782d45d78edc38313614039c09078dbf7249a33b44baf7",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/001664.json": "1b84fc1e7d0f4057eb1558468f8db4f4e0502d13e78f4c18233ab5b88e592717",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/v2/001664.npz": "f9171dd1e94dc443041a578457137f30e9ca25ce6457ddf0a5e71759af4cd76c",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/001792.json": "f9c218d2701b9dec412c7d36dadf25206e58e5a69646c09a1129ea1f0d4a193b",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/v2/001792.npz": "22856245168d37e47d9fcda0fd1a46e5ba44135362f1494fb53ca94e460da2d2",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/001920.json": "efcca4af129202bafd0916cafe539642f84eb53aab28b902369c0e6a575e304c",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/v2/001920.npz": "78ceb0398f021fe21544be2231724802d5e481a28bdca2ad17412d40334d57da",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/002048.json": "7bf0526e04eaced600c3fd61e5cd49108319d62b0d3145c306f7bbf1e1abbcd1",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/v2/002048.npz": "03f5c4e591b8de6a6c0dd84760e9a8ed33110dada2ce8e2ba1d3eccf616b6368",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/002176.json": "de67ee196655852df8f7a9f88c0db36fcdce8f638ffdd099869eb472219eb411",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/v2/002176.npz": "47833dcb5d3f65aaf709699ab3ce7511788cb19e21e816b51da89764cc2d998f",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/002304.json": "afbda5ff71de902c6b3f4ff09157a070a3556d299a03e138ab3120418a1cc095",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/v2/002304.npz": "34e4695cd8ea89735564ef4cf08c51aed66996b5b1adcfcd36d1f719158f7003",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/002432.json": "9c4e1b74a427ca431e1273d295c9ae8bc54fbd667e83c7e92b6d0aec05054ed3",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/v2/002432.npz": "d1e8f9920564d1e244f3341dfb1305ff90af7de2bd9ce33005d27aa78a4c7655",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/002560.json": "f2cd0889603aca11e3e5634db560cfa542983509aff6ce6af499f739601567a2",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/v2/002560.npz": "84c118ed0904f78dcc8d5f9f004cfa63a70afd7cfc10fb21ceae8e4c3252c265",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/002688.json": "e2eec52db08c48d3135e86d4a97af05df3a9becac27ad406fe07d6416ea88a95",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/v2/002688.npz": "03c1cffe60009da031e875b4c59306c92d40665b9eba8c75be6a106e7e7829ce",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/002816.json": "4c7b53bc5e723ca87dfbdf906a7f53c1c29fa9711845063cadc4bef41cc17ba5",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/v2/002816.npz": "a554181fc7211ea03041159932c6db512214e6d42f18c9d2e7d87e85e2bc0718",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/002944.json": "231354edc24c7dbd68b8495ae48ed39faafe7ff985c7aa1d9b732f3d957cbeee",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/v2/002944.npz": "dbf007a09ac8a0537fa4a173d272ecc3a8ceed9bf58137d4a470aba0aec9fc25",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/003072.json": "8a105dfbf9c0fcae939234a59e50031094afa7fdcc3c63b17d4e9794ded2def5",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/v2/003072.npz": "80722db1cdbb6391e40f70b25a4eb1049920fec5568bb906fbc361b987e60bf2",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/003200.json": "2da530765399daa1bc5d6d4fff6daa9786b0084ba91b4444e43c659c7d076e50",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/v2/003200.npz": "c344116a2e4672635fa229635997ffe59be94d429bd80cbe5cbccae89a49e182",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/003328.json": "baa3f226be12baff36cbca99c26c15fe940555727b2b101b7e21ca5aba13a8f4",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/v2/003328.npz": "bd8cc78f791386524201657ea73a760b08ebad830de3c6ddf8d58f017ce99850",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/003456.json": "9936b4d291e2fd423699903543384cb16d33ccf2bada29b1ffa3b49f87be539b",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/v2/003456.npz": "a903c948c1d762dff7cb7f8790e7da6a5d776768b271ec60e266e5e5253c68d2",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/003584.json": "1043fea0a2fb299f891bd871dd1f3c89a776c438a924a04a7afe7b903a6fe780",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/v2/003584.npz": "4f98af7c14766dc989ff59feae3cb7aef852a28a8ddf626b210082f7625e4bf3",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/003712.json": "c24cd3a47cca61070ef7d250720457d3942091027b1bdabef41591bdfa85d8a1",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/v2/003712.npz": "3dfdd200f4fe11cc8aac6185e34760aee24478425f75d44a15d3272149450007",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/003840.json": "6291b41cb6b576367005c7b18f274940ea61a3de7674b1d8e191dd35c5d8cac2",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/v2/003840.npz": "59a21480679a2ff3e7806ab93ee12cc59222beb41ba781c8364b9164075c1fe9",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/003968.json": "fb5db47dd1c281a84a4e6748d2f3ae54a5f0e5ee474b59558c78afbf90150e49",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/v2/003968.npz": "c8ee305b3187026132af0eea1b2884e8379a20fac0e7c06e676ce1ae484fe5ef",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/004096.json": "8248ec204619f59305f70495c9dddf57b8f037e5d8c437380ddfd15935e42ecb",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/v2/004096.npz": "f0436c27f6f3e8cd3df3b8dca225fcfbfeca174660730cae35f6912471a7f53e",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/004224.json": "c29fdb5666da48640ebf31ccbfd31845e53be9e5984106762a1a0e0676fb86b4",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/v2/004224.npz": "24fe6c2d7ecaa19798fcada160776bbd3634754ff50ba43910c792915e475234",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/004352.json": "8f1435a2c9bdfbfee214a7a3e91e5473ddfad2124671d1a18e2ca7977b707e0c",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/v2/004352.npz": "4ff2128467a8236b1c1e331fa91f15b5c75041d43f1649dbc9031ed4aa7906b9",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/004480.json": "e5ba08299baa7759ab4028faaf70226a0a908ba8eb82b5a17fec557501ae06b3",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/v2/004480.npz": "ca112314359e6469feb78c32a080f32e3357bb75045051bf81290ece146dd7f9",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/004608.json": "2574002b55ba081172cf9e08f8aeb056b701ca69b7c45acfe7a86bde1d92d6c9",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/v2/004608.npz": "5eae1f6c62a5c96dd4e4ed03ba6187b90893e474654b07651fccf81967b90532",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/004736.json": "afcb33e8eef6ec4a1dccd583902c407ed915083a0f5f1becfd5c7e5fb376ab45",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/v2/004736.npz": "ad79b1fd3fb917ed1910a03e01266af383c0ff3b81d2222c10badf98ef967f62",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/004864.json": "37fea153bb182298c302e27a91d24caaea02ca8cf024d8a5c47bfdf768661a5c",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/v2/004864.npz": "ef72730b9d7fd9b052ca604b10480466e16f91635ff638868920aed51efde8ba",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/004992.json": "3bea77b6ae8caf1b43691109edc70fe4a6725d2ea061d380d748c27dbc7f4996",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/v2/004992.npz": "61a1f18dbcef44bef30cd23f8ccdeb09a9daa50e4d00e4a7a93ee14a5b4a41a9",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/005120.json": "51f949b11814a0205daa026c5250554350da0f8666b7915b864745ddccf86bf7",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/v2/005120.npz": "324564d10f1ece7004b4285b28a9f990cb546e2753fe4decebfcbe5d03b1f8ab",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/005248.json": "c84e0cef41fa36d2460a826f3ece18aa7954eadddf0cf08a3e58d39787db3325",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/v2/005248.npz": "b00a448b56a0dbe8cf8788c3b0a73e370141fd49ef7813edfd2fda8f950a8106",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/005376.json": "4e7008ba185b65f243d14fb37b55d55051dc8b7f2ad6c7a4a9cf009466e2ad55",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/v2/005376.npz": "8b3d59c73dbd118a79eca9b80d684ff82d40ceab07f5a21146f6b26f76633a5c",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/005504.json": "54073c53e2787906ce51e083c9d7362e21af68007c1a25dd72958b736d3507b9",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/v2/005504.npz": "e3013e64a5a3c3b5b72827489a5c93fc316b2c017d05b7f74dead3de7ce3b904",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/005632.json": "73a3e7f3f5ae178c22d43c39198f6c113e6aa364fe2b7254063c087e44a0e0d0",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/v2/005632.npz": "57afb03134abc19a42fc846b5faf0963a0f0f1a93909a6ef98d8d73785959ba4",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/005760.json": "eb8328ec23f99f7b66c1becbff5d8dbca35ef8809e42010fc1b9c47e7c80bcd2",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/v2/005760.npz": "41f51bd5453f63d18bbb922b58a1852f5798b9cb95f23e6cfb709edab704dbbe",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/005888.json": "9fad4335eaf6faf230edbac38910f4ca132ad66df306b2431a5b7e8cf2831643",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/v2/005888.npz": "50d29704eb6529a7c30bf04a5f71551597a522491064b4958f772c0ecb268d02",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/006016.json": "744e9ce0c9abda6edfb6d69832c847afd930bc5c286c993ebcd9e4fc96e9fb0b",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/v2/006016.npz": "b67b0630a9cde229a90dce5eeb83cd11f7c9450bd0acbacfcd71f4602813bc58",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/006144.json": "7bc9caae5a3d354ccb288863b331340132e664f739f4043d586237eeb415858e",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/v2/006144.npz": "c3727a4b88acf38125fa53f2078cfb3e2c2a2ca841fcf9214a60fab66df8323e",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/006272.json": "3696ea654717f961b44739227292d4dc2a2204464814c36e00a1103801ba726b",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/v2/006272.npz": "dba9cb4f02c8f3cdb9e3ac822555f0b6dbbdc1b40773623b1f3e869b141713db",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/006400.json": "9fc6e8166bd3c4fee0a4b4a27627e1487cfbef00f20924d90e197238cc574005",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/v2/006400.npz": "541331f8ac7bdfa871d4425ec54b05e11aa27876588cd4a6d31a6ea183a03948",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/006528.json": "efde4c797421b3cbe044f76bc4abb5af748ba40b96033c2834e100f0ef70250a",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/v2/006528.npz": "b6fc014a82daff17da3709c33091a90873702a2b37445eb2305929ae0beccf6d",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/006656.json": "cd6c761990fb49b6a331e7b63937b9375027446276822bd28e5608d3dd7e6497",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/v2/006656.npz": "9178b8ae5241ef42b1df0bad3bf61988fbd541fc4a61f4ffd2943cab9a1e40d9",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/006784.json": "5b10555442a721b7771293772730fcff919b4cefe0c21be5ad30fd16ef088203",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/v2/006784.npz": "2beb72ec66525946771f37effb7327f44066530da7737d5042eb061bcc5dcb46",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/006912.json": "b6f010ca2d9ea3fc0152fb1cb24a87e3af6902a6cb301a39112f3fe0137ea95d",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/v2/006912.npz": "79e50031e4afb3aa2072dc6a5137183182c79b1f4e7baa10b32b0a9be56718dc",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/007040.json": "b8aa8f9a3c24f02e69c805d5cac1da4a037e57823643ecd86ad17d037a4c0423",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/v2/007040.npz": "d99e26607745990b1cf655ff0f3b9483cda643f9ea7705dd00a192b260c7237a",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/007168.json": "aa32c261098a28e2f9b1f248abca9e3bb6738a0400a7c87edb3121c5fc3d08ca",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/v2/007168.npz": "f3a9cdb181c1ac02f452a8adef14296fb4890b88f059a12d9250ac4aa94268aa",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/007296.json": "19b33c962d2df609d70b05faf1dbc7b27e9f966abbb197e15928b90a7cd05dd1",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/v2/007296.npz": "7ab160d229d470efdb56d58d65f3849d601f1b6f9bef084af35ef29c8cf7f995",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/007424.json": "54619c1cc36bbd45a672355358936a51e8aadd8a79acd17ced92a037e3a4a88d",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/v2/007424.npz": "0a38a6fd98d5abf9210d0640cc8f2155c617e61e0f9a73f86ededb7efa574961",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/007552.json": "c17835a75fda9ec2ff3b2f2b539213f13b56778720ce548f46b1840923b0160f",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/v2/007552.npz": "60180ca838694e99faef06c336d11122f17c445abfd3c885ed01dddf0bc0a220",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/007680.json": "e8e7f681eb77bcfee16f38365603d001931ee2b8b29bf5c3795c87f131e6ec61",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/v2/007680.npz": "6bc244c38ff0be1c64ebb53cb05265a5ad6e6881d0064ac8802fa62be4fec61e",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/007808.json": "29f4c6ef88aae41edca964eeea102581682a6616dbc90535de11748469d57b69",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/v2/007808.npz": "96799645e4f1cb553bdcfa858c7e6e69473044ab6fc6dfe73aeee7c94a21cb40",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/007936.json": "7e79ececb7b8c368cfa0e8c344ceb70232bf1163b54c664a7c3f7f25fcf63e3d",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/v2/007936.npz": "84adab9f52e65315a3e68a19d86e3aa366f210d6d431a6321dcdd368b69c35a6",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/008064.json": "673cf128aff9e5cb5454fbec4eb08ca5d8b75c5734457306e0a7e98b7c382bf4",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/v2/008064.npz": "029581cbc23bd450dc9bdea8443b5cfbf7c105eca11cd25f739ad3f158e90e21",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/008192.json": "53e88fb0c6aa90ef4b6386d5e11bace638f70a6557a12bd4555ac3b0b9d01102",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/v2/008192.npz": "270207ab034b18095f635a90181a017428e660bd09124c9555c7f3be9b743f78",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/008320.json": "b755877529c88aa2c2a7f091edff557fe8689577fd73cba2b7fcef828d17e747",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/v2/008320.npz": "5e674209c53eb5c688233dd300ee812869ba8d39327c5a65f0eec57848778b91",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/008448.json": "b096bd9c3a3207577b8803cbe18ef92aa5bd52e23fc8571154e3e1db2ac791ea",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/v2/008448.npz": "252fcf0eded4104b1ab6c7499c8c1c35b03f127d8c7d66aee6b0576bcfbbce7a",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/008576.json": "88175b4dacc7f1ebacdc4ae864cacbc7e9a7a140799c69edbaa9f624db08888f",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/v2/008576.npz": "1bfe30d86a09a6d2287b47ba366313316b266f1bab7399212cc8a0d8041f021e",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/008704.json": "1aeb297576b28e534d8e1c396be4a7cbbbe7d2a1088ceb0225b909f000e1a37f",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/v2/008704.npz": "80eda693fbbc30ed7adb74edc60a94b772c9608fde977f52c225af856aa59f20",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/008832.json": "3dc0b1965d01da3f209fc01b05ef8c96080490174b6c8da98946927486d58060",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/v2/008832.npz": "3427dc2d03a0836c2b388bf1064832cd75e5e8cbeb6b461b3621ddf7d1b84fb9",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/008960.json": "0ff7159df4eea33d8fec25c2d068b5c8126c6e358a7da13d75aa312dad316d4b",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/v2/008960.npz": "d509e96da75a6195621c98876c9827241537c88ac470ce7f2744f2b767f8c156",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/009088.json": "e241be48270234a657429d6ba195f4afc0e6c5f20b64f94f3c0148ed6a4f1832",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/v2/009088.npz": "6a73a8473dc0d97359b7b1ff7d3231fed16aa5e8199a3c49560649eacc6bdbcc",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/009216.json": "7abebe85aad86c9b4036032220a66ed61d5c33e90f50238bdcdcbd839c410ce1",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/v2/009216.npz": "830408388b92e99ce8475630cbf2b888c4dac13aaa28ff1b3239ce1079141b9e",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/009344.json": "e86ee04a45bff402707c4427af5593e1f27822255a69e7e9c8533e91d8e1e1ec",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/v2/009344.npz": "d86a0f72acfe72cc2ba9cd3fa9c98860d5c306c3bfd91e6ef76835dea7a468f0",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/009472.json": "8aed3463cbe8af1b2f1c940fcf943bf70193dd02963d4d31fa1f7907327d7db0",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/v2/009472.npz": "c2458e984584dd1734e3c0156a765c5732a0923e9d27669a61f672328680f348",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/009600.json": "d42a5fdbf39cb9ea3f5da60bbadc7747915eb40443acfbe4cd67e2e745baf1bc",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/v2/009600.npz": "bc14284c9226fe1b22b294d81260e9eed0940e42d8b7e245fe70df38ef675862",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/009728.json": "d08b0e3c2f32d6555520bfea0efadaa1c76a2266a26cd49837dee0408e2b0066",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/v2/009728.npz": "fe9eeb53d0dae4aaf3bd62405480bba8b3675d58bdfe7850cd2ab3757a17ffed",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/009856.json": "120ee6b95631054dd61bd09b5d007c455efda1b97aae440651d8d3325ea7ad13",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/v2/009856.npz": "0b678157d3d1a17f8d664814f2119cdf6104c265961e1cb53041d77dfd8c175d",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/009984.json": "b4260260fe9459e900a9079881362db4ee305ce1c1e16f63308a21a736c8df69",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/v2/009984.npz": "a21abb6e3d718bd301df355fa748f1708db122dc18de9d927ad11ee958165d96",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/finite_sync_010/000000.npz": "571532d4dcbf23e08750edf7a8b46073bfc32481af8c8b355f60363683e34a05",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/finite_sync_010/000128.npz": "2326814415dc9b0153d63cb2c43bbfc052fbdd1cdb79ce6a038899d23f1de186",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/finite_sync_010/000256.npz": "b8c9b8a72bdc059efe9218cf92b21c7d8db170496c988427a83fc941a956ba34",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/finite_sync_010/000384.npz": "17f979a96be3468ae100062e2fadb1bfe6e8c60ebe0b2a1837fab28b624200a3",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/finite_sync_010/000512.npz": "0d16d9df4af52d3acef3ee2f65acda687d79466dbdfc53354b97f65f45d9247e",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/finite_sync_010/000640.npz": "cf8a0d5fa873fd514176bc174b0a490b196eb21c3479cbea0b9cba87dd0074f6",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/finite_sync_010/000768.npz": "b024df27df36da6f9698292ca165c99e60d421f011455e25e9d295f3396752ad",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/finite_sync_010/000896.npz": "af2719451b6e5908824aa13a37e9517a5c8669918f4d09e1b4bc4ab2862bd215",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/finite_sync_010/001024.npz": "c94e7b9e523a9439b9187239db49d61a00fdb89d902bbebc2bb39c315b64015c",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/finite_sync_010/001152.npz": "e386c9fdec98f574d6997da0e751461306a9b8fb3018c98530fa2f0e0c96772d",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/finite_sync_010/001280.npz": "9cd3b3eba78db9e8096c3099ef551959be0b40a3035dd8ef6bba833fe9caa1e9",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/finite_sync_010/001408.npz": "6942c054ccf81845fd6f7bc60ab0d0fa274cf546816d2c2e81ca267a6d4314d9",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/finite_sync_010/001536.npz": "8dc6ab4037e47e9ae2a2fe522ff54b15ea13bc46477fa84e4fe88b89d95838ef",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/finite_sync_010/001664.npz": "a7c909e39e3c313e70a476b07133046c1cd90523eee5feac914dbb1e25579bf5",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/finite_sync_010/001792.npz": "f53383dc4daf3343d05c3eef00e4ed687628b97a987429432dcd8f4accfdd2d5",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/finite_sync_010/001920.npz": "6b0c7ea122c519d5eefb4cf9b37ba1e54a40a36a0decba0a270f83aee01de1ab",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/finite_sync_010/002048.npz": "d47d51458ebe939d47e08a87fdeda46ade5d847ae43a5161c7fa7cc77809f7ff",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/finite_sync_010/002176.npz": "44a9caa5eacdf5b7f0fd896da320b2ae2f25e5ecc8dc9d7d905d84758bd9602d",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/finite_sync_010/002304.npz": "fb60c0ff79d736f0fd54c3dd7ca5c3cee5d648ae374320dd1f5b0de7b716a14f",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/finite_sync_010/002432.npz": "621558ee5b0b7830751d27963ddd11abd259ced1e56af49169d4883c7d858b2a",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/finite_sync_010/002560.npz": "fe0f93e55d05438b89ed1fd7f0cc262c52082d094b4f819a93ecf2a6e46c2a20",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/finite_sync_010/002688.npz": "0165d8b6ddd991658475ed19ade9f16e9d5e5576466204b5b9d94f870e165fe7",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/finite_sync_010/002816.npz": "6cd29b0ad32e40f4315374ca979fe643b71701771c93faba9487412fd30dc749",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/finite_sync_010/002944.npz": "5190402e4da2efa86bdcc7809218d8a557f36218e8c9632114c782d24b68055d",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/finite_sync_010/003072.npz": "4ed078619cd792a2d051cb1ef924999d476e76a406cbc1fcd7b5b97f09b978b5",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/finite_sync_010/003200.npz": "2bdec6394960e819ab1ce3eb1035ad2bd142b65d4515295b4c3ca161b73d7637",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/finite_sync_010/003328.npz": "da7365006f04325f84e029dc888fb0d88a346da822dac6dc62cafdf2771474f2",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/finite_sync_010/003456.npz": "f85cc1ec7b2da55953b447ff504b53bd9cda7056e3f58667b69240250d799b77",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/finite_sync_010/003584.npz": "6aa0077820b03abcc343faded0d07f0752805ff2a54d01ac91cd4b155212ee89",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/finite_sync_010/003712.npz": "150ab9e0d5ec5e77b1201c6003bdf0306405d8cc276a015bfb16fa2d7e2f49d5",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/finite_sync_010/003840.npz": "2c90acc876349c21c06d8f6650cbbade779339a107298f17d37697c71f037c3f",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/finite_sync_010/003968.npz": "befd45d8f1c0bfe8977ff9867cb30dae7861624564127d261f78eb2fcea1c43c",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/finite_sync_010/004096.npz": "7673dd8e0b0cec8a6de8882df9f830a1735c8df30946b27d4ba7db495bf1d455",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/finite_sync_010/004224.npz": "4ea142f245811d16a48475dfc9dbd87e3b6e0ac0b5e316412950e65e9361285d",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/finite_sync_010/004352.npz": "7bb0b3db7d9a44adeabfeebefff18a158d2bb50af3803ceaa3eaca00f7d2e276",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/finite_sync_010/004480.npz": "b891931dbb97de09c115fe3271e0e4b94e35ccb0ece96558e2be91dd2b85b534",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/finite_sync_010/004608.npz": "f1558b4548a026a81118b46caedfa52c2105aff4d24cba8638f6ed560e281c11",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/finite_sync_010/004736.npz": "62c5d246132e17f28e2ac7d4c86d64195b397fc84cb571f261a801f854c564eb",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/finite_sync_010/004864.npz": "01dd5d4f7b0435e840e15eeea231ba5cbf22cd5cdca834bde9743cc6e1816fa2",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/finite_sync_010/004992.npz": "d8c27e9286c2477c7d0770e5da5c71b8ecaa9c8983946f9e0728fb78651fc78a",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/finite_sync_010/005120.npz": "2df367c9cdcbd492c9df7d9faae1befd7ac87020d3d301ec9494ddb0557604af",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/finite_sync_010/005248.npz": "b5037845a067544e239cdb85392bced95a9ea349bd2ed5baadd043d854596d87",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/finite_sync_010/005376.npz": "9eb7a63ce4495cabb5133704c79c72ab96c997b18f47afecde855ca93ba1b466",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/finite_sync_010/005504.npz": "445f99c81e498f896575df1bb35a8ac3f5cd8897eeb439ae8b6b1c4bd1000a76",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/finite_sync_010/005632.npz": "607c737d26193a986f6b9e37d724c1cf5a3964067e349d1926d35d5621ea891d",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/finite_sync_010/005760.npz": "720e44fe622de84777667bf19914fe44ccd9dd091893075805bd1b6e5fee242f",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/finite_sync_010/005888.npz": "9294bd2158a4c0063c128a74ab93094c9c687f9b70eab36f6210d8e90e657fe0",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/finite_sync_010/006016.npz": "32d6a149a0f345d886ed6e308739ed44e8bc0bb38863ef5cc2498d09f80cade4",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/finite_sync_010/006144.npz": "649296739193b89028d61163b23e076078bb857334f229184e3e63e2666bfd15",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/finite_sync_010/006272.npz": "213171bff56f6d7ad2939dfa5bf9006afb8b50a172d96ce79d2e57256c9ee4e7",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/finite_sync_010/006400.npz": "c73775a202ece393ca0f2ead96e0ad76b1ea98925a39214fc157b2e67e30cfe0",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/finite_sync_010/006528.npz": "7c79e92fcb15a664878fb567122c36726b6bcbc3f5059f720318fc81217d2378",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/finite_sync_010/006656.npz": "ef3b12fb877df78e5dd9f6cd0b80fe480cebed671d3453da84081334a0dd9ec1",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/finite_sync_010/006784.npz": "526ff05db930ffb0d3ce4c9cd855c5d82c5f33afc901f798c4823cd258fbfb42",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/finite_sync_010/006912.npz": "08791d0e3af5780c35d3dedadd9ed17f5828b942ed7526d20afd0182dca5ac05",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/finite_sync_010/007040.npz": "07b3ce4276a269e41bdad601f6dd6b5d9c7bbb6942091e9a29789ba134cd0ab1",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/finite_sync_010/007168.npz": "b3cd2a7e357295e08ce742f4a6b2533b07aa9429fb45231dacdd89fd7d55f29a",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/finite_sync_010/007296.npz": "201a8b2f97838df07ec5a382e95936a7d2dd2ef8e276a1104eea0d490ea3d795",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/finite_sync_010/007424.npz": "f3256f86f9ae4d8a7c5d5b64094858706bb956e2e37f704126a15ede33ba63ac",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/finite_sync_010/007552.npz": "3816b7756ac6e1b92a7ec011c67637b079a3126f4b15e32025c7f686304985bf",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/finite_sync_010/007680.npz": "55d65288aea0ff2902dcaaf4b54f53009cc6952b21f445cf09d51336a350fbf8",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/finite_sync_010/007808.npz": "d77ed377282d558d6054fc004825aaab2cf670f07cbc90695de66b4fd826fa9e",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/finite_sync_010/007936.npz": "85d0b180ab08b739fdaa21bf8982a1f611b73a9b3dbaa27fc021b213671fbadf",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/finite_sync_010/008064.npz": "9a206c8b16155d82f11ec508e4f4da41b57270d55305174a8239a482a14f1595",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/finite_sync_010/008192.npz": "064ccea52a7749900784cd8e8b4500a7a446e8dfc00ba532669bb287877e7fd6",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/finite_sync_010/008320.npz": "d920ad7ae8ce9a525c50a717cf9e69e0fba10f705df755bc44ba8b4f1e616eff",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/finite_sync_010/008448.npz": "d5d6b2edcd90e764d52116715fa9f1309062896e310a15af2bb16ba6081a3a8b",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/finite_sync_010/008576.npz": "5973f34bdb1483804cc406c4536e1d5ecf8ce721278faa152dcfe77fdd4ff5d0",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/finite_sync_010/008704.npz": "c7f6d35c7bee716ee8f59fb8574089ea9758094762cf044f80fe51b21c979b48",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/finite_sync_010/008832.npz": "efc88f0616296ac4cc6d4137cd0a4d591f7bc762f19440cef8c42b3d25ccd043",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/finite_sync_010/008960.npz": "20a1846a689449b4ff44c305c7a249d1bd5188629a2c7528425aa056b4af6f27",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/finite_sync_010/009088.npz": "d01d0fd3c8ec6929968cfb1e5b4b5ef2ff6b057fe3191040858766ca0de6eda7",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/finite_sync_010/009216.npz": "8e7b3f64bf9e217ce582db635e67ec770a56da12230a2d3fa6e5207877efb370",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/finite_sync_010/009344.npz": "3be11f9c43c8e5ad8af4ff2c5b1c151686aae55ace355da59fb05c7886f0ee77",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/finite_sync_010/009472.npz": "8e14967df3237e72f87744134a26cf8d1113ecebe79c45b6074f86a36799de40",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/finite_sync_010/009600.npz": "9dcaba07bf375c6d3264bdf5cdcde8829ce4aaa28ef90692a22437c89e3dc650",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/finite_sync_010/009728.npz": "29055a349c018c0998276803e8dbd37b52df89ddb2c2fe1be6b3921696eeea5b",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/finite_sync_010/009856.npz": "199ebcc551195afbef87590e219bc343857dbe974ba281c2670c76160176b96f",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/train/finite_sync_010/009984.npz": "a21abb6e3d718bd301df355fa748f1708db122dc18de9d927ad11ee958165d96",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/full_generation/MELD/visual/train.npz": "720e62498c7b8b7608f4d3afc447ba93922c894157d7c3b337b0e34b2537d28d",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/hybrid_text_20261204/aligned/MELD/train.npz": "e49cf7951fa86ea4b9a8b3da6abe0b35c3499b70546bc36d363571d5fe851817",
+        "git:0a910b3:audio_visual_reconstruction/evidence/meld_visual/VALIDATION_RAW_RECEIPT.json": "2a3f9e205776692e64d97103988cb49ccf777acf676c1872e6e600621d473d65",
+        "git:0a910b3:audio_visual_reconstruction/evidence/meld_visual/VALIDATION_HISTORICAL_PARITY.json": "ee071fd88775d9d10c776e0cd5a7c48fd0e69e61676df4f77a33de88015d1a08",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/validation/receipt.json": "2a3f9e205776692e64d97103988cb49ccf777acf676c1872e6e600621d473d65",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/validation/000000.json": "389efbd7cfc59b0b629080835a8778a7e9316afc1e2aff6397a5071356abe4c7",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/validation/v2/000000.npz": "9b767c179d164ba58f73f3318f05994779b952262094490fa66eba69a57692e1",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/validation/000128.json": "7f55ce430e3c088e0a73951835de14f74f4b1bbcfeaf34fbe507217703fff713",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/validation/v2/000128.npz": "59fc9fdd9bb7b71397cb0be49a69a1283fadf8e73c61ca10b02f8ac4465fd2d1",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/validation/000256.json": "64432fb674ae93107b1f993397781606f14fdbdfd19d2e5a9ed5f856364ca1e6",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/validation/v2/000256.npz": "71306e9eae1ab1427f68545afc7d97f43f999bf83d15935b598ae3e6f867f281",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/validation/000384.json": "65f1a3206f53d5a7813a17bafb2fd4a8f717036ae1aff97ac1f7e2afc840773e",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/validation/v2/000384.npz": "719edfa9914d3d7c5a6e096c5fb45eebc14649d1ef8737b28c1bf0b10f54a54d",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/validation/000512.json": "994e7f2a9e8380aa74e9ebc383b20ea2d5b7160b090d63ad84b6bae4d9f2efea",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/validation/v2/000512.npz": "390dc81dcbfb3bce23068d10b33e9ee56ec896769e4884767b69b0db6a274dd8",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/validation/000640.json": "8428ffc7a879788620b43a4694a45aac6437b7aa8ee804819c7d2f6dcc350dc9",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/validation/v2/000640.npz": "655a1ce8bc7e7bd97c167568016ae1c7c37b76c256efdaa361fd42028cba84d2",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/validation/000768.json": "494e12e3c6769791b228785bd8348394283c11204a570ba7938277f9b21effc5",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/validation/v2/000768.npz": "1610e274ee7b36ce91153bf9077e0d2cb64c07f99dbaa81761a7b8d29820fd8a",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/validation/000896.json": "56c77105c453b50b6c59977876fae37f251f850cef413f8a1cedb8214414172c",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/validation/v2/000896.npz": "95ad41ac1c63920d2a71288d4eff08b301fa0e28d4fc965ba813e7f44706900f",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/validation/001024.json": "27909f303a9b6a4769ea40327e387b8ade05af025f286c33d4657a0ebf6277e0",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/validation/v2/001024.npz": "b8d34a8cf4d20273ce3e4201d684ba4198e87e9693afde9b04d02dfb16ef61e6",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/validation/finite_sync_010/000000.npz": "8b5b232e0a6077e43dfe450710cb40300283a3463deb780fce866b39698742d7",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/validation/finite_sync_010/000128.npz": "118191b875d13a224df595c4202639bdf0627c4eb68ad9a9b0a8b816f4b1da87",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/validation/finite_sync_010/000256.npz": "14c54256dde52b019f38089f0c797fec50db13964a1d4f527446816a9f292e43",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/validation/finite_sync_010/000384.npz": "9542ab8501409b23aadb7472eb22105d63c0faa814ae8e9f8426de7be95fd0dd",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/validation/finite_sync_010/000512.npz": "885f80ae92732a15cdb55e91996d2a0508210659c308f72778f5f1b5f20024b2",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/validation/finite_sync_010/000640.npz": "29cefbac3a7dd2773ae3aef654f8efc8ea770f88998244c465b7cb0290442b3a",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/validation/finite_sync_010/000768.npz": "d54a539a23d5758446377ae0143f38a8b5f7f2eb2c20c6e164ac63a08329cc32",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/validation/finite_sync_010/000896.npz": "0f2cc1b8a02f18cc73c7410125af299b9c1cb563ea5d1f502430c12f237d3e84",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/meld_visual/raw/validation/finite_sync_010/001024.npz": "526774221cb1e2af955cbb5e7c0988e5a4f166760d4e8c5446418e8073ab1014",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/full_generation/MELD/visual/validation.npz": "00e3eb366c03a84d268cdf7ebba8f1f8d88cc8ce45fd7447704abab660de03f5",
+        "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/hybrid_text_20261204/aligned/MELD/validation.npz": "991afea2fed012364687de3424cf37d45e489fc5df84229135cdf3e55711aaa7"
+      },
+      "coverage": {
+        "train": {
+          "rows": 9989,
+          "v0_valid": 4012,
+          "v2_valid": 4428,
+          "v2_archive_complete": true,
+          "official_valid": 6582,
+          "original_common_mask": 2786,
+          "groups": {
+            "confirmation": 8156,
+            "development": 1833
+          }
+        },
+        "validation": {
+          "rows": 1109,
+          "v0_valid": 445,
+          "v2_valid": 500,
+          "v2_archive_complete": true,
+          "official_valid": 1014,
+          "original_common_mask": 421,
+          "groups": {
+            "confirmation": 841,
+            "development": 268
+          }
+        }
+      },
+      "media_availability": {
+        "train": {
+          "canonical_rows": 9989,
+          "present_original_mp4": 9988,
+          "canonical_empty_media": 1,
+          "nonempty_paths_missing": 0,
+          "verification": "path existence; signed source SHA retained; no decoding"
+        },
+        "validation": {
+          "canonical_rows": 1109,
+          "present_original_mp4": 1108,
+          "canonical_empty_media": 1,
+          "nonempty_paths_missing": 0,
+          "verification": "path existence; signed source SHA retained; no decoding"
+        }
+      },
+      "runtime": {
+        "host": "user23",
+        "python": "3.10.20",
+        "platform": "Linux-6.8.0-60-generic-x86_64-with-glibc2.39",
+        "packages": {
+          "numpy": "1.24.3",
+          "opencv-python": "4.10.0.84",
+          "opencv-contrib-python": "4.10.0.84",
+          "torch": "2.2.2+cu121",
+          "imageio-ffmpeg": "0.6.0"
+        },
+        "server_assignment": "local user23; inherited existing MELD visual experiment ownership",
+        "model_or_video_execution_performed": false
+      },
+      "group_seed": "LYX-MELD-visual-v3-dialogue-split-v1",
+      "group_rule": "int(sha256(seed+'/'+split+'/'+str(dialogue_id)).hexdigest(),16)%5==0: development; otherwise confirmation",
+      "crop_pixel_policy": "Lazy paths and offsets only; signed NPZ grayscale array headers checked",
+      "baseline_feature_policy": "Original frozen V0 float32 342D arrays reindexed without arithmetic; never overwritten"
+    },
+    "base_asset_loader_supervision_returned": false,
+    "label_arrays_returned_by_this_authorized_audit": true,
+    "official_mixed_split_pickle_opened": false,
+    "test_arrays_or_media_opened_this_load": false,
+    "audio_or_text_arrays_decompressed": false,
+    "model_or_video_inference_calls": 0,
+    "label_arrays_saved_or_published_by_loader": false
+  },
+  "independent_v3": {
+    "full_run_receipts": [
+      {
+        "phase": "full",
+        "completed": 2731,
+        "new_clips": 2722,
+        "elapsed_seconds": 2518.2642080783844,
+        "workers": 4,
+        "gpu": 0,
+        "gpu_uuid": "GPU-7ff18ebb-100e-98fe-038b-a98bd4f94248",
+        "protocol_sha256": "518256dfb9a8682915a4f3b2535bb0d6bee0236888c81361399c6f3c8f97dbb1",
+        "code_sha256": {
+          "frontend.py": "331622026dae1fc88b376c6a97c9119a70808e727bf20b75971024352e79dd76",
+          "selection.py": "c33f5e2ee4199407948262cac32c59b0644646ab8f3e7bd0f7a86c0c364734ff",
+          "talknet.py": "16da8fa37e22a76f560b4fdd9b7f5fc34ef86c198c32a51596cd32a15cc5771f",
+          "light_asd.py": "a3c7b5b0462883924687cd46b921a9777bb2aa13e70da26a91f2ca52d9867592",
+          "run.py": "07819724d71f42c9009bcd0df3ab7e20ff90ba1864014d86ccaa81bc00a295d1"
+        },
+        "completed_at": "2026-12-07T13:55:41.908810+00:00",
+        "shard_index": 0,
+        "num_shards": 4,
+        "limit": null,
+        "accepted": {
+          "talknet": 1658,
+          "light_asd": 1623,
+          "combined": 1852
+        }
+      },
+      {
+        "phase": "full",
+        "completed": 2762,
+        "new_clips": 2750,
+        "elapsed_seconds": 2417.696355819702,
+        "workers": 4,
+        "gpu": 1,
+        "gpu_uuid": "GPU-eed2f34f-b4c0-7b7a-498e-71a026e30c5a",
+        "protocol_sha256": "518256dfb9a8682915a4f3b2535bb0d6bee0236888c81361399c6f3c8f97dbb1",
+        "code_sha256": {
+          "frontend.py": "331622026dae1fc88b376c6a97c9119a70808e727bf20b75971024352e79dd76",
+          "selection.py": "c33f5e2ee4199407948262cac32c59b0644646ab8f3e7bd0f7a86c0c364734ff",
+          "talknet.py": "16da8fa37e22a76f560b4fdd9b7f5fc34ef86c198c32a51596cd32a15cc5771f",
+          "light_asd.py": "a3c7b5b0462883924687cd46b921a9777bb2aa13e70da26a91f2ca52d9867592",
+          "run.py": "07819724d71f42c9009bcd0df3ab7e20ff90ba1864014d86ccaa81bc00a295d1"
+        },
+        "completed_at": "2026-12-07T13:54:01.244177+00:00",
+        "shard_index": 1,
+        "num_shards": 4,
+        "limit": null,
+        "accepted": {
+          "talknet": 1676,
+          "light_asd": 1642,
+          "combined": 1874
+        }
+      },
+      {
+        "phase": "full",
+        "completed": 2785,
+        "new_clips": 2779,
+        "elapsed_seconds": 2475.057590484619,
+        "workers": 4,
+        "gpu": 2,
+        "gpu_uuid": "GPU-d17e4326-9d3b-2025-fbf8-c9b0d16623a0",
+        "protocol_sha256": "518256dfb9a8682915a4f3b2535bb0d6bee0236888c81361399c6f3c8f97dbb1",
+        "code_sha256": {
+          "frontend.py": "331622026dae1fc88b376c6a97c9119a70808e727bf20b75971024352e79dd76",
+          "selection.py": "c33f5e2ee4199407948262cac32c59b0644646ab8f3e7bd0f7a86c0c364734ff",
+          "talknet.py": "16da8fa37e22a76f560b4fdd9b7f5fc34ef86c198c32a51596cd32a15cc5771f",
+          "light_asd.py": "a3c7b5b0462883924687cd46b921a9777bb2aa13e70da26a91f2ca52d9867592",
+          "run.py": "07819724d71f42c9009bcd0df3ab7e20ff90ba1864014d86ccaa81bc00a295d1"
+        },
+        "completed_at": "2026-12-07T13:54:58.715655+00:00",
+        "shard_index": 2,
+        "num_shards": 4,
+        "limit": null,
+        "accepted": {
+          "talknet": 1681,
+          "light_asd": 1635,
+          "combined": 1883
+        }
+      },
+      {
+        "phase": "full",
+        "completed": 2820,
+        "new_clips": 2815,
+        "elapsed_seconds": 2494.39035320282,
+        "workers": 4,
+        "gpu": 3,
+        "gpu_uuid": "GPU-e53c5e2b-cabd-d4e7-ab11-b12f94557456",
+        "protocol_sha256": "518256dfb9a8682915a4f3b2535bb0d6bee0236888c81361399c6f3c8f97dbb1",
+        "code_sha256": {
+          "frontend.py": "331622026dae1fc88b376c6a97c9119a70808e727bf20b75971024352e79dd76",
+          "selection.py": "c33f5e2ee4199407948262cac32c59b0644646ab8f3e7bd0f7a86c0c364734ff",
+          "talknet.py": "16da8fa37e22a76f560b4fdd9b7f5fc34ef86c198c32a51596cd32a15cc5771f",
+          "light_asd.py": "a3c7b5b0462883924687cd46b921a9777bb2aa13e70da26a91f2ca52d9867592",
+          "run.py": "07819724d71f42c9009bcd0df3ab7e20ff90ba1864014d86ccaa81bc00a295d1"
+        },
+        "completed_at": "2026-12-07T13:55:17.933619+00:00",
+        "shard_index": 3,
+        "num_shards": 4,
+        "limit": null,
+        "accepted": {
+          "talknet": 1764,
+          "light_asd": 1724,
+          "combined": 1964
+        }
+      }
+    ],
+    "full_run_receipt_sha256": {
+      "full_receipt_shard0.json": "d3f2deac0ceccd6e63f70ea2064e010ea973d8cbff6f9775973e132675cdec8e",
+      "full_receipt_shard1.json": "80e4dc124eb9420cbe46fc1f131f4a40bcd79711b1e9dfaf64cb74e7afb0f8cb",
+      "full_receipt_shard2.json": "ae56d9fcb63c5a6a0acaeee785f825e205ab9708831da355cee01c14917231bb",
+      "full_receipt_shard3.json": "f3c2bbb9391c61893e9eb7bdb7b036352d1f3c2dec7680687ce565ce359b639d"
+    },
+    "canonical_cases": 11098,
+    "ordered_worker_artifact_digest": "ac21d5d6bbd7091788ca48967d4bbc4a0ef67952397ed22d7174740c9f0659c1",
+    "every_canonical_case_verified": true,
+    "base_commit": "3a94eb112ae40c26fb183f85b199325e9dc98f52",
+    "base_public_manifest_sha256": "bcb0dd3302f94a296453eeab307af228b21002c6afe23e53db293a4bce0c8fc6",
+    "protocol_sha256": "518256dfb9a8682915a4f3b2535bb0d6bee0236888c81361399c6f3c8f97dbb1",
+    "core_code_sha256": {
+      "frontend.py": "331622026dae1fc88b376c6a97c9119a70808e727bf20b75971024352e79dd76",
+      "selection.py": "c33f5e2ee4199407948262cac32c59b0644646ab8f3e7bd0f7a86c0c364734ff",
+      "talknet.py": "16da8fa37e22a76f560b4fdd9b7f5fc34ef86c198c32a51596cd32a15cc5771f",
+      "light_asd.py": "a3c7b5b0462883924687cd46b921a9777bb2aa13e70da26a91f2ca52d9867592",
+      "run.py": "07819724d71f42c9009bcd0df3ab7e20ff90ba1864014d86ccaa81bc00a295d1"
+    },
+    "independent_code_sha256": "37abb8f6f3dc1bc32ed0452a032b7b7cd7ef66cb42f3915af4b1d60eb24781e5",
+    "reused_route_counts": {
+      "train/reused_standard": 6474,
+      "train/needs_improved_completion": 1452,
+      "train/reused_improved": 3514,
+      "train/reused_decode_failure": 1,
+      "validation/reused_standard": 729,
+      "validation/reused_improved": 379,
+      "validation/needs_improved_completion": 158,
+      "validation/reused_decode_failure": 1
+    },
+    "completion_jobs": 1610,
+    "v0_feature_arrays_used_by_independent_builder": false,
+    "historical_final_combined_feature_archives_opened": 0,
+    "independent_policy": "Standard consensus; improved on every standard rejection, regardless of V0; fixed independent donors then one anonymous-link pass; no V0 feature or acceptance fallback",
+    "independent_anonymous_links": {
+      "policy": "One pass; donors frozen before rescue; no recursive bootstrap or named/global templates",
+      "donor_aggregation": "At most one donor per utterance: normalized mean of selected tracks passing both models' fixed donor thresholds, provided every pair has cosine >=0.5; incompatible utterances supply no donor",
+      "donor_counts": {
+        "train": 2588,
+        "validation": 310
+      },
+      "incompatible_donor_utterances": {},
+      "rescued": {
+        "train": 577,
+        "validation": 71
+      },
+      "unrescued_reasons": {
+        "train/NO_COMPATIBLE_DIALOGUE_TRACK": 662,
+        "train/NO_INDEPENDENT_DIALOGUE_ANCHORS": 3119,
+        "train/ANONYMOUS_LINK_AMBIGUOUS": 47,
+        "validation/NO_INDEPENDENT_DIALOGUE_ANCHORS": 341,
+        "validation/NO_COMPATIBLE_DIALOGUE_TRACK": 74,
+        "validation/ANONYMOUS_LINK_AMBIGUOUS": 3
+      },
+      "fixed_donor_set_sha256": "2eb361ed535643998187fbaa73748e3ff6fe133f0d30720d24dd407066f0f82e",
+      "rules": {
+        "donor_minimum_mean_logit": 1.0,
+        "donor_minimum_active_fraction": 0.75,
+        "minimum_distinct_other_utterances": 2,
+        "minimum_cosine": 0.62,
+        "minimum_other_speaker_margin": 0.1,
+        "minimum_either_model_active_fraction": 0.3,
+        "same_utterance_donors_forbidden": true
+      }
+    },
+    "diagnostic_reason_normalization": {
+      "corrected_counts": {
+        "train": 361,
+        "validation": 53
+      },
+      "preserved_decision_failure_reasons": {
+        "NO_CONFIDENT_ACTIVE_SPEAKER": 344,
+        "INSUFFICIENT_ACTIVE_FRACTION": 92,
+        "MULTIPLE_SPEAKERS_AMBIGUOUS": 36,
+        "ACTIVE_FACE_CONFLICTS_WITH_KNOWN_TARGET": 37,
+        "ASD_MODELS_DISAGREE": 1
+      },
+      "rule": "Rejected combined cases whose final worker reason was ASD_ACTIVE_TRACK are labeled INCOMPLETE_MODEL_CONSENSUS; worker_reported_reason and all per-shot/model decisions are preserved",
+      "numerical_acceptance_or_selection_changed": false
+    },
+    "archives": {
+      "train": {
+        "sha256": "74158ace6aca36fa9d9e7ff7c2fe926a3d970b73b3503af42c0d15312aefe929",
+        "shape": [
+          9989,
+          342
+        ],
+        "valid": 6161,
+        "human_approved": 0
+      },
+      "validation": {
+        "sha256": "fd6e89154e79d9ed2b6c0069bfae5898dadeb4b583a0d86c765dda291945be47",
+        "shape": [
+          1109,
+          342
+        ],
+        "valid": 691,
+        "human_approved": 0
+      }
+    },
+    "human_review_status": "PENDING_HUMAN_REVIEW",
+    "acceptance_counts": {
+      "train": 6161,
+      "validation": 691
+    },
+    "completion_artifact_hash_summary": {
+      "files": 1610,
+      "ordered_digest": "a07656ee1dbb5c4b50e860b6d8b7050b2dff5e4a76dbf01f8d0015aa664b4f67",
+      "individual_keys_publicly_exported": false
+    },
+    "private_full_independent_manifest_sha256": "f3ff4b28f71d399f904ae947867e6af3e0f184958070d9d60f5bd3f40ca710ab"
+  },
+  "encoder_same_crop_check": {
+    "sampling_seed": "MELD-V0-V3-same-crop-v1",
+    "sample_utterances": 64,
+    "sample_frames": 256,
+    "sample_keys_sha256": "7b040a06d09b45b38b630586b1141f7a98ac06984d10e2b1b17245882f31e224",
+    "input_crops_sha256": "25fd6cef110b1be4a55c13ae946fdaad879f321d59ddeac8fb2a8698ccb22bfa",
+    "labels_used_for_selection": false,
+    "pixels_publicly_uploaded": false,
+    "status": "completed",
+    "same_encoder_source": true,
+    "experiment_code_sha256": "30544bd869e8f973ef7f9daeff2e90a8fef6493306294bb40e33b32029fc083c",
+    "runtime": {
+      "torch": "2.2.2+cu121",
+      "numpy": "1.24.3",
+      "cudnn_benchmark": false,
+      "cudnn_deterministic": false
+    },
+    "checkpoint_sha256": "6cd1876ef2bcc9872a5213dede6a6f077a42f74cf8039a6922f0aade5fad6c39",
+    "model_source_sha256": "ce1127abb2d58d26e3b7966d0b8b14e5cbc6e9652525d48c309424cf89a1b54f",
+    "checks": [
+      {
+        "device": "cpu",
+        "physical_gpu": null,
+        "gpu_uuid": null,
+        "v0_batch_frames": 16,
+        "v3_batch_frames": 32,
+        "frame_outputs": {
+          "shape": [
+            256,
+            342
+          ],
+          "max_absolute_error": 0.0,
+          "mean_absolute_error": 0.0,
+          "bitexact": true,
+          "within_declared_tolerance": true,
+          "atol": 1e-05,
+          "rtol": 1e-05
+        },
+        "same_crop_pooling_roundoff": {
+          "shape": [
+            64,
+            342
+          ],
+          "max_absolute_error": 2.384185791015625e-07,
+          "mean_absolute_error": 6.0507406025160956e-09,
+          "bitexact": false,
+          "within_declared_tolerance": true,
+          "atol": 1e-05,
+          "rtol": 1e-05
+        },
+        "cpu_vs_device_v3_outputs": null,
+        "frozen_state_sha256": "fe9c61807a313752b718706c6f7b755a8f953d840c7f21df807df66c1dcd08ad",
+        "weights_changed": false,
+        "training_performed": false
+      },
+      {
+        "device": "cuda:0",
+        "physical_gpu": 0,
+        "gpu_uuid": "GPU-7ff18ebb-100e-98fe-038b-a98bd4f94248",
+        "v0_batch_frames": 16,
+        "v3_batch_frames": 32,
+        "frame_outputs": {
+          "shape": [
+            256,
+            342
+          ],
+          "max_absolute_error": 0.0,
+          "mean_absolute_error": 0.0,
+          "bitexact": true,
+          "within_declared_tolerance": true,
+          "atol": 1e-05,
+          "rtol": 1e-05
+        },
+        "same_crop_pooling_roundoff": {
+          "shape": [
+            64,
+            342
+          ],
+          "max_absolute_error": 2.384185791015625e-07,
+          "mean_absolute_error": 5.86120935282207e-09,
+          "bitexact": false,
+          "within_declared_tolerance": true,
+          "atol": 1e-05,
+          "rtol": 1e-05
+        },
+        "cpu_vs_device_v3_outputs": {
+          "shape": [
+            256,
+            342
+          ],
+          "max_absolute_error": 2.384185791015625e-06,
+          "mean_absolute_error": 7.649978335010881e-08,
+          "bitexact": false,
+          "within_declared_tolerance": true,
+          "atol": 1e-05,
+          "rtol": 1e-05
+        },
+        "frozen_state_sha256": "fe9c61807a313752b718706c6f7b755a8f953d840c7f21df807df66c1dcd08ad",
+        "weights_changed": false,
+        "training_performed": false
+      }
+    ],
+    "all_within_tolerance": true,
+    "interpretation": "Shared frozen Encoder source/state checked at V0 and V3 batch settings. Pooling test isolates two-stage float32 rounding; native crops/track choices are compared separately.",
+    "human_review_status": "PENDING_HUMAN_REVIEW"
+  },
+  "encoder_evidence_sha256": "d4781d3dfb19ddc6455893768cf1b551cc73b3ddfdfa19fa9ab7490b3ef44b97",
+  "encoder_cross_device_checks_count": 1,
+  "encoder_cross_device_checks_all_pass": true,
+  "geometry": {
+    "status": "completed",
+    "historical_metadata_replayed_only": true,
+    "denseface_recomputed_for_v0": false,
+    "replay_source": {
+      "allowed_splits": [
+        "train",
+        "validation"
+      ],
+      "base_commit": "3a94eb112ae40c26fb183f85b199325e9dc98f52",
+      "configuration_sha256": {
+        "matcher_config": "a41995247051d5ac5c9fe0a56ba891d3e81c5f0525fc8b06b4212933684728e8",
+        "matcher_protocol": "66267385a623cb938d0e97f8f207077d64a2b206f706bb6c575211a4761cb0b4",
+        "sface": "0ba9fbfa01b5270c96627c4ef784da859931e02f04419c829e83484087c34e79",
+        "templates": "c37a4651d545b1d1680e8f8c57f89d896d0d14a16412eb4ae29ffe17dce4988b",
+        "video_config": "868c62086851336a2ced807fc308e1687d35bc75489e9a5a090281ce40c21744",
+        "yunet": "8f2383e4dd3cfbb4553ea8718107fc0423210dc964f9f4280604804ed2552fa4"
+      },
+      "decoded_geometry": {
+        "fps": 8,
+        "height": 288,
+        "width": 512
+      },
+      "denseface_or_asd_executed": false,
+      "frozen_video_utilities_sha256": "f38b8c41461e956630533d55eef4f9340563f6c5ddd189e2db3e7b34938a7403",
+      "geometry_code_sha256": "c87abcbf6b00f3dd125ec00ee0c61dd5e49e4bb344d302b64820469f61c2bc1f",
+      "historical_features_modified": false,
+      "human_review_status": "PENDING_HUMAN_REVIEW",
+      "matcher_source_sha256": "14a16e7b016967cd396a1e030c217429c41e60b267ecd8d9b03ee85f6df4839f",
+      "schema": "frozen_v0_geometry_replay_v1",
+      "test_accessed_by_replay": false
+    },
+    "receipt_sha256": "59ce3147b7515dd8c49ab0b7a3b195c1f4464d3a818e1399e7fc9af43a4fbdec",
+    "provenance_sha256": "621f8750631b063e7d682af3ef96ee7ccf2a128a7fbb18e991d61c049553dbf7",
+    "protocol_sha256": "702a43b07d671b55375fa9f0745f17a2ae1a87405882ce7059d0c7fd3e2528fe",
+    "ordered_private_records_digest": "a3bfa81bc31d47d6029b1674a4ea8fc696fb6ed8d88354e43f90847974ccba43",
+    "expected_v0_valid_by_split": {
+      "train": 4012,
+      "validation": 445
+    },
+    "verified_historical_geometry_by_split": {
+      "train": 4012,
+      "validation": 445
+    },
+    "unverified_replays_excluded_from_box_comparison": true,
+    "all_frame_comparisons_are_paired_within_same_utterance": true,
+    "frame_iou_is_human_identity_accuracy": false,
+    "source_crops_or_case_geometry_uploaded": false,
+    "human_review_status": "PENDING_HUMAN_REVIEW"
+  },
+  "linear_diagnostics": [
+    {
+      "record_type": "linear_probe",
+      "comparison": "A_v0_v3",
+      "split": "validation",
+      "train_n": 3073,
+      "validation_n": 346,
+      "feature_width": 342,
+      "train_class_counts": {
+        "0": 1343,
+        "1": 371,
+        "2": 85,
+        "3": 245,
+        "4": 502,
+        "5": 86,
+        "6": 441
+      },
+      "validation_class_counts": {
+        "0": 137,
+        "1": 44,
+        "2": 10,
+        "3": 36,
+        "4": 50,
+        "5": 7,
+        "6": 62
+      },
+      "train_cohort_mask_sha256": "47b0e342ab1f0c0e2de579c3f450ad04fb4dceb7cc3466f9dc9b3119a02f790a",
+      "validation_cohort_mask_sha256": "a612187c4872b8b2f1cee4a6e361bfe9543c66361c4db7d7604eae591b89d0b8",
+      "class_order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "estimator": "StandardScaler on paired Train only; float32 / sqrt(width); RidgeClassifier(alpha=1, solver=lsqr)",
+      "alpha": 1.0,
+      "hyperparameter_search": false,
+      "validation_used_for_scaler_or_fit": false,
+      "cmerc_training_or_forward": false,
+      "human_review_status": "PENDING_HUMAN_REVIEW",
+      "train_source": "v0",
+      "evaluation_source": "v0",
+      "scaler_source": "v0",
+      "scaler_mean_sha256": "23f3eb5908d64bcafd9a08dc96e87607332be29710bee00c87cadf141c739ec3",
+      "scaler_scale_sha256": "262ac0a30662f1867055b8837651dc4b85ef5d88cfec8269f643caba141dc0c3",
+      "scaler_fit_n": 3073,
+      "status": "completed",
+      "evaluation_mode": "self_representation",
+      "accuracy": 0.4277456647398844,
+      "weighted_f1": 0.3147075297085337,
+      "macro_f1": 0.16329999239043325,
+      "macro_f1_label_policy": "Fixed class order; sklearn zero_division=0; class support is separately reported",
+      "per_class_f1": [
+        0.5887640449438202,
+        0.038461538461538464,
+        0.0,
+        0.15,
+        0.12903225806451613,
+        0.0,
+        0.2368421052631579
+      ],
+      "confusion_matrix": [
+        [
+          131,
+          1,
+          0,
+          0,
+          3,
+          0,
+          2
+        ],
+        [
+          39,
+          1,
+          0,
+          0,
+          2,
+          0,
+          2
+        ],
+        [
+          9,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          30,
+          2,
+          0,
+          3,
+          0,
+          0,
+          1
+        ],
+        [
+          45,
+          1,
+          0,
+          0,
+          4,
+          0,
+          0
+        ],
+        [
+          6,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          48,
+          2,
+          0,
+          0,
+          3,
+          0,
+          9
+        ]
+      ],
+      "interpretation": "Same-cohort descriptive visual diagnostic. Transfer rows do not retrain or run CMERC; no matched-face human truth is implied."
+    },
+    {
+      "record_type": "linear_probe",
+      "comparison": "A_v0_v3",
+      "split": "validation",
+      "train_n": 3073,
+      "validation_n": 346,
+      "feature_width": 342,
+      "train_class_counts": {
+        "0": 1343,
+        "1": 371,
+        "2": 85,
+        "3": 245,
+        "4": 502,
+        "5": 86,
+        "6": 441
+      },
+      "validation_class_counts": {
+        "0": 137,
+        "1": 44,
+        "2": 10,
+        "3": 36,
+        "4": 50,
+        "5": 7,
+        "6": 62
+      },
+      "train_cohort_mask_sha256": "47b0e342ab1f0c0e2de579c3f450ad04fb4dceb7cc3466f9dc9b3119a02f790a",
+      "validation_cohort_mask_sha256": "a612187c4872b8b2f1cee4a6e361bfe9543c66361c4db7d7604eae591b89d0b8",
+      "class_order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "estimator": "StandardScaler on paired Train only; float32 / sqrt(width); RidgeClassifier(alpha=1, solver=lsqr)",
+      "alpha": 1.0,
+      "hyperparameter_search": false,
+      "validation_used_for_scaler_or_fit": false,
+      "cmerc_training_or_forward": false,
+      "human_review_status": "PENDING_HUMAN_REVIEW",
+      "train_source": "v0",
+      "evaluation_source": "v3",
+      "scaler_source": "v0",
+      "scaler_mean_sha256": "23f3eb5908d64bcafd9a08dc96e87607332be29710bee00c87cadf141c739ec3",
+      "scaler_scale_sha256": "262ac0a30662f1867055b8837651dc4b85ef5d88cfec8269f643caba141dc0c3",
+      "scaler_fit_n": 3073,
+      "status": "completed",
+      "evaluation_mode": "unchanged_linear_transfer",
+      "accuracy": 0.43641618497109824,
+      "weighted_f1": 0.3314807033076072,
+      "macro_f1": 0.1793390941282173,
+      "macro_f1_label_policy": "Fixed class order; sklearn zero_division=0; class support is separately reported",
+      "per_class_f1": [
+        0.588235294117647,
+        0.07547169811320754,
+        0.0,
+        0.15,
+        0.16666666666666669,
+        0.0,
+        0.27499999999999997
+      ],
+      "confusion_matrix": [
+        [
+          130,
+          2,
+          0,
+          0,
+          1,
+          0,
+          4
+        ],
+        [
+          40,
+          2,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          9,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          30,
+          1,
+          0,
+          3,
+          0,
+          0,
+          2
+        ],
+        [
+          44,
+          1,
+          0,
+          0,
+          5,
+          0,
+          0
+        ],
+        [
+          6,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          46,
+          2,
+          0,
+          0,
+          3,
+          0,
+          11
+        ]
+      ],
+      "interpretation": "Same-cohort descriptive visual diagnostic. Transfer rows do not retrain or run CMERC; no matched-face human truth is implied."
+    },
+    {
+      "record_type": "linear_probe",
+      "comparison": "A_v0_v3",
+      "split": "validation",
+      "train_n": 3073,
+      "validation_n": 346,
+      "feature_width": 342,
+      "train_class_counts": {
+        "0": 1343,
+        "1": 371,
+        "2": 85,
+        "3": 245,
+        "4": 502,
+        "5": 86,
+        "6": 441
+      },
+      "validation_class_counts": {
+        "0": 137,
+        "1": 44,
+        "2": 10,
+        "3": 36,
+        "4": 50,
+        "5": 7,
+        "6": 62
+      },
+      "train_cohort_mask_sha256": "47b0e342ab1f0c0e2de579c3f450ad04fb4dceb7cc3466f9dc9b3119a02f790a",
+      "validation_cohort_mask_sha256": "a612187c4872b8b2f1cee4a6e361bfe9543c66361c4db7d7604eae591b89d0b8",
+      "class_order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "estimator": "StandardScaler on paired Train only; float32 / sqrt(width); RidgeClassifier(alpha=1, solver=lsqr)",
+      "alpha": 1.0,
+      "hyperparameter_search": false,
+      "validation_used_for_scaler_or_fit": false,
+      "cmerc_training_or_forward": false,
+      "human_review_status": "PENDING_HUMAN_REVIEW",
+      "train_source": "v3",
+      "evaluation_source": "v0",
+      "scaler_source": "v3",
+      "scaler_mean_sha256": "ddda9b3ca5a00c49df65f692a8e8e07a182cc8b829e5c6374544f9c3f1847e91",
+      "scaler_scale_sha256": "66bb98d4a5b60e2ca88bd72c0c567e1fe39b07a864416ba414304d06800f7f9c",
+      "scaler_fit_n": 3073,
+      "status": "completed",
+      "evaluation_mode": "unchanged_linear_transfer",
+      "accuracy": 0.4190751445086705,
+      "weighted_f1": 0.3076231008920822,
+      "macro_f1": 0.15840499312392722,
+      "macro_f1_label_policy": "Fixed class order; sklearn zero_division=0; class support is separately reported",
+      "per_class_f1": [
+        0.5778781038374717,
+        0.0,
+        0.0,
+        0.14634146341463414,
+        0.15384615384615383,
+        0.0,
+        0.2307692307692308
+      ],
+      "confusion_matrix": [
+        [
+          128,
+          1,
+          0,
+          1,
+          4,
+          0,
+          3
+        ],
+        [
+          39,
+          0,
+          0,
+          0,
+          3,
+          0,
+          2
+        ],
+        [
+          9,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          32,
+          0,
+          0,
+          3,
+          0,
+          0,
+          1
+        ],
+        [
+          44,
+          1,
+          0,
+          0,
+          5,
+          0,
+          0
+        ],
+        [
+          6,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          48,
+          2,
+          0,
+          0,
+          3,
+          0,
+          9
+        ]
+      ],
+      "interpretation": "Same-cohort descriptive visual diagnostic. Transfer rows do not retrain or run CMERC; no matched-face human truth is implied."
+    },
+    {
+      "record_type": "linear_probe",
+      "comparison": "A_v0_v3",
+      "split": "validation",
+      "train_n": 3073,
+      "validation_n": 346,
+      "feature_width": 342,
+      "train_class_counts": {
+        "0": 1343,
+        "1": 371,
+        "2": 85,
+        "3": 245,
+        "4": 502,
+        "5": 86,
+        "6": 441
+      },
+      "validation_class_counts": {
+        "0": 137,
+        "1": 44,
+        "2": 10,
+        "3": 36,
+        "4": 50,
+        "5": 7,
+        "6": 62
+      },
+      "train_cohort_mask_sha256": "47b0e342ab1f0c0e2de579c3f450ad04fb4dceb7cc3466f9dc9b3119a02f790a",
+      "validation_cohort_mask_sha256": "a612187c4872b8b2f1cee4a6e361bfe9543c66361c4db7d7604eae591b89d0b8",
+      "class_order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "estimator": "StandardScaler on paired Train only; float32 / sqrt(width); RidgeClassifier(alpha=1, solver=lsqr)",
+      "alpha": 1.0,
+      "hyperparameter_search": false,
+      "validation_used_for_scaler_or_fit": false,
+      "cmerc_training_or_forward": false,
+      "human_review_status": "PENDING_HUMAN_REVIEW",
+      "train_source": "v3",
+      "evaluation_source": "v3",
+      "scaler_source": "v3",
+      "scaler_mean_sha256": "ddda9b3ca5a00c49df65f692a8e8e07a182cc8b829e5c6374544f9c3f1847e91",
+      "scaler_scale_sha256": "66bb98d4a5b60e2ca88bd72c0c567e1fe39b07a864416ba414304d06800f7f9c",
+      "scaler_fit_n": 3073,
+      "status": "completed",
+      "evaluation_mode": "self_representation",
+      "accuracy": 0.42485549132947975,
+      "weighted_f1": 0.31188989891972485,
+      "macro_f1": 0.1593891855022697,
+      "macro_f1_label_policy": "Fixed class order; sklearn zero_division=0; class support is separately reported",
+      "per_class_f1": [
+        0.588235294117647,
+        0.0,
+        0.0,
+        0.14634146341463414,
+        0.13114754098360654,
+        0.0,
+        0.25
+      ],
+      "confusion_matrix": [
+        [
+          130,
+          1,
+          0,
+          1,
+          2,
+          0,
+          3
+        ],
+        [
+          40,
+          0,
+          0,
+          0,
+          2,
+          0,
+          2
+        ],
+        [
+          9,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          30,
+          1,
+          0,
+          3,
+          0,
+          0,
+          2
+        ],
+        [
+          44,
+          2,
+          0,
+          0,
+          4,
+          0,
+          0
+        ],
+        [
+          6,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          46,
+          3,
+          0,
+          0,
+          3,
+          0,
+          10
+        ]
+      ],
+      "interpretation": "Same-cohort descriptive visual diagnostic. Transfer rows do not retrain or run CMERC; no matched-face human truth is implied."
+    },
+    {
+      "record_type": "linear_probe",
+      "comparison": "B_official_v3",
+      "split": "validation",
+      "train_n": 4200,
+      "validation_n": 654,
+      "feature_width": 342,
+      "train_class_counts": {
+        "0": 1925,
+        "1": 467,
+        "2": 140,
+        "3": 336,
+        "4": 672,
+        "5": 115,
+        "6": 545
+      },
+      "validation_class_counts": {
+        "0": 265,
+        "1": 82,
+        "2": 22,
+        "3": 71,
+        "4": 93,
+        "5": 16,
+        "6": 105
+      },
+      "train_cohort_mask_sha256": "9a9bf96435d7296924d940d64ebfc2d8a3e3b497868a6608356dadf05d94c417",
+      "validation_cohort_mask_sha256": "bdcbbd505173caa773923de4cd51f9614f98eb8c4ea3136227f3ba240ecd0065",
+      "class_order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "estimator": "StandardScaler on paired Train only; float32 / sqrt(width); RidgeClassifier(alpha=1, solver=lsqr)",
+      "alpha": 1.0,
+      "hyperparameter_search": false,
+      "validation_used_for_scaler_or_fit": false,
+      "cmerc_training_or_forward": false,
+      "human_review_status": "PENDING_HUMAN_REVIEW",
+      "train_source": "official",
+      "evaluation_source": "official",
+      "scaler_source": "official",
+      "scaler_mean_sha256": "50050b87dca6256ec87a7cd70126666028b742ecad431a0e183187e6fdf265cf",
+      "scaler_scale_sha256": "93f66b40ec0462d4d887b0b87f1327af75e50d5009878b1eecf7ff2705b32962",
+      "scaler_fit_n": 4200,
+      "status": "completed",
+      "evaluation_mode": "self_representation",
+      "accuracy": 0.39755351681957185,
+      "weighted_f1": 0.262021914670286,
+      "macro_f1": 0.11277407276035553,
+      "macro_f1_label_policy": "Fixed class order; sklearn zero_division=0; class support is separately reported",
+      "per_class_f1": [
+        0.5737327188940092,
+        0.04597701149425288,
+        0.0,
+        0.05479452054794521,
+        0.03361344537815126,
+        0.0,
+        0.08130081300813008
+      ],
+      "confusion_matrix": [
+        [
+          249,
+          2,
+          0,
+          0,
+          8,
+          0,
+          6
+        ],
+        [
+          71,
+          2,
+          0,
+          0,
+          8,
+          0,
+          1
+        ],
+        [
+          21,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          67,
+          0,
+          0,
+          2,
+          1,
+          0,
+          1
+        ],
+        [
+          87,
+          0,
+          0,
+          0,
+          2,
+          0,
+          4
+        ],
+        [
+          13,
+          0,
+          0,
+          0,
+          3,
+          0,
+          0
+        ],
+        [
+          95,
+          1,
+          0,
+          0,
+          4,
+          0,
+          5
+        ]
+      ],
+      "interpretation": "Same-cohort descriptive visual diagnostic. Transfer rows do not retrain or run CMERC; no matched-face human truth is implied."
+    },
+    {
+      "record_type": "linear_probe",
+      "comparison": "B_official_v3",
+      "split": "validation",
+      "train_n": 4200,
+      "validation_n": 654,
+      "feature_width": 342,
+      "train_class_counts": {
+        "0": 1925,
+        "1": 467,
+        "2": 140,
+        "3": 336,
+        "4": 672,
+        "5": 115,
+        "6": 545
+      },
+      "validation_class_counts": {
+        "0": 265,
+        "1": 82,
+        "2": 22,
+        "3": 71,
+        "4": 93,
+        "5": 16,
+        "6": 105
+      },
+      "train_cohort_mask_sha256": "9a9bf96435d7296924d940d64ebfc2d8a3e3b497868a6608356dadf05d94c417",
+      "validation_cohort_mask_sha256": "bdcbbd505173caa773923de4cd51f9614f98eb8c4ea3136227f3ba240ecd0065",
+      "class_order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "estimator": "StandardScaler on paired Train only; float32 / sqrt(width); RidgeClassifier(alpha=1, solver=lsqr)",
+      "alpha": 1.0,
+      "hyperparameter_search": false,
+      "validation_used_for_scaler_or_fit": false,
+      "cmerc_training_or_forward": false,
+      "human_review_status": "PENDING_HUMAN_REVIEW",
+      "train_source": "v3",
+      "evaluation_source": "v3",
+      "scaler_source": "v3",
+      "scaler_mean_sha256": "40b6d64bd0b33593edaae7217c125cf915b2acbfdd95811afc30366647ab4fd4",
+      "scaler_scale_sha256": "7146e486771d38d7e6dd760aa9a638e8b11aceeaeb781a645a89f40240a1cf2a",
+      "scaler_fit_n": 4200,
+      "status": "completed",
+      "evaluation_mode": "self_representation",
+      "accuracy": 0.43119266055045874,
+      "weighted_f1": 0.3154533680554965,
+      "macro_f1": 0.16264557067921162,
+      "macro_f1_label_policy": "Fixed class order; sklearn zero_division=0; class support is separately reported",
+      "per_class_f1": [
+        0.5864485981308412,
+        0.046511627906976744,
+        0.0,
+        0.12820512820512822,
+        0.13675213675213677,
+        0.0,
+        0.2406015037593985
+      ],
+      "confusion_matrix": [
+        [
+          251,
+          0,
+          0,
+          0,
+          7,
+          0,
+          7
+        ],
+        [
+          72,
+          2,
+          0,
+          0,
+          5,
+          0,
+          3
+        ],
+        [
+          22,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          65,
+          0,
+          0,
+          5,
+          1,
+          0,
+          0
+        ],
+        [
+          81,
+          2,
+          0,
+          0,
+          8,
+          0,
+          2
+        ],
+        [
+          14,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          86,
+          0,
+          0,
+          1,
+          2,
+          0,
+          16
+        ]
+      ],
+      "interpretation": "Same-cohort descriptive visual diagnostic. Transfer rows do not retrain or run CMERC; no matched-face human truth is implied."
+    },
+    {
+      "record_type": "linear_probe",
+      "comparison": "C_all_three",
+      "split": "validation",
+      "train_n": 2129,
+      "validation_n": 332,
+      "feature_width": 342,
+      "train_class_counts": {
+        "0": 936,
+        "1": 258,
+        "2": 62,
+        "3": 172,
+        "4": 348,
+        "5": 53,
+        "6": 300
+      },
+      "validation_class_counts": {
+        "0": 131,
+        "1": 44,
+        "2": 10,
+        "3": 35,
+        "4": 47,
+        "5": 7,
+        "6": 58
+      },
+      "train_cohort_mask_sha256": "510df5e762645773c43354c8385c966d1e8c77edcef4a0a1e03137204a0b1e1d",
+      "validation_cohort_mask_sha256": "85083e376fde1a782e7de99efbca3b78429a1aa72f011883a9ad7b3a5d5585bc",
+      "class_order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "estimator": "StandardScaler on paired Train only; float32 / sqrt(width); RidgeClassifier(alpha=1, solver=lsqr)",
+      "alpha": 1.0,
+      "hyperparameter_search": false,
+      "validation_used_for_scaler_or_fit": false,
+      "cmerc_training_or_forward": false,
+      "human_review_status": "PENDING_HUMAN_REVIEW",
+      "train_source": "v0",
+      "evaluation_source": "v0",
+      "scaler_source": "v0",
+      "scaler_mean_sha256": "41f261a482eac52a1b5fad75033ebb8ab256ea86c0ceb70182c386db6c9501bc",
+      "scaler_scale_sha256": "9bf36fa1eea5774b3378edea4446cfa1b49c2dd93947f76ec2dc8ee1ae66c3ff",
+      "scaler_fit_n": 2129,
+      "status": "completed",
+      "evaluation_mode": "self_representation",
+      "accuracy": 0.42771084337349397,
+      "weighted_f1": 0.31356314488450404,
+      "macro_f1": 0.1633611776304492,
+      "macro_f1_label_policy": "Fixed class order; sklearn zero_division=0; class support is separately reported",
+      "per_class_f1": [
+        0.5901639344262295,
+        0.07272727272727272,
+        0.0,
+        0.10526315789473684,
+        0.1694915254237288,
+        0.0,
+        0.2058823529411765
+      ],
+      "confusion_matrix": [
+        [
+          126,
+          0,
+          0,
+          0,
+          3,
+          0,
+          2
+        ],
+        [
+          40,
+          2,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          9,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          29,
+          4,
+          0,
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          41,
+          1,
+          0,
+          0,
+          5,
+          0,
+          0
+        ],
+        [
+          6,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          45,
+          3,
+          0,
+          0,
+          3,
+          0,
+          7
+        ]
+      ],
+      "interpretation": "Same-cohort descriptive visual diagnostic. Transfer rows do not retrain or run CMERC; no matched-face human truth is implied."
+    },
+    {
+      "record_type": "linear_probe",
+      "comparison": "C_all_three",
+      "split": "validation",
+      "train_n": 2129,
+      "validation_n": 332,
+      "feature_width": 342,
+      "train_class_counts": {
+        "0": 936,
+        "1": 258,
+        "2": 62,
+        "3": 172,
+        "4": 348,
+        "5": 53,
+        "6": 300
+      },
+      "validation_class_counts": {
+        "0": 131,
+        "1": 44,
+        "2": 10,
+        "3": 35,
+        "4": 47,
+        "5": 7,
+        "6": 58
+      },
+      "train_cohort_mask_sha256": "510df5e762645773c43354c8385c966d1e8c77edcef4a0a1e03137204a0b1e1d",
+      "validation_cohort_mask_sha256": "85083e376fde1a782e7de99efbca3b78429a1aa72f011883a9ad7b3a5d5585bc",
+      "class_order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "estimator": "StandardScaler on paired Train only; float32 / sqrt(width); RidgeClassifier(alpha=1, solver=lsqr)",
+      "alpha": 1.0,
+      "hyperparameter_search": false,
+      "validation_used_for_scaler_or_fit": false,
+      "cmerc_training_or_forward": false,
+      "human_review_status": "PENDING_HUMAN_REVIEW",
+      "train_source": "v3",
+      "evaluation_source": "v3",
+      "scaler_source": "v3",
+      "scaler_mean_sha256": "db7f8a03585ad4186be29783e426e4fd72c236fbc5aab2464b0df23bf4ed9383",
+      "scaler_scale_sha256": "6c431c55d359960b22b2d6bb4f59243f4adde8326555a627e06d95fd4ee77623",
+      "scaler_fit_n": 2129,
+      "status": "completed",
+      "evaluation_mode": "self_representation",
+      "accuracy": 0.42168674698795183,
+      "weighted_f1": 0.3094221526297899,
+      "macro_f1": 0.15839384721444186,
+      "macro_f1_label_policy": "Fixed class order; sklearn zero_division=0; class support is separately reported",
+      "per_class_f1": [
+        0.5862884160756502,
+        0.03773584905660377,
+        0.0,
+        0.10256410256410256,
+        0.13559322033898305,
+        0.0,
+        0.24657534246575347
+      ],
+      "confusion_matrix": [
+        [
+          124,
+          0,
+          0,
+          1,
+          3,
+          0,
+          3
+        ],
+        [
+          41,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          10,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          29,
+          2,
+          0,
+          2,
+          0,
+          0,
+          2
+        ],
+        [
+          41,
+          2,
+          0,
+          0,
+          4,
+          0,
+          0
+        ],
+        [
+          6,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          41,
+          4,
+          0,
+          0,
+          4,
+          0,
+          9
+        ]
+      ],
+      "interpretation": "Same-cohort descriptive visual diagnostic. Transfer rows do not retrain or run CMERC; no matched-face human truth is implied."
+    },
+    {
+      "record_type": "linear_probe",
+      "comparison": "C_all_three",
+      "split": "validation",
+      "train_n": 2129,
+      "validation_n": 332,
+      "feature_width": 342,
+      "train_class_counts": {
+        "0": 936,
+        "1": 258,
+        "2": 62,
+        "3": 172,
+        "4": 348,
+        "5": 53,
+        "6": 300
+      },
+      "validation_class_counts": {
+        "0": 131,
+        "1": 44,
+        "2": 10,
+        "3": 35,
+        "4": 47,
+        "5": 7,
+        "6": 58
+      },
+      "train_cohort_mask_sha256": "510df5e762645773c43354c8385c966d1e8c77edcef4a0a1e03137204a0b1e1d",
+      "validation_cohort_mask_sha256": "85083e376fde1a782e7de99efbca3b78429a1aa72f011883a9ad7b3a5d5585bc",
+      "class_order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "estimator": "StandardScaler on paired Train only; float32 / sqrt(width); RidgeClassifier(alpha=1, solver=lsqr)",
+      "alpha": 1.0,
+      "hyperparameter_search": false,
+      "validation_used_for_scaler_or_fit": false,
+      "cmerc_training_or_forward": false,
+      "human_review_status": "PENDING_HUMAN_REVIEW",
+      "train_source": "official",
+      "evaluation_source": "official",
+      "scaler_source": "official",
+      "scaler_mean_sha256": "036c44382307356f6a72114515bab272dc2b82b362435a9c46a24019cedf85ff",
+      "scaler_scale_sha256": "717e6be366001ca6cb93af2314a1f89ad5f95f6e50f44cfb9c0bfa75be74a262",
+      "scaler_fit_n": 2129,
+      "status": "completed",
+      "evaluation_mode": "self_representation",
+      "accuracy": 0.3493975903614458,
+      "weighted_f1": 0.2396391561782369,
+      "macro_f1": 0.10003087872759393,
+      "macro_f1_label_policy": "Fixed class order; sklearn zero_division=0; class support is separately reported",
+      "per_class_f1": [
+        0.5378973105134474,
+        0.0,
+        0.0,
+        0.0,
+        0.02898550724637681,
+        0.0,
+        0.13333333333333333
+      ],
+      "confusion_matrix": [
+        [
+          110,
+          4,
+          0,
+          2,
+          12,
+          0,
+          3
+        ],
+        [
+          37,
+          0,
+          0,
+          0,
+          3,
+          0,
+          4
+        ],
+        [
+          9,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          28,
+          2,
+          0,
+          0,
+          2,
+          0,
+          3
+        ],
+        [
+          42,
+          3,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          6,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          46,
+          2,
+          0,
+          1,
+          4,
+          0,
+          5
+        ]
+      ],
+      "interpretation": "Same-cohort descriptive visual diagnostic. Transfer rows do not retrain or run CMERC; no matched-face human truth is implied."
+    }
+  ],
+  "protocol": {
+    "schema": "meld_denseface_v0_v3_audit_v1",
+    "base_commit": "3a94eb112ae40c26fb183f85b199325e9dc98f52",
+    "allowed_splits": [
+      "train",
+      "validation"
+    ],
+    "canonical_counts": {
+      "train": 9989,
+      "validation": 1109
+    },
+    "key_fields": [
+      "dialogue_id",
+      "utterance_id",
+      "source_utterance_index"
+    ],
+    "v3_independent_policy": {
+      "base_protocol_sha256": "518256dfb9a8682915a4f3b2535bb0d6bee0236888c81361399c6f3c8f97dbb1",
+      "retain_v0_vectors_or_acceptance": false,
+      "reuse_authenticated_raw_track_features": true,
+      "improved_frontend_on_every_standard_consensus_rejection": true,
+      "supplement_only_missing_improved_runs": true,
+      "anonymous_donors": "Rebuild one fixed independent donor per qualifying utterance, then one leave-one-utterance-out rescue pass; no recursive bootstrap",
+      "all_base_acceptance_thresholds_unchanged": true
+    },
+    "same_crop_check": {
+      "sampling_seed": "MELD-V0-V3-same-crop-v1",
+      "utterances_per_split": 32,
+      "maximum_crops_per_utterance": 4,
+      "devices": [
+        "cpu",
+        "uuid_bound_local_gpu"
+      ],
+      "historical_batch_frames": 16,
+      "v3_batch_frames": 32,
+      "absolute_tolerance": 1e-05,
+      "relative_tolerance": 1e-05,
+      "pooling_roundoff_control": "Identical observed crops split into two artificial track groups; compare two-stage float32 means to single float64 mean"
+    },
+    "comparisons": {
+      "A": "V0 and independent V3 both valid, exactly paired Canonical rows; old-only and new-only availability reported separately",
+      "B": "Official and independent V3 both valid, exactly paired Canonical rows; additional V0 availability strata remain separate",
+      "C": "Independent V3-only full Canonical roster, with explicit missing reasons and no inherited V0 validity",
+      "official_is_dimensionwise_ground_truth": false,
+      "undefined_cosine_or_pearson": "Report denominator and undefined counts; never silently replace with zero",
+      "histogram_bins": 32,
+      "histogram_fit": "Train only, shared across the two compared representations; lower and upper overflow bins retained",
+      "covariance_ddof": 1,
+      "statistical_significance_claims": false
+    },
+    "geometry": {
+      "v0_metadata": "Frozen 8Hz frontend replay, no DenseFace encoding; use geometry only after full crop bytes and rejection reason match authenticated V0 archives",
+      "coordinates": "Normalize xywh by the actual 512x288 V0 and 768x432 V3 decoded canvases",
+      "frame_matching": "Greedy one-to-one by smallest absolute timestamp difference, stable index tie-breaks",
+      "maximum_time_difference_seconds": 0.125,
+      "overlap_proxy_threshold": 0.5,
+      "geometric_agreement_is_human_identity_accuracy": false
+    },
+    "linear_diagnostic": {
+      "estimator": "RidgeClassifier",
+      "alpha": 1.0,
+      "solver": "lsqr",
+      "standard_scaler": "Separate representation-specific scalers fit on identical paired Train rows only",
+      "normalization": "Scaled float32 features divided by sqrt(342), following the existing repository diagnostic",
+      "cohorts": [
+        "A_v0_v3",
+        "B_official_v3",
+        "C_all_three"
+      ],
+      "hyperparameter_search": false,
+      "unchanged_linear_transfer_A": "Use the training representation scaler and classifier on the other representation without refitting",
+      "linear_transfer_is_cmerc_evaluation": false,
+      "missing_train_class": "Not estimable; do not change the protocol silently",
+      "metrics": [
+        "accuracy",
+        "weighted_f1",
+        "macro_f1",
+        "per_class_f1",
+        "confusion_matrix"
+      ]
+    },
+    "cmerc_denseface_e1_e2_training": false,
+    "human_review_status": "PENDING_HUMAN_REVIEW",
+    "human_annotations_required_this_audit": false,
+    "public_data_policy": "Aggregate statistics, code, reports and hashes only; no per-utterance labels, vectors, media, identity embeddings or model weights"
+  },
+  "protocol_sha256": "702a43b07d671b55375fa9f0745f17a2ae1a87405882ce7059d0c7fd3e2528fe",
+  "locked_source_policy_sha256": "3f2e350a1104f640d19143b4d9b0665f7a098b03eb31729f20283cf6acf62a19",
+  "execution": {
+    "COMPLETIONS_RUNNING.json": {
+      "started_at": "2026-12-07T15:04:49.670582+00:00",
+      "host": "local user23",
+      "independent_code_sha256": "37abb8f6f3dc1bc32ed0452a032b7b7cd7ef66cb42f3915af4b1d60eb24781e5",
+      "jobs": [
+        {
+          "shard": 0,
+          "pid": 3502160,
+          "gpu": 0,
+          "gpu_uuid": "GPU-7ff18ebb-100e-98fe-038b-a98bd4f94248",
+          "workers": 2,
+          "log": "/tmp/meld-v0-v3-completion-full-shard0.log",
+          "command": [
+            "/home/yangbin/miniconda3/envs/multimodalerc310/bin/python",
+            "-u",
+            "-B",
+            "-m",
+            "meld_denseface_v0_v3_audit.independent",
+            "--phase",
+            "complete",
+            "--source-root",
+            "/data2/yb/paper/lyx-msa/CMERC",
+            "--private",
+            "/data2/yb/paper/lyx-msa/CMERC/formal_modality_interference/local/meld_denseface_v0_v3_audit",
+            "--gpu",
+            "0",
+            "--gpu-uuid",
+            "GPU-7ff18ebb-100e-98fe-038b-a98bd4f94248",
+            "--workers",
+            "2",
+            "--shard-index",
+            "0",
+            "--num-shards",
+            "4"
+          ],
+          "preflight_external_memory_used_mib": 7714
+        },
+        {
+          "shard": 1,
+          "pid": 3502161,
+          "gpu": 1,
+          "gpu_uuid": "GPU-eed2f34f-b4c0-7b7a-498e-71a026e30c5a",
+          "workers": 2,
+          "log": "/tmp/meld-v0-v3-completion-full-shard1.log",
+          "command": [
+            "/home/yangbin/miniconda3/envs/multimodalerc310/bin/python",
+            "-u",
+            "-B",
+            "-m",
+            "meld_denseface_v0_v3_audit.independent",
+            "--phase",
+            "complete",
+            "--source-root",
+            "/data2/yb/paper/lyx-msa/CMERC",
+            "--private",
+            "/data2/yb/paper/lyx-msa/CMERC/formal_modality_interference/local/meld_denseface_v0_v3_audit",
+            "--gpu",
+            "1",
+            "--gpu-uuid",
+            "GPU-eed2f34f-b4c0-7b7a-498e-71a026e30c5a",
+            "--workers",
+            "2",
+            "--shard-index",
+            "1",
+            "--num-shards",
+            "4"
+          ],
+          "preflight_external_memory_used_mib": 7714
+        },
+        {
+          "shard": 2,
+          "pid": 3502162,
+          "gpu": 2,
+          "gpu_uuid": "GPU-d17e4326-9d3b-2025-fbf8-c9b0d16623a0",
+          "workers": 2,
+          "log": "/tmp/meld-v0-v3-completion-full-shard2.log",
+          "command": [
+            "/home/yangbin/miniconda3/envs/multimodalerc310/bin/python",
+            "-u",
+            "-B",
+            "-m",
+            "meld_denseface_v0_v3_audit.independent",
+            "--phase",
+            "complete",
+            "--source-root",
+            "/data2/yb/paper/lyx-msa/CMERC",
+            "--private",
+            "/data2/yb/paper/lyx-msa/CMERC/formal_modality_interference/local/meld_denseface_v0_v3_audit",
+            "--gpu",
+            "2",
+            "--gpu-uuid",
+            "GPU-d17e4326-9d3b-2025-fbf8-c9b0d16623a0",
+            "--workers",
+            "2",
+            "--shard-index",
+            "2",
+            "--num-shards",
+            "4"
+          ],
+          "preflight_external_memory_used_mib": 7203
+        },
+        {
+          "shard": 3,
+          "pid": 3502163,
+          "gpu": 3,
+          "gpu_uuid": "GPU-e53c5e2b-cabd-d4e7-ab11-b12f94557456",
+          "workers": 2,
+          "log": "/tmp/meld-v0-v3-completion-full-shard3.log",
+          "command": [
+            "/home/yangbin/miniconda3/envs/multimodalerc310/bin/python",
+            "-u",
+            "-B",
+            "-m",
+            "meld_denseface_v0_v3_audit.independent",
+            "--phase",
+            "complete",
+            "--source-root",
+            "/data2/yb/paper/lyx-msa/CMERC",
+            "--private",
+            "/data2/yb/paper/lyx-msa/CMERC/formal_modality_interference/local/meld_denseface_v0_v3_audit",
+            "--gpu",
+            "3",
+            "--gpu-uuid",
+            "GPU-e53c5e2b-cabd-d4e7-ab11-b12f94557456",
+            "--workers",
+            "2",
+            "--shard-index",
+            "3",
+            "--num-shards",
+            "4"
+          ],
+          "preflight_external_memory_used_mib": 7219
+        }
+      ],
+      "concurrency_rationale": "Same frozen frontend/models as successful4-worker capacity run; external jobs now use about7-8GiB per12GiB GPU. Reduce to2workers/GPU to leave headroom; no batch/protocol change and no server migration."
+    },
+    "GEOMETRY_RUNNING.json": {
+      "pid": 3383396,
+      "host": "local user23",
+      "workers": 8,
+      "gpu_used": false,
+      "command": [
+        "/home/yangbin/miniconda3/envs/multimodalerc310/bin/python",
+        "-u",
+        "-B",
+        "-m",
+        "meld_denseface_v0_v3_audit.geometry",
+        "--source-root",
+        "/data2/yb/paper/lyx-msa/CMERC",
+        "--private",
+        "/data2/yb/paper/lyx-msa/CMERC/formal_modality_interference/local/meld_denseface_v0_v3_audit",
+        "--workers",
+        "8"
+      ],
+      "log": "/tmp/meld-v0-v3-geometry-full.log",
+      "code_sha256": "c87abcbf6b00f3dd125ec00ee0c61dd5e49e4bb344d302b64820469f61c2bc1f",
+      "started_at": "2026-12-07T14:57:44.523241+00:00",
+      "base_commit": "3a94eb112ae40c26fb183f85b199325e9dc98f52"
+    }
+  },
+  "publication_code_sha256": {
+    "__init__.py": "35940808adca66ccaa4d94225a61403a5bfec9aebdcfe64dafb3e0a3249d534d",
+    "encoder.py": "30544bd869e8f973ef7f9daeff2e90a8fef6493306294bb40e33b32029fc083c",
+    "geometry.py": "c87abcbf6b00f3dd125ec00ee0c61dd5e49e4bb344d302b64820469f61c2bc1f",
+    "geometry_statistics.py": "e632b97d261a6f219a46f1b7cd6bc8364ea84611eff2988ba9d366054f79357e",
+    "independent.py": "37abb8f6f3dc1bc32ed0452a032b7b7cd7ef66cb42f3915af4b1d60eb24781e5",
+    "linear.py": "b04496d3939117069033ded903daa4827858029a39f339d8ddcad3fefeef2664",
+    "report.py": "1f186e77f965d73b1bbb20646f8327016842620ac30b7fcb5ca22896d73fdd11",
+    "run.py": "a58227bb9f01750ec0e74052f8a88f3fec17a29ce34a2ce6b8615bd6c92113f0",
+    "sources.py": "f2c97fb140d6935a4fe2a7303b7e0a4ea1ece0a3980a1a87d74923ff5d6de77e",
+    "statistics.py": "04140aa28708b971a317460902d770cd03886873601a44088594016d18881222",
+    "test_encoder.py": "2d282412142de6d503e4d7c0c56c5aa5845f32bc852e587187b9fefe9d283cb8",
+    "test_geometry.py": "3e397c039f04108b83d1749f6b5ede18671ad9675896da1abd235f0a17963f22",
+    "test_geometry_statistics.py": "b51d838f530799d1322f3b6aad3e44de5222b010ddac221fd40c2dec1f1c5279",
+    "test_independent.py": "40147f01c0b45752460006c730b9de3f78b03c0a7dc32fcb744a7605e145a025",
+    "test_linear.py": "6b7852c57aa37d61fcebb31f2cbfc83cf89770f1a311e1e631e34cd47f2d0032",
+    "test_report.py": "7d97360c6f8b9b614c0827f3b805cb96fe578cba8b0b068c815c20fd3a4fee34",
+    "test_run.py": "1913380ecc8451d78230d29384e91cf7a37ccdd61c68f5fee682c296d15606f6",
+    "test_sources.py": "e1b6e72f49ee2316827c6058435b8169e90e479a90e4ed6a96f3ccff610437dc",
+    "test_statistics.py": "5af35d6b21f3b863e72bd3a73888ab4d299a3866062a8d5e9d8894e1bb40f34b"
+  },
+  "runtime": {
+    "host": "user23",
+    "python": "3.10.20",
+    "packages": {
+      "numpy": "1.24.3",
+      "scipy": "1.15.3",
+      "scikit-learn": "1.3.2",
+      "torch": "2.2.2+cu121",
+      "opencv-python": "4.10.0.84"
+    }
+  },
+  "constraints": {
+    "test_data_accessed_this_audit": false,
+    "cmerc_training_or_forward": false,
+    "denseface_training": false,
+    "e1_e2_fitting": false,
+    "new_corruptions_generated": false,
+    "historical_features_overwritten": false,
+    "v0_vectors_in_v3_only": 0,
+    "linear_probe_models_fitted": 7,
+    "linear_scaler_fit_split": "train"
+  },
+  "human_review_status": "PENDING_HUMAN_REVIEW",
+  "human_annotations_received": 0,
+  "scientific_judgment_markdown": "### 1. V0 和 V3 是否使用相同 DenseFace 编码器？\n\n是。两条重建路径使用同一冻结 DenseFace 实现、权重和 342 维读出（权重 SHA-256 `6cd1876ef2bcc9872a5213dede6a6f077a42f74cf8039a6922f0aade5fad6c39`）。64 条 MELD 话语、256 张相同裁剪的实测中，同设备 V0 batch16 与 V3 batch32 的逐帧输出逐位相同。CPU 对 GPU 最大差为 `2.38×10⁻⁶`，不能写成跨设备零差；人工两组同裁剪的两阶段池化舍入最大差 `2.38×10⁻⁷`，均在预先声明的容差内。本轮没有训练 DenseFace。\n\n### 2. 原生话语特征变化主要来自哪里？\n\n主要来自输入人脸、对齐/选帧、轨迹和聚合规则，而非更换编码器。共同有效队列为 Train 3073、Validation 346；余弦中位数分别 `0.996404/0.996658`，逐维 Pearson 中位数 `0.929322/0.940121`，CKA `0.901946/0.917687`，表明高度相近，但原生话语向量没有一条逐位相同，也没有一条全部坐标在绝对 `1e-5` 内相等。\n\nValidation 共同队列平均实际编码帧数由 `21.20` 降至 `15.10`；时间配对帧的加权框 IoU 为 `0.922619`，每话语均权 IoU 为 `0.910275`。V3 的 ASD 视频是 25 fps，DenseFace 却只编码实际检测到并对齐的观察帧，且每轨最多 32 帧，不能把 25 fps 误写成每秒编码 25 张脸。Validation 话语特征平均 L2 差 `0.879376`，相对 L2 差均值约 `11.44%`；差异明显大于同裁剪数值舍入。上述观测不能将选脸、对齐、采样和池化各自的因果贡献拆成百分比，框重合也不是人物身份正确率。\n\n### 3. V3 与 Official 的差异是否意味着失败？\n\n不意味着失败。主 B 比较在完全相同的 4200 条 Train、654 条 Validation 上进行。Validation 的 Official/V3 余弦中位数约 `0.292324`，逐维 Pearson 中位数约 `0.004345`；同队列坐标均值约 `0.09729/0.35192`、标准差 `0.27077/0.21879`、话语 L2 范数中位数 `5.2818/7.5421`，协方差结构也不同。Official 的历史权重和前端无法据这些向量绑定为当前 LYX 的同一个编码器，故不应要求逐坐标相等，也不能单独由低余弦认定 V3 无效。\n\n在这一 B 队列、相同 Train 样本和各自 Train-only StandardScaler 下，单视觉固定 Ridge 的 Validation W-F1 为 Official `26.20%`、V3 `31.55%`（差 `+5.34` 个百分点）。这是表示可用性的描述性证据，不是 CMERC 性能、原论文复现成绩或人物匹配准确率。\n\n### 4. 是否值得现在全部统一替换为 V3？\n\n不建议直接全量替换正式输入。无 V0 保留的 V3-only 实际技术接受为 Train `6161/9989=61.68%`、Validation `691/1109=62.31%`，而不是前一轮混合 Combined 的约 71%。相对 V0，新增加了 `3088/345` 条，也失去了 `939/99` 条旧有效话语（旧有效队列的 `23.40%/22.25%`）。所有 Canonical 行仍被保留；这里的失去是视觉输入变为显式无效，并非删除话语或标签。\n\nA 共同队列的自拟合线性 W-F1 为 V0 `31.47%`、V3 `31.19%`，没有本轮提升证据；差 `-0.28` 个百分点也没有被宣称统计显著。三方共同队列（2129 Train、332 Validation）中 V0/V3/Official 分别为 `31.36%/30.94%/23.96%`，不能与不同队列的 A/B 绝对分数混比。V3 扩大了技术覆盖，但质量收益尚不足以证明应替换所有旧有效输入。两版本来就是同一编码器空间，没有为了消除“编码器不同”而强制统一的必然性；保留 V0 或采用明确来源的混合候选仍可作为下一轮对照，不能当作本轮已经验证的最优方案。\n\n### 5. 是否建议重新训练 MELD CMERC？\n\n支持下一阶段预注册的小规模受控重训比较，但不能据本审计声称“兼容性上必须重训”或“重训后一定提升”。冻结 V0 的线性分类器和 Scaler 直接评估 V3 时，A 队列 W-F1 为 `33.15%`，没有观察到该线性代理的迁移崩溃；这也不能外推成旧 CMERC 可无损接入 V3。\n\n建议先分层检查新增、丢失和共同有效话语，再在相同模型、划分、种子、文本/音频及训练协议下，分别隔离表示变化和视觉可用性变化：先用共同视觉 mask 控制帧表示差异，再比较各自原生 mask 的覆盖效应。若正式采用 V3，应以该数据版本的 Train 拟合预处理，并以受控 CMERC 对照确认效果。本轮只拟合了授权的七个视觉线性探针，没有训练或前向运行 CMERC、E1/E2。\n\n### Train/Validation 漂移与证据边界\n\n在 A 的相同有效队列上，V0/V3 的逐维直方图 JS 均值约 `0.01364/0.01338`，相对协方差漂移约 `0.20476/0.19052`。这是固定分箱下的描述性小差异，没有可靠性或显著性结论；各自 own_valid 队列人数不同，更不能据较低 JS 直接宣称 V3 更稳定。Validation 的独立 V3 按情绪覆盖率为 `55.0%–76.5%`，缺失并不均匀；该偏差也应进入后续对照。全部 4457 条 V0 有效话语的前端重放均与历史灰度裁剪和原因逐字节一致。匹配几何、表示相关和情绪线性探针仍不能替代独立目标脸/说话状态人工审核，最终状态保持 `PENDING_HUMAN_REVIEW`。",
+  "verification": {
+    "unit_tests": {
+      "passed": 212,
+      "subtests_passed": 11,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0,
+      "preexisting_deprecation_warnings": 1,
+      "junit_sha256": "59341bce47747827bb0b707ad972f243bc126ced3bc9cfe26071d26b03d9712e",
+      "text_log_sha256": "e8c49a2bf8cc4037f29a3b25c750d3b68b979f52bb8d07072c06ac7af149a8d8",
+      "scope": [
+        "new feature-audit package",
+        "base V3 package",
+        "previous visual coverage package",
+        "frozen speaker boundary tests"
+      ],
+      "official_model_weight_tests_enabled": true
+    },
+    "same_crop_actual_frames": 256,
+    "v0_geometry_replayed_and_exact": 4457,
+    "independent_improved_completions": 1610,
+    "unlimited_completion_shards": 4,
+    "independent_archives_read_back": 2,
+    "all_canonical_keys_rows_finite_masks_verified": true,
+    "native_v0_v3_equal_common_vectors": 0,
+    "legacy_v0_vector_inheritance": 0,
+    "historical_signed_files_rehashed_unchanged": 282,
+    "readback_proof_sha256": "b4c7fd5ece4523ebe9c3cb5f060db09ac0ca9d4ddd09a5f3e530d82209154aad",
+    "new_model_or_feature_tests_used_real_test_data": false,
+    "human_matching_annotations": 0,
+    "syntax_compilation": "passed",
+    "project_lint_typecheck_config": "none; no new tool dependency installed"
+  },
+  "original_aggregate_checkpoint_sha256": "45f9fa88c93fd6a37e2d9c903a1993dd893bcaee0a417c475a7f0cc1c42e4089",
+  "publication_supplement_sha256": "b3cf760c862e633b5442759e108a092ac08a565b49552e3501d420ae74a2105a",
+  "official_interpretation": "reference_only_not_dimensionwise_ground_truth",
+  "public_output_sha256": {
+    "FINAL_REPORT.md": "404f04b39dc82fabeea72375820474a9810bb544fa71c3ce681796d04a74b77c",
+    "V0_V3_FEATURE_COMPARISON.csv": "3b9d4694ef47599f727cce61503b52717df00e07da841da5e441c7ac4d7f1854",
+    "OFFICIAL_V3_FEATURE_COMPARISON.csv": "d6415f0738d3a4209074a6c9122157aaf15782a719065421902b6c97b615a8a8",
+    "FEATURE_DISTRIBUTION.csv": "246613e490abc0c50bfeecb7e1e5b2a238b8863551c697f0c9173f8d14bf8bd4",
+    "UTTERANCE_ALIGNMENT_AUDIT.csv": "9fe235182eec58bc5c2abba859a938a849d5d8becbeabb5b761f70fa4b05a123",
+    "V3_UNIFORM_COVERAGE.csv": "850d8a2be8110887a82b0e8ffc8a41d4a2b0d396588d11cafcc8b829c9e844e2"
+  }
+}
