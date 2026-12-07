@@ -1,0 +1,283 @@
+{
+  "base_commit": "f5c43c0dec428ad0933916678515298f044b542b",
+  "status": "EXPLORATORY_UNREVIEWED_NOT_FOR_FINAL_CLAIM",
+  "formal_status": "PENDING_HUMAN_REVIEW",
+  "formal_protocol_must_remain_unchanged": true,
+  "target": "clean_top1_correct",
+  "raw_confidence": "original_C0",
+  "e1_comparator_only_after_all_fits": true,
+  "split": "canonical_validation",
+  "visual": "V0",
+  "seeds": [
+    20261203,
+    20261204,
+    20261205,
+    20261206,
+    20261207
+  ],
+  "outer": "leave_one_dialogue_out",
+  "inner": 3,
+  "l2_candidates": {
+    "IEMOCAP": [
+      0.03,
+      0.1,
+      0.3
+    ],
+    "MELD": [
+      0.003,
+      0.01,
+      0.03
+    ]
+  },
+  "objective": "mean_routed_binary_brier + 0.5*l2*weight_norm_squared; intercept_unpenalized",
+  "standardization": "train_fold_observed_only",
+  "missing": "NaN_plus_explicit_mask",
+  "route": "selected_features_any_observed; otherwise_exact_C0",
+  "bias_controls": "same_route_same_training_cohort; no_pattern_specific_E2",
+  "models": {
+    "Text_JS": {
+      "family": "single",
+      "columns": [
+        0
+      ],
+      "sensitivity": false
+    },
+    "Text_D_pred": {
+      "family": "single",
+      "columns": [
+        1
+      ],
+      "sensitivity": false
+    },
+    "Text_mu": {
+      "family": "single",
+      "columns": [
+        2
+      ],
+      "sensitivity": false
+    },
+    "Text_delta_signed": {
+      "family": "single",
+      "columns": [
+        3
+      ],
+      "sensitivity": false
+    },
+    "Audio_JS": {
+      "family": "single",
+      "columns": [
+        5
+      ],
+      "sensitivity": false
+    },
+    "Audio_D_pred": {
+      "family": "single",
+      "columns": [
+        6
+      ],
+      "sensitivity": false
+    },
+    "Audio_mu": {
+      "family": "single",
+      "columns": [
+        7
+      ],
+      "sensitivity": false
+    },
+    "Audio_delta_signed": {
+      "family": "single",
+      "columns": [
+        8
+      ],
+      "sensitivity": false
+    },
+    "Visual_JS": {
+      "family": "single",
+      "columns": [
+        10
+      ],
+      "sensitivity": false
+    },
+    "Visual_D_pred": {
+      "family": "single",
+      "columns": [
+        11
+      ],
+      "sensitivity": false
+    },
+    "Visual_mu": {
+      "family": "single",
+      "columns": [
+        12
+      ],
+      "sensitivity": false
+    },
+    "Visual_delta_signed": {
+      "family": "single",
+      "columns": [
+        13
+      ],
+      "sensitivity": false
+    },
+    "JS_only": {
+      "family": "indicator_group",
+      "columns": [
+        0,
+        5,
+        10
+      ],
+      "sensitivity": false
+    },
+    "D_pred_only": {
+      "family": "indicator_group",
+      "columns": [
+        1,
+        6,
+        11
+      ],
+      "sensitivity": false
+    },
+    "mu_only": {
+      "family": "indicator_group",
+      "columns": [
+        2,
+        7,
+        12
+      ],
+      "sensitivity": false
+    },
+    "delta_signed_only": {
+      "family": "indicator_group",
+      "columns": [
+        3,
+        8,
+        13
+      ],
+      "sensitivity": false
+    },
+    "Text_only": {
+      "family": "modality_group",
+      "columns": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "sensitivity": false
+    },
+    "Audio_only": {
+      "family": "modality_group",
+      "columns": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "sensitivity": false
+    },
+    "Visual_only": {
+      "family": "modality_group",
+      "columns": [
+        10,
+        11,
+        12,
+        13
+      ],
+      "sensitivity": false
+    },
+    "JS+D_pred": {
+      "family": "combination",
+      "columns": [
+        0,
+        1,
+        5,
+        6,
+        10,
+        11
+      ],
+      "sensitivity": false
+    },
+    "JS+mu": {
+      "family": "combination",
+      "columns": [
+        0,
+        2,
+        5,
+        7,
+        10,
+        12
+      ],
+      "sensitivity": false
+    },
+    "D_pred+delta_signed": {
+      "family": "combination",
+      "columns": [
+        1,
+        3,
+        6,
+        8,
+        11,
+        13
+      ],
+      "sensitivity": false
+    },
+    "Full_E2": {
+      "family": "full",
+      "columns": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        10,
+        11,
+        12,
+        13
+      ],
+      "sensitivity": false
+    },
+    "Text_delta_absolute": {
+      "family": "absolute_sensitivity",
+      "columns": [
+        4
+      ],
+      "sensitivity": true
+    },
+    "Audio_delta_absolute": {
+      "family": "absolute_sensitivity",
+      "columns": [
+        9
+      ],
+      "sensitivity": true
+    },
+    "Visual_delta_absolute": {
+      "family": "absolute_sensitivity",
+      "columns": [
+        14
+      ],
+      "sensitivity": true
+    },
+    "delta_absolute_only": {
+      "family": "absolute_sensitivity",
+      "columns": [
+        4,
+        9,
+        14
+      ],
+      "sensitivity": true
+    }
+  },
+  "adaptive_feature_selection": false,
+  "full_columns": "all_12_main_signed_features_predeclared",
+  "logit_epsilon": 1e-15,
+  "unknown_labels": "preserve_canonical_manifest; exclude_only_unidentifiable_correctness_metrics",
+  "gain": "both mean Brier/NLL improve and each improves in >=4/5 seeds",
+  "no_iid_seed_significance_claim": true,
+  "test_sealed": true,
+  "cmerc_forwards": 0,
+  "new_perturbations": 0,
+  "feature_extractions": 0
+}
