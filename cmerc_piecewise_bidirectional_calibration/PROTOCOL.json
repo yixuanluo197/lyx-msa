@@ -1,0 +1,130 @@
+{
+  "base_commit": "1675716fcf93bf3af62c999cd821ae7a0499e082",
+  "status": "EXPLORATORY_UNREVIEWED_NOT_FOR_FINAL_CLAIM",
+  "formal_human_review_status": "PENDING_HUMAN_REVIEW",
+  "formal_protocol_modified": false,
+  "model": "frozen_CMERC",
+  "datasets": [
+    "IEMOCAP",
+    "MELD"
+  ],
+  "seeds": [
+    20261203,
+    20261204,
+    20261205,
+    20261206,
+    20261207
+  ],
+  "target": "original_Clean_Top1_correct",
+  "confidence": "original_C0",
+  "e1": "independent_frozen_Validation_comparator_only",
+  "visual": "V0",
+  "independent_modalities": true,
+  "joint_raw_input_interference": false,
+  "coverage_expansion": false,
+  "primary_conditions": {
+    "text": [
+      "mild"
+    ],
+    "audio": [
+      "pitch_p1",
+      "pitch_m1",
+      "timbre_mild"
+    ],
+    "visual": [
+      "occlusion_20",
+      "blur_sigma2"
+    ]
+  },
+  "condition_aggregation": "equal physical versions within each fixed condition, then equal available primary conditions within modality",
+  "indicator_definitions": {
+    "D_pred": "original_C0 - mean q[Clean_Top1]",
+    "mu": "mean[1(argmax q != Clean_Top1)*max(q)]"
+  },
+  "columns": {
+    "D_only": [
+      1,
+      6,
+      11
+    ],
+    "mu_only": [
+      2,
+      7,
+      12
+    ],
+    "D_mu": [
+      1,
+      2,
+      6,
+      7,
+      11,
+      12
+    ]
+  },
+  "formula": {
+    "lambda": "sum(mask_j*w_j*z_j)",
+    "s": "sigmoid(lambda-alpha)",
+    "beta": 1,
+    "lower": "2*s*C0 when s<=0.5",
+    "upper": "C0+(1-C0)*(2*s-1) when s>0.5",
+    "logit_C0": false,
+    "extra_modality_weights": false,
+    "normalization_denominator": false,
+    "fallback": "all selected metrics missing: exact original C0 without sigmoid or alpha"
+  },
+  "validation": {
+    "outer": "leave_one_dialogue_out",
+    "inner": 3,
+    "l2_candidates": {
+      "IEMOCAP": [
+        0.03,
+        0.1,
+        0.3
+      ],
+      "MELD": [
+        0.003,
+        0.01,
+        0.03
+      ]
+    },
+    "objective": "mean routed Binary_Brier + 0.5*l2*||w||^2; alpha unpenalized",
+    "standardization": "train-fold observed-only; NaN + explicit mask",
+    "shared_parameters_across_availability_patterns": true,
+    "gain": "mean Brier/NLL both decrease against same-formula same-route Bias, each improves in >=4/5 Seeds"
+  },
+  "selection": {
+    "prespecified": "D_mu",
+    "fallback_if_no_gain": "D_mu; exploratory_not_validated_effective",
+    "multiple_qualifiers": "lower mean Brier; within near threshold prefer fewer columns",
+    "brier_near_threshold": 0.0001,
+    "uses": "Validation_only"
+  },
+  "freeze_before_any_Test_asset": [
+    "formula",
+    "columns",
+    "l2",
+    "weights",
+    "alpha",
+    "standardization",
+    "conditions",
+    "availability",
+    "C0_fallback"
+  ],
+  "Test": {
+    "one_shot": true,
+    "label_blind_generation_QC_features_inference": true,
+    "seal_all_predictions_before_labels": true,
+    "no_refit_or_retune": true,
+    "full_and_active_metrics": [
+      "brier",
+      "nll",
+      "ece15",
+      "auroc",
+      "auprc"
+    ],
+    "reliability": "15bin sufficient statistics pooled over5Seeds; no iid CI"
+  },
+  "cm_training": false,
+  "human_review_deferred": true,
+  "independent_seed_significance_claim": false
+}
