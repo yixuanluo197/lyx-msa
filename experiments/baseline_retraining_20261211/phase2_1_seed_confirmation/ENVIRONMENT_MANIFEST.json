@@ -1,0 +1,364 @@
+{
+  "schema": "lyx_phase2_restored_training_environment_v1",
+  "recorded_at_utc": "2026-12-11T09:22:19.884641+00:00",
+  "status": "HISTORICAL_TORCH113_ENVIRONMENT_RECOVERED",
+  "historical_environment_reused": true,
+  "environment_prefix": "/data2/yb/conda_envs/cmerc-xp-repro",
+  "environment_modified": false,
+  "dependencies_installed": false,
+  "isolated_process_library_path_fix_only": true,
+  "historical_launcher_source": {
+    "path": "/data2/yb/paper/lyx-msa/CMERC/meld_scaler_ablation/run_validation.sh",
+    "sha256": "2b042112ace267facb9560fd6875dedeae7f8ab1f202cec9bb1b2b0430cce9f9",
+    "lines": "10-15",
+    "python_prefix_matches": true
+  },
+  "runtime": {
+    "python": "3.10.13 | packaged by conda-forge | (main, Dec 23 2023, 15:36:39) [GCC 12.3.0]",
+    "python_executable": "/data2/yb/conda_envs/cmerc-xp-repro/bin/python",
+    "platform": "Linux-6.8.0-60-generic-x86_64-with-glibc2.39",
+    "torch": "1.13.1+cu117",
+    "cuda_runtime": "11.7",
+    "cudnn": 8500,
+    "packages": {
+      "torch": "1.13.1+cu117",
+      "torch-geometric": "2.4.0",
+      "torch-scatter": "2.1.0+pt113cu117",
+      "torch-sparse": "0.6.15+pt113cu117",
+      "numpy": "1.26.4",
+      "scipy": "1.11.4",
+      "scikit-learn": "1.3.2",
+      "ipdb": "0.13.13",
+      "tqdm": "4.67.1",
+      "pandas": "1.5.3",
+      "pytest": "8.3.5"
+    },
+    "all_installed_packages": {
+      "asttokens": "3.0.2",
+      "certifi": "2026.7.22",
+      "charset-normalizer": "3.5.2",
+      "cloudpickle": "3.1.2",
+      "decorator": "5.3.1",
+      "exceptiongroup": "1.3.1",
+      "executing": "2.3.0",
+      "idna": "3.20",
+      "iniconfig": "2.3.1",
+      "ipdb": "0.13.13",
+      "ipython": "8.39.0",
+      "jedi": "0.20.1",
+      "Jinja2": "3.1.6",
+      "joblib": "1.6.0",
+      "MarkupSafe": "3.0.4",
+      "matplotlib-inline": "0.2.2",
+      "numpy": "1.26.4",
+      "nvidia-cusparse-cu11": "11.7.5.86",
+      "packaging": "26.3",
+      "pandas": "1.5.3",
+      "parso": "0.8.7",
+      "pexpect": "4.9.0",
+      "pillow": "12.3.0",
+      "pip": "24.2",
+      "pluggy": "1.6.0",
+      "prompt_toolkit": "3.0.53",
+      "protobuf": "7.36.2",
+      "psutil": "7.1.0",
+      "ptyprocess": "0.7.0",
+      "pure_eval": "0.2.4",
+      "Pygments": "2.21.0",
+      "pyparsing": "3.3.3",
+      "pytest": "8.3.5",
+      "python-dateutil": "2.9.0.post0",
+      "pytz": "2026.5",
+      "requests": "2.34.2",
+      "scikit-learn": "1.3.2",
+      "scipy": "1.11.4",
+      "setuptools": "84.0.0",
+      "six": "1.17.0",
+      "stack-data": "0.6.3",
+      "tensorboardX": "2.6.4",
+      "threadpoolctl": "3.7.0",
+      "tomli": "2.5.0",
+      "torch": "1.13.1+cu117",
+      "torch-scatter": "2.1.0+pt113cu117",
+      "torch-sparse": "0.6.15+pt113cu117",
+      "torch_geometric": "2.4.0",
+      "torchvision": "0.14.1+cu117",
+      "tqdm": "4.67.1",
+      "traitlets": "5.16.1",
+      "typing_extensions": "4.16.0",
+      "urllib3": "2.8.0",
+      "wcwidth": "0.9.2",
+      "wheel": "0.48.0"
+    }
+  },
+  "launch_environment": {
+    "python": "/data2/yb/conda_envs/cmerc-xp-repro/bin/python",
+    "LD_LIBRARY_PATH": "/data2/yb/conda_envs/cmerc-xp-repro/lib/python3.10/site-packages/nvidia/cusparse/lib:/data2/yb/conda_envs/cmerc-xp-repro/lib",
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "CUDA_DEVICE_ORDER": "PCI_BUS_ID"
+  },
+  "required_additional_launch_environment": {
+    "MKL_NUM_THREADS": "1",
+    "CUDA_VISIBLE_DEVICES": "Set per job to one healthy local GPU; validate host GPU UUID and logical cuda:0 mapping."
+  },
+  "library_path_must_be_set_before_python_starts": true,
+  "initial_missing_library_diagnosis": {
+    "symptom": "Direct torch_sparse import without historical LD_LIBRARY_PATH failed on libcusparse.so.11",
+    "resolution": "Reuse existing env/site-packages/nvidia/cusparse/lib with env/lib as process-only LD_LIBRARY_PATH; no installed files changed.",
+    "clean_fresh_process_extension_imports": "PASS"
+  },
+  "backend_verification": {
+    "extension_import_exit_code": 0,
+    "extension_versions": {
+      "torch": "1.13.1+cu117",
+      "cuda": "11.7",
+      "pyg": "2.4.0",
+      "scatter": "2.1.0+pt113cu117",
+      "sparse": "0.6.15+pt113cu117",
+      "extension_imports": "PASS"
+    },
+    "cuda_kernel_probe": {
+      "exit_code": 0,
+      "CUDA_VISIBLE_DEVICES": "GPU-7ff18ebb-100e-98fe-038b-a98bd4f94248",
+      "no_model_forward": true,
+      "no_training": true,
+      "stdout": "{\"cuda_available\": true, \"device_name\": \"NVIDIA TITAN Xp\", \"capability\": [6, 1], \"scatter_cuda_check\": \"PASS\", \"sparse_cuda_check\": \"PASS\"}\n",
+      "stderr": "",
+      "parsed_result": {
+        "cuda_available": true,
+        "device_name": "NVIDIA TITAN Xp",
+        "capability": [
+          6,
+          1
+        ],
+        "scatter_cuda_check": "PASS",
+        "sparse_cuda_check": "PASS"
+      }
+    },
+    "pip_check": {
+      "exit_code": 0,
+      "stdout": "No broken requirements found.\n",
+      "stderr": ""
+    },
+    "all_checks_passed": true
+  },
+  "hardware": {
+    "server": "local user23, same server as historical baselines",
+    "gpu_inventory_at_probe": [
+      {
+        "host_gpu_index": 0,
+        "uuid": "GPU-7ff18ebb-100e-98fe-038b-a98bd4f94248",
+        "name": "NVIDIA TITAN Xp",
+        "driver_version": "575.51.03",
+        "memory_used_mib": 3,
+        "memory_total_mib": 12288,
+        "utilization_percent": 0,
+        "health_whitelisted": true
+      },
+      {
+        "host_gpu_index": 1,
+        "uuid": "GPU-eed2f34f-b4c0-7b7a-498e-71a026e30c5a",
+        "name": "NVIDIA TITAN Xp",
+        "driver_version": "575.51.03",
+        "memory_used_mib": 3,
+        "memory_total_mib": 12288,
+        "utilization_percent": 0,
+        "health_whitelisted": true
+      },
+      {
+        "host_gpu_index": 2,
+        "uuid": "GPU-d17e4326-9d3b-2025-fbf8-c9b0d16623a0",
+        "name": "NVIDIA TITAN Xp",
+        "driver_version": "575.51.03",
+        "memory_used_mib": 3,
+        "memory_total_mib": 12288,
+        "utilization_percent": 0,
+        "health_whitelisted": true
+      },
+      {
+        "host_gpu_index": 3,
+        "uuid": "GPU-e53c5e2b-cabd-d4e7-ab11-b12f94557456",
+        "name": "NVIDIA TITAN Xp",
+        "driver_version": "575.51.03",
+        "memory_used_mib": 3,
+        "memory_total_mib": 12288,
+        "utilization_percent": 0,
+        "health_whitelisted": true
+      }
+    ],
+    "compute_applications_at_probe": "",
+    "bad_big_gpu_4_policy": "No biggpu jobs or migration; its host GPU4 prohibition does not apply to local inventory0-3.",
+    "training_jobs_launched_by_environment_agent": 0,
+    "model_forwards_by_environment_agent": 0
+  },
+  "installed_runtime_artifact_hashes": {
+    "/data2/yb/conda_envs/cmerc-xp-repro/lib/python3.10/site-packages/numpy-1.26.4.dist-info/METADATA": {
+      "sha256": "b09734a7fed44e84b4c8161934ce532dff1e779ec6822d415644d117f6381070",
+      "bytes": 61041
+    },
+    "/data2/yb/conda_envs/cmerc-xp-repro/lib/python3.10/site-packages/scikit_learn-1.3.2.dist-info/METADATA": {
+      "sha256": "472cb3f90d0f953cd2cd302929267077edeaa084dcd11a67dafdef36ad7b5fea",
+      "bytes": 11156
+    },
+    "/data2/yb/conda_envs/cmerc-xp-repro/lib/python3.10/site-packages/scipy-1.11.4.dist-info/METADATA": {
+      "sha256": "fdf36501e848c07f24f1fbce284e197e77f939b3b7db0e0be856b53fd629f000",
+      "bytes": 60390
+    },
+    "/data2/yb/conda_envs/cmerc-xp-repro/lib/python3.10/site-packages/torch/_C.cpython-310-x86_64-linux-gnu.so": {
+      "sha256": "bfa2ad1df261aa6315ac50cbf6a8227b1eb06fb1558098e4ffbf3ec7e2de399e",
+      "bytes": 37377
+    },
+    "/data2/yb/conda_envs/cmerc-xp-repro/lib/python3.10/site-packages/torch/_C_flatbuffer.cpython-310-x86_64-linux-gnu.so": {
+      "sha256": "8e48c221d951d5895b59c322b4f68d7fbf85ffa701d7b3a5a7021fedc4cc2a6e",
+      "bytes": 37401
+    },
+    "/data2/yb/conda_envs/cmerc-xp-repro/lib/python3.10/site-packages/torch/__init__.py": {
+      "sha256": "54bb8bbcb339d76fa47f3d002de80656a1399c7a07324f8b95b106a5ad65f0cf",
+      "bytes": 39532
+    },
+    "/data2/yb/conda_envs/cmerc-xp-repro/lib/python3.10/site-packages/torch-1.13.1+cu117.dist-info/METADATA": {
+      "sha256": "3c664acb49d06cd235c99a888a0f2d2a0f710898c62c9dcbaacf6de637caebcf",
+      "bytes": 23794
+    },
+    "/data2/yb/conda_envs/cmerc-xp-repro/lib/python3.10/site-packages/torch-1.13.1+cu117.dist-info/RECORD": {
+      "sha256": "bec4dd192837fd2353eb0778082de4bb68d119c5c788bf228f0834c995dd564f",
+      "bytes": 1095017
+    },
+    "/data2/yb/conda_envs/cmerc-xp-repro/lib/python3.10/site-packages/torch_geometric-2.4.0.dist-info/METADATA": {
+      "sha256": "6a264bec5e3be0c919462b5f036a6874b730ac8d05b5150681ed3116b5f0c603",
+      "bytes": 63905
+    },
+    "/data2/yb/conda_envs/cmerc-xp-repro/lib/python3.10/site-packages/torch_geometric-2.4.0.dist-info/RECORD": {
+      "sha256": "4a13fd8daf2573d4580250da9550188c64e1fbd33c711effa91cbf7e1b959d87",
+      "bytes": 96475
+    },
+    "/data2/yb/conda_envs/cmerc-xp-repro/lib/python3.10/site-packages/torch_scatter/_scatter_cuda.so": {
+      "sha256": "4303c99e59184cc82795ef0760b60c50fb7145303e991ace603361278233e943",
+      "bytes": 3515712
+    },
+    "/data2/yb/conda_envs/cmerc-xp-repro/lib/python3.10/site-packages/torch_scatter/_version_cuda.so": {
+      "sha256": "1b9e87dee393fd87d8f0b4674d7ade073ac4cbe967b037ddbebe7f879c115158",
+      "bytes": 130640
+    },
+    "/data2/yb/conda_envs/cmerc-xp-repro/lib/python3.10/site-packages/torch_scatter-2.1.0+pt113cu117.dist-info/METADATA": {
+      "sha256": "e18ef9845ab4fac4d05728135895e7eecf656e87d8e8466a1eacd2316d93d986",
+      "bytes": 7174
+    },
+    "/data2/yb/conda_envs/cmerc-xp-repro/lib/python3.10/site-packages/torch_scatter-2.1.0+pt113cu117.dist-info/RECORD": {
+      "sha256": "7c9ce4dc56e616e1b62aafbaff3a94c0e61c3234bc6b20844b5db0023b7fba66",
+      "bytes": 3882
+    },
+    "/data2/yb/conda_envs/cmerc-xp-repro/lib/python3.10/site-packages/torch_sparse/_spmm_cuda.so": {
+      "sha256": "96d3d3731caa20741e5f593eafc7efff047850474c8afb79a1d5418d4c47a7ab",
+      "bytes": 13067696
+    },
+    "/data2/yb/conda_envs/cmerc-xp-repro/lib/python3.10/site-packages/torch_sparse/_version_cuda.so": {
+      "sha256": "678a6784748253e48ef78914ae5a9168bd56bb6dedc73b9dcba1849dfeb3a2af",
+      "bytes": 43416
+    },
+    "/data2/yb/conda_envs/cmerc-xp-repro/lib/python3.10/site-packages/torch_sparse-0.6.15+pt113cu117.dist-info/METADATA": {
+      "sha256": "c8eb7bfef523df01274e33bbe8ef93490b35f8279401ac06aa76429d21e83b14",
+      "bytes": 11307
+    },
+    "/data2/yb/conda_envs/cmerc-xp-repro/lib/python3.10/site-packages/torch_sparse-0.6.15+pt113cu117.dist-info/RECORD": {
+      "sha256": "61b5f9461fbe726bccdffc45194907c9349f95c42188854ad5d98f03e619bb04",
+      "bytes": 9130
+    }
+  },
+  "historical_resource_reference": [
+    {
+      "dataset": "IEMOCAP",
+      "model": "m3net",
+      "seed": 20261203,
+      "source_log": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/m3net_IEMOCAP_20261203/epochs.jsonl",
+      "source_log_sha256": "bff8facc6755d890c9be9f50399499fe284248b699590ac870cebbe4a0cd4b0a",
+      "epochs": 80,
+      "logged_epoch_seconds_sum": 36.70028399210423,
+      "logged_epoch_seconds_mean": 0.4587535499013029,
+      "peak_gpu_allocated_mib": 398.81591796875,
+      "peak_gpu_reserved_mib": 502.0,
+      "interpretation": "Historical one-process-per-GPU values, excluding startup/finalization; new full-gradient diagnostics can alter cost. Not a new pilot or a concurrency measurement."
+    },
+    {
+      "dataset": "IEMOCAP",
+      "model": "cmerc",
+      "seed": 20261203,
+      "source_log": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/cmerc_IEMOCAP_20261203/epochs.jsonl",
+      "source_log_sha256": "628fbea8b5c2e20db652dd5c2df162ea3aa876b811cbeabf0b8846e86f63d409",
+      "epochs": 80,
+      "logged_epoch_seconds_sum": 77.15415881946683,
+      "logged_epoch_seconds_mean": 0.9644269852433354,
+      "peak_gpu_allocated_mib": 542.9599609375,
+      "peak_gpu_reserved_mib": 650.0,
+      "interpretation": "Historical one-process-per-GPU values, excluding startup/finalization; new full-gradient diagnostics can alter cost. Not a new pilot or a concurrency measurement."
+    },
+    {
+      "dataset": "MELD",
+      "model": "m3net",
+      "seed": 20261203,
+      "source_log": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/m3net_MELD_20261203/epochs.jsonl",
+      "source_log_sha256": "223730e41a9ae23244ed1c3fa358ba12c1603e1ab6c981232aaf1c1b4f0de4e5",
+      "epochs": 40,
+      "logged_epoch_seconds_sum": 111.33900092262775,
+      "logged_epoch_seconds_mean": 2.7834750230656935,
+      "peak_gpu_allocated_mib": 302.27197265625,
+      "peak_gpu_reserved_mib": 368.0,
+      "interpretation": "Historical one-process-per-GPU values, excluding startup/finalization; new full-gradient diagnostics can alter cost. Not a new pilot or a concurrency measurement."
+    },
+    {
+      "dataset": "MELD",
+      "model": "cmerc",
+      "seed": 20261203,
+      "source_log": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/cmerc_MELD_20261203/epochs.jsonl",
+      "source_log_sha256": "093282ba7040697873ed204201c771cc859ae1936c11831ba7ed394d1d519982",
+      "epochs": 40,
+      "logged_epoch_seconds_sum": 236.63365801237524,
+      "logged_epoch_seconds_mean": 5.915841450309381,
+      "peak_gpu_allocated_mib": 367.5771484375,
+      "peak_gpu_reserved_mib": 500.0,
+      "interpretation": "Historical one-process-per-GPU values, excluding startup/finalization; new full-gradient diagnostics can alter cost. Not a new pilot or a concurrency measurement."
+    }
+  ],
+  "concurrency_policy": {
+    "measured_new_training_concurrency": false,
+    "candidate": "Assess two independent jobs on one healthy local GPU after real Train/Validation smoke, because historical peak is below1GiB/job; do not infer throughput from memory alone.",
+    "acceptance": "Benchmark fixed same batches and full requested gradient logging standalone and concurrent; preserve batch size16, FP32 and protocol. Keep concurrency only if total throughput improves and finite/memory gates pass.",
+    "do_not_start_pilots_before_smoke": true
+  },
+  "scope": {
+    "test_labels_read": false,
+    "test_forward_runs": 0,
+    "data_or_weights_copied": false,
+    "existing_environments_changed": false,
+    "new_formal_training_runs": 0,
+    "new_learning_rate_search_runs": 0
+  },
+  "limitations": [
+    "Existing environment exactly matches requested Torch1.13.1/CUDA11.7; currently installed PyG/extensions are measured actual versions, not retrospectively proven installed versions for every old run.",
+    "CUDA backend tests used only tiny synthetic tensors on local GPU0, not a model forward or optimizer step.",
+    "Per-run project-source dependency closure, Git commit/diff and experiment effective configuration are frozen by the parent execution lane separately."
+  ],
+  "private_receipt_sha256": {
+    "INSTALLED_ENVIRONMENT.json": "87e96af591ec0e57ee8608039109e6b3ac3a0b519cb8a3e23f0b947655f83fdc",
+    "RESTORED_PROCESS_ENV.json": "fa7c96878ad1a19144a9d3690041b8c93b27f063c71203093d5414dc091294a0",
+    "CUDA_EXTENSION_PROBE.json": "205f31a5519b544131817dfed93f7c50a95bcf00a7f100c5f2378f78489547c6",
+    "PIP_CHECK.json": "6c9d9e2ad18fef0e240d5e6f55bd404d50b6be66f25832ef18449b27fb657981"
+  },
+  "phase2_1_verification": {
+    "at_utc": "2026-12-11T10:58:14.008908+00:00",
+    "prior_manifest_sha256": "19b049288014fdc6f70a79abafc866e9032480d77cf733a00d4e01aa2d83ae1d",
+    "critical_artifacts_reverified": 18,
+    "torch": "1.13.1+cu117",
+    "cuda": "11.7",
+    "pyg": "2.4.0",
+    "torch_scatter": "2.1.0+pt113cu117",
+    "torch_sparse": "0.6.15+pt113cu117",
+    "cuda_scatter_and_spmm_passed": true,
+    "model_forward_runs": 0,
+    "dependencies_installed": false,
+    "server": "user23",
+    "gpu_inventory_raw": "0, GPU-7ff18ebb-100e-98fe-038b-a98bd4f94248, NVIDIA TITAN Xp, 209 MiB, 3 %\n1, GPU-eed2f34f-b4c0-7b7a-498e-71a026e30c5a, NVIDIA TITAN Xp, 3 MiB, 0 %\n2, GPU-d17e4326-9d3b-2025-fbf8-c9b0d16623a0, NVIDIA TITAN Xp, 3 MiB, 0 %\n3, GPU-e53c5e2b-cabd-d4e7-ab11-b12f94557456, NVIDIA TITAN Xp, 3 MiB, 0 %\n",
+    "test_accessed": false
+  }
+}
