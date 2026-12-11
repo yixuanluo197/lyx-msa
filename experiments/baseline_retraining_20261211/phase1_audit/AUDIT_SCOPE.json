@@ -1,0 +1,44 @@
+{
+  "phase": "Phase 1 audit only",
+  "audit_date_utc": "2026-12-11",
+  "delivery_base_origin_main": "2d7477e795e1adfeb3d0c7261fcdf007c286b109",
+  "actual_local_source_root": "/data2/yb/paper/lyx-msa/CMERC",
+  "actual_local_source_commit": "05c1789d9e1eeebc23869d55a62f90c2765d35fb",
+  "official_references": {
+    "M3NET": {
+      "url": "https://github.com/feiyuchen7/M3NET",
+      "commit": "4d0fa88cd4f92c72b053527e877763f54e29ccb2",
+      "local_source": "/data2/yb/paper/lyx-msa/M3NET-reference"
+    },
+    "CMERC": {
+      "url": "https://github.com/HITSZ-HLT/CMERC",
+      "commit": "815c7c060914f5b55db816c0ba3662b11d08552f"
+    }
+  },
+  "baselines": {
+    "IEMOCAP": "D audio+visual reconstructed; frozen LYX COSMIC text",
+    "MELD": "MinMax B reconstructed audio + DenseFace Visual V0; frozen LYX COSMIC text"
+  },
+  "seeds": [
+    20261203,
+    20261204,
+    20261205,
+    20261206,
+    20261207
+  ],
+  "permitted_dynamic_data_splits": [
+    "train",
+    "validation"
+  ],
+  "test_use": "existing historical aggregate summaries only",
+  "test_labels_read": false,
+  "test_forwards": 0,
+  "formal_training_runs": 0,
+  "learning_rate_search_runs": 0,
+  "official_features_as_model_inputs": false,
+  "source_features_weights_history_modified": false,
+  "large_binary_files_copied": false,
+  "publication_scope": "Only this newly added phase1_audit directory",
+  "workspace_guard_sha256": "385dc64f2347c755093a089d07ac3760bc3c62adfadf4fa29ee60c48f596069d",
+  "started_at_utc": "2026-12-11T05:14:23.159432+00:00"
+}

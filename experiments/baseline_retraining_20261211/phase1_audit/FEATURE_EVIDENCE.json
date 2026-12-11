@@ -1,0 +1,1134 @@
+{
+  "audit_scope": "LYX rebuilt Train/Validation only",
+  "role_allowlist": [
+    "train",
+    "validation"
+  ],
+  "test_label_reads": 0,
+  "test_feature_archive_reads": 0,
+  "model_forwards": 0,
+  "optimizer_steps": 0,
+  "official_feature_array_deserializations": 0,
+  "official_metadata_masks_retained": true,
+  "official_placeholder_probe": "0 versus37, no official feature values decoded",
+  "runtime_loader_probe": {
+    "IEMOCAP/train": {
+      "runtime_role": "train",
+      "runtime_arm": "D",
+      "dialogues": 108,
+      "official_placeholder_independence_exact": true,
+      "reconstructed_tensor_equality_exact": true,
+      "runtime_feature_sha256": {
+        "text": "38799f4cda30936a799ab46fdbe607148f1728b3a4f6d263a4c91567487c76c5",
+        "audio": "b2339638596b9f12fc9c14c861c827a7562fa806693b682dcdbec16e71dd8640",
+        "visual": "200a1b23bfc1331e64130b6b1db230e705dd5773f043f2d846593dc12c0408b6"
+      },
+      "actual_supervised_rows": 5163,
+      "unknown_raw_labels_in_actual_supervision": 51,
+      "padding_positions_checked": 853,
+      "padding_features_labels_masks_verified": true,
+      "model_forward_calls": 0,
+      "optimizer_steps": 0
+    },
+    "IEMOCAP/validation": {
+      "runtime_role": "validation",
+      "runtime_arm": "D",
+      "dialogues": 12,
+      "official_placeholder_independence_exact": true,
+      "reconstructed_tensor_equality_exact": true,
+      "runtime_feature_sha256": {
+        "text": "1e36d4f29df45a875e7ab038d74b53df5e61a5efafd35f494b1d0134765f5f84",
+        "audio": "9e27373633741e60c1bf6d2ea63e4aeca084ad63aa098849cf2bca62f763068d",
+        "visual": "f5fce3efc4dad57c1b2f49c59d5202e9f4ac7855b704c628f586a61086c408be"
+      },
+      "actual_supervised_rows": 646,
+      "unknown_raw_labels_in_actual_supervision": 0,
+      "padding_positions_checked": 185,
+      "padding_features_labels_masks_verified": true,
+      "model_forward_calls": 0,
+      "optimizer_steps": 0
+    },
+    "MELD/train": {
+      "runtime_role": "train",
+      "runtime_arm": "D",
+      "dialogues": 1038,
+      "official_placeholder_independence_exact": true,
+      "reconstructed_tensor_equality_exact": true,
+      "runtime_feature_sha256": {
+        "text": "ed5448a571508098562bf89f7f0422745794e52a9bdc1489a025873e756f86d1",
+        "audio": "0c767dc9000f723c624afb8d3c788d487c0e184e7b4a6ead2cba5d27147a0459",
+        "visual": "55429936bad9cc31130880204ef8b009db50731975a3cfa2427c95fdb90a3442"
+      },
+      "actual_supervised_rows": 9989,
+      "unknown_raw_labels_in_actual_supervision": 0,
+      "padding_positions_checked": 3281,
+      "padding_features_labels_masks_verified": true,
+      "model_forward_calls": 0,
+      "optimizer_steps": 0
+    },
+    "MELD/validation": {
+      "runtime_role": "validation",
+      "runtime_arm": "D",
+      "dialogues": 114,
+      "official_placeholder_independence_exact": true,
+      "reconstructed_tensor_equality_exact": true,
+      "runtime_feature_sha256": {
+        "text": "c472698017bda9e7edeebdf49265cfe185421b15b22d99e521aaf4069e184d15",
+        "audio": "b7f45b89b9892de8f56d3ab83d8cdcde8385eee84efd1bc1c890967015d8a4be",
+        "visual": "a89d935f14758710376c712420108bbffe76a4124c9ea26c816ae2ec69607667"
+      },
+      "actual_supervised_rows": 1109,
+      "unknown_raw_labels_in_actual_supervision": 0,
+      "padding_positions_checked": 329,
+      "padding_features_labels_masks_verified": true,
+      "model_forward_calls": 0,
+      "optimizer_steps": 0
+    }
+  },
+  "roles": {
+    "IEMOCAP/train": {
+      "rows": 5163,
+      "dialogues": 108,
+      "known_raw_labels": 5112,
+      "unknown_raw_labels": 51,
+      "unknown_cache_label_zero": 51,
+      "raw_known_label_counts": [
+        400,
+        771,
+        1221,
+        831,
+        593,
+        1296
+      ],
+      "cache_label_counts": [
+        451,
+        771,
+        1221,
+        831,
+        593,
+        1296
+      ],
+      "signed_identity_label_speaker_timestamp_checks_passed": true,
+      "descending_adjacent_onsets": 84,
+      "dialogues_with_descending_onsets": 46,
+      "rows_reordered_relative_to_canonical": 176,
+      "timestamps_nonfinite": 0,
+      "end_before_start": 0,
+      "modalities": {
+        "text": {
+          "shape": [
+            5163,
+            4,
+            1024
+          ],
+          "dtype": "float32",
+          "valid": 5163,
+          "nonfinite": 0,
+          "path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/hybrid_text_20261204/text/IEMOCAP/train.npz",
+          "sha256": "b605751024d0e0246f3f7006681bc4c9500e38a9f905bd6e7a1d268278a76e5e",
+          "original_LYX_text_exact_after_key_join": true,
+          "effective_values_sha256": "38799f4cda30936a799ab46fdbe607148f1728b3a4f6d263a4c91567487c76c5",
+          "min": -31.84649658203125,
+          "max": 24.100244522094727
+        },
+        "audio": {
+          "path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/iemocap_audio/normalization/zscore/train.npz",
+          "sha256": "32359f76a36726945b5c2dd3324d2e9413a5605e9657f6cc38d0b31923e24c1d",
+          "shape": [
+            5163,
+            1582
+          ],
+          "dtype": "float32",
+          "nonfinite": 0,
+          "rebuilt_valid": 5163,
+          "official_mask_valid": 5163,
+          "effective_valid": 5163,
+          "reliable_rebuilt_suppressed_by_official_mask": 0,
+          "effective_zero_rows": 0,
+          "invalid_nonzero_values": 0,
+          "valid_allzero_rows": 0,
+          "min_valid": -40.36936950683594,
+          "max_valid": 56.84101104736328,
+          "effective_values_sha256": "b2339638596b9f12fc9c14c861c827a7562fa806693b682dcdbec16e71dd8640",
+          "mask_sha256": "2705ae187fd16acf93d5a7b582784c02b888862f8d7fdeda3310257f522929b9"
+        },
+        "visual": {
+          "path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/iemocap_visual/train.npz",
+          "sha256": "08b300f068492215c9cd99dd2d002f2be19cb0046d766a0c289e299651d2cdf1",
+          "shape": [
+            5163,
+            342
+          ],
+          "dtype": "float32",
+          "nonfinite": 0,
+          "rebuilt_valid": 4887,
+          "official_mask_valid": 5144,
+          "effective_valid": 4878,
+          "reliable_rebuilt_suppressed_by_official_mask": 9,
+          "effective_zero_rows": 285,
+          "invalid_nonzero_values": 0,
+          "valid_allzero_rows": 0,
+          "min_valid": 0.0,
+          "max_valid": 2.8015689849853516,
+          "effective_values_sha256": "200a1b23bfc1331e64130b6b1db230e705dd5773f043f2d846593dc12c0408b6",
+          "mask_sha256": "02ae17b56064fd09f112ffe3cf482eeff01b2048d1e742b31b53d108a4d42ceb"
+        }
+      }
+    },
+    "IEMOCAP/validation": {
+      "rows": 647,
+      "dialogues": 12,
+      "known_raw_labels": 646,
+      "unknown_raw_labels": 1,
+      "unknown_cache_label_zero": 1,
+      "raw_known_label_counts": [
+        52,
+        68,
+        103,
+        102,
+        149,
+        172
+      ],
+      "cache_label_counts": [
+        53,
+        68,
+        103,
+        102,
+        149,
+        172
+      ],
+      "signed_identity_label_speaker_timestamp_checks_passed": true,
+      "descending_adjacent_onsets": 13,
+      "dialogues_with_descending_onsets": 5,
+      "rows_reordered_relative_to_canonical": 28,
+      "timestamps_nonfinite": 0,
+      "end_before_start": 0,
+      "modalities": {
+        "text": {
+          "shape": [
+            647,
+            4,
+            1024
+          ],
+          "dtype": "float32",
+          "valid": 647,
+          "nonfinite": 0,
+          "path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/hybrid_text_20261204/text/IEMOCAP/validation.npz",
+          "sha256": "31578a9d2f61f1a5b3214ebde9c9c2580f82f4f8ec78a2f0940705d317730225",
+          "original_LYX_text_exact_after_key_join": true,
+          "effective_values_sha256": "1e36d4f29df45a875e7ab038d74b53df5e61a5efafd35f494b1d0134765f5f84",
+          "min": -31.982973098754883,
+          "max": 19.93994903564453
+        },
+        "audio": {
+          "path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/iemocap_audio/normalization/zscore/validation.npz",
+          "sha256": "d3040c1412d147e53e374c8e5e62717cfa0cddf706a61250deda516f79ecd249",
+          "shape": [
+            647,
+            1582
+          ],
+          "dtype": "float32",
+          "nonfinite": 0,
+          "rebuilt_valid": 647,
+          "official_mask_valid": 647,
+          "effective_valid": 647,
+          "reliable_rebuilt_suppressed_by_official_mask": 0,
+          "effective_zero_rows": 0,
+          "invalid_nonzero_values": 0,
+          "valid_allzero_rows": 0,
+          "min_valid": -30.054624557495117,
+          "max_valid": 144.40850830078125,
+          "effective_values_sha256": "9e27373633741e60c1bf6d2ea63e4aeca084ad63aa098849cf2bca62f763068d",
+          "mask_sha256": "193faa6584636a1aaba303b01753792cf483f6663bfd9ef10d0bad74270195bc"
+        },
+        "visual": {
+          "path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/iemocap_visual/validation.npz",
+          "sha256": "76cc794f5ceb8cfa715120a69669af48a06839099bd0dd31505809d86562e5f4",
+          "shape": [
+            647,
+            342
+          ],
+          "dtype": "float32",
+          "nonfinite": 0,
+          "rebuilt_valid": 602,
+          "official_mask_valid": 645,
+          "effective_valid": 600,
+          "reliable_rebuilt_suppressed_by_official_mask": 2,
+          "effective_zero_rows": 47,
+          "invalid_nonzero_values": 0,
+          "valid_allzero_rows": 0,
+          "min_valid": 0.0,
+          "max_valid": 2.6257071495056152,
+          "effective_values_sha256": "f5fce3efc4dad57c1b2f49c59d5202e9f4ac7855b704c628f586a61086c408be",
+          "mask_sha256": "08bafb6455d8da45192978950618b1ef4985bd3e9c82ca55adca99dc41dabbc1"
+        }
+      }
+    },
+    "MELD/train": {
+      "rows": 9989,
+      "dialogues": 1038,
+      "known_raw_labels": 9989,
+      "unknown_raw_labels": 0,
+      "unknown_cache_label_zero": 0,
+      "raw_known_label_counts": [
+        4710,
+        1205,
+        268,
+        683,
+        1743,
+        271,
+        1109
+      ],
+      "cache_label_counts": [
+        4710,
+        1205,
+        268,
+        683,
+        1743,
+        271,
+        1109
+      ],
+      "signed_identity_label_speaker_timestamp_checks_passed": true,
+      "descending_adjacent_onsets": 23,
+      "dialogues_with_descending_onsets": 23,
+      "rows_reordered_relative_to_canonical": 87,
+      "timestamps_nonfinite": 0,
+      "end_before_start": 0,
+      "modalities": {
+        "text": {
+          "shape": [
+            9989,
+            4,
+            1024
+          ],
+          "dtype": "float32",
+          "valid": 9989,
+          "nonfinite": 0,
+          "path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/hybrid_text_20261204/text/MELD/train.npz",
+          "sha256": "dc9c4e40509a65a028387a9b8f966e9d58cf81e18c9e4195c6ac8a30c450b5e4",
+          "original_LYX_text_exact_after_key_join": true,
+          "effective_values_sha256": "ed5448a571508098562bf89f7f0422745794e52a9bdc1489a025873e756f86d1",
+          "min": -31.179067611694336,
+          "max": 14.493334770202637
+        },
+        "audio": {
+          "path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/minmax/train.npz",
+          "sha256": "2234a6f601970ab4a9b458fd728fee5e3c8366bd473c41c1ef901d9bd76c68b2",
+          "shape": [
+            9989,
+            300
+          ],
+          "dtype": "float32",
+          "nonfinite": 0,
+          "rebuilt_valid": 9988,
+          "official_mask_valid": 9988,
+          "effective_valid": 9987,
+          "reliable_rebuilt_suppressed_by_official_mask": 1,
+          "effective_zero_rows": 2,
+          "invalid_nonzero_values": 0,
+          "valid_allzero_rows": 0,
+          "min_valid": -0.9999973773956299,
+          "max_valid": 0.9999969601631165,
+          "effective_values_sha256": "0c767dc9000f723c624afb8d3c788d487c0e184e7b4a6ead2cba5d27147a0459",
+          "mask_sha256": "18f0ec2641d77ce10b9f361bd064a30957efac72cf33287702461a850e941b49"
+        },
+        "visual": {
+          "path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/full_generation/MELD/visual/train.npz",
+          "sha256": "720e62498c7b8b7608f4d3afc447ba93922c894157d7c3b337b0e34b2537d28d",
+          "shape": [
+            9989,
+            342
+          ],
+          "dtype": "float32",
+          "nonfinite": 0,
+          "rebuilt_valid": 4012,
+          "official_mask_valid": 6582,
+          "effective_valid": 2786,
+          "reliable_rebuilt_suppressed_by_official_mask": 1226,
+          "effective_zero_rows": 7203,
+          "invalid_nonzero_values": 0,
+          "valid_allzero_rows": 0,
+          "min_valid": 0.0,
+          "max_valid": 3.4371540546417236,
+          "effective_values_sha256": "55429936bad9cc31130880204ef8b009db50731975a3cfa2427c95fdb90a3442",
+          "mask_sha256": "c377a6a2753f58d9754db255d9a25e96125de3eb19d00e77d963c70df3d2391e"
+        }
+      }
+    },
+    "MELD/validation": {
+      "rows": 1109,
+      "dialogues": 114,
+      "known_raw_labels": 1109,
+      "unknown_raw_labels": 0,
+      "unknown_cache_label_zero": 0,
+      "raw_known_label_counts": [
+        470,
+        150,
+        40,
+        111,
+        163,
+        22,
+        153
+      ],
+      "cache_label_counts": [
+        470,
+        150,
+        40,
+        111,
+        163,
+        22,
+        153
+      ],
+      "signed_identity_label_speaker_timestamp_checks_passed": true,
+      "descending_adjacent_onsets": 4,
+      "dialogues_with_descending_onsets": 4,
+      "rows_reordered_relative_to_canonical": 8,
+      "timestamps_nonfinite": 0,
+      "end_before_start": 0,
+      "modalities": {
+        "text": {
+          "shape": [
+            1109,
+            4,
+            1024
+          ],
+          "dtype": "float32",
+          "valid": 1109,
+          "nonfinite": 0,
+          "path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/hybrid_text_20261204/text/MELD/validation.npz",
+          "sha256": "16762cca2680f797073683289bd156bca04dac50437605c0d9a547f8fbccac8e",
+          "original_LYX_text_exact_after_key_join": true,
+          "effective_values_sha256": "c472698017bda9e7edeebdf49265cfe185421b15b22d99e521aaf4069e184d15",
+          "min": -31.161556243896484,
+          "max": 13.018024444580078
+        },
+        "audio": {
+          "path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/minmax/validation.npz",
+          "sha256": "95ecee29fb95dc9c2f96c5bdf3051e04cf4b7cab003019db3759f971766dd8cf",
+          "shape": [
+            1109,
+            300
+          ],
+          "dtype": "float32",
+          "nonfinite": 0,
+          "rebuilt_valid": 1108,
+          "official_mask_valid": 1109,
+          "effective_valid": 1108,
+          "reliable_rebuilt_suppressed_by_official_mask": 0,
+          "effective_zero_rows": 1,
+          "invalid_nonzero_values": 0,
+          "valid_allzero_rows": 0,
+          "min_valid": -0.9999816417694092,
+          "max_valid": 0.9999771118164062,
+          "effective_values_sha256": "b7f45b89b9892de8f56d3ab83d8cdcde8385eee84efd1bc1c890967015d8a4be",
+          "mask_sha256": "0863fa1fea1f035a0108ea5af6dfdc89a3fa8ad413d9dc395ced3c0a0e01f871"
+        },
+        "visual": {
+          "path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/full_generation/MELD/visual/validation.npz",
+          "sha256": "00e3eb366c03a84d268cdf7ebba8f1f8d88cc8ce45fd7447704abab660de03f5",
+          "shape": [
+            1109,
+            342
+          ],
+          "dtype": "float32",
+          "nonfinite": 0,
+          "rebuilt_valid": 445,
+          "official_mask_valid": 1014,
+          "effective_valid": 421,
+          "reliable_rebuilt_suppressed_by_official_mask": 24,
+          "effective_zero_rows": 688,
+          "invalid_nonzero_values": 0,
+          "valid_allzero_rows": 0,
+          "min_valid": 0.0,
+          "max_valid": 2.6619997024536133,
+          "effective_values_sha256": "a89d935f14758710376c712420108bbffe76a4124c9ea26c816ae2ec69607667",
+          "mask_sha256": "82eae5bcfe68de890ddc77e9ae6e660c7478738a764540aee4486d33e83689b8"
+        }
+      }
+    }
+  },
+  "split_overlap": {
+    "IEMOCAP": {
+      "dialogue_overlap": 0,
+      "raw_text_hash_overlap_distinct": 88,
+      "feature_row_overlap_distinct": {
+        "text": 47,
+        "audio": 0,
+        "visual": 0
+      },
+      "raw_media_sha256_overlap_distinct": {
+        "audio": 0,
+        "video": 0
+      },
+      "note": "Repeated content/features alone is not proof of split leakage; Dialogue membership is disjoint."
+    },
+    "MELD": {
+      "dialogue_overlap": 0,
+      "raw_text_hash_overlap_distinct": 73,
+      "feature_row_overlap_distinct": {
+        "text": 43,
+        "audio": 0,
+        "visual": 0
+      },
+      "raw_media_sha256_overlap_distinct": {
+        "audio": 0,
+        "video": 0
+      },
+      "note": "Repeated content/features alone is not proof of split leakage; Dialogue membership is disjoint."
+    }
+  },
+  "normalization_replay": {
+    "IEMOCAP": {
+      "train": {
+        "bitwise_zscore_replay": true,
+        "max_absolute_error": 0.0,
+        "normalizer_fit_split": "train",
+        "official_affine_parameters_used": false
+      },
+      "validation": {
+        "bitwise_zscore_replay": true,
+        "max_absolute_error": 0.0,
+        "normalizer_fit_split": "train",
+        "official_affine_parameters_used": false
+      }
+    },
+    "MELD": {
+      "train": {
+        "fit_split": "train",
+        "valid_rows": 9988,
+        "coordinates": 1611,
+        "min_scaled": 0.0,
+        "max_scaled": 1.0,
+        "values_below_0": 0,
+        "values_above_1": 0,
+        "out_of_range_row_fraction": 0.0,
+        "clipped": false
+      },
+      "validation": {
+        "fit_split": "train",
+        "valid_rows": 1108,
+        "coordinates": 1611,
+        "min_scaled": -0.5092970132827759,
+        "max_scaled": 5.881422996520996,
+        "values_below_0": 79,
+        "values_above_1": 185,
+        "out_of_range_row_fraction": 0.11101083032490974,
+        "clipped": false
+      }
+    }
+  },
+  "effective_run_feature_bindings": [
+    {
+      "dataset": "IEMOCAP",
+      "model": "m3net",
+      "seed": 20261203,
+      "path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/m3net_IEMOCAP_20261203/effective.json",
+      "sha256": "362b8f76a2c2a0ef284154db596d345d94cddaec6622a52ffc1348fb7dbbaf67",
+      "runtime_arm": "D",
+      "alignment_sha256": "b5f49be6758633557259d9c225409d7976aa660d4c162df715fe18f67db189eb",
+      "configured_feature_widths": {
+        "text": [
+          4,
+          1024
+        ],
+        "audio": 1582,
+        "visual": 342
+      },
+      "input_origin": "LYX COSMIC text and rebuilt audiovisual values"
+    },
+    {
+      "dataset": "IEMOCAP",
+      "model": "cmerc",
+      "seed": 20261203,
+      "path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/cmerc_IEMOCAP_20261203/effective.json",
+      "sha256": "ccbf7711defe52464cebdeb254bd29967d7d436d528c7649d647a049ddcc3274",
+      "runtime_arm": "D",
+      "alignment_sha256": "b5f49be6758633557259d9c225409d7976aa660d4c162df715fe18f67db189eb",
+      "configured_feature_widths": {
+        "text": [
+          4,
+          1024
+        ],
+        "audio": 1582,
+        "visual": 342
+      },
+      "input_origin": "LYX COSMIC text and rebuilt audiovisual values"
+    },
+    {
+      "dataset": "IEMOCAP",
+      "model": "m3net",
+      "seed": 20261204,
+      "path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/m3net_IEMOCAP_20261204/effective.json",
+      "sha256": "61b93bd4c11ce4d11a166432aa98989f22ef35dbb4ff4dee95d733fc5f45f691",
+      "runtime_arm": "D",
+      "alignment_sha256": "b5f49be6758633557259d9c225409d7976aa660d4c162df715fe18f67db189eb",
+      "configured_feature_widths": {
+        "text": [
+          4,
+          1024
+        ],
+        "audio": 1582,
+        "visual": 342
+      },
+      "input_origin": "LYX COSMIC text and rebuilt audiovisual values"
+    },
+    {
+      "dataset": "IEMOCAP",
+      "model": "cmerc",
+      "seed": 20261204,
+      "path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/cmerc_IEMOCAP_20261204/effective.json",
+      "sha256": "dc3083de640833c456488ff06fc526eb7b61545547d1956096377b429f1f5364",
+      "runtime_arm": "D",
+      "alignment_sha256": "b5f49be6758633557259d9c225409d7976aa660d4c162df715fe18f67db189eb",
+      "configured_feature_widths": {
+        "text": [
+          4,
+          1024
+        ],
+        "audio": 1582,
+        "visual": 342
+      },
+      "input_origin": "LYX COSMIC text and rebuilt audiovisual values"
+    },
+    {
+      "dataset": "IEMOCAP",
+      "model": "m3net",
+      "seed": 20261205,
+      "path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/m3net_IEMOCAP_20261205/effective.json",
+      "sha256": "e8f450fc8631cdedc9cc7bc27668733dad82ab10a48bbe080e1d71c34f70eb08",
+      "runtime_arm": "D",
+      "alignment_sha256": "b5f49be6758633557259d9c225409d7976aa660d4c162df715fe18f67db189eb",
+      "configured_feature_widths": {
+        "text": [
+          4,
+          1024
+        ],
+        "audio": 1582,
+        "visual": 342
+      },
+      "input_origin": "LYX COSMIC text and rebuilt audiovisual values"
+    },
+    {
+      "dataset": "IEMOCAP",
+      "model": "cmerc",
+      "seed": 20261205,
+      "path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/cmerc_IEMOCAP_20261205/effective.json",
+      "sha256": "601797f0ca3b07e328bc8ef6d77439f8eec0f028cbb902c92e06b198fd2925db",
+      "runtime_arm": "D",
+      "alignment_sha256": "b5f49be6758633557259d9c225409d7976aa660d4c162df715fe18f67db189eb",
+      "configured_feature_widths": {
+        "text": [
+          4,
+          1024
+        ],
+        "audio": 1582,
+        "visual": 342
+      },
+      "input_origin": "LYX COSMIC text and rebuilt audiovisual values"
+    },
+    {
+      "dataset": "IEMOCAP",
+      "model": "m3net",
+      "seed": 20261206,
+      "path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/m3net_IEMOCAP_20261206/effective.json",
+      "sha256": "112a56a435fc4f96f5bce044e17b902b8bdefd2a534ede683f868f946ded0db9",
+      "runtime_arm": "D",
+      "alignment_sha256": "b5f49be6758633557259d9c225409d7976aa660d4c162df715fe18f67db189eb",
+      "configured_feature_widths": {
+        "text": [
+          4,
+          1024
+        ],
+        "audio": 1582,
+        "visual": 342
+      },
+      "input_origin": "LYX COSMIC text and rebuilt audiovisual values"
+    },
+    {
+      "dataset": "IEMOCAP",
+      "model": "cmerc",
+      "seed": 20261206,
+      "path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/cmerc_IEMOCAP_20261206/effective.json",
+      "sha256": "c53e2355e79a352caa029940ba6e4a43e7c310cba5a4cf4103c7d5529fcd3cb0",
+      "runtime_arm": "D",
+      "alignment_sha256": "b5f49be6758633557259d9c225409d7976aa660d4c162df715fe18f67db189eb",
+      "configured_feature_widths": {
+        "text": [
+          4,
+          1024
+        ],
+        "audio": 1582,
+        "visual": 342
+      },
+      "input_origin": "LYX COSMIC text and rebuilt audiovisual values"
+    },
+    {
+      "dataset": "IEMOCAP",
+      "model": "m3net",
+      "seed": 20261207,
+      "path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/m3net_IEMOCAP_20261207/effective.json",
+      "sha256": "52d2382d1d11e684455e31bf46b22c90426f751357009e9f717837a7947a57ac",
+      "runtime_arm": "D",
+      "alignment_sha256": "b5f49be6758633557259d9c225409d7976aa660d4c162df715fe18f67db189eb",
+      "configured_feature_widths": {
+        "text": [
+          4,
+          1024
+        ],
+        "audio": 1582,
+        "visual": 342
+      },
+      "input_origin": "LYX COSMIC text and rebuilt audiovisual values"
+    },
+    {
+      "dataset": "IEMOCAP",
+      "model": "cmerc",
+      "seed": 20261207,
+      "path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/cmerc_IEMOCAP_20261207/effective.json",
+      "sha256": "8637204017b9b57a71707fa53e8fa94e8fe3f9c5e1cd77bf9dad91541489e681",
+      "runtime_arm": "D",
+      "alignment_sha256": "b5f49be6758633557259d9c225409d7976aa660d4c162df715fe18f67db189eb",
+      "configured_feature_widths": {
+        "text": [
+          4,
+          1024
+        ],
+        "audio": 1582,
+        "visual": 342
+      },
+      "input_origin": "LYX COSMIC text and rebuilt audiovisual values"
+    },
+    {
+      "dataset": "MELD",
+      "model": "m3net",
+      "seed": 20261203,
+      "path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/m3net_MELD_20261203/effective.json",
+      "sha256": "4d466a0ab8291d7bd371a42fa5016a5fb63e0bcefe090f3706bf5b42dff9c523",
+      "runtime_arm": "D",
+      "alignment_sha256": "ad27353028464c777350716f0b78179fa2bb4aae4b6b8b75690896bb498935e3",
+      "configured_feature_widths": {
+        "text": [
+          4,
+          1024
+        ],
+        "audio": 300,
+        "visual": 342
+      },
+      "input_origin": "LYX COSMIC text and rebuilt audiovisual values"
+    },
+    {
+      "dataset": "MELD",
+      "model": "cmerc",
+      "seed": 20261203,
+      "path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/cmerc_MELD_20261203/effective.json",
+      "sha256": "f4c3749018a61bb4bff196997e35dc5f55ba39d8a3afea7ee2bfa625c04d4f50",
+      "runtime_arm": "D",
+      "alignment_sha256": "ad27353028464c777350716f0b78179fa2bb4aae4b6b8b75690896bb498935e3",
+      "configured_feature_widths": {
+        "text": [
+          4,
+          1024
+        ],
+        "audio": 300,
+        "visual": 342
+      },
+      "input_origin": "LYX COSMIC text and rebuilt audiovisual values"
+    },
+    {
+      "dataset": "MELD",
+      "model": "m3net",
+      "seed": 20261204,
+      "path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/m3net_MELD_20261204/effective.json",
+      "sha256": "d617ef26f9fe840cc279510abcbbc02e97e48fd31203760b363d49487c233505",
+      "runtime_arm": "D",
+      "alignment_sha256": "ad27353028464c777350716f0b78179fa2bb4aae4b6b8b75690896bb498935e3",
+      "configured_feature_widths": {
+        "text": [
+          4,
+          1024
+        ],
+        "audio": 300,
+        "visual": 342
+      },
+      "input_origin": "LYX COSMIC text and rebuilt audiovisual values"
+    },
+    {
+      "dataset": "MELD",
+      "model": "cmerc",
+      "seed": 20261204,
+      "path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/cmerc_MELD_20261204/effective.json",
+      "sha256": "75fa39b57446cc2e37d550c17447d4a226f9cc1e2473dab597fb796885ad42ae",
+      "runtime_arm": "D",
+      "alignment_sha256": "ad27353028464c777350716f0b78179fa2bb4aae4b6b8b75690896bb498935e3",
+      "configured_feature_widths": {
+        "text": [
+          4,
+          1024
+        ],
+        "audio": 300,
+        "visual": 342
+      },
+      "input_origin": "LYX COSMIC text and rebuilt audiovisual values"
+    },
+    {
+      "dataset": "MELD",
+      "model": "m3net",
+      "seed": 20261205,
+      "path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/m3net_MELD_20261205/effective.json",
+      "sha256": "453e4ffbcc615dff0f4d0f100ded4aed8e5d7611845580f9f677f8469ccdfea0",
+      "runtime_arm": "D",
+      "alignment_sha256": "ad27353028464c777350716f0b78179fa2bb4aae4b6b8b75690896bb498935e3",
+      "configured_feature_widths": {
+        "text": [
+          4,
+          1024
+        ],
+        "audio": 300,
+        "visual": 342
+      },
+      "input_origin": "LYX COSMIC text and rebuilt audiovisual values"
+    },
+    {
+      "dataset": "MELD",
+      "model": "cmerc",
+      "seed": 20261205,
+      "path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/cmerc_MELD_20261205/effective.json",
+      "sha256": "96dec710af95311a71188bac764dfacd356769274e892a9df0238b65329f410b",
+      "runtime_arm": "D",
+      "alignment_sha256": "ad27353028464c777350716f0b78179fa2bb4aae4b6b8b75690896bb498935e3",
+      "configured_feature_widths": {
+        "text": [
+          4,
+          1024
+        ],
+        "audio": 300,
+        "visual": 342
+      },
+      "input_origin": "LYX COSMIC text and rebuilt audiovisual values"
+    },
+    {
+      "dataset": "MELD",
+      "model": "m3net",
+      "seed": 20261206,
+      "path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/m3net_MELD_20261206/effective.json",
+      "sha256": "6dc767d9f3fe2b8235789dc8ce1a73323b64913fe3c3d42292d24ddddf0545f7",
+      "runtime_arm": "D",
+      "alignment_sha256": "ad27353028464c777350716f0b78179fa2bb4aae4b6b8b75690896bb498935e3",
+      "configured_feature_widths": {
+        "text": [
+          4,
+          1024
+        ],
+        "audio": 300,
+        "visual": 342
+      },
+      "input_origin": "LYX COSMIC text and rebuilt audiovisual values"
+    },
+    {
+      "dataset": "MELD",
+      "model": "cmerc",
+      "seed": 20261206,
+      "path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/cmerc_MELD_20261206/effective.json",
+      "sha256": "b77bba2c03992acdec4d4fdd35f800075c302acb3717ac3bdd10c78f0c31fb18",
+      "runtime_arm": "D",
+      "alignment_sha256": "ad27353028464c777350716f0b78179fa2bb4aae4b6b8b75690896bb498935e3",
+      "configured_feature_widths": {
+        "text": [
+          4,
+          1024
+        ],
+        "audio": 300,
+        "visual": 342
+      },
+      "input_origin": "LYX COSMIC text and rebuilt audiovisual values"
+    },
+    {
+      "dataset": "MELD",
+      "model": "m3net",
+      "seed": 20261207,
+      "path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/m3net_MELD_20261207/effective.json",
+      "sha256": "28f5236a307a5631f828325fa9f67b277e0774bd5158d1223ef93e2b298774fc",
+      "runtime_arm": "D",
+      "alignment_sha256": "ad27353028464c777350716f0b78179fa2bb4aae4b6b8b75690896bb498935e3",
+      "configured_feature_widths": {
+        "text": [
+          4,
+          1024
+        ],
+        "audio": 300,
+        "visual": 342
+      },
+      "input_origin": "LYX COSMIC text and rebuilt audiovisual values"
+    },
+    {
+      "dataset": "MELD",
+      "model": "cmerc",
+      "seed": 20261207,
+      "path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/cmerc_MELD_20261207/effective.json",
+      "sha256": "c52ad881a7449618774cde3ee7c9f339a7196505ee4a6443f500607111ccd2d5",
+      "runtime_arm": "D",
+      "alignment_sha256": "ad27353028464c777350716f0b78179fa2bb4aae4b6b8b75690896bb498935e3",
+      "configured_feature_widths": {
+        "text": [
+          4,
+          1024
+        ],
+        "audio": 300,
+        "visual": 342
+      },
+      "input_origin": "LYX COSMIC text and rebuilt audiovisual values"
+    }
+  ],
+  "read_train_validation_archives": [
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/meld_fit/train_6373_aligned.npz",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/meld_fit/validation_6373_aligned.npz",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/iemocap_audio/normalization/zscore/train.npz",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/iemocap_audio/normalization/zscore/validation.npz",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/iemocap_visual/train.npz",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/iemocap_visual/validation.npz",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/full_generation/IEMOCAP/audio/train.npz",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/full_generation/IEMOCAP/audio/validation.npz",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/full_generation/MELD/visual/train.npz",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/full_generation/MELD/visual/validation.npz",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/hybrid_text_20261204/aligned/IEMOCAP/train.npz",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/hybrid_text_20261204/aligned/IEMOCAP/validation.npz",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/hybrid_text_20261204/aligned/MELD/train.npz",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/hybrid_text_20261204/aligned/MELD/validation.npz",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/hybrid_text_20261204/text/IEMOCAP/train.npz",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/hybrid_text_20261204/text/IEMOCAP/validation.npz",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/hybrid_text_20261204/text/MELD/train.npz",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/hybrid_text_20261204/text/MELD/validation.npz",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/minmax/train.npz",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/minmax/validation.npz"
+  ],
+  "sources": {
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/train_validation_input_manifest.jsonl": {
+      "sha256": "6bdbc9da4ac0899b5f4a23dc8bafe5459d5c3e2a973a833550c1ba1d1c8f0e09",
+      "bytes": 20369805
+    },
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/hybrid_text_20261204/aligned/HYBRID_FEATURE_MANIFEST.json": {
+      "sha256": "aa1c64cd27ecbf1b9a7ddd1cfdc9486e1bb7181197fff7f1f9ea0e8a5357bf9c",
+      "bytes": 47900
+    },
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/aligned/AV_COMPARISON_INPUTS.json": {
+      "sha256": "2a6aff9dff6bf2bde4b2a208d64a0ba2646a6958c63dae55fddc808a962a7a89",
+      "bytes": 5365
+    },
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/hybrid_text_20261204/aligned/IEMOCAP/train.npz": {
+      "sha256": "d8c528c55bd5fcef7b7089c59f1e1f2f38808fdcf975f7b80ea0220bd21ae9d8",
+      "bytes": 221063948
+    },
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/hybrid_text_20261204/text/IEMOCAP/train.npz": {
+      "sha256": "b605751024d0e0246f3f7006681bc4c9500e38a9f905bd6e7a1d268278a76e5e",
+      "bytes": 79115099
+    },
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/iemocap_audio/normalization/zscore/train.npz": {
+      "sha256": "32359f76a36726945b5c2dd3324d2e9413a5605e9657f6cc38d0b31923e24c1d",
+      "bytes": 34872954
+    },
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/iemocap_visual/train.npz": {
+      "sha256": "08b300f068492215c9cd99dd2d002f2be19cb0046d766a0c289e299651d2cdf1",
+      "bytes": 10174754
+    },
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/hybrid_text_20261204/aligned/IEMOCAP/validation.npz": {
+      "sha256": "1229ba4294260280bc2407171e9e1cac0ac38960867cf837b6163440da57907d",
+      "bytes": 27706892
+    },
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/hybrid_text_20261204/text/IEMOCAP/validation.npz": {
+      "sha256": "31578a9d2f61f1a5b3214ebde9c9c2580f82f4f8ec78a2f0940705d317730225",
+      "bytes": 9918161
+    },
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/iemocap_audio/normalization/zscore/validation.npz": {
+      "sha256": "d3040c1412d147e53e374c8e5e62717cfa0cddf706a61250deda516f79ecd249",
+      "bytes": 4371890
+    },
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/iemocap_visual/validation.npz": {
+      "sha256": "76cc794f5ceb8cfa715120a69669af48a06839099bd0dd31505809d86562e5f4",
+      "bytes": 1278234
+    },
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/aligned/AV_COMPARISON_INPUTS.json": {
+      "sha256": "8671f4736fbffbb06bbcea5d1eb248e0c49bc17691d8f21cd91384a31b2d9ac9",
+      "bytes": 3147
+    },
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/hybrid_text_20261204/aligned/MELD/train.npz": {
+      "sha256": "e49cf7951fa86ea4b9a8b3da6abe0b35c3499b70546bc36d363571d5fe851817",
+      "bytes": 375351604
+    },
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/hybrid_text_20261204/text/MELD/train.npz": {
+      "sha256": "dc9c4e40509a65a028387a9b8f966e9d58cf81e18c9e4195c6ac8a30c450b5e4",
+      "bytes": 152780321
+    },
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/minmax/train.npz": {
+      "sha256": "2234a6f601970ab4a9b458fd728fee5e3c8366bd473c41c1ef901d9bd76c68b2",
+      "bytes": 17443122
+    },
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/full_generation/MELD/visual/train.npz": {
+      "sha256": "720e62498c7b8b7608f4d3afc447ba93922c894157d7c3b337b0e34b2537d28d",
+      "bytes": 18042186
+    },
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/hybrid_text_20261204/aligned/MELD/validation.npz": {
+      "sha256": "991afea2fed012364687de3424cf37d45e489fc5df84229135cdf3e55711aaa7",
+      "bytes": 41676724
+    },
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/hybrid_text_20261204/text/MELD/validation.npz": {
+      "sha256": "16762cca2680f797073683289bd156bca04dac50437605c0d9a547f8fbccac8e",
+      "bytes": 16959131
+    },
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/minmax/validation.npz": {
+      "sha256": "95ecee29fb95dc9c2f96c5bdf3051e04cf4b7cab003019db3759f971766dd8cf",
+      "bytes": 1938642
+    },
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/full_generation/MELD/visual/validation.npz": {
+      "sha256": "00e3eb366c03a84d268cdf7ebba8f1f8d88cc8ce45fd7447704abab660de03f5",
+      "bytes": 2004906
+    },
+    "/data2/yb/paper/lyx-msa/CMERC/cmerc_test_selection_diagnostic/manifests/SOURCE_ASSETS.json": {
+      "sha256": "cb4cf568759644fda5dc7e8d7cacf743b5106f35c16be5b1be4ef5f3be2654a6",
+      "bytes": 74724
+    },
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/m3net_IEMOCAP_20261203/effective.json": {
+      "sha256": "362b8f76a2c2a0ef284154db596d345d94cddaec6622a52ffc1348fb7dbbaf67",
+      "bytes": 4429
+    },
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/cmerc_IEMOCAP_20261203/effective.json": {
+      "sha256": "ccbf7711defe52464cebdeb254bd29967d7d436d528c7649d647a049ddcc3274",
+      "bytes": 4601
+    },
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/m3net_IEMOCAP_20261204/effective.json": {
+      "sha256": "61b93bd4c11ce4d11a166432aa98989f22ef35dbb4ff4dee95d733fc5f45f691",
+      "bytes": 4429
+    },
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/cmerc_IEMOCAP_20261204/effective.json": {
+      "sha256": "dc3083de640833c456488ff06fc526eb7b61545547d1956096377b429f1f5364",
+      "bytes": 4601
+    },
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/m3net_IEMOCAP_20261205/effective.json": {
+      "sha256": "e8f450fc8631cdedc9cc7bc27668733dad82ab10a48bbe080e1d71c34f70eb08",
+      "bytes": 4429
+    },
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/cmerc_IEMOCAP_20261205/effective.json": {
+      "sha256": "601797f0ca3b07e328bc8ef6d77439f8eec0f028cbb902c92e06b198fd2925db",
+      "bytes": 4601
+    },
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/m3net_IEMOCAP_20261206/effective.json": {
+      "sha256": "112a56a435fc4f96f5bce044e17b902b8bdefd2a534ede683f868f946ded0db9",
+      "bytes": 4429
+    },
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/cmerc_IEMOCAP_20261206/effective.json": {
+      "sha256": "c53e2355e79a352caa029940ba6e4a43e7c310cba5a4cf4103c7d5529fcd3cb0",
+      "bytes": 4601
+    },
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/m3net_IEMOCAP_20261207/effective.json": {
+      "sha256": "52d2382d1d11e684455e31bf46b22c90426f751357009e9f717837a7947a57ac",
+      "bytes": 4429
+    },
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/cmerc_IEMOCAP_20261207/effective.json": {
+      "sha256": "8637204017b9b57a71707fa53e8fa94e8fe3f9c5e1cd77bf9dad91541489e681",
+      "bytes": 4601
+    },
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/m3net_MELD_20261203/effective.json": {
+      "sha256": "4d466a0ab8291d7bd371a42fa5016a5fb63e0bcefe090f3706bf5b42dff9c523",
+      "bytes": 4433
+    },
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/cmerc_MELD_20261203/effective.json": {
+      "sha256": "f4c3749018a61bb4bff196997e35dc5f55ba39d8a3afea7ee2bfa625c04d4f50",
+      "bytes": 4605
+    },
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/m3net_MELD_20261204/effective.json": {
+      "sha256": "d617ef26f9fe840cc279510abcbbc02e97e48fd31203760b363d49487c233505",
+      "bytes": 4433
+    },
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/cmerc_MELD_20261204/effective.json": {
+      "sha256": "75fa39b57446cc2e37d550c17447d4a226f9cc1e2473dab597fb796885ad42ae",
+      "bytes": 4605
+    },
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/m3net_MELD_20261205/effective.json": {
+      "sha256": "453e4ffbcc615dff0f4d0f100ded4aed8e5d7611845580f9f677f8469ccdfea0",
+      "bytes": 4433
+    },
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/cmerc_MELD_20261205/effective.json": {
+      "sha256": "96dec710af95311a71188bac764dfacd356769274e892a9df0238b65329f410b",
+      "bytes": 4605
+    },
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/m3net_MELD_20261206/effective.json": {
+      "sha256": "6dc767d9f3fe2b8235789dc8ce1a73323b64913fe3c3d42292d24ddddf0545f7",
+      "bytes": 4433
+    },
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/cmerc_MELD_20261206/effective.json": {
+      "sha256": "b77bba2c03992acdec4d4fdd35f800075c302acb3717ac3bdd10c78f0c31fb18",
+      "bytes": 4605
+    },
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/m3net_MELD_20261207/effective.json": {
+      "sha256": "28f5236a307a5631f828325fa9f67b277e0774bd5158d1223ef93e2b298774fc",
+      "bytes": 4433
+    },
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/cmerc_MELD_20261207/effective.json": {
+      "sha256": "c52ad881a7449618774cde3ee7c9f339a7196505ee4a6443f500607111ccd2d5",
+      "bytes": 4605
+    },
+    "/data2/yb/paper/lyx-msa/CMERC/audio_visual_reconstruction/downstream_data.py": {
+      "sha256": "489af893539a08d3c6ef74ccac30d7bfc130ce3fa28207172d313f35cf6f442f",
+      "bytes": 11606
+    },
+    "/data2/yb/paper/lyx-msa/CMERC/hybrid_feature_reproduction/data.py": {
+      "sha256": "c2db7bb8b52e3afd8b6219869d8b032d9a3e48a119af4737b86b746fbe56b959",
+      "bytes": 26584
+    },
+    "/data2/yb/paper/lyx-msa/CMERC/downstream_v2/data.py": {
+      "sha256": "456e338e8c514f1576faf6d9fea09d6558319a60341c62f6bc7f9112311f30c4",
+      "bytes": 13228
+    },
+    "/data2/yb/paper/lyx-msa/CMERC/audio_visual_reconstruction/downstream.py": {
+      "sha256": "9d7b9f3a4616839a29e677c2eb466fbd4b6f1b69fb08a549ca1fe9de52340e89",
+      "bytes": 20805
+    },
+    "/data2/yb/paper/lyx-msa/CMERC/hybrid_feature_reproduction/train.py": {
+      "sha256": "3106d1b9240bab57ac2bc1b5cf49d030caa17b78bba104c87b5643fa72ae5c4d",
+      "bytes": 26458
+    },
+    "/data2/yb/paper/lyx-msa/CMERC/audio_visual_reconstruction/iemocap_audio.py": {
+      "sha256": "3f134af9c599c741b3d3e82d95368900085e13470a12c7e768e697f3b353508e",
+      "bytes": 25085
+    },
+    "/data2/yb/paper/lyx-msa/CMERC/meld_scaler_ablation/candidate.py": {
+      "sha256": "6d6d7bfcaf5da2d75c9219c74c871c848bba1202fac44fd8941b69f892c44b8d",
+      "bytes": 21048
+    },
+    "/data2/yb/paper/lyx-msa/CMERC/meld_scaler_ablation/MELD_MINMAX_FIT_RECEIPT.json": {
+      "sha256": "93933ae6c0c8184f893bac3997e5dce53244a9f2b16e56b241a1b2cb0c3f6b29",
+      "bytes": 2343
+    },
+    "/data2/yb/paper/lyx-msa/CMERC/unified_raw_feature_reconstruction/cosmic_stage1/COSMIC_CHECKPOINT_SHA256.json": {
+      "sha256": "0dfb4b8c3335cb8616a7be0445755691961b88f710a7ef63cf06e7092addba41",
+      "bytes": 29315
+    },
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/iemocap_audio/normalization/IS10_TRAIN_NORMALIZATION.npz": {
+      "sha256": "53ae09a9bb6db01ca7e705eb364449b3fa619358050dbb29eadde17974c32028",
+      "bytes": 51640
+    },
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/full_generation/IEMOCAP/audio/train.npz": {
+      "sha256": "7f8f5ae1cec5fb5c61d0dfbc7967aa1bea952e3ecdfec69d02ec3eafad4d4b81",
+      "bytes": 34872954
+    },
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/full_generation/IEMOCAP/audio/validation.npz": {
+      "sha256": "10909b23ad8cee6de75ea706bb15ba2d5bb6ea5e98914266c6fb4cf272affc04",
+      "bytes": 4371890
+    },
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/minmax/scaler.json": {
+      "sha256": "cee0d7d52bac1ec3ccd788706b9d87c2cfdf5b7f1abf12a9fe5afd652b1e6ccd",
+      "bytes": 2132
+    },
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/minmax/scaler.npz": {
+      "sha256": "4afa7534387277b5505005ef06d3050e5ec260befbf8c10e62f5a5c2a9de7ae5",
+      "bytes": 33238
+    },
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/meld_fit/train_6373_aligned.npz": {
+      "sha256": "198c3c3deef3350d0daa23ec0b536de087b2d498849a6d3528e379a84ee1ae0d",
+      "bytes": 259755381
+    },
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/meld_fit/validation_6373_aligned.npz": {
+      "sha256": "cea0761357d0cad5c34bfe2d2930b4befcff4df29738bfcb5505675cd9b66163",
+      "bytes": 30109701
+    }
+  }
+}

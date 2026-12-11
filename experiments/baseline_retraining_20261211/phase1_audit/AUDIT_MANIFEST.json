@@ -1,0 +1,466 @@
+{
+  "schema": "lyx_baseline_phase1_audit_v1",
+  "status": "PHASE1_COMPLETE_WITH_RETRAINING_GATES",
+  "formal_retraining_ready_without_changes": false,
+  "audit_date_utc": "2026-12-11",
+  "completed_at_utc": "2026-12-11T05:34:28.724416+00:00",
+  "parent_origin_main_commit": "2d7477e795e1adfeb3d0c7261fcdf007c286b109",
+  "branch": "baseline-retraining/phase1-audit-20261211",
+  "source_root": "/data2/yb/paper/lyx-msa/CMERC",
+  "source_worktree_HEAD": "05c1789d9e1eeebc23869d55a62f90c2765d35fb",
+  "baseline_identity": {
+    "IEMOCAP": "D audio+visual reconstructed; frozen LYX COSMIC text",
+    "MELD": "MinMax B reconstructed audio + DenseFace Visual V0; frozen LYX COSMIC text"
+  },
+  "seeds": [
+    20261203,
+    20261204,
+    20261205,
+    20261206,
+    20261207
+  ],
+  "official_references": {
+    "M3NET": {
+      "repository": "https://github.com/feiyuchen7/M3NET",
+      "commit": "4d0fa88cd4f92c72b053527e877763f54e29ccb2",
+      "worktree_clean": true,
+      "files": {
+        "model.py": {
+          "path": "/data2/yb/paper/lyx-msa/M3NET-reference/model.py",
+          "sha256": "ee84329b800e37a8ac652b58aa6f0fc3dee47cb2cf38feda14f5c0de26ec9a82",
+          "lines": 872,
+          "same_as_current": true
+        },
+        "model_hyper.py": {
+          "path": "/data2/yb/paper/lyx-msa/M3NET-reference/model_hyper.py",
+          "sha256": "2ac9aea9eb54a6a214429c8f96a3f7df69264d426aad5ad899defd259e9e4e07",
+          "lines": 310,
+          "same_as_current": false
+        },
+        "model_GCN.py": {
+          "path": "/data2/yb/paper/lyx-msa/M3NET-reference/model_GCN.py",
+          "sha256": "830d401ff3e4b30298199b927a0bad3a9056400429506abcc2d66a7db8b76f9f",
+          "lines": 543,
+          "same_as_current": true
+        },
+        "high_fre_conv.py": {
+          "path": "/data2/yb/paper/lyx-msa/M3NET-reference/high_fre_conv.py",
+          "sha256": "f4414c019ca7f656a662698bb9615bf15ac6325a73caa06ff487e158f58f39df",
+          "lines": 42,
+          "same_as_current": true
+        },
+        "HypergraphConv.py": {
+          "path": "/data2/yb/paper/lyx-msa/M3NET-reference/HypergraphConv.py",
+          "sha256": "1995be358550cb47a1e62e5ed8904cbdc78aad1c1b220e8b59eba3b277963fdd",
+          "lines": 180,
+          "same_as_current": false
+        },
+        "train.py": {
+          "path": "/data2/yb/paper/lyx-msa/M3NET-reference/train.py",
+          "sha256": "0f18208e30b61b52cb0c850c02258e32d0c0f799670e623ed852e3ea17fa9e65",
+          "lines": 551,
+          "same_as_current": false
+        },
+        "dataloader.py": {
+          "path": "/data2/yb/paper/lyx-msa/M3NET-reference/dataloader.py",
+          "sha256": "e5781a021982fee81fa85a52bc12a2f76267cff4d7f2d8290caffde668431129",
+          "lines": 83,
+          "same_as_current": false
+        },
+        "README.md": {
+          "path": "/data2/yb/paper/lyx-msa/M3NET-reference/README.md",
+          "sha256": "a72a0fdcd79dd7a437c36811da34061f392382074ebaebb05d8ef87488311a43",
+          "lines": 50,
+          "same_as_current": false
+        }
+      }
+    },
+    "CMERC": {
+      "repository": "https://github.com/HITSZ-HLT/CMERC",
+      "commit": "815c7c060914f5b55db816c0ba3662b11d08552f",
+      "files": {
+        "model.py": {
+          "git_object": "815c7c060914f5b55db816c0ba3662b11d08552f:model.py",
+          "sha256": "ee84329b800e37a8ac652b58aa6f0fc3dee47cb2cf38feda14f5c0de26ec9a82",
+          "lines": 872,
+          "same_as_current": true
+        },
+        "model_cm.py": {
+          "git_object": "815c7c060914f5b55db816c0ba3662b11d08552f:model_cm.py",
+          "sha256": "f08a6673649029ca0889b89dcc1ce47cb8a88126e023d46ee1cb874f6945a216",
+          "lines": 1563,
+          "same_as_current": false
+        },
+        "model_hyper.py": {
+          "git_object": "815c7c060914f5b55db816c0ba3662b11d08552f:model_hyper.py",
+          "sha256": "c786622f150df0479c6774f16766e648034fd6914fdcd991d33c724969b93abe",
+          "lines": 341,
+          "same_as_current": false
+        },
+        "model_GCN.py": {
+          "git_object": "815c7c060914f5b55db816c0ba3662b11d08552f:model_GCN.py",
+          "sha256": "830d401ff3e4b30298199b927a0bad3a9056400429506abcc2d66a7db8b76f9f",
+          "lines": 543,
+          "same_as_current": true
+        },
+        "high_fre_conv.py": {
+          "git_object": "815c7c060914f5b55db816c0ba3662b11d08552f:high_fre_conv.py",
+          "sha256": "f4414c019ca7f656a662698bb9615bf15ac6325a73caa06ff487e158f58f39df",
+          "lines": 42,
+          "same_as_current": true
+        },
+        "HypergraphConv.py": {
+          "git_object": "815c7c060914f5b55db816c0ba3662b11d08552f:HypergraphConv.py",
+          "sha256": "1995be358550cb47a1e62e5ed8904cbdc78aad1c1b220e8b59eba3b277963fdd",
+          "lines": 180,
+          "same_as_current": false
+        },
+        "clloss.py": {
+          "git_object": "815c7c060914f5b55db816c0ba3662b11d08552f:clloss.py",
+          "sha256": "2f5afd557d451bc2599ffd725f1f56c0ec8723a1a718527ca814de526e885066",
+          "lines": 358,
+          "same_as_current": false
+        },
+        "train.py": {
+          "git_object": "815c7c060914f5b55db816c0ba3662b11d08552f:train.py",
+          "sha256": "35a18a2bf33d8e3e0d8459955b1f0ce525d4f28970f9af801fb27087bcf02ad7",
+          "lines": 553,
+          "same_as_current": true
+        },
+        "train_cm.py": {
+          "git_object": "815c7c060914f5b55db816c0ba3662b11d08552f:train_cm.py",
+          "sha256": "fd3dbe7dc5e6c50ee5e884ce34e6f434aeb765059b9760c9b5cc8fb17a439717",
+          "lines": 786,
+          "same_as_current": false
+        },
+        "dataloader.py": {
+          "git_object": "815c7c060914f5b55db816c0ba3662b11d08552f:dataloader.py",
+          "sha256": "7ff80e8e2de73aa228effb4df56a5168c05068e8fa585a06d2e8b813e2aa4f95",
+          "lines": 113,
+          "same_as_current": false
+        },
+        "README.md": {
+          "git_object": "815c7c060914f5b55db816c0ba3662b11d08552f:README.md",
+          "sha256": "5b02de406be3b0ec68f2ea3de65f3fc2a1b059cb091c98b1b02f15d9a8f4000b",
+          "lines": 137,
+          "same_as_current": false
+        }
+      }
+    }
+  },
+  "execution_boundaries": {
+    "real_dataset_splits": [
+      "train",
+      "validation"
+    ],
+    "test_labels_read": false,
+    "test_raw_prediction_arrays_read": false,
+    "test_forwards": 0,
+    "formal_training_runs": 0,
+    "learning_rate_search_runs": 0,
+    "optimizer_updates": 0,
+    "official_feature_values_as_model_inputs": false,
+    "official_feature_values_deserialized_for_dynamic_audit": false,
+    "historical_test_use": "Existing aggregate tables only; no fresh Test scoring or tuning",
+    "source_features_weights_history_modified": false,
+    "large_data_weight_binary_copies": false,
+    "dependency_installations": 0
+  },
+  "verified_evidence_counts": {
+    "actual_effective_configs": 20,
+    "selection_records": 20,
+    "epoch_records": 1200,
+    "registered_source_files_per_run": 25,
+    "registered_runtime_source_hash_matches": 500,
+    "official_source_file_hashes": 19,
+    "actual_runtime_loader_roles": 4,
+    "rebuilt_input_shards": 12,
+    "metric_synthetic_probe_groups": 9,
+    "parent_independent_script_replays": 4,
+    "integrity_guard_checks": 4
+  },
+  "source_hash_coverage_limit": {
+    "registered_source_files_per_run": 25,
+    "complete_transitive_dependency_closure_proven": false,
+    "executed_files_missing_from_run_code_hash_map": [
+      "official_iemocap_reproduction/train.py",
+      "meld_scaler_ablation/downstream.py"
+    ],
+    "whole_actual_run_git_commit_and_dirty_diff_snapshot_recorded": false,
+    "interpretation": "500 comparisons verify registered files only; the omissions are a provenance limitation, not evidence that current numbers are wrong.",
+    "future_action": "Freeze complete Git commit, dirty diff, entry/imported dependency hashes and installed environment before Phase2."
+  },
+  "historical_vs_probe_environment": {
+    "torch_versions": [
+      "1.13.1+cu117"
+    ],
+    "hosts": [
+      "user23"
+    ],
+    "pyg_extension_versions_in_effective_config": "not_recorded; do not infer from official requirements",
+    "current_source_audit_synthetic_probe_torch": "2.2.2+cu121; logic only, not historical numerical replay",
+    "new_dependencies_installed": false
+  },
+  "confirmed_issues": [
+    "IEMOCAP51CanonicalunknownTrainlabelsadmittedasclass0",
+    "MELDlegacyallclasslogpFocalhasnonstandardconfidencegradient",
+    "textBNandunpackedBiGRUpaddingsensitivity",
+    "releasedsequencehasnonmonotonicrecordedonsets",
+    "runprovenanceomitsfullsourceclosureandenvironmentversions"
+  ],
+  "confirmed_non_issues": [
+    "LYXreconstructedvaluesmatchactualDrouteandbothmodels",
+    "Train-onlynormalizationreplayexact",
+    "allregisteredrunconfigandcodereceiptshashesmatch",
+    "CC_MSCL_CSCLexecutedandcurrentmixedclasssyntheticgradientsfinite",
+    "noidentifiedmainmetricformulaerror"
+  ],
+  "unidentified_causal_questions": [
+    "Relativecontributionoflosses,supervision,paddingandfeaturecoveragetohistoricalECEorF1",
+    "OptimalLRorauxiliaryweights",
+    "Effectofchronologicalreorderingorindependentreconstructedvaliditymask"
+  ],
+  "future_action_status": "Recommendations only. Stop after Phase1; no fixes/training/search authorized for execution in this phase.",
+  "external_source_artifact_sha256": {
+    "/data2/yb/paper/lyx-msa/CMERC/HypergraphConv.py": "9297a572e1763a74c7984eb75dfb15fa8143bf131a44cf50433c307ef7f3b5d2",
+    "/data2/yb/paper/lyx-msa/CMERC/audio_visual_reconstruction/downstream.py": "9d7b9f3a4616839a29e677c2eb466fbd4b6f1b69fb08a549ca1fe9de52340e89",
+    "/data2/yb/paper/lyx-msa/CMERC/audio_visual_reconstruction/downstream_data.py": "489af893539a08d3c6ef74ccac30d7bfc130ce3fa28207172d313f35cf6f442f",
+    "/data2/yb/paper/lyx-msa/CMERC/audio_visual_reconstruction/iemocap_audio.py": "3f134af9c599c741b3d3e82d95368900085e13470a12c7e768e697f3b353508e",
+    "/data2/yb/paper/lyx-msa/CMERC/clloss.py": "012c5d08f51eaaa99bdbd10d61e3d108275bf3dd44e42767b2e186e5be72ec3f",
+    "/data2/yb/paper/lyx-msa/CMERC/cmerc_test_selection_diagnostic/manifests/SOURCE_ASSETS.json": "cb4cf568759644fda5dc7e8d7cacf743b5106f35c16be5b1be4ef5f3be2654a6",
+    "/data2/yb/paper/lyx-msa/CMERC/dataloader.py": "aac4d51791055fc0ec4176293dd37aa050df84e736fb9d0639dc4938bf67ebcf",
+    "/data2/yb/paper/lyx-msa/CMERC/downstream_v2/cmerc_adapter.py": "7707cc8cef7a8afb937b59c19d97d23e70bc6177f25bc1dad7e4510fed7b59cf",
+    "/data2/yb/paper/lyx-msa/CMERC/downstream_v2/cmerc_graph.py": "22b8ba129db21e5f6d4c0238b64db9a3982fb7554bce9f5c6f4d3296cc61d7df",
+    "/data2/yb/paper/lyx-msa/CMERC/downstream_v2/data.py": "456e338e8c514f1576faf6d9fea09d6558319a60341c62f6bc7f9112311f30c4",
+    "/data2/yb/paper/lyx-msa/CMERC/downstream_v2/m3net_adapter.py": "bcb498c01d021b4fcc89e17e89880bf0836fbb7febb266a64096551e83e75cf4",
+    "/data2/yb/paper/lyx-msa/CMERC/downstream_v2/metrics.py": "80174ec5be3c865e5e2bd4839b2f69d8833cb9fae66d8ac6fbf17646dbeb0830",
+    "/data2/yb/paper/lyx-msa/CMERC/downstream_v2/objectives.py": "1980dc8738b83b1b16aaa97e9f4d2a16effcf6b59a951bf55f0059c5f6946f63",
+    "/data2/yb/paper/lyx-msa/CMERC/downstream_v2/protocol.json": "08a44a0dd730f50dd7a8b771ce505dfdf67975f389db7e624f637ca7d0dce48b",
+    "/data2/yb/paper/lyx-msa/CMERC/downstream_v2/run.py": "855fdd02b91ec0c5f7e46f87d012df7fe4c4c11be5abc6a274931f425bb7d8c4",
+    "/data2/yb/paper/lyx-msa/CMERC/evaluation_metrics.py": "ed831a1f38d5706d6d47d7310d03e8b35f6eb4573623c9650934c638d65835c8",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/meld_fit/train_6373_aligned.npz": "198c3c3deef3350d0daa23ec0b536de087b2d498849a6d3528e379a84ee1ae0d",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/assets/audio/meld_fit/validation_6373_aligned.npz": "cea0761357d0cad5c34bfe2d2930b4befcff4df29738bfcb5505675cd9b66163",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed/train_validation_input_manifest.jsonl": "6bdbc9da4ac0899b5f4a23dc8bafe5459d5c3e2a973a833550c1ba1d1c8f0e09",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/difficulty/IEMOCAP_20261203.json": "4dee3629506a366e127c5516bfb3cf7d2d17ddeb1ac0ead6c1999f93820edb26",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/difficulty/IEMOCAP_20261204.json": "7411aeb387f8499fa7934fad3dca347f2b984537d286b884d7daff4b13738359",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/difficulty/IEMOCAP_20261205.json": "4e180bd697f7731920859327c575bb5b387e872d2c7d383111dd1ba90d2495a1",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/difficulty/IEMOCAP_20261206.json": "0da30fc998fc40b6b195581aed2680cf104e53c2b36ea02bd83008625dbca1ad",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/difficulty/IEMOCAP_20261207.json": "f7cf7840e8ae481ca6abe00d09eabaef2d87299ff4aecccb27a4eb44c588e20e",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/cmerc_IEMOCAP_20261203/effective.json": "ccbf7711defe52464cebdeb254bd29967d7d436d528c7649d647a049ddcc3274",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/cmerc_IEMOCAP_20261203/epochs.jsonl": "628fbea8b5c2e20db652dd5c2df162ea3aa876b811cbeabf0b8846e86f63d409",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/cmerc_IEMOCAP_20261203/selection.json": "18ee939cb18440bc7d75467afa9483de6c2f77378f18d4142abe5da02248d3f4",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/cmerc_IEMOCAP_20261204/effective.json": "dc3083de640833c456488ff06fc526eb7b61545547d1956096377b429f1f5364",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/cmerc_IEMOCAP_20261204/epochs.jsonl": "a30b2f73204877c9bdc96eacce9c0227f4ea1a6fa396dde70c04b42f73f6924c",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/cmerc_IEMOCAP_20261204/selection.json": "663e6fe635cc4c6f094d3d8bc562d521ade1886400fcbab52426c9000f6af61d",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/cmerc_IEMOCAP_20261205/effective.json": "601797f0ca3b07e328bc8ef6d77439f8eec0f028cbb902c92e06b198fd2925db",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/cmerc_IEMOCAP_20261205/epochs.jsonl": "c0d3ec90bd63345cb8557c426f02068d486d4e9b366a53a5479a2073c2adc70e",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/cmerc_IEMOCAP_20261205/selection.json": "59a9e18b086a33cea329a630aafeb23d9b5f0dae14db4debd369e9748e59c481",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/cmerc_IEMOCAP_20261206/effective.json": "c53e2355e79a352caa029940ba6e4a43e7c310cba5a4cf4103c7d5529fcd3cb0",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/cmerc_IEMOCAP_20261206/epochs.jsonl": "4293ac8b02772ce9486667bfab951fdd31a8098f218fd8e6a09cdda491eb92a3",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/cmerc_IEMOCAP_20261206/selection.json": "54bb4a23443d51dff77f5d9a35e46abdcc9d9e456b48d7cbac38e03529519f70",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/cmerc_IEMOCAP_20261207/effective.json": "8637204017b9b57a71707fa53e8fa94e8fe3f9c5e1cd77bf9dad91541489e681",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/cmerc_IEMOCAP_20261207/epochs.jsonl": "419f112f3b98cd3ce100af63a86059b89694f43a7bd43a0c5a85d3957b647c8c",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/cmerc_IEMOCAP_20261207/selection.json": "c2d075507ce54ad3cb6bfbddd0b2ee61ca681ccc3bc6c5dfb7140db22d0400d6",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/m3net_IEMOCAP_20261203/effective.json": "362b8f76a2c2a0ef284154db596d345d94cddaec6622a52ffc1348fb7dbbaf67",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/m3net_IEMOCAP_20261203/epochs.jsonl": "bff8facc6755d890c9be9f50399499fe284248b699590ac870cebbe4a0cd4b0a",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/m3net_IEMOCAP_20261203/selection.json": "79b45070d4cade8089b83865c514dc4e3a589a3b3a12fc8a627a10ed82fa484f",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/m3net_IEMOCAP_20261204/effective.json": "61b93bd4c11ce4d11a166432aa98989f22ef35dbb4ff4dee95d733fc5f45f691",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/m3net_IEMOCAP_20261204/epochs.jsonl": "c1040464e1b7e1950393ad3df9fe6dc22d0a070e9dcca59f94a815337756b112",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/m3net_IEMOCAP_20261204/selection.json": "a6546a6fbabb5cd295be46f9ac87d2a4fc4b55ab5c11fe2b14769e2fa1c0b869",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/m3net_IEMOCAP_20261205/effective.json": "e8f450fc8631cdedc9cc7bc27668733dad82ab10a48bbe080e1d71c34f70eb08",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/m3net_IEMOCAP_20261205/epochs.jsonl": "9d37e208669cd218e1e8c16e2b54f70ee6a6db7fb6d2007897b191d40dc869c4",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/m3net_IEMOCAP_20261205/selection.json": "5ed9558a146cc32358f707e8607f78f695ba3e46f2a05255bd8b59c9ed061a77",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/m3net_IEMOCAP_20261206/effective.json": "112a56a435fc4f96f5bce044e17b902b8bdefd2a534ede683f868f946ded0db9",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/m3net_IEMOCAP_20261206/epochs.jsonl": "bea145f6a62dd9bf0a7315ff53c940d949052285cd439d0aff83d5f52b983db1",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/m3net_IEMOCAP_20261206/selection.json": "80711bd5cd733702996554d060df6a88be3b679f3bc58578283e97baef292409",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/m3net_IEMOCAP_20261207/effective.json": "52d2382d1d11e684455e31bf46b22c90426f751357009e9f717837a7947a57ac",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/m3net_IEMOCAP_20261207/epochs.jsonl": "42f215822f2ba3475ecb90e68e49df5e65dad21097791cd08376161eec4a26c6",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/m3net_IEMOCAP_20261207/selection.json": "2448a46c1d07765512b76b0564ff803b632ae2846f0e96b363f59687b404d45a",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/smoke/cmerc_IEMOCAP/smoke_receipt.json": "db4cbd51385bcc98662be8307f5b2de4ae38d2bea75207579f33542df68901fb",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/smoke/m3net_IEMOCAP/smoke_receipt.json": "cb37f32da18d1045c43427fa2b8fe8c9548dd2484ef4dcb30c559757164e5c72",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/aligned/AV_COMPARISON_INPUTS.json": "2a6aff9dff6bf2bde4b2a208d64a0ba2646a6958c63dae55fddc808a962a7a89",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/iemocap_audio/normalization/IS10_TRAIN_NORMALIZATION.npz": "53ae09a9bb6db01ca7e705eb364449b3fa619358050dbb29eadde17974c32028",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/iemocap_audio/normalization/zscore/train.npz": "32359f76a36726945b5c2dd3324d2e9413a5605e9657f6cc38d0b31923e24c1d",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/iemocap_audio/normalization/zscore/validation.npz": "d3040c1412d147e53e374c8e5e62717cfa0cddf706a61250deda516f79ecd249",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/iemocap_visual/train.npz": "08b300f068492215c9cd99dd2d002f2be19cb0046d766a0c289e299651d2cdf1",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/iemocap_visual/validation.npz": "76cc794f5ceb8cfa715120a69669af48a06839099bd0dd31505809d86562e5f4",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/full_generation/IEMOCAP/audio/train.npz": "7f8f5ae1cec5fb5c61d0dfbc7967aa1bea952e3ecdfec69d02ec3eafad4d4b81",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/full_generation/IEMOCAP/audio/validation.npz": "10909b23ad8cee6de75ea706bb15ba2d5bb6ea5e98914266c6fb4cf272affc04",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/full_generation/MELD/visual/train.npz": "720e62498c7b8b7608f4d3afc447ba93922c894157d7c3b337b0e34b2537d28d",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/full_generation/MELD/visual/validation.npz": "00e3eb366c03a84d268cdf7ebba8f1f8d88cc8ce45fd7447704abab660de03f5",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/hybrid_text_20261204/aligned/HYBRID_FEATURE_MANIFEST.json": "aa1c64cd27ecbf1b9a7ddd1cfdc9486e1bb7181197fff7f1f9ea0e8a5357bf9c",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/hybrid_text_20261204/aligned/IEMOCAP/train.npz": "d8c528c55bd5fcef7b7089c59f1e1f2f38808fdcf975f7b80ea0220bd21ae9d8",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/hybrid_text_20261204/aligned/IEMOCAP/validation.npz": "1229ba4294260280bc2407171e9e1cac0ac38960867cf837b6163440da57907d",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/hybrid_text_20261204/aligned/MELD/train.npz": "e49cf7951fa86ea4b9a8b3da6abe0b35c3499b70546bc36d363571d5fe851817",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/hybrid_text_20261204/aligned/MELD/validation.npz": "991afea2fed012364687de3424cf37d45e489fc5df84229135cdf3e55711aaa7",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/hybrid_text_20261204/text/IEMOCAP/train.npz": "b605751024d0e0246f3f7006681bc4c9500e38a9f905bd6e7a1d268278a76e5e",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/hybrid_text_20261204/text/IEMOCAP/validation.npz": "31578a9d2f61f1a5b3214ebde9c9c2580f82f4f8ec78a2f0940705d317730225",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/hybrid_text_20261204/text/MELD/train.npz": "dc9c4e40509a65a028387a9b8f966e9d58cf81e18c9e4195c6ac8a30c450b5e4",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/hybrid_text_20261204/text/MELD/validation.npz": "16762cca2680f797073683289bd156bca04dac50437605c0d9a547f8fbccac8e",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/difficulty/MELD_20261203.json": "8669907da455501a66b86a608507ede69cbaefdcde42b41ea3f987b641bfa966",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/difficulty/MELD_20261204.json": "df8bbb2e7f35202bc6cdd02292d47936fe2e6d33faf4a600f4e1774c002cafb0",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/difficulty/MELD_20261205.json": "ae55a698fc61e4080bd1e9b9907eedad8a53b0152b15866efb7ac6cb2f908a01",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/difficulty/MELD_20261206.json": "3189fa13fe4ce9204c363ea169bf653db85d320623ddb9affbd3ac0e035e1b63",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/difficulty/MELD_20261207.json": "dfdf3b208c797e3accf6c3d7087399c3de5adf01c367fa6c48e0bb378b50b4dd",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/cmerc_MELD_20261203/effective.json": "f4c3749018a61bb4bff196997e35dc5f55ba39d8a3afea7ee2bfa625c04d4f50",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/cmerc_MELD_20261203/epochs.jsonl": "093282ba7040697873ed204201c771cc859ae1936c11831ba7ed394d1d519982",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/cmerc_MELD_20261203/selection.json": "04cdeef18a0791d40eed2c1e86f33ef2351bf66af73a7e90a7622e7aeae91d90",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/cmerc_MELD_20261204/effective.json": "75fa39b57446cc2e37d550c17447d4a226f9cc1e2473dab597fb796885ad42ae",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/cmerc_MELD_20261204/epochs.jsonl": "cb3a2bc887ea33fda0e73136a49d7cc611ca07ca25c89d442ef37bcc7f2cc932",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/cmerc_MELD_20261204/selection.json": "bdbe2a8d05edf96ec32ba7215f30628f815529416eb8bca183e0e12dc94deb02",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/cmerc_MELD_20261205/effective.json": "96dec710af95311a71188bac764dfacd356769274e892a9df0238b65329f410b",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/cmerc_MELD_20261205/epochs.jsonl": "6bbba3f29e5cd76c51888900c81919c25b72fd4e5efdbc57f16a61386d02f6fd",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/cmerc_MELD_20261205/selection.json": "e4d6defbd977d566cfa2b6c7aca0df7189167e8162e0f026f67b06af15cbb94a",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/cmerc_MELD_20261206/effective.json": "b77bba2c03992acdec4d4fdd35f800075c302acb3717ac3bdd10c78f0c31fb18",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/cmerc_MELD_20261206/epochs.jsonl": "9dc8733edd0eb6ce1838c733945e9404086772ec3fb22f58d6ae8adba3a9b4bf",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/cmerc_MELD_20261206/selection.json": "22985e26e000d64cb7ccdbc8543bcfbd991a83ae9fbbc6167e70ba2346591fc5",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/cmerc_MELD_20261207/effective.json": "c52ad881a7449618774cde3ee7c9f339a7196505ee4a6443f500607111ccd2d5",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/cmerc_MELD_20261207/epochs.jsonl": "edaedc362c26c15cdc5818122657142e724d7f73fd76bd71be9cae959264505c",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/cmerc_MELD_20261207/selection.json": "8731ba2096b372ece356417c41a334fa4f68b91ad54fcdaed143779327c11ea3",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/m3net_MELD_20261203/effective.json": "4d466a0ab8291d7bd371a42fa5016a5fb63e0bcefe090f3706bf5b42dff9c523",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/m3net_MELD_20261203/epochs.jsonl": "223730e41a9ae23244ed1c3fa358ba12c1603e1ab6c981232aaf1c1b4f0de4e5",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/m3net_MELD_20261203/selection.json": "4a66e7a1bae3bdea6a6dbefb00fd6174576f581c2cee41f445a3ed93a126a1de",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/m3net_MELD_20261204/effective.json": "d617ef26f9fe840cc279510abcbbc02e97e48fd31203760b363d49487c233505",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/m3net_MELD_20261204/epochs.jsonl": "34e1ab58173c3be540fbe09b865a5ed0206d01a60645aaef61d19cc7bd164d13",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/m3net_MELD_20261204/selection.json": "aa5b62fe40d825018571f279bfe737fd444dfdd197ec9514dc51040813c4f2b1",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/m3net_MELD_20261205/effective.json": "453e4ffbcc615dff0f4d0f100ded4aed8e5d7611845580f9f677f8469ccdfea0",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/m3net_MELD_20261205/epochs.jsonl": "77d0b3a72b63dbd849e4ceadfa56874fffba44e494c521a4d5356a1d93d71054",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/m3net_MELD_20261205/selection.json": "c77f5c89a168632f69a0705dcff7632fa2f1b7a3b75d0ef64e4dd956f6175403",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/m3net_MELD_20261206/effective.json": "6dc767d9f3fe2b8235789dc8ce1a73323b64913fe3c3d42292d24ddddf0545f7",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/m3net_MELD_20261206/epochs.jsonl": "17cc826706cafeb19cd44386c6a32a2566ea547e09168948e06536d1636c71c5",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/m3net_MELD_20261206/selection.json": "ad62b13049ad414e0586ad5f1e7749e1479a78f75488fa68a084458a981b17e1",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/m3net_MELD_20261207/effective.json": "28f5236a307a5631f828325fa9f67b277e0774bd5158d1223ef93e2b298774fc",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/m3net_MELD_20261207/epochs.jsonl": "8fd5806bf3bc577397533e163f60b504ad59f167a0334d30de349e37a067320c",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/m3net_MELD_20261207/selection.json": "51761e7ed1c3d5361e7891305432992519285e6766c16a734ca9516950299ce9",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/smoke/cmerc_MELD/smoke_receipt.json": "2ed6cdadce39ddc4ebf9ac0a890b51451061846f4dc3b35dfaabb73ba857b6b3",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/smoke/m3net_MELD/smoke_receipt.json": "9cc53b66d54ee60e40af8bea686384c8ba0cc39c43a3c61c7c40422eccdb9d2e",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/aligned/AV_COMPARISON_INPUTS.json": "8671f4736fbffbb06bbcea5d1eb248e0c49bc17691d8f21cd91384a31b2d9ac9",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/minmax/scaler.json": "cee0d7d52bac1ec3ccd788706b9d87c2cfdf5b7f1abf12a9fe5afd652b1e6ccd",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/minmax/scaler.npz": "4afa7534387277b5505005ef06d3050e5ec260befbf8c10e62f5a5c2a9de7ae5",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/minmax/train.npz": "2234a6f601970ab4a9b458fd728fee5e3c8366bd473c41c1ef901d9bd76c68b2",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/minmax/validation.npz": "95ecee29fb95dc9c2f96c5bdf3051e04cf4b7cab003019db3759f971766dd8cf",
+    "/data2/yb/paper/lyx-msa/CMERC/high_fre_conv.py": "f4414c019ca7f656a662698bb9615bf15ac6325a73caa06ff487e158f58f39df",
+    "/data2/yb/paper/lyx-msa/CMERC/hybrid_feature_reproduction/adapters.py": "f4f70a011fce015df9cf816b3baf9253de06851f6d788a8124ad2ceadf25669b",
+    "/data2/yb/paper/lyx-msa/CMERC/hybrid_feature_reproduction/data.py": "c2db7bb8b52e3afd8b6219869d8b032d9a3e48a119af4737b86b746fbe56b959",
+    "/data2/yb/paper/lyx-msa/CMERC/hybrid_feature_reproduction/train.py": "3106d1b9240bab57ac2bc1b5cf49d030caa17b78bba104c87b5643fa72ae5c4d",
+    "/data2/yb/paper/lyx-msa/CMERC/meld_scaler_ablation/MELD_MINMAX_FIT_RECEIPT.json": "93933ae6c0c8184f893bac3997e5dce53244a9f2b16e56b241a1b2cb0c3f6b29",
+    "/data2/yb/paper/lyx-msa/CMERC/meld_scaler_ablation/candidate.py": "6d6d7bfcaf5da2d75c9219c74c871c848bba1202fac44fd8941b69f892c44b8d",
+    "/data2/yb/paper/lyx-msa/CMERC/meld_scaler_ablation/downstream.py": "e742d29512808ee1f26617766d75aa76e1f6e077f731bf0b3bc71a80137e13a6",
+    "/data2/yb/paper/lyx-msa/CMERC/model.py": "ee84329b800e37a8ac652b58aa6f0fc3dee47cb2cf38feda14f5c0de26ec9a82",
+    "/data2/yb/paper/lyx-msa/CMERC/model_GCN.py": "830d401ff3e4b30298199b927a0bad3a9056400429506abcc2d66a7db8b76f9f",
+    "/data2/yb/paper/lyx-msa/CMERC/model_cm.py": "94acf11e2e9edd1bcd98049eb12d85b3604f8d71d46f64f0c3b8b9837fa12625",
+    "/data2/yb/paper/lyx-msa/CMERC/model_hyper.py": "fb9ef2ee268afa697474c9199d2136a7519b5226adb4abeec4a9cf1aea678aba",
+    "/data2/yb/paper/lyx-msa/CMERC/official_iemocap_reproduction/adapters.py": "fa9d96b16e11c7498fb2d0233a5b34c28a270754268781f5ab7011e688853070",
+    "/data2/yb/paper/lyx-msa/CMERC/official_iemocap_reproduction/train.py": "1de3bfd2134ef2ac26329303be140ed31af7854c9bb6dff363973092a148be72",
+    "/data2/yb/paper/lyx-msa/CMERC/reports/baseline_metrics_tables/METRIC_AND_DATA_AUDIT.md": "afef7e4146f44adcae9a03bc391b1d1e9f8975af712b3ff0618c9e84b8c6fa30",
+    "/data2/yb/paper/lyx-msa/CMERC/reports/baseline_metrics_tables/SOURCE_HASHES.json": "fb1892f893228b486d86f465ecde115ecef55262b513bce6eeb29490969583e1",
+    "/data2/yb/paper/lyx-msa/CMERC/reports/baseline_metrics_tables/TABLES.md": "816171ef17a3da4551f157f5a14d9a58bd5614bc4a3597b7e3209767b8f5e496",
+    "/data2/yb/paper/lyx-msa/CMERC/reports/baseline_metrics_tables/generate_tables.py": "5fc883c766ed0b2c0dab37a74fdb6b7dcebd96100a8b82fc1078991ebbc976dd",
+    "/data2/yb/paper/lyx-msa/CMERC/reports/baseline_metrics_tables/per_seed_metrics.csv": "af83832ad920252b190f52ede9fabd3430864e844b8a6db1d7d9e503f9aac33a",
+    "/data2/yb/paper/lyx-msa/CMERC/reports/baseline_metrics_tables/summary_metrics.csv": "250af5dcdea38f789c7babccaa87d06663a25d67d44e4df8008a0fc51995145a",
+    "/data2/yb/paper/lyx-msa/CMERC/reports/clean_e1_confidence_calibration/FINAL_REPORT.md": "4fa4f441b78a0e228f3f720a9fda1297c3025ce4543b0060ff202185e4988fca",
+    "/data2/yb/paper/lyx-msa/CMERC/reports/clean_e1_confidence_calibration/INDEPENDENT_AUDIT.md": "bccae40f039625267032fd49f0d33e23ffc92f6e4c963865f7db252968e05746",
+    "/data2/yb/paper/lyx-msa/CMERC/scripts/evaluate_checkpoint.py": "3e2aefb6dc65843760cc124c34e96651c93f2dc08abdb86b8748dcfd2b332dd5",
+    "/data2/yb/paper/lyx-msa/CMERC/train.py": "35a18a2bf33d8e3e0d8459955b1f0ce525d4f28970f9af801fb27087bcf02ad7",
+    "/data2/yb/paper/lyx-msa/CMERC/train_cm.py": "876aaa75b7008b13921bfb330c7681f8db052c50d52aa9ac00f36dd910a670a9",
+    "/data2/yb/paper/lyx-msa/CMERC/unified_raw_feature_reconstruction/cosmic_stage1/COSMIC_CHECKPOINT_SHA256.json": "0dfb4b8c3335cb8616a7be0445755691961b88f710a7ef63cf06e7092addba41"
+  },
+  "evidence_receipts": {
+    "SOURCE_EVIDENCE.json": "0e17c8c73d7a80f845a6954cc8fa611ca13f365d4c73dea071653adab58b624d",
+    "SOURCE_PROBES.json": "6afcf34fdc61d48dc9eb3622450eb04ae69ad2c91fe616e91fcd841f808dad1c",
+    "FEATURE_EVIDENCE.json": "9a4632263aef7bc5789d4115b960ef3f845c93f39561dc60b8d0cd3b0a56500b",
+    "TRAINING_EVIDENCE.json": "147cc41c50cf41bba6bc85317a2bc5d8ede70ab3484246d23c985aca3845c1ce",
+    "METRIC_EVIDENCE.json": "7768917575e2edcf8277918e91ca74ba3efdac4da1618f78445fcea715fc2cc4",
+    "REVIEW_EVIDENCE.json": "d7e3f5df07152e267cc38b0212d0eab8333314863706cfd2c76fc75e6917e12f",
+    "AUDIT_VERIFICATION.json": "3a0b65d1f5a532099b4f638bafc7f27ca0335f73ee0e339d0c42ad9208dbf9eb"
+  },
+  "workspace_protection": {
+    "guard_sha256": "385dc64f2347c755093a089d07ac3760bc3c62adfadf4fa29ee60c48f596069d",
+    "original_dirty_tracked_files_byte_preserved": 13,
+    "original_HEAD_branch_and_porcelain_preserved": true,
+    "isolation": "Sparse audit-only worktree; only new audit directory committed"
+  },
+  "manifest_hash_convention": "files covers all other regular files in this audit directory; manifest excludes itself",
+  "files": {
+    "ACTUAL_RUN_CONFIGS.csv": {
+      "sha256": "d1b93e76c3e475fc541d342c2d78556c57ff2872241c4424ad12c5bdda930c12",
+      "bytes": 24245
+    },
+    "AUDIT_SCOPE.json": {
+      "sha256": "9c39641e494b8e8b83a01cadca10e17e482bdbcf3b1f6ec9b4058213899ab0f8",
+      "bytes": 1522
+    },
+    "AUDIT_SUMMARY.md": {
+      "sha256": "3571b8e9286dee378bcd1cf033e229ab555a517e73cce56febc5ecbb28a7ffcd",
+      "bytes": 15698
+    },
+    "AUDIT_VERIFICATION.json": {
+      "sha256": "3a0b65d1f5a532099b4f638bafc7f27ca0335f73ee0e339d0c42ad9208dbf9eb",
+      "bytes": 1450
+    },
+    "FEATURE_EVIDENCE.json": {
+      "sha256": "9a4632263aef7bc5789d4115b960ef3f845c93f39561dc60b8d0cd3b0a56500b",
+      "bytes": 46926
+    },
+    "FEATURE_INPUT_AUDIT.md": {
+      "sha256": "b4883f06d6ae37b758170d80c123d3e47429b6d071f66ceb6dc97295f5e60d03",
+      "bytes": 18304
+    },
+    "INDEPENDENT_REVIEW.md": {
+      "sha256": "a5ee7b49139304f459aa67caa4fa44938ec5f971994354f1a2f52d628bd2194c",
+      "bytes": 5112
+    },
+    "METRIC_AUDIT.md": {
+      "sha256": "c1f71e81777718c0b793ec97ab9f8954c625f5bddb30ffa01e668e61374261df",
+      "bytes": 13941
+    },
+    "METRIC_EVIDENCE.json": {
+      "sha256": "7768917575e2edcf8277918e91ca74ba3efdac4da1618f78445fcea715fc2cc4",
+      "bytes": 3966
+    },
+    "REVIEW_EVIDENCE.json": {
+      "sha256": "d7e3f5df07152e267cc38b0212d0eab8333314863706cfd2c76fc75e6917e12f",
+      "bytes": 4188
+    },
+    "SOURCE_CODE_AUDIT.md": {
+      "sha256": "fb3f38b73ed5b40140f85e94eae7bb14177e7615731feccbde661ae88b926ace",
+      "bytes": 23855
+    },
+    "SOURCE_EVIDENCE.json": {
+      "sha256": "0e17c8c73d7a80f845a6954cc8fa611ca13f365d4c73dea071653adab58b624d",
+      "bytes": 19480
+    },
+    "SOURCE_PROBES.json": {
+      "sha256": "6afcf34fdc61d48dc9eb3622450eb04ae69ad2c91fe616e91fcd841f808dad1c",
+      "bytes": 4415
+    },
+    "TRAINING_EVIDENCE.json": {
+      "sha256": "147cc41c50cf41bba6bc85317a2bc5d8ede70ab3484246d23c985aca3845c1ce",
+      "bytes": 178108
+    },
+    "TRAINING_PROTOCOL_AUDIT.md": {
+      "sha256": "87c279470c29b54a39abaceceef045bced79c83744c87056c24366ae778cfe8b",
+      "bytes": 21509
+    },
+    "audit_features.py": {
+      "sha256": "e53aa5b6c0f79353df2ea241cdaf1f55a18af8c1b9704e5bc08e60a685ef09e9",
+      "bytes": 25858
+    },
+    "audit_training.py": {
+      "sha256": "f1ad9848d4b13fe1206ac3d5f50ba57b3373ad188fb225f9cb92a421cfe97260",
+      "bytes": 14525
+    },
+    "metric_probes.py": {
+      "sha256": "3f4f22f915f3c1b72e5125bc2ba1313ca98c92eb9cafd652e37723c1dfb01f68",
+      "bytes": 9726
+    },
+    "source_probes.py": {
+      "sha256": "dd1411673c0d1c318a37094bbadfeedf3bd1224f0f3c828e13fc3b38d4836739",
+      "bytes": 9592
+    },
+    "verify_audit.py": {
+      "sha256": "7b4fcdd1891fd49cac0150480975fdda9dcc7df4d7818f822670ad077f934126",
+      "bytes": 6015
+    }
+  }
+}

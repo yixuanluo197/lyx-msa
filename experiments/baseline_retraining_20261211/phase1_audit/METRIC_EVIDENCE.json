@@ -1,0 +1,88 @@
+{
+  "status": "PASS",
+  "synthetic_only": true,
+  "test_labels_read": false,
+  "test_predictions_read": false,
+  "test_forward_calls": 0,
+  "official_features_loaded": false,
+  "training_started": false,
+  "probe_groups_passed": 9,
+  "checks": [
+    "IEMOCAP: independent sklearn classification/ranking, hand-calibration, unknown exclusion",
+    "MELD: independent sklearn classification/ranking, hand-calibration, unknown exclusion",
+    "exact confidence-bin boundaries and p=1",
+    "five-view probability CEL versus released-logp CEL, mask first",
+    "bin-weighted RMSCE kept distinct from per-utterance correctness RMSE",
+    "one correctness class -> AUROC/AUPRC None",
+    "Macro-F1 over complete fixed class roster, zero-division=0",
+    "reject empty target cohort, out-of-range labels, nonnormalized probabilities, incomplete CEL views",
+    "per-seed mean ECE differs from pooled-seed ECE"
+  ],
+  "max_absolute_error": {
+    "classification": 3.552713678800501e-15,
+    "calibration": 4.405364961712621e-13,
+    "ranking": 3.375077994860476e-13,
+    "cel": 2.220446049250313e-16
+  },
+  "synthetic_pooled_vs_separate_ece": {
+    "per_seed_mean_percent": 50.0,
+    "pooled_percent": 25.0
+  },
+  "source_root": "/data2/yb/paper/lyx-msa/CMERC",
+  "script_sha256": "3f4f22f915f3c1b72e5125bc2ba1313ca98c92eb9cafd652e37723c1dfb01f68",
+  "read_boundary": {
+    "test_labels": "not opened",
+    "test_prediction_arrays": "not opened",
+    "train_validation_predictions": "not needed; no dataset arrays opened",
+    "historical_test_aggregate_reports": "read only as historical reference",
+    "official_model_source": "static git-show comparison only; no officialfeatureinputs"
+  },
+  "official_CEL_reference": {
+    "repository": "https://github.com/HITSZ-HLT/CMERC",
+    "commit": "815c7c060914f5b55db816c0ba3662b11d08552f",
+    "git_object": "train_cm.py",
+    "lines": [
+      261,
+      282
+    ],
+    "sha256": "fd3dbe7dc5e6c50ee5e884ce34e6f434aeb765059b9760c9b5cc8fb17a439717",
+    "read_via": "git show; source text only"
+  },
+  "source_sha256": {
+    "downstream_v2/metrics.py": "80174ec5be3c865e5e2bd4839b2f69d8833cb9fae66d8ac6fbf17646dbeb0830",
+    "evaluation_metrics.py": "ed831a1f38d5706d6d47d7310d03e8b35f6eb4573623c9650934c638d65835c8",
+    "scripts/evaluate_checkpoint.py": "3e2aefb6dc65843760cc124c34e96651c93f2dc08abdb86b8748dcfd2b332dd5",
+    "reports/baseline_metrics_tables/generate_tables.py": "5fc883c766ed0b2c0dab37a74fdb6b7dcebd96100a8b82fc1078991ebbc976dd",
+    "reports/baseline_metrics_tables/TABLES.md": "816171ef17a3da4551f157f5a14d9a58bd5614bc4a3597b7e3209767b8f5e496",
+    "reports/baseline_metrics_tables/METRIC_AND_DATA_AUDIT.md": "afef7e4146f44adcae9a03bc391b1d1e9f8975af712b3ff0618c9e84b8c6fa30",
+    "reports/baseline_metrics_tables/summary_metrics.csv": "250af5dcdea38f789c7babccaa87d06663a25d67d44e4df8008a0fc51995145a",
+    "reports/baseline_metrics_tables/per_seed_metrics.csv": "af83832ad920252b190f52ede9fabd3430864e844b8a6db1d7d9e503f9aac33a",
+    "reports/baseline_metrics_tables/SOURCE_HASHES.json": "fb1892f893228b486d86f465ecde115ecef55262b513bce6eeb29490969583e1",
+    "reports/clean_e1_confidence_calibration/FINAL_REPORT.md": "4fa4f441b78a0e228f3f720a9fda1297c3025ce4543b0060ff202185e4988fca",
+    "reports/clean_e1_confidence_calibration/INDEPENDENT_AUDIT.md": "bccae40f039625267032fd49f0d33e23ffc92f6e4c963865f7db252968e05746",
+    "audio_visual_reconstruction/downstream.py": "9d7b9f3a4616839a29e677c2eb466fbd4b6f1b69fb08a549ca1fe9de52340e89"
+  },
+  "class_order": {
+    "IEMOCAP": [
+      "happy",
+      "sad",
+      "neutral",
+      "angry",
+      "excited",
+      "frustrated"
+    ],
+    "MELD": [
+      "neutral",
+      "surprise",
+      "fear",
+      "sadness",
+      "joy",
+      "disgust",
+      "anger"
+    ]
+  },
+  "limitations": [
+    "No fresh historical Test-statistic or Test-bin recomputation.",
+    "Historical signed calibration gaps are reference evidence, not causal identification."
+  ]
+}

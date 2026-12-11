@@ -1,0 +1,150 @@
+{
+  "mode": "synthetic_cpu_audit",
+  "dataset_arrays_opened": false,
+  "checkpoint_files_loaded": false,
+  "optimizer_steps": 0,
+  "test_labels_read": false,
+  "test_forwards": 0,
+  "torch": "2.2.2+cu121",
+  "auxiliary": {
+    "raw_terms": {
+      "loss": 2.430532899458821,
+      "classification": 1.3791200971681803,
+      "rank": 12.440347233121354,
+      "modal_contrast": 18.13421922429068,
+      "context_contrast": 1.6500020982099943
+    },
+    "hidden_gradient_norms": {
+      "loss": 0.7229658741632703,
+      "classification": 0.3144155715423292,
+      "rank": 9.654265037624743,
+      "modal_contrast": 6.384536546180731,
+      "context_contrast": 5.3356690739252155
+    },
+    "weighted_gradient_norms": {
+      "rank": 0.04827132518812372,
+      "modal": 0.31922682730903656,
+      "context": 0.2667834536962608
+    },
+    "view_gradients_are_none": true,
+    "eligible_per_view": [
+      6,
+      5,
+      5,
+      6,
+      6
+    ],
+    "rank_original": 12.440347233121354,
+    "rank_duplicate": 24.88069446624271,
+    "rank_is_unnormalized_sum": true
+  },
+  "rank_equality": {
+    "raw_loss": 0.0,
+    "hidden_gradient_norm": 9.899274301381524,
+    "comparison": "changed >= base; inherited official <= branch convention"
+  },
+  "contrastive_corners": {
+    "single": {
+      "loss": -0.0,
+      "gradient_norm": 0.0
+    },
+    "two_different": {
+      "loss": 32.23619130191664,
+      "gradient_norm": 0.0
+    },
+    "all_same": {
+      "loss": -9.999999505838704e-08,
+      "gradient_norm": 2.6849376912531676e-16
+    },
+    "balanced": {
+      "loss": 10.026339845955205,
+      "gradient_norm": 10.715271206319198
+    }
+  },
+  "MELD_focal_comparison": [
+    {
+      "true_logit_gap": 0.0,
+      "p_true": 0.14285714285714288,
+      "released_loss": 5.808620299807962,
+      "standard_focal": 1.3235971065405137,
+      "released_true_logit_gradient": -4.71340933077267,
+      "standard_true_logit_gradient": -1.0557369886358137
+    },
+    {
+      "true_logit_gap": 2.0,
+      "p_true": 0.5518728164505035,
+      "released_loss": 2.4964045216504336,
+      "standard_focal": 0.07991154768203006,
+      "released_true_logit_gradient": 0.07598835363065308,
+      "standard_true_logit_gradient": -0.1704952388579685
+    },
+    {
+      "true_logit_gap": 5.0,
+      "p_true": 0.9611432080343996,
+      "released_loss": 4.325923889222566,
+      "standard_focal": 1.1795376964231209e-05,
+      "released_true_logit_gradient": 0.8171366160870182,
+      "standard_true_logit_gradient": -3.990731418027214e-05
+    },
+    {
+      "true_logit_gap": 10.0,
+      "p_true": 0.9997276746027485,
+      "released_loss": 8.571700960411858,
+      "standard_focal": 3.3332481889242783e-13,
+      "released_true_logit_gradient": 0.8568704787499271,
+      "standard_true_logit_gradient": -1.166364545622118e-12
+    }
+  ],
+  "padding": {
+    "actual_forward": "audio_visual_reconstruction.downstream.MatchedAvailabilityAdapter",
+    "checkpoint_loaded": false,
+    "synthetic_real_rows": 3,
+    "padded_axis_lengths": [
+      3,
+      7
+    ],
+    "eval_logits_max_abs_difference": 0.0032729730010032654,
+    "train_BN_valid_output_max_abs_difference": 2.41430926322937,
+    "normalization_running_mean_max_abs_difference": 0.11705484986305237,
+    "explanation": "Full rectangular text BN and unpacked bidirectional GRU inherit padding/batch-context sensitivity."
+  },
+  "missing_visual_nan_probe": {
+    "finite_logits": true,
+    "input_gradient": 0.0,
+    "mask_preserved": true
+  },
+  "shared_architecture": {
+    "IEMOCAP": {
+      "parameter_counts": {
+        "m3net": 6553160,
+        "cmerc": 6553160
+      },
+      "state_dictionary_shapes_equal": true,
+      "same_seed_initial_state_max_difference": 0.0,
+      "modules": {
+        "text_gru_layers": 2,
+        "text_gru_bidirectional": true,
+        "text_gru_dropout": 0.5,
+        "classifier_input": 3072,
+        "audio_projection_input": 1582,
+        "visual_projection_input": 342
+      }
+    },
+    "MELD": {
+      "parameter_counts": {
+        "m3net": 14109769,
+        "cmerc": 14109769
+      },
+      "state_dictionary_shapes_equal": true,
+      "same_seed_initial_state_max_difference": 0.0,
+      "modules": {
+        "text_gru_layers": 2,
+        "text_gru_bidirectional": true,
+        "text_gru_dropout": 0.4,
+        "classifier_input": 3072,
+        "audio_projection_input": 300,
+        "visual_projection_input": 342
+      }
+    }
+  }
+}

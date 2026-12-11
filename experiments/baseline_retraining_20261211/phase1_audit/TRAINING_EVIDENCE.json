@@ -1,0 +1,3660 @@
+{
+  "audit_scope": "Train/Validation metadata and logged objectives only",
+  "test_labels_read": false,
+  "test_forward_runs": 0,
+  "training_runs_started": 0,
+  "learning_rate_search_runs": 0,
+  "checkpoint_tensors_deserialized": 0,
+  "official_feature_inputs_loaded": false,
+  "data_or_weight_copies": 0,
+  "source_root": "/data2/yb/paper/lyx-msa/CMERC",
+  "registry_metadata_sha256": "cb4cf568759644fda5dc7e8d7cacf743b5106f35c16be5b1be4ef5f3be2654a6",
+  "actual_runs_checked": 20,
+  "epoch_records_checked": 1200,
+  "runtime_source_hash_checks": 500,
+  "all_runtime_source_hashes_match": true,
+  "source_evidence": {
+    "hybrid_feature_reproduction/train.py": {
+      "path": "/data2/yb/paper/lyx-msa/CMERC/hybrid_feature_reproduction/train.py",
+      "sha256": "3106d1b9240bab57ac2bc1b5cf49d030caa17b78bba104c87b5643fa72ae5c4d"
+    },
+    "hybrid_feature_reproduction/data.py": {
+      "path": "/data2/yb/paper/lyx-msa/CMERC/hybrid_feature_reproduction/data.py",
+      "sha256": "c2db7bb8b52e3afd8b6219869d8b032d9a3e48a119af4737b86b746fbe56b959"
+    },
+    "hybrid_feature_reproduction/adapters.py": {
+      "path": "/data2/yb/paper/lyx-msa/CMERC/hybrid_feature_reproduction/adapters.py",
+      "sha256": "f4f70a011fce015df9cf816b3baf9253de06851f6d788a8124ad2ceadf25669b"
+    },
+    "official_iemocap_reproduction/train.py": {
+      "path": "/data2/yb/paper/lyx-msa/CMERC/official_iemocap_reproduction/train.py",
+      "sha256": "1de3bfd2134ef2ac26329303be140ed31af7854c9bb6dff363973092a148be72"
+    },
+    "official_iemocap_reproduction/adapters.py": {
+      "path": "/data2/yb/paper/lyx-msa/CMERC/official_iemocap_reproduction/adapters.py",
+      "sha256": "fa9d96b16e11c7498fb2d0233a5b34c28a270754268781f5ab7011e688853070"
+    },
+    "audio_visual_reconstruction/downstream.py": {
+      "path": "/data2/yb/paper/lyx-msa/CMERC/audio_visual_reconstruction/downstream.py",
+      "sha256": "9d7b9f3a4616839a29e677c2eb466fbd4b6f1b69fb08a549ca1fe9de52340e89"
+    },
+    "audio_visual_reconstruction/downstream_data.py": {
+      "path": "/data2/yb/paper/lyx-msa/CMERC/audio_visual_reconstruction/downstream_data.py",
+      "sha256": "489af893539a08d3c6ef74ccac30d7bfc130ce3fa28207172d313f35cf6f442f"
+    },
+    "downstream_v2/run.py": {
+      "path": "/data2/yb/paper/lyx-msa/CMERC/downstream_v2/run.py",
+      "sha256": "855fdd02b91ec0c5f7e46f87d012df7fe4c4c11be5abc6a274931f425bb7d8c4"
+    },
+    "downstream_v2/cmerc_adapter.py": {
+      "path": "/data2/yb/paper/lyx-msa/CMERC/downstream_v2/cmerc_adapter.py",
+      "sha256": "7707cc8cef7a8afb937b59c19d97d23e70bc6177f25bc1dad7e4510fed7b59cf"
+    },
+    "downstream_v2/objectives.py": {
+      "path": "/data2/yb/paper/lyx-msa/CMERC/downstream_v2/objectives.py",
+      "sha256": "1980dc8738b83b1b16aaa97e9f4d2a16effcf6b59a951bf55f0059c5f6946f63"
+    },
+    "downstream_v2/m3net_adapter.py": {
+      "path": "/data2/yb/paper/lyx-msa/CMERC/downstream_v2/m3net_adapter.py",
+      "sha256": "bcb498c01d021b4fcc89e17e89880bf0836fbb7febb266a64096551e83e75cf4"
+    },
+    "downstream_v2/protocol.json": {
+      "path": "/data2/yb/paper/lyx-msa/CMERC/downstream_v2/protocol.json",
+      "sha256": "08a44a0dd730f50dd7a8b771ce505dfdf67975f389db7e624f637ca7d0dce48b"
+    }
+  },
+  "metadata_and_logs_sha256": {
+    "/data2/yb/paper/lyx-msa/CMERC/cmerc_test_selection_diagnostic/manifests/SOURCE_ASSETS.json": "cb4cf568759644fda5dc7e8d7cacf743b5106f35c16be5b1be4ef5f3be2654a6",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/m3net_IEMOCAP_20261203/effective.json": "362b8f76a2c2a0ef284154db596d345d94cddaec6622a52ffc1348fb7dbbaf67",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/m3net_IEMOCAP_20261203/selection.json": "79b45070d4cade8089b83865c514dc4e3a589a3b3a12fc8a627a10ed82fa484f",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/m3net_IEMOCAP_20261203/epochs.jsonl": "bff8facc6755d890c9be9f50399499fe284248b699590ac870cebbe4a0cd4b0a",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/smoke/m3net_IEMOCAP/smoke_receipt.json": "cb37f32da18d1045c43427fa2b8fe8c9548dd2484ef4dcb30c559757164e5c72",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/difficulty/IEMOCAP_20261203.json": "4dee3629506a366e127c5516bfb3cf7d2d17ddeb1ac0ead6c1999f93820edb26",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/cmerc_IEMOCAP_20261203/effective.json": "ccbf7711defe52464cebdeb254bd29967d7d436d528c7649d647a049ddcc3274",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/cmerc_IEMOCAP_20261203/selection.json": "18ee939cb18440bc7d75467afa9483de6c2f77378f18d4142abe5da02248d3f4",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/cmerc_IEMOCAP_20261203/epochs.jsonl": "628fbea8b5c2e20db652dd5c2df162ea3aa876b811cbeabf0b8846e86f63d409",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/smoke/cmerc_IEMOCAP/smoke_receipt.json": "db4cbd51385bcc98662be8307f5b2de4ae38d2bea75207579f33542df68901fb",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/m3net_IEMOCAP_20261204/effective.json": "61b93bd4c11ce4d11a166432aa98989f22ef35dbb4ff4dee95d733fc5f45f691",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/m3net_IEMOCAP_20261204/selection.json": "a6546a6fbabb5cd295be46f9ac87d2a4fc4b55ab5c11fe2b14769e2fa1c0b869",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/m3net_IEMOCAP_20261204/epochs.jsonl": "c1040464e1b7e1950393ad3df9fe6dc22d0a070e9dcca59f94a815337756b112",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/difficulty/IEMOCAP_20261204.json": "7411aeb387f8499fa7934fad3dca347f2b984537d286b884d7daff4b13738359",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/cmerc_IEMOCAP_20261204/effective.json": "dc3083de640833c456488ff06fc526eb7b61545547d1956096377b429f1f5364",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/cmerc_IEMOCAP_20261204/selection.json": "663e6fe635cc4c6f094d3d8bc562d521ade1886400fcbab52426c9000f6af61d",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/cmerc_IEMOCAP_20261204/epochs.jsonl": "a30b2f73204877c9bdc96eacce9c0227f4ea1a6fa396dde70c04b42f73f6924c",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/m3net_IEMOCAP_20261205/effective.json": "e8f450fc8631cdedc9cc7bc27668733dad82ab10a48bbe080e1d71c34f70eb08",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/m3net_IEMOCAP_20261205/selection.json": "5ed9558a146cc32358f707e8607f78f695ba3e46f2a05255bd8b59c9ed061a77",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/m3net_IEMOCAP_20261205/epochs.jsonl": "9d37e208669cd218e1e8c16e2b54f70ee6a6db7fb6d2007897b191d40dc869c4",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/difficulty/IEMOCAP_20261205.json": "4e180bd697f7731920859327c575bb5b387e872d2c7d383111dd1ba90d2495a1",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/cmerc_IEMOCAP_20261205/effective.json": "601797f0ca3b07e328bc8ef6d77439f8eec0f028cbb902c92e06b198fd2925db",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/cmerc_IEMOCAP_20261205/selection.json": "59a9e18b086a33cea329a630aafeb23d9b5f0dae14db4debd369e9748e59c481",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/cmerc_IEMOCAP_20261205/epochs.jsonl": "c0d3ec90bd63345cb8557c426f02068d486d4e9b366a53a5479a2073c2adc70e",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/m3net_IEMOCAP_20261206/effective.json": "112a56a435fc4f96f5bce044e17b902b8bdefd2a534ede683f868f946ded0db9",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/m3net_IEMOCAP_20261206/selection.json": "80711bd5cd733702996554d060df6a88be3b679f3bc58578283e97baef292409",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/m3net_IEMOCAP_20261206/epochs.jsonl": "bea145f6a62dd9bf0a7315ff53c940d949052285cd439d0aff83d5f52b983db1",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/difficulty/IEMOCAP_20261206.json": "0da30fc998fc40b6b195581aed2680cf104e53c2b36ea02bd83008625dbca1ad",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/cmerc_IEMOCAP_20261206/effective.json": "c53e2355e79a352caa029940ba6e4a43e7c310cba5a4cf4103c7d5529fcd3cb0",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/cmerc_IEMOCAP_20261206/selection.json": "54bb4a23443d51dff77f5d9a35e46abdcc9d9e456b48d7cbac38e03529519f70",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/cmerc_IEMOCAP_20261206/epochs.jsonl": "4293ac8b02772ce9486667bfab951fdd31a8098f218fd8e6a09cdda491eb92a3",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/m3net_IEMOCAP_20261207/effective.json": "52d2382d1d11e684455e31bf46b22c90426f751357009e9f717837a7947a57ac",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/m3net_IEMOCAP_20261207/selection.json": "2448a46c1d07765512b76b0564ff803b632ae2846f0e96b363f59687b404d45a",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/m3net_IEMOCAP_20261207/epochs.jsonl": "42f215822f2ba3475ecb90e68e49df5e65dad21097791cd08376161eec4a26c6",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/difficulty/IEMOCAP_20261207.json": "f7cf7840e8ae481ca6abe00d09eabaef2d87299ff4aecccb27a4eb44c588e20e",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/cmerc_IEMOCAP_20261207/effective.json": "8637204017b9b57a71707fa53e8fa94e8fe3f9c5e1cd77bf9dad91541489e681",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/cmerc_IEMOCAP_20261207/selection.json": "c2d075507ce54ad3cb6bfbddd0b2ee61ca681ccc3bc6c5dfb7140db22d0400d6",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/cmerc_IEMOCAP_20261207/epochs.jsonl": "419f112f3b98cd3ce100af63a86059b89694f43a7bd43a0c5a85d3957b647c8c",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/m3net_MELD_20261203/effective.json": "4d466a0ab8291d7bd371a42fa5016a5fb63e0bcefe090f3706bf5b42dff9c523",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/m3net_MELD_20261203/selection.json": "4a66e7a1bae3bdea6a6dbefb00fd6174576f581c2cee41f445a3ed93a126a1de",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/m3net_MELD_20261203/epochs.jsonl": "223730e41a9ae23244ed1c3fa358ba12c1603e1ab6c981232aaf1c1b4f0de4e5",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/smoke/m3net_MELD/smoke_receipt.json": "9cc53b66d54ee60e40af8bea686384c8ba0cc39c43a3c61c7c40422eccdb9d2e",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/difficulty/MELD_20261203.json": "8669907da455501a66b86a608507ede69cbaefdcde42b41ea3f987b641bfa966",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/cmerc_MELD_20261203/effective.json": "f4c3749018a61bb4bff196997e35dc5f55ba39d8a3afea7ee2bfa625c04d4f50",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/cmerc_MELD_20261203/selection.json": "04cdeef18a0791d40eed2c1e86f33ef2351bf66af73a7e90a7622e7aeae91d90",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/cmerc_MELD_20261203/epochs.jsonl": "093282ba7040697873ed204201c771cc859ae1936c11831ba7ed394d1d519982",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/smoke/cmerc_MELD/smoke_receipt.json": "2ed6cdadce39ddc4ebf9ac0a890b51451061846f4dc3b35dfaabb73ba857b6b3",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/m3net_MELD_20261204/effective.json": "d617ef26f9fe840cc279510abcbbc02e97e48fd31203760b363d49487c233505",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/m3net_MELD_20261204/selection.json": "aa5b62fe40d825018571f279bfe737fd444dfdd197ec9514dc51040813c4f2b1",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/m3net_MELD_20261204/epochs.jsonl": "34e1ab58173c3be540fbe09b865a5ed0206d01a60645aaef61d19cc7bd164d13",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/difficulty/MELD_20261204.json": "df8bbb2e7f35202bc6cdd02292d47936fe2e6d33faf4a600f4e1774c002cafb0",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/cmerc_MELD_20261204/effective.json": "75fa39b57446cc2e37d550c17447d4a226f9cc1e2473dab597fb796885ad42ae",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/cmerc_MELD_20261204/selection.json": "bdbe2a8d05edf96ec32ba7215f30628f815529416eb8bca183e0e12dc94deb02",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/cmerc_MELD_20261204/epochs.jsonl": "cb3a2bc887ea33fda0e73136a49d7cc611ca07ca25c89d442ef37bcc7f2cc932",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/m3net_MELD_20261205/effective.json": "453e4ffbcc615dff0f4d0f100ded4aed8e5d7611845580f9f677f8469ccdfea0",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/m3net_MELD_20261205/selection.json": "c77f5c89a168632f69a0705dcff7632fa2f1b7a3b75d0ef64e4dd956f6175403",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/m3net_MELD_20261205/epochs.jsonl": "77d0b3a72b63dbd849e4ceadfa56874fffba44e494c521a4d5356a1d93d71054",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/difficulty/MELD_20261205.json": "ae55a698fc61e4080bd1e9b9907eedad8a53b0152b15866efb7ac6cb2f908a01",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/cmerc_MELD_20261205/effective.json": "96dec710af95311a71188bac764dfacd356769274e892a9df0238b65329f410b",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/cmerc_MELD_20261205/selection.json": "e4d6defbd977d566cfa2b6c7aca0df7189167e8162e0f026f67b06af15cbb94a",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/cmerc_MELD_20261205/epochs.jsonl": "6bbba3f29e5cd76c51888900c81919c25b72fd4e5efdbc57f16a61386d02f6fd",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/m3net_MELD_20261206/effective.json": "6dc767d9f3fe2b8235789dc8ce1a73323b64913fe3c3d42292d24ddddf0545f7",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/m3net_MELD_20261206/selection.json": "ad62b13049ad414e0586ad5f1e7749e1479a78f75488fa68a084458a981b17e1",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/m3net_MELD_20261206/epochs.jsonl": "17cc826706cafeb19cd44386c6a32a2566ea547e09168948e06536d1636c71c5",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/difficulty/MELD_20261206.json": "3189fa13fe4ce9204c363ea169bf653db85d320623ddb9affbd3ac0e035e1b63",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/cmerc_MELD_20261206/effective.json": "b77bba2c03992acdec4d4fdd35f800075c302acb3717ac3bdd10c78f0c31fb18",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/cmerc_MELD_20261206/selection.json": "22985e26e000d64cb7ccdbc8543bcfbd991a83ae9fbbc6167e70ba2346591fc5",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/cmerc_MELD_20261206/epochs.jsonl": "9dc8733edd0eb6ce1838c733945e9404086772ec3fb22f58d6ae8adba3a9b4bf",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/m3net_MELD_20261207/effective.json": "28f5236a307a5631f828325fa9f67b277e0774bd5158d1223ef93e2b298774fc",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/m3net_MELD_20261207/selection.json": "51761e7ed1c3d5361e7891305432992519285e6766c16a734ca9516950299ce9",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/m3net_MELD_20261207/epochs.jsonl": "8fd5806bf3bc577397533e163f60b504ad59f167a0334d30de349e37a067320c",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/difficulty/MELD_20261207.json": "dfdf3b208c797e3accf6c3d7087399c3de5adf01c367fa6c48e0bb378b50b4dd",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/cmerc_MELD_20261207/effective.json": "c52ad881a7449618774cde3ee7c9f339a7196505ee4a6443f500607111ccd2d5",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/cmerc_MELD_20261207/selection.json": "8731ba2096b372ece356417c41a334fa4f68b91ad54fcdaed143779327c11ea3",
+    "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/cmerc_MELD_20261207/epochs.jsonl": "edaedc362c26c15cdc5818122657142e724d7f73fd76bd71be9cae959264505c"
+  },
+  "summary": {
+    "IEMOCAP": {
+      "m3net": {
+        "selected_validation_wf1_mean": 68.95317017328381,
+        "selected_validation_wf1_sample_sd": 2.1326413512591316,
+        "selected_epochs": [
+          32,
+          60,
+          50,
+          70,
+          20
+        ],
+        "optimizer_updates": [
+          560,
+          560,
+          560,
+          560,
+          560
+        ]
+      },
+      "cmerc": {
+        "selected_validation_wf1_mean": 67.95945667123327,
+        "selected_validation_wf1_sample_sd": 3.093747803733154,
+        "selected_epochs": [
+          43,
+          37,
+          46,
+          58,
+          71
+        ],
+        "optimizer_updates": [
+          541,
+          541,
+          541,
+          541,
+          541
+        ]
+      }
+    },
+    "MELD": {
+      "m3net": {
+        "selected_validation_wf1_mean": 64.1671111623315,
+        "selected_validation_wf1_sample_sd": 0.357145841915427,
+        "selected_epochs": [
+          9,
+          6,
+          8,
+          15,
+          20
+        ],
+        "optimizer_updates": [
+          2600,
+          2600,
+          2600,
+          2600,
+          2600
+        ]
+      },
+      "cmerc": {
+        "selected_validation_wf1_mean": 64.54660338952712,
+        "selected_validation_wf1_sample_sd": 0.6623582307071856,
+        "selected_epochs": [
+          11,
+          19,
+          11,
+          15,
+          16
+        ],
+        "optimizer_updates": [
+          2548,
+          2548,
+          2548,
+          2548,
+          2548
+        ]
+      }
+    }
+  },
+  "runs": [
+    {
+      "dataset": "IEMOCAP",
+      "model": "m3net",
+      "seed": 20261203,
+      "configuration": {
+        "optimizer": "Adam",
+        "lr": 0.0001,
+        "weight_decay": 3e-05,
+        "batch_size": 16,
+        "max_utterances": 952,
+        "precision": "float32",
+        "base_model": "GRU",
+        "norm": "BN",
+        "modalities": "avl",
+        "num_threads": 1,
+        "epochs": 80,
+        "dropout": 0.5,
+        "num_L": 3,
+        "num_K": 4,
+        "audio": 1582,
+        "visual": 342,
+        "course_ratio": 0.15,
+        "rank_weight": 0.005,
+        "mscl_weight": 0.05,
+        "cscl_weight": 0.05,
+        "epoch_reseed": true,
+        "batch_order": "published_order_stable_curriculum",
+        "validation_batch_order": "stable_published_order",
+        "label_policy": "cache",
+        "validation_selection_label_policy": "shared_raw_known",
+        "host": "user23",
+        "torch": "1.13.1+cu117",
+        "dataset": "IEMOCAP",
+        "model": "m3net",
+        "seed": 20261203,
+        "logical_group": "iemocap_d",
+        "runtime_arm": "D",
+        "selected_epoch": 32,
+        "validation_selected_wf1": 67.50871614327193,
+        "validation_final_wf1": 63.63321471052389,
+        "optimizer_updates": 560,
+        "final_train_supervised": 5163,
+        "final_train_utterances": 5163,
+        "validation_known": 646,
+        "scheduler_present": false,
+        "cc_enabled": false,
+        "mscl_enabled": false,
+        "cscl_enabled": false,
+        "hscl_enabled": false,
+        "curriculum_enabled": false,
+        "independent_initialization": true,
+        "selection": "Validation Weighted-F1; earliest epoch on exact tie",
+        "config_path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/m3net_IEMOCAP_20261203/effective.json",
+        "config_sha256": "362b8f76a2c2a0ef284154db596d345d94cddaec6622a52ffc1348fb7dbbaf67",
+        "selection_path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/m3net_IEMOCAP_20261203/selection.json",
+        "selection_sha256": "79b45070d4cade8089b83865c514dc4e3a589a3b3a12fc8a627a10ed82fa484f",
+        "epochs_path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/m3net_IEMOCAP_20261203/epochs.jsonl",
+        "epochs_sha256": "bff8facc6755d890c9be9f50399499fe284248b699590ac870cebbe4a0cd4b0a",
+        "checkpoint_path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/m3net_IEMOCAP_20261203/checkpoint_best.pt",
+        "checkpoint_sha256": "12cf55ff31d8353e986f73d38cd1c0ed738c7530ee20f6bd4766de0322cb4457",
+        "checked_runtime_source_files": 25,
+        "runtime_source_hash_match": true
+      },
+      "all_epoch_logs_finite": true,
+      "epoch_count": 80,
+      "selected_train_terms": {
+        "loss": 0.3680158853530884
+      },
+      "final_train_terms": {
+        "loss": 0.10675883772117752
+      },
+      "first_best_verified": true,
+      "curriculum_start": [
+        {
+          "epoch": 1,
+          "course_ratio": 1.0,
+          "train_dialogues": 108,
+          "train_batches": 7
+        },
+        {
+          "epoch": 2,
+          "course_ratio": 1.0,
+          "train_dialogues": 108,
+          "train_batches": 7
+        },
+        {
+          "epoch": 3,
+          "course_ratio": 1.0,
+          "train_dialogues": 108,
+          "train_batches": 7
+        },
+        {
+          "epoch": 4,
+          "course_ratio": 1.0,
+          "train_dialogues": 108,
+          "train_batches": 7
+        },
+        {
+          "epoch": 5,
+          "course_ratio": 1.0,
+          "train_dialogues": 108,
+          "train_batches": 7
+        },
+        {
+          "epoch": 6,
+          "course_ratio": 1.0,
+          "train_dialogues": 108,
+          "train_batches": 7
+        },
+        {
+          "epoch": 7,
+          "course_ratio": 1.0,
+          "train_dialogues": 108,
+          "train_batches": 7
+        }
+      ],
+      "current_runtime_source_sha256": {
+        "downstream_v2/cmerc_adapter.py": "7707cc8cef7a8afb937b59c19d97d23e70bc6177f25bc1dad7e4510fed7b59cf",
+        "downstream_v2/cmerc_graph.py": "22b8ba129db21e5f6d4c0238b64db9a3982fb7554bce9f5c6f4d3296cc61d7df",
+        "downstream_v2/data.py": "456e338e8c514f1576faf6d9fea09d6558319a60341c62f6bc7f9112311f30c4",
+        "downstream_v2/evaluate.py": "e904b8cb65445881cab56d23962f7fc16632c6041f8625b98a44d757aa0cd049",
+        "downstream_v2/m3net_adapter.py": "bcb498c01d021b4fcc89e17e89880bf0836fbb7febb266a64096551e83e75cf4",
+        "downstream_v2/metrics.py": "80174ec5be3c865e5e2bd4839b2f69d8833cb9fae66d8ac6fbf17646dbeb0830",
+        "downstream_v2/objectives.py": "1980dc8738b83b1b16aaa97e9f4d2a16effcf6b59a951bf55f0059c5f6946f63",
+        "downstream_v2/queue.py": "243d88847a1222a94f39c1eabe0c074d1f4b6f782825685ef6c9793d5973cf3d",
+        "downstream_v2/report.py": "f9413f920afff45941b41510742ea1ba98970699a3b4bb6ac087f38a9e38e891",
+        "downstream_v2/run.py": "855fdd02b91ec0c5f7e46f87d012df7fe4c4c11be5abc6a274931f425bb7d8c4",
+        "downstream_v2/smoke.py": "02ae7c099a8ae2b6394822eb25b0ab467c12dadf4eade46b6ff0bebc316974ed",
+        "downstream_v2/test_metrics.py": "3f7e9273951c011ced5b39bd56e420f4ac0a007b306598d11991678921402f64",
+        "downstream_v2/protocol.json": "08a44a0dd730f50dd7a8b771ce505dfdf67975f389db7e624f637ca7d0dce48b",
+        "model.py": "ee84329b800e37a8ac652b58aa6f0fc3dee47cb2cf38feda14f5c0de26ec9a82",
+        "model_cm.py": "94acf11e2e9edd1bcd98049eb12d85b3604f8d71d46f64f0c3b8b9837fa12625",
+        "model_hyper.py": "fb9ef2ee268afa697474c9199d2136a7519b5226adb4abeec4a9cf1aea678aba",
+        "high_fre_conv.py": "f4414c019ca7f656a662698bb9615bf15ac6325a73caa06ff487e158f58f39df",
+        "HypergraphConv.py": "9297a572e1763a74c7984eb75dfb15fa8143bf131a44cf50433c307ef7f3b5d2",
+        "clloss.py": "012c5d08f51eaaa99bdbd10d61e3d108275bf3dd44e42767b2e186e5be72ec3f",
+        "hybrid_feature_reproduction/train.py": "3106d1b9240bab57ac2bc1b5cf49d030caa17b78bba104c87b5643fa72ae5c4d",
+        "hybrid_feature_reproduction/data.py": "c2db7bb8b52e3afd8b6219869d8b032d9a3e48a119af4737b86b746fbe56b959",
+        "hybrid_feature_reproduction/adapters.py": "f4f70a011fce015df9cf816b3baf9253de06851f6d788a8124ad2ceadf25669b",
+        "official_iemocap_reproduction/adapters.py": "fa9d96b16e11c7498fb2d0233a5b34c28a270754268781f5ab7011e688853070",
+        "audio_visual_reconstruction/downstream.py": "9d7b9f3a4616839a29e677c2eb466fbd4b6f1b69fb08a549ca1fe9de52340e89",
+        "audio_visual_reconstruction/downstream_data.py": "489af893539a08d3c6ef74ccac30d7bfc130ce3fa28207172d313f35cf6f442f"
+      },
+      "paired_train_difficulty": null,
+      "historical_smoke": {
+        "path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/smoke/m3net_IEMOCAP/smoke_receipt.json",
+        "sha256": "cb37f32da18d1045c43427fa2b8fe8c9548dd2484ef4dcb30c559757164e5c72",
+        "seed": 20261203,
+        "finite_backward": true,
+        "restored_adam": true,
+        "restored_rng": true,
+        "per_loss_gradient_norms_logged": false
+      },
+      "loss_reconstruction_max_abs_error": null
+    },
+    {
+      "dataset": "IEMOCAP",
+      "model": "cmerc",
+      "seed": 20261203,
+      "configuration": {
+        "optimizer": "Adam",
+        "lr": 0.0001,
+        "weight_decay": 3e-05,
+        "batch_size": 16,
+        "max_utterances": 952,
+        "precision": "float32",
+        "base_model": "GRU",
+        "norm": "BN",
+        "modalities": "avl",
+        "num_threads": 1,
+        "epochs": 80,
+        "dropout": 0.5,
+        "num_L": 3,
+        "num_K": 4,
+        "audio": 1582,
+        "visual": 342,
+        "course_ratio": 0.15,
+        "rank_weight": 0.005,
+        "mscl_weight": 0.05,
+        "cscl_weight": 0.05,
+        "epoch_reseed": true,
+        "batch_order": "published_order_stable_curriculum",
+        "validation_batch_order": "stable_published_order",
+        "label_policy": "cache",
+        "validation_selection_label_policy": "shared_raw_known",
+        "host": "user23",
+        "torch": "1.13.1+cu117",
+        "dataset": "IEMOCAP",
+        "model": "cmerc",
+        "seed": 20261203,
+        "logical_group": "iemocap_d",
+        "runtime_arm": "D",
+        "selected_epoch": 43,
+        "validation_selected_wf1": 70.7845475191339,
+        "validation_final_wf1": 68.28989704022518,
+        "optimizer_updates": 541,
+        "final_train_supervised": 5163,
+        "final_train_utterances": 5163,
+        "validation_known": 646,
+        "scheduler_present": false,
+        "cc_enabled": true,
+        "mscl_enabled": true,
+        "cscl_enabled": true,
+        "hscl_enabled": true,
+        "curriculum_enabled": true,
+        "independent_initialization": true,
+        "selection": "Validation Weighted-F1; earliest epoch on exact tie",
+        "config_path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/cmerc_IEMOCAP_20261203/effective.json",
+        "config_sha256": "ccbf7711defe52464cebdeb254bd29967d7d436d528c7649d647a049ddcc3274",
+        "selection_path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/cmerc_IEMOCAP_20261203/selection.json",
+        "selection_sha256": "18ee939cb18440bc7d75467afa9483de6c2f77378f18d4142abe5da02248d3f4",
+        "epochs_path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/cmerc_IEMOCAP_20261203/epochs.jsonl",
+        "epochs_sha256": "628fbea8b5c2e20db652dd5c2df162ea3aa876b811cbeabf0b8846e86f63d409",
+        "checkpoint_path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/cmerc_IEMOCAP_20261203/checkpoint_best.pt",
+        "checkpoint_sha256": "4684c4a73a6f45568c30413a4e8d56233991ebba2b3af935aa4eb8e7f473fded",
+        "checked_runtime_source_files": 25,
+        "runtime_source_hash_match": true
+      },
+      "all_epoch_logs_finite": true,
+      "epoch_count": 80,
+      "selected_train_terms": {
+        "loss": 1.5292561905724662,
+        "classification": 0.5375550517014095,
+        "rank": 135.98492867606026,
+        "modal_contrast": 3.735506125858852,
+        "context_contrast": 2.5000241143362865
+      },
+      "final_train_terms": {
+        "loss": 0.9639058879443577,
+        "classification": 0.3356377993311201,
+        "rank": 60.841218675885884,
+        "modal_contrast": 3.978698798588344,
+        "context_contrast": 2.5025413036346436
+      },
+      "first_best_verified": true,
+      "curriculum_start": [
+        {
+          "epoch": 1,
+          "course_ratio": 0.15,
+          "train_dialogues": 16,
+          "train_batches": 1
+        },
+        {
+          "epoch": 2,
+          "course_ratio": 0.3,
+          "train_dialogues": 32,
+          "train_batches": 2
+        },
+        {
+          "epoch": 3,
+          "course_ratio": 0.45,
+          "train_dialogues": 48,
+          "train_batches": 3
+        },
+        {
+          "epoch": 4,
+          "course_ratio": 0.6,
+          "train_dialogues": 64,
+          "train_batches": 4
+        },
+        {
+          "epoch": 5,
+          "course_ratio": 0.75,
+          "train_dialogues": 81,
+          "train_batches": 6
+        },
+        {
+          "epoch": 6,
+          "course_ratio": 0.9,
+          "train_dialogues": 97,
+          "train_batches": 7
+        },
+        {
+          "epoch": 7,
+          "course_ratio": 1.0,
+          "train_dialogues": 108,
+          "train_batches": 7
+        }
+      ],
+      "current_runtime_source_sha256": {
+        "downstream_v2/cmerc_adapter.py": "7707cc8cef7a8afb937b59c19d97d23e70bc6177f25bc1dad7e4510fed7b59cf",
+        "downstream_v2/cmerc_graph.py": "22b8ba129db21e5f6d4c0238b64db9a3982fb7554bce9f5c6f4d3296cc61d7df",
+        "downstream_v2/data.py": "456e338e8c514f1576faf6d9fea09d6558319a60341c62f6bc7f9112311f30c4",
+        "downstream_v2/evaluate.py": "e904b8cb65445881cab56d23962f7fc16632c6041f8625b98a44d757aa0cd049",
+        "downstream_v2/m3net_adapter.py": "bcb498c01d021b4fcc89e17e89880bf0836fbb7febb266a64096551e83e75cf4",
+        "downstream_v2/metrics.py": "80174ec5be3c865e5e2bd4839b2f69d8833cb9fae66d8ac6fbf17646dbeb0830",
+        "downstream_v2/objectives.py": "1980dc8738b83b1b16aaa97e9f4d2a16effcf6b59a951bf55f0059c5f6946f63",
+        "downstream_v2/queue.py": "243d88847a1222a94f39c1eabe0c074d1f4b6f782825685ef6c9793d5973cf3d",
+        "downstream_v2/report.py": "f9413f920afff45941b41510742ea1ba98970699a3b4bb6ac087f38a9e38e891",
+        "downstream_v2/run.py": "855fdd02b91ec0c5f7e46f87d012df7fe4c4c11be5abc6a274931f425bb7d8c4",
+        "downstream_v2/smoke.py": "02ae7c099a8ae2b6394822eb25b0ab467c12dadf4eade46b6ff0bebc316974ed",
+        "downstream_v2/test_metrics.py": "3f7e9273951c011ced5b39bd56e420f4ac0a007b306598d11991678921402f64",
+        "downstream_v2/protocol.json": "08a44a0dd730f50dd7a8b771ce505dfdf67975f389db7e624f637ca7d0dce48b",
+        "model.py": "ee84329b800e37a8ac652b58aa6f0fc3dee47cb2cf38feda14f5c0de26ec9a82",
+        "model_cm.py": "94acf11e2e9edd1bcd98049eb12d85b3604f8d71d46f64f0c3b8b9837fa12625",
+        "model_hyper.py": "fb9ef2ee268afa697474c9199d2136a7519b5226adb4abeec4a9cf1aea678aba",
+        "high_fre_conv.py": "f4414c019ca7f656a662698bb9615bf15ac6325a73caa06ff487e158f58f39df",
+        "HypergraphConv.py": "9297a572e1763a74c7984eb75dfb15fa8143bf131a44cf50433c307ef7f3b5d2",
+        "clloss.py": "012c5d08f51eaaa99bdbd10d61e3d108275bf3dd44e42767b2e186e5be72ec3f",
+        "hybrid_feature_reproduction/train.py": "3106d1b9240bab57ac2bc1b5cf49d030caa17b78bba104c87b5643fa72ae5c4d",
+        "hybrid_feature_reproduction/data.py": "c2db7bb8b52e3afd8b6219869d8b032d9a3e48a119af4737b86b746fbe56b959",
+        "hybrid_feature_reproduction/adapters.py": "f4f70a011fce015df9cf816b3baf9253de06851f6d788a8124ad2ceadf25669b",
+        "official_iemocap_reproduction/adapters.py": "fa9d96b16e11c7498fb2d0233a5b34c28a270754268781f5ab7011e688853070",
+        "audio_visual_reconstruction/downstream.py": "9d7b9f3a4616839a29e677c2eb466fbd4b6f1b69fb08a549ca1fe9de52340e89",
+        "audio_visual_reconstruction/downstream_data.py": "489af893539a08d3c6ef74ccac30d7bfc130ce3fa28207172d313f35cf6f442f"
+      },
+      "paired_train_difficulty": {
+        "path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/difficulty/IEMOCAP_20261203.json",
+        "sha256": "4dee3629506a366e127c5516bfb3cf7d2d17ddeb1ac0ead6c1999f93820edb26",
+        "teacher_sha256": "12cf55ff31d8353e986f73d38cd1c0ed738c7530ee20f6bd4766de0322cb4457",
+        "dialogues": 108,
+        "role": "train"
+      },
+      "historical_smoke": {
+        "path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/smoke/cmerc_IEMOCAP/smoke_receipt.json",
+        "sha256": "db4cbd51385bcc98662be8307f5b2de4ae38d2bea75207579f33542df68901fb",
+        "seed": 20261203,
+        "finite_backward": true,
+        "restored_adam": true,
+        "restored_rng": true,
+        "per_loss_gradient_norms_logged": false
+      },
+      "loss_reconstruction_max_abs_error": 1.5190669477860297e-07,
+      "auxiliary_to_classification_ratio_range": [
+        0.5212459054491518,
+        2.4737685684588726
+      ],
+      "weighted_terms_ranges": {
+        "rank": [
+          0.26765838078090126,
+          2.0016243852887836
+        ],
+        "modal_contrast": [
+          0.1789091740335737,
+          0.307362699508667
+        ],
+        "context_contrast": [
+          0.118923100403377,
+          0.2081554412841797
+        ]
+      }
+    },
+    {
+      "dataset": "IEMOCAP",
+      "model": "m3net",
+      "seed": 20261204,
+      "configuration": {
+        "optimizer": "Adam",
+        "lr": 0.0001,
+        "weight_decay": 3e-05,
+        "batch_size": 16,
+        "max_utterances": 952,
+        "precision": "float32",
+        "base_model": "GRU",
+        "norm": "BN",
+        "modalities": "avl",
+        "num_threads": 1,
+        "epochs": 80,
+        "dropout": 0.5,
+        "num_L": 3,
+        "num_K": 4,
+        "audio": 1582,
+        "visual": 342,
+        "course_ratio": 0.15,
+        "rank_weight": 0.005,
+        "mscl_weight": 0.05,
+        "cscl_weight": 0.05,
+        "epoch_reseed": true,
+        "batch_order": "published_order_stable_curriculum",
+        "validation_batch_order": "stable_published_order",
+        "label_policy": "cache",
+        "validation_selection_label_policy": "shared_raw_known",
+        "host": "user23",
+        "torch": "1.13.1+cu117",
+        "dataset": "IEMOCAP",
+        "model": "m3net",
+        "seed": 20261204,
+        "logical_group": "iemocap_d",
+        "runtime_arm": "D",
+        "selected_epoch": 60,
+        "validation_selected_wf1": 68.6036597398096,
+        "validation_final_wf1": 67.61384688118117,
+        "optimizer_updates": 560,
+        "final_train_supervised": 5163,
+        "final_train_utterances": 5163,
+        "validation_known": 646,
+        "scheduler_present": false,
+        "cc_enabled": false,
+        "mscl_enabled": false,
+        "cscl_enabled": false,
+        "hscl_enabled": false,
+        "curriculum_enabled": false,
+        "independent_initialization": true,
+        "selection": "Validation Weighted-F1; earliest epoch on exact tie",
+        "config_path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/m3net_IEMOCAP_20261204/effective.json",
+        "config_sha256": "61b93bd4c11ce4d11a166432aa98989f22ef35dbb4ff4dee95d733fc5f45f691",
+        "selection_path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/m3net_IEMOCAP_20261204/selection.json",
+        "selection_sha256": "a6546a6fbabb5cd295be46f9ac87d2a4fc4b55ab5c11fe2b14769e2fa1c0b869",
+        "epochs_path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/m3net_IEMOCAP_20261204/epochs.jsonl",
+        "epochs_sha256": "c1040464e1b7e1950393ad3df9fe6dc22d0a070e9dcca59f94a815337756b112",
+        "checkpoint_path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/m3net_IEMOCAP_20261204/checkpoint_best.pt",
+        "checkpoint_sha256": "424e199e49ecb7e9ea44d44ad08dea14dcc53d7fc3c439d146ed24fbba91724e",
+        "checked_runtime_source_files": 25,
+        "runtime_source_hash_match": true
+      },
+      "all_epoch_logs_finite": true,
+      "epoch_count": 80,
+      "selected_train_terms": {
+        "loss": 0.1266490093299321
+      },
+      "final_train_terms": {
+        "loss": 0.05943382850715092
+      },
+      "first_best_verified": true,
+      "curriculum_start": [
+        {
+          "epoch": 1,
+          "course_ratio": 1.0,
+          "train_dialogues": 108,
+          "train_batches": 7
+        },
+        {
+          "epoch": 2,
+          "course_ratio": 1.0,
+          "train_dialogues": 108,
+          "train_batches": 7
+        },
+        {
+          "epoch": 3,
+          "course_ratio": 1.0,
+          "train_dialogues": 108,
+          "train_batches": 7
+        },
+        {
+          "epoch": 4,
+          "course_ratio": 1.0,
+          "train_dialogues": 108,
+          "train_batches": 7
+        },
+        {
+          "epoch": 5,
+          "course_ratio": 1.0,
+          "train_dialogues": 108,
+          "train_batches": 7
+        },
+        {
+          "epoch": 6,
+          "course_ratio": 1.0,
+          "train_dialogues": 108,
+          "train_batches": 7
+        },
+        {
+          "epoch": 7,
+          "course_ratio": 1.0,
+          "train_dialogues": 108,
+          "train_batches": 7
+        }
+      ],
+      "current_runtime_source_sha256": {
+        "downstream_v2/cmerc_adapter.py": "7707cc8cef7a8afb937b59c19d97d23e70bc6177f25bc1dad7e4510fed7b59cf",
+        "downstream_v2/cmerc_graph.py": "22b8ba129db21e5f6d4c0238b64db9a3982fb7554bce9f5c6f4d3296cc61d7df",
+        "downstream_v2/data.py": "456e338e8c514f1576faf6d9fea09d6558319a60341c62f6bc7f9112311f30c4",
+        "downstream_v2/evaluate.py": "e904b8cb65445881cab56d23962f7fc16632c6041f8625b98a44d757aa0cd049",
+        "downstream_v2/m3net_adapter.py": "bcb498c01d021b4fcc89e17e89880bf0836fbb7febb266a64096551e83e75cf4",
+        "downstream_v2/metrics.py": "80174ec5be3c865e5e2bd4839b2f69d8833cb9fae66d8ac6fbf17646dbeb0830",
+        "downstream_v2/objectives.py": "1980dc8738b83b1b16aaa97e9f4d2a16effcf6b59a951bf55f0059c5f6946f63",
+        "downstream_v2/queue.py": "243d88847a1222a94f39c1eabe0c074d1f4b6f782825685ef6c9793d5973cf3d",
+        "downstream_v2/report.py": "f9413f920afff45941b41510742ea1ba98970699a3b4bb6ac087f38a9e38e891",
+        "downstream_v2/run.py": "855fdd02b91ec0c5f7e46f87d012df7fe4c4c11be5abc6a274931f425bb7d8c4",
+        "downstream_v2/smoke.py": "02ae7c099a8ae2b6394822eb25b0ab467c12dadf4eade46b6ff0bebc316974ed",
+        "downstream_v2/test_metrics.py": "3f7e9273951c011ced5b39bd56e420f4ac0a007b306598d11991678921402f64",
+        "downstream_v2/protocol.json": "08a44a0dd730f50dd7a8b771ce505dfdf67975f389db7e624f637ca7d0dce48b",
+        "model.py": "ee84329b800e37a8ac652b58aa6f0fc3dee47cb2cf38feda14f5c0de26ec9a82",
+        "model_cm.py": "94acf11e2e9edd1bcd98049eb12d85b3604f8d71d46f64f0c3b8b9837fa12625",
+        "model_hyper.py": "fb9ef2ee268afa697474c9199d2136a7519b5226adb4abeec4a9cf1aea678aba",
+        "high_fre_conv.py": "f4414c019ca7f656a662698bb9615bf15ac6325a73caa06ff487e158f58f39df",
+        "HypergraphConv.py": "9297a572e1763a74c7984eb75dfb15fa8143bf131a44cf50433c307ef7f3b5d2",
+        "clloss.py": "012c5d08f51eaaa99bdbd10d61e3d108275bf3dd44e42767b2e186e5be72ec3f",
+        "hybrid_feature_reproduction/train.py": "3106d1b9240bab57ac2bc1b5cf49d030caa17b78bba104c87b5643fa72ae5c4d",
+        "hybrid_feature_reproduction/data.py": "c2db7bb8b52e3afd8b6219869d8b032d9a3e48a119af4737b86b746fbe56b959",
+        "hybrid_feature_reproduction/adapters.py": "f4f70a011fce015df9cf816b3baf9253de06851f6d788a8124ad2ceadf25669b",
+        "official_iemocap_reproduction/adapters.py": "fa9d96b16e11c7498fb2d0233a5b34c28a270754268781f5ab7011e688853070",
+        "audio_visual_reconstruction/downstream.py": "9d7b9f3a4616839a29e677c2eb466fbd4b6f1b69fb08a549ca1fe9de52340e89",
+        "audio_visual_reconstruction/downstream_data.py": "489af893539a08d3c6ef74ccac30d7bfc130ce3fa28207172d313f35cf6f442f"
+      },
+      "paired_train_difficulty": null,
+      "historical_smoke": {
+        "path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/smoke/m3net_IEMOCAP/smoke_receipt.json",
+        "sha256": "cb37f32da18d1045c43427fa2b8fe8c9548dd2484ef4dcb30c559757164e5c72",
+        "seed": 20261203,
+        "finite_backward": true,
+        "restored_adam": true,
+        "restored_rng": true,
+        "per_loss_gradient_norms_logged": false
+      },
+      "loss_reconstruction_max_abs_error": null
+    },
+    {
+      "dataset": "IEMOCAP",
+      "model": "cmerc",
+      "seed": 20261204,
+      "configuration": {
+        "optimizer": "Adam",
+        "lr": 0.0001,
+        "weight_decay": 3e-05,
+        "batch_size": 16,
+        "max_utterances": 952,
+        "precision": "float32",
+        "base_model": "GRU",
+        "norm": "BN",
+        "modalities": "avl",
+        "num_threads": 1,
+        "epochs": 80,
+        "dropout": 0.5,
+        "num_L": 3,
+        "num_K": 4,
+        "audio": 1582,
+        "visual": 342,
+        "course_ratio": 0.15,
+        "rank_weight": 0.005,
+        "mscl_weight": 0.05,
+        "cscl_weight": 0.05,
+        "epoch_reseed": true,
+        "batch_order": "published_order_stable_curriculum",
+        "validation_batch_order": "stable_published_order",
+        "label_policy": "cache",
+        "validation_selection_label_policy": "shared_raw_known",
+        "host": "user23",
+        "torch": "1.13.1+cu117",
+        "dataset": "IEMOCAP",
+        "model": "cmerc",
+        "seed": 20261204,
+        "logical_group": "iemocap_d",
+        "runtime_arm": "D",
+        "selected_epoch": 37,
+        "validation_selected_wf1": 69.04124724233112,
+        "validation_final_wf1": 67.6971920750413,
+        "optimizer_updates": 541,
+        "final_train_supervised": 5163,
+        "final_train_utterances": 5163,
+        "validation_known": 646,
+        "scheduler_present": false,
+        "cc_enabled": true,
+        "mscl_enabled": true,
+        "cscl_enabled": true,
+        "hscl_enabled": true,
+        "curriculum_enabled": true,
+        "independent_initialization": true,
+        "selection": "Validation Weighted-F1; earliest epoch on exact tie",
+        "config_path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/cmerc_IEMOCAP_20261204/effective.json",
+        "config_sha256": "dc3083de640833c456488ff06fc526eb7b61545547d1956096377b429f1f5364",
+        "selection_path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/cmerc_IEMOCAP_20261204/selection.json",
+        "selection_sha256": "663e6fe635cc4c6f094d3d8bc562d521ade1886400fcbab52426c9000f6af61d",
+        "epochs_path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/cmerc_IEMOCAP_20261204/epochs.jsonl",
+        "epochs_sha256": "a30b2f73204877c9bdc96eacce9c0227f4ea1a6fa396dde70c04b42f73f6924c",
+        "checkpoint_path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/cmerc_IEMOCAP_20261204/checkpoint_best.pt",
+        "checkpoint_sha256": "efefe554596d3afcad09fe85634578fb756e2e4e625d18e7e428886865c883f2",
+        "checked_runtime_source_files": 25,
+        "runtime_source_hash_match": true
+      },
+      "all_epoch_logs_finite": true,
+      "epoch_count": 80,
+      "selected_train_terms": {
+        "loss": 1.7165474551064628,
+        "classification": 0.5385044387408665,
+        "rank": 173.4603009905134,
+        "modal_contrast": 3.839907646179199,
+        "context_contrast": 2.3749227864401683
+      },
+      "final_train_terms": {
+        "loss": 0.7780115519251142,
+        "classification": 0.22015672709260667,
+        "rank": 40.26525797162737,
+        "modal_contrast": 4.141872099467686,
+        "context_contrast": 2.988698959350586
+      },
+      "first_best_verified": true,
+      "curriculum_start": [
+        {
+          "epoch": 1,
+          "course_ratio": 0.15,
+          "train_dialogues": 16,
+          "train_batches": 1
+        },
+        {
+          "epoch": 2,
+          "course_ratio": 0.3,
+          "train_dialogues": 32,
+          "train_batches": 2
+        },
+        {
+          "epoch": 3,
+          "course_ratio": 0.45,
+          "train_dialogues": 48,
+          "train_batches": 3
+        },
+        {
+          "epoch": 4,
+          "course_ratio": 0.6,
+          "train_dialogues": 64,
+          "train_batches": 4
+        },
+        {
+          "epoch": 5,
+          "course_ratio": 0.75,
+          "train_dialogues": 81,
+          "train_batches": 6
+        },
+        {
+          "epoch": 6,
+          "course_ratio": 0.9,
+          "train_dialogues": 97,
+          "train_batches": 7
+        },
+        {
+          "epoch": 7,
+          "course_ratio": 1.0,
+          "train_dialogues": 108,
+          "train_batches": 7
+        }
+      ],
+      "current_runtime_source_sha256": {
+        "downstream_v2/cmerc_adapter.py": "7707cc8cef7a8afb937b59c19d97d23e70bc6177f25bc1dad7e4510fed7b59cf",
+        "downstream_v2/cmerc_graph.py": "22b8ba129db21e5f6d4c0238b64db9a3982fb7554bce9f5c6f4d3296cc61d7df",
+        "downstream_v2/data.py": "456e338e8c514f1576faf6d9fea09d6558319a60341c62f6bc7f9112311f30c4",
+        "downstream_v2/evaluate.py": "e904b8cb65445881cab56d23962f7fc16632c6041f8625b98a44d757aa0cd049",
+        "downstream_v2/m3net_adapter.py": "bcb498c01d021b4fcc89e17e89880bf0836fbb7febb266a64096551e83e75cf4",
+        "downstream_v2/metrics.py": "80174ec5be3c865e5e2bd4839b2f69d8833cb9fae66d8ac6fbf17646dbeb0830",
+        "downstream_v2/objectives.py": "1980dc8738b83b1b16aaa97e9f4d2a16effcf6b59a951bf55f0059c5f6946f63",
+        "downstream_v2/queue.py": "243d88847a1222a94f39c1eabe0c074d1f4b6f782825685ef6c9793d5973cf3d",
+        "downstream_v2/report.py": "f9413f920afff45941b41510742ea1ba98970699a3b4bb6ac087f38a9e38e891",
+        "downstream_v2/run.py": "855fdd02b91ec0c5f7e46f87d012df7fe4c4c11be5abc6a274931f425bb7d8c4",
+        "downstream_v2/smoke.py": "02ae7c099a8ae2b6394822eb25b0ab467c12dadf4eade46b6ff0bebc316974ed",
+        "downstream_v2/test_metrics.py": "3f7e9273951c011ced5b39bd56e420f4ac0a007b306598d11991678921402f64",
+        "downstream_v2/protocol.json": "08a44a0dd730f50dd7a8b771ce505dfdf67975f389db7e624f637ca7d0dce48b",
+        "model.py": "ee84329b800e37a8ac652b58aa6f0fc3dee47cb2cf38feda14f5c0de26ec9a82",
+        "model_cm.py": "94acf11e2e9edd1bcd98049eb12d85b3604f8d71d46f64f0c3b8b9837fa12625",
+        "model_hyper.py": "fb9ef2ee268afa697474c9199d2136a7519b5226adb4abeec4a9cf1aea678aba",
+        "high_fre_conv.py": "f4414c019ca7f656a662698bb9615bf15ac6325a73caa06ff487e158f58f39df",
+        "HypergraphConv.py": "9297a572e1763a74c7984eb75dfb15fa8143bf131a44cf50433c307ef7f3b5d2",
+        "clloss.py": "012c5d08f51eaaa99bdbd10d61e3d108275bf3dd44e42767b2e186e5be72ec3f",
+        "hybrid_feature_reproduction/train.py": "3106d1b9240bab57ac2bc1b5cf49d030caa17b78bba104c87b5643fa72ae5c4d",
+        "hybrid_feature_reproduction/data.py": "c2db7bb8b52e3afd8b6219869d8b032d9a3e48a119af4737b86b746fbe56b959",
+        "hybrid_feature_reproduction/adapters.py": "f4f70a011fce015df9cf816b3baf9253de06851f6d788a8124ad2ceadf25669b",
+        "official_iemocap_reproduction/adapters.py": "fa9d96b16e11c7498fb2d0233a5b34c28a270754268781f5ab7011e688853070",
+        "audio_visual_reconstruction/downstream.py": "9d7b9f3a4616839a29e677c2eb466fbd4b6f1b69fb08a549ca1fe9de52340e89",
+        "audio_visual_reconstruction/downstream_data.py": "489af893539a08d3c6ef74ccac30d7bfc130ce3fa28207172d313f35cf6f442f"
+      },
+      "paired_train_difficulty": {
+        "path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/difficulty/IEMOCAP_20261204.json",
+        "sha256": "7411aeb387f8499fa7934fad3dca347f2b984537d286b884d7daff4b13738359",
+        "teacher_sha256": "424e199e49ecb7e9ea44d44ad08dea14dcc53d7fc3c439d146ed24fbba91724e",
+        "dialogues": 108,
+        "role": "train"
+      },
+      "historical_smoke": {
+        "path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/smoke/cmerc_IEMOCAP/smoke_receipt.json",
+        "sha256": "db4cbd51385bcc98662be8307f5b2de4ae38d2bea75207579f33542df68901fb",
+        "seed": 20261203,
+        "finite_backward": true,
+        "restored_adam": true,
+        "restored_rng": true,
+        "per_loss_gradient_norms_logged": false
+      },
+      "loss_reconstruction_max_abs_error": 1.5258789076710855e-07,
+      "auxiliary_to_classification_ratio_range": [
+        0.5139485728374098,
+        3.0130245313113138
+      ],
+      "weighted_terms_ranges": {
+        "rank": [
+          0.20132628985813686,
+          2.019840305873326
+        ],
+        "modal_contrast": [
+          0.18221786533083237,
+          0.37486791610717773
+        ],
+        "context_contrast": [
+          0.11538126638957434,
+          0.2532893419265747
+        ]
+      }
+    },
+    {
+      "dataset": "IEMOCAP",
+      "model": "m3net",
+      "seed": 20261205,
+      "configuration": {
+        "optimizer": "Adam",
+        "lr": 0.0001,
+        "weight_decay": 3e-05,
+        "batch_size": 16,
+        "max_utterances": 952,
+        "precision": "float32",
+        "base_model": "GRU",
+        "norm": "BN",
+        "modalities": "avl",
+        "num_threads": 1,
+        "epochs": 80,
+        "dropout": 0.5,
+        "num_L": 3,
+        "num_K": 4,
+        "audio": 1582,
+        "visual": 342,
+        "course_ratio": 0.15,
+        "rank_weight": 0.005,
+        "mscl_weight": 0.05,
+        "cscl_weight": 0.05,
+        "epoch_reseed": true,
+        "batch_order": "published_order_stable_curriculum",
+        "validation_batch_order": "stable_published_order",
+        "label_policy": "cache",
+        "validation_selection_label_policy": "shared_raw_known",
+        "host": "user23",
+        "torch": "1.13.1+cu117",
+        "dataset": "IEMOCAP",
+        "model": "m3net",
+        "seed": 20261205,
+        "logical_group": "iemocap_d",
+        "runtime_arm": "D",
+        "selected_epoch": 50,
+        "validation_selected_wf1": 66.40111465604178,
+        "validation_final_wf1": 60.21984166438502,
+        "optimizer_updates": 560,
+        "final_train_supervised": 5163,
+        "final_train_utterances": 5163,
+        "validation_known": 646,
+        "scheduler_present": false,
+        "cc_enabled": false,
+        "mscl_enabled": false,
+        "cscl_enabled": false,
+        "hscl_enabled": false,
+        "curriculum_enabled": false,
+        "independent_initialization": true,
+        "selection": "Validation Weighted-F1; earliest epoch on exact tie",
+        "config_path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/m3net_IEMOCAP_20261205/effective.json",
+        "config_sha256": "e8f450fc8631cdedc9cc7bc27668733dad82ab10a48bbe080e1d71c34f70eb08",
+        "selection_path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/m3net_IEMOCAP_20261205/selection.json",
+        "selection_sha256": "5ed9558a146cc32358f707e8607f78f695ba3e46f2a05255bd8b59c9ed061a77",
+        "epochs_path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/m3net_IEMOCAP_20261205/epochs.jsonl",
+        "epochs_sha256": "9d37e208669cd218e1e8c16e2b54f70ee6a6db7fb6d2007897b191d40dc869c4",
+        "checkpoint_path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/m3net_IEMOCAP_20261205/checkpoint_best.pt",
+        "checkpoint_sha256": "ef95a10bc44514f5a89432656f2c866c81e4b044a34c62c098a1039e013c547d",
+        "checked_runtime_source_files": 25,
+        "runtime_source_hash_match": true
+      },
+      "all_epoch_logs_finite": true,
+      "epoch_count": 80,
+      "selected_train_terms": {
+        "loss": 0.24341373145580292
+      },
+      "final_train_terms": {
+        "loss": 0.06570690870285034
+      },
+      "first_best_verified": true,
+      "curriculum_start": [
+        {
+          "epoch": 1,
+          "course_ratio": 1.0,
+          "train_dialogues": 108,
+          "train_batches": 7
+        },
+        {
+          "epoch": 2,
+          "course_ratio": 1.0,
+          "train_dialogues": 108,
+          "train_batches": 7
+        },
+        {
+          "epoch": 3,
+          "course_ratio": 1.0,
+          "train_dialogues": 108,
+          "train_batches": 7
+        },
+        {
+          "epoch": 4,
+          "course_ratio": 1.0,
+          "train_dialogues": 108,
+          "train_batches": 7
+        },
+        {
+          "epoch": 5,
+          "course_ratio": 1.0,
+          "train_dialogues": 108,
+          "train_batches": 7
+        },
+        {
+          "epoch": 6,
+          "course_ratio": 1.0,
+          "train_dialogues": 108,
+          "train_batches": 7
+        },
+        {
+          "epoch": 7,
+          "course_ratio": 1.0,
+          "train_dialogues": 108,
+          "train_batches": 7
+        }
+      ],
+      "current_runtime_source_sha256": {
+        "downstream_v2/cmerc_adapter.py": "7707cc8cef7a8afb937b59c19d97d23e70bc6177f25bc1dad7e4510fed7b59cf",
+        "downstream_v2/cmerc_graph.py": "22b8ba129db21e5f6d4c0238b64db9a3982fb7554bce9f5c6f4d3296cc61d7df",
+        "downstream_v2/data.py": "456e338e8c514f1576faf6d9fea09d6558319a60341c62f6bc7f9112311f30c4",
+        "downstream_v2/evaluate.py": "e904b8cb65445881cab56d23962f7fc16632c6041f8625b98a44d757aa0cd049",
+        "downstream_v2/m3net_adapter.py": "bcb498c01d021b4fcc89e17e89880bf0836fbb7febb266a64096551e83e75cf4",
+        "downstream_v2/metrics.py": "80174ec5be3c865e5e2bd4839b2f69d8833cb9fae66d8ac6fbf17646dbeb0830",
+        "downstream_v2/objectives.py": "1980dc8738b83b1b16aaa97e9f4d2a16effcf6b59a951bf55f0059c5f6946f63",
+        "downstream_v2/queue.py": "243d88847a1222a94f39c1eabe0c074d1f4b6f782825685ef6c9793d5973cf3d",
+        "downstream_v2/report.py": "f9413f920afff45941b41510742ea1ba98970699a3b4bb6ac087f38a9e38e891",
+        "downstream_v2/run.py": "855fdd02b91ec0c5f7e46f87d012df7fe4c4c11be5abc6a274931f425bb7d8c4",
+        "downstream_v2/smoke.py": "02ae7c099a8ae2b6394822eb25b0ab467c12dadf4eade46b6ff0bebc316974ed",
+        "downstream_v2/test_metrics.py": "3f7e9273951c011ced5b39bd56e420f4ac0a007b306598d11991678921402f64",
+        "downstream_v2/protocol.json": "08a44a0dd730f50dd7a8b771ce505dfdf67975f389db7e624f637ca7d0dce48b",
+        "model.py": "ee84329b800e37a8ac652b58aa6f0fc3dee47cb2cf38feda14f5c0de26ec9a82",
+        "model_cm.py": "94acf11e2e9edd1bcd98049eb12d85b3604f8d71d46f64f0c3b8b9837fa12625",
+        "model_hyper.py": "fb9ef2ee268afa697474c9199d2136a7519b5226adb4abeec4a9cf1aea678aba",
+        "high_fre_conv.py": "f4414c019ca7f656a662698bb9615bf15ac6325a73caa06ff487e158f58f39df",
+        "HypergraphConv.py": "9297a572e1763a74c7984eb75dfb15fa8143bf131a44cf50433c307ef7f3b5d2",
+        "clloss.py": "012c5d08f51eaaa99bdbd10d61e3d108275bf3dd44e42767b2e186e5be72ec3f",
+        "hybrid_feature_reproduction/train.py": "3106d1b9240bab57ac2bc1b5cf49d030caa17b78bba104c87b5643fa72ae5c4d",
+        "hybrid_feature_reproduction/data.py": "c2db7bb8b52e3afd8b6219869d8b032d9a3e48a119af4737b86b746fbe56b959",
+        "hybrid_feature_reproduction/adapters.py": "f4f70a011fce015df9cf816b3baf9253de06851f6d788a8124ad2ceadf25669b",
+        "official_iemocap_reproduction/adapters.py": "fa9d96b16e11c7498fb2d0233a5b34c28a270754268781f5ab7011e688853070",
+        "audio_visual_reconstruction/downstream.py": "9d7b9f3a4616839a29e677c2eb466fbd4b6f1b69fb08a549ca1fe9de52340e89",
+        "audio_visual_reconstruction/downstream_data.py": "489af893539a08d3c6ef74ccac30d7bfc130ce3fa28207172d313f35cf6f442f"
+      },
+      "paired_train_difficulty": null,
+      "historical_smoke": {
+        "path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/smoke/m3net_IEMOCAP/smoke_receipt.json",
+        "sha256": "cb37f32da18d1045c43427fa2b8fe8c9548dd2484ef4dcb30c559757164e5c72",
+        "seed": 20261203,
+        "finite_backward": true,
+        "restored_adam": true,
+        "restored_rng": true,
+        "per_loss_gradient_norms_logged": false
+      },
+      "loss_reconstruction_max_abs_error": null
+    },
+    {
+      "dataset": "IEMOCAP",
+      "model": "cmerc",
+      "seed": 20261205,
+      "configuration": {
+        "optimizer": "Adam",
+        "lr": 0.0001,
+        "weight_decay": 3e-05,
+        "batch_size": 16,
+        "max_utterances": 952,
+        "precision": "float32",
+        "base_model": "GRU",
+        "norm": "BN",
+        "modalities": "avl",
+        "num_threads": 1,
+        "epochs": 80,
+        "dropout": 0.5,
+        "num_L": 3,
+        "num_K": 4,
+        "audio": 1582,
+        "visual": 342,
+        "course_ratio": 0.15,
+        "rank_weight": 0.005,
+        "mscl_weight": 0.05,
+        "cscl_weight": 0.05,
+        "epoch_reseed": true,
+        "batch_order": "published_order_stable_curriculum",
+        "validation_batch_order": "stable_published_order",
+        "label_policy": "cache",
+        "validation_selection_label_policy": "shared_raw_known",
+        "host": "user23",
+        "torch": "1.13.1+cu117",
+        "dataset": "IEMOCAP",
+        "model": "cmerc",
+        "seed": 20261205,
+        "logical_group": "iemocap_d",
+        "runtime_arm": "D",
+        "selected_epoch": 46,
+        "validation_selected_wf1": 62.71007509491627,
+        "validation_final_wf1": 62.28275116171369,
+        "optimizer_updates": 541,
+        "final_train_supervised": 5163,
+        "final_train_utterances": 5163,
+        "validation_known": 646,
+        "scheduler_present": false,
+        "cc_enabled": true,
+        "mscl_enabled": true,
+        "cscl_enabled": true,
+        "hscl_enabled": true,
+        "curriculum_enabled": true,
+        "independent_initialization": true,
+        "selection": "Validation Weighted-F1; earliest epoch on exact tie",
+        "config_path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/cmerc_IEMOCAP_20261205/effective.json",
+        "config_sha256": "601797f0ca3b07e328bc8ef6d77439f8eec0f028cbb902c92e06b198fd2925db",
+        "selection_path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/cmerc_IEMOCAP_20261205/selection.json",
+        "selection_sha256": "59a9e18b086a33cea329a630aafeb23d9b5f0dae14db4debd369e9748e59c481",
+        "epochs_path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/cmerc_IEMOCAP_20261205/epochs.jsonl",
+        "epochs_sha256": "c0d3ec90bd63345cb8557c426f02068d486d4e9b366a53a5479a2073c2adc70e",
+        "checkpoint_path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/cmerc_IEMOCAP_20261205/checkpoint_best.pt",
+        "checkpoint_sha256": "d46cbbde40d0b28c9f258cacf7957d076a5f1d992a199e41de837ea32b98ac14",
+        "checked_runtime_source_files": 25,
+        "runtime_source_hash_match": true
+      },
+      "all_epoch_logs_finite": true,
+      "epoch_count": 80,
+      "selected_train_terms": {
+        "loss": 1.38532326902662,
+        "classification": 0.4164288895470755,
+        "rank": 131.81522914341517,
+        "modal_contrast": 3.7667602811540877,
+        "context_contrast": 2.4296041216169084
+      },
+      "final_train_terms": {
+        "loss": 0.9032394460269383,
+        "classification": 0.23723933952195303,
+        "rank": 67.33703667776925,
+        "modal_contrast": 3.9467396395547047,
+        "context_contrast": 2.6395587580544606
+      },
+      "first_best_verified": true,
+      "curriculum_start": [
+        {
+          "epoch": 1,
+          "course_ratio": 0.15,
+          "train_dialogues": 16,
+          "train_batches": 1
+        },
+        {
+          "epoch": 2,
+          "course_ratio": 0.3,
+          "train_dialogues": 32,
+          "train_batches": 2
+        },
+        {
+          "epoch": 3,
+          "course_ratio": 0.45,
+          "train_dialogues": 48,
+          "train_batches": 3
+        },
+        {
+          "epoch": 4,
+          "course_ratio": 0.6,
+          "train_dialogues": 64,
+          "train_batches": 4
+        },
+        {
+          "epoch": 5,
+          "course_ratio": 0.75,
+          "train_dialogues": 81,
+          "train_batches": 6
+        },
+        {
+          "epoch": 6,
+          "course_ratio": 0.9,
+          "train_dialogues": 97,
+          "train_batches": 7
+        },
+        {
+          "epoch": 7,
+          "course_ratio": 1.0,
+          "train_dialogues": 108,
+          "train_batches": 7
+        }
+      ],
+      "current_runtime_source_sha256": {
+        "downstream_v2/cmerc_adapter.py": "7707cc8cef7a8afb937b59c19d97d23e70bc6177f25bc1dad7e4510fed7b59cf",
+        "downstream_v2/cmerc_graph.py": "22b8ba129db21e5f6d4c0238b64db9a3982fb7554bce9f5c6f4d3296cc61d7df",
+        "downstream_v2/data.py": "456e338e8c514f1576faf6d9fea09d6558319a60341c62f6bc7f9112311f30c4",
+        "downstream_v2/evaluate.py": "e904b8cb65445881cab56d23962f7fc16632c6041f8625b98a44d757aa0cd049",
+        "downstream_v2/m3net_adapter.py": "bcb498c01d021b4fcc89e17e89880bf0836fbb7febb266a64096551e83e75cf4",
+        "downstream_v2/metrics.py": "80174ec5be3c865e5e2bd4839b2f69d8833cb9fae66d8ac6fbf17646dbeb0830",
+        "downstream_v2/objectives.py": "1980dc8738b83b1b16aaa97e9f4d2a16effcf6b59a951bf55f0059c5f6946f63",
+        "downstream_v2/queue.py": "243d88847a1222a94f39c1eabe0c074d1f4b6f782825685ef6c9793d5973cf3d",
+        "downstream_v2/report.py": "f9413f920afff45941b41510742ea1ba98970699a3b4bb6ac087f38a9e38e891",
+        "downstream_v2/run.py": "855fdd02b91ec0c5f7e46f87d012df7fe4c4c11be5abc6a274931f425bb7d8c4",
+        "downstream_v2/smoke.py": "02ae7c099a8ae2b6394822eb25b0ab467c12dadf4eade46b6ff0bebc316974ed",
+        "downstream_v2/test_metrics.py": "3f7e9273951c011ced5b39bd56e420f4ac0a007b306598d11991678921402f64",
+        "downstream_v2/protocol.json": "08a44a0dd730f50dd7a8b771ce505dfdf67975f389db7e624f637ca7d0dce48b",
+        "model.py": "ee84329b800e37a8ac652b58aa6f0fc3dee47cb2cf38feda14f5c0de26ec9a82",
+        "model_cm.py": "94acf11e2e9edd1bcd98049eb12d85b3604f8d71d46f64f0c3b8b9837fa12625",
+        "model_hyper.py": "fb9ef2ee268afa697474c9199d2136a7519b5226adb4abeec4a9cf1aea678aba",
+        "high_fre_conv.py": "f4414c019ca7f656a662698bb9615bf15ac6325a73caa06ff487e158f58f39df",
+        "HypergraphConv.py": "9297a572e1763a74c7984eb75dfb15fa8143bf131a44cf50433c307ef7f3b5d2",
+        "clloss.py": "012c5d08f51eaaa99bdbd10d61e3d108275bf3dd44e42767b2e186e5be72ec3f",
+        "hybrid_feature_reproduction/train.py": "3106d1b9240bab57ac2bc1b5cf49d030caa17b78bba104c87b5643fa72ae5c4d",
+        "hybrid_feature_reproduction/data.py": "c2db7bb8b52e3afd8b6219869d8b032d9a3e48a119af4737b86b746fbe56b959",
+        "hybrid_feature_reproduction/adapters.py": "f4f70a011fce015df9cf816b3baf9253de06851f6d788a8124ad2ceadf25669b",
+        "official_iemocap_reproduction/adapters.py": "fa9d96b16e11c7498fb2d0233a5b34c28a270754268781f5ab7011e688853070",
+        "audio_visual_reconstruction/downstream.py": "9d7b9f3a4616839a29e677c2eb466fbd4b6f1b69fb08a549ca1fe9de52340e89",
+        "audio_visual_reconstruction/downstream_data.py": "489af893539a08d3c6ef74ccac30d7bfc130ce3fa28207172d313f35cf6f442f"
+      },
+      "paired_train_difficulty": {
+        "path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/difficulty/IEMOCAP_20261205.json",
+        "sha256": "4e180bd697f7731920859327c575bb5b387e872d2c7d383111dd1ba90d2495a1",
+        "teacher_sha256": "ef95a10bc44514f5a89432656f2c866c81e4b044a34c62c098a1039e013c547d",
+        "dialogues": 108,
+        "role": "train"
+      },
+      "historical_smoke": {
+        "path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/smoke/cmerc_IEMOCAP/smoke_receipt.json",
+        "sha256": "db4cbd51385bcc98662be8307f5b2de4ae38d2bea75207579f33542df68901fb",
+        "seed": 20261203,
+        "finite_backward": true,
+        "restored_adam": true,
+        "restored_rng": true,
+        "per_loss_gradient_norms_logged": false
+      },
+      "loss_reconstruction_max_abs_error": 3.5762786865234375e-07,
+      "auxiliary_to_classification_ratio_range": [
+        0.5604472083100388,
+        3.026999920508879
+      ],
+      "weighted_terms_ranges": {
+        "rank": [
+          0.3170414243425642,
+          1.6797770472935267
+        ],
+        "modal_contrast": [
+          0.17686164038521904,
+          0.3537500858306885
+        ],
+        "context_contrast": [
+          0.11758621760777065,
+          0.2423492431640625
+        ]
+      }
+    },
+    {
+      "dataset": "IEMOCAP",
+      "model": "m3net",
+      "seed": 20261206,
+      "configuration": {
+        "optimizer": "Adam",
+        "lr": 0.0001,
+        "weight_decay": 3e-05,
+        "batch_size": 16,
+        "max_utterances": 952,
+        "precision": "float32",
+        "base_model": "GRU",
+        "norm": "BN",
+        "modalities": "avl",
+        "num_threads": 1,
+        "epochs": 80,
+        "dropout": 0.5,
+        "num_L": 3,
+        "num_K": 4,
+        "audio": 1582,
+        "visual": 342,
+        "course_ratio": 0.15,
+        "rank_weight": 0.005,
+        "mscl_weight": 0.05,
+        "cscl_weight": 0.05,
+        "epoch_reseed": true,
+        "batch_order": "published_order_stable_curriculum",
+        "validation_batch_order": "stable_published_order",
+        "label_policy": "cache",
+        "validation_selection_label_policy": "shared_raw_known",
+        "host": "user23",
+        "torch": "1.13.1+cu117",
+        "dataset": "IEMOCAP",
+        "model": "m3net",
+        "seed": 20261206,
+        "logical_group": "iemocap_d",
+        "runtime_arm": "D",
+        "selected_epoch": 70,
+        "validation_selected_wf1": 71.00977710323448,
+        "validation_final_wf1": 69.2620591653046,
+        "optimizer_updates": 560,
+        "final_train_supervised": 5163,
+        "final_train_utterances": 5163,
+        "validation_known": 646,
+        "scheduler_present": false,
+        "cc_enabled": false,
+        "mscl_enabled": false,
+        "cscl_enabled": false,
+        "hscl_enabled": false,
+        "curriculum_enabled": false,
+        "independent_initialization": true,
+        "selection": "Validation Weighted-F1; earliest epoch on exact tie",
+        "config_path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/m3net_IEMOCAP_20261206/effective.json",
+        "config_sha256": "112a56a435fc4f96f5bce044e17b902b8bdefd2a534ede683f868f946ded0db9",
+        "selection_path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/m3net_IEMOCAP_20261206/selection.json",
+        "selection_sha256": "80711bd5cd733702996554d060df6a88be3b679f3bc58578283e97baef292409",
+        "epochs_path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/m3net_IEMOCAP_20261206/epochs.jsonl",
+        "epochs_sha256": "bea145f6a62dd9bf0a7315ff53c940d949052285cd439d0aff83d5f52b983db1",
+        "checkpoint_path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/m3net_IEMOCAP_20261206/checkpoint_best.pt",
+        "checkpoint_sha256": "34f562f594e317e01d83fe4f7486fce0954def73ab50d6b8ec8b6afba25fbd35",
+        "checked_runtime_source_files": 25,
+        "runtime_source_hash_match": true
+      },
+      "all_epoch_logs_finite": true,
+      "epoch_count": 80,
+      "selected_train_terms": {
+        "loss": 0.09871127935392517
+      },
+      "final_train_terms": {
+        "loss": 0.060567574841635566
+      },
+      "first_best_verified": true,
+      "curriculum_start": [
+        {
+          "epoch": 1,
+          "course_ratio": 1.0,
+          "train_dialogues": 108,
+          "train_batches": 7
+        },
+        {
+          "epoch": 2,
+          "course_ratio": 1.0,
+          "train_dialogues": 108,
+          "train_batches": 7
+        },
+        {
+          "epoch": 3,
+          "course_ratio": 1.0,
+          "train_dialogues": 108,
+          "train_batches": 7
+        },
+        {
+          "epoch": 4,
+          "course_ratio": 1.0,
+          "train_dialogues": 108,
+          "train_batches": 7
+        },
+        {
+          "epoch": 5,
+          "course_ratio": 1.0,
+          "train_dialogues": 108,
+          "train_batches": 7
+        },
+        {
+          "epoch": 6,
+          "course_ratio": 1.0,
+          "train_dialogues": 108,
+          "train_batches": 7
+        },
+        {
+          "epoch": 7,
+          "course_ratio": 1.0,
+          "train_dialogues": 108,
+          "train_batches": 7
+        }
+      ],
+      "current_runtime_source_sha256": {
+        "downstream_v2/cmerc_adapter.py": "7707cc8cef7a8afb937b59c19d97d23e70bc6177f25bc1dad7e4510fed7b59cf",
+        "downstream_v2/cmerc_graph.py": "22b8ba129db21e5f6d4c0238b64db9a3982fb7554bce9f5c6f4d3296cc61d7df",
+        "downstream_v2/data.py": "456e338e8c514f1576faf6d9fea09d6558319a60341c62f6bc7f9112311f30c4",
+        "downstream_v2/evaluate.py": "e904b8cb65445881cab56d23962f7fc16632c6041f8625b98a44d757aa0cd049",
+        "downstream_v2/m3net_adapter.py": "bcb498c01d021b4fcc89e17e89880bf0836fbb7febb266a64096551e83e75cf4",
+        "downstream_v2/metrics.py": "80174ec5be3c865e5e2bd4839b2f69d8833cb9fae66d8ac6fbf17646dbeb0830",
+        "downstream_v2/objectives.py": "1980dc8738b83b1b16aaa97e9f4d2a16effcf6b59a951bf55f0059c5f6946f63",
+        "downstream_v2/queue.py": "243d88847a1222a94f39c1eabe0c074d1f4b6f782825685ef6c9793d5973cf3d",
+        "downstream_v2/report.py": "f9413f920afff45941b41510742ea1ba98970699a3b4bb6ac087f38a9e38e891",
+        "downstream_v2/run.py": "855fdd02b91ec0c5f7e46f87d012df7fe4c4c11be5abc6a274931f425bb7d8c4",
+        "downstream_v2/smoke.py": "02ae7c099a8ae2b6394822eb25b0ab467c12dadf4eade46b6ff0bebc316974ed",
+        "downstream_v2/test_metrics.py": "3f7e9273951c011ced5b39bd56e420f4ac0a007b306598d11991678921402f64",
+        "downstream_v2/protocol.json": "08a44a0dd730f50dd7a8b771ce505dfdf67975f389db7e624f637ca7d0dce48b",
+        "model.py": "ee84329b800e37a8ac652b58aa6f0fc3dee47cb2cf38feda14f5c0de26ec9a82",
+        "model_cm.py": "94acf11e2e9edd1bcd98049eb12d85b3604f8d71d46f64f0c3b8b9837fa12625",
+        "model_hyper.py": "fb9ef2ee268afa697474c9199d2136a7519b5226adb4abeec4a9cf1aea678aba",
+        "high_fre_conv.py": "f4414c019ca7f656a662698bb9615bf15ac6325a73caa06ff487e158f58f39df",
+        "HypergraphConv.py": "9297a572e1763a74c7984eb75dfb15fa8143bf131a44cf50433c307ef7f3b5d2",
+        "clloss.py": "012c5d08f51eaaa99bdbd10d61e3d108275bf3dd44e42767b2e186e5be72ec3f",
+        "hybrid_feature_reproduction/train.py": "3106d1b9240bab57ac2bc1b5cf49d030caa17b78bba104c87b5643fa72ae5c4d",
+        "hybrid_feature_reproduction/data.py": "c2db7bb8b52e3afd8b6219869d8b032d9a3e48a119af4737b86b746fbe56b959",
+        "hybrid_feature_reproduction/adapters.py": "f4f70a011fce015df9cf816b3baf9253de06851f6d788a8124ad2ceadf25669b",
+        "official_iemocap_reproduction/adapters.py": "fa9d96b16e11c7498fb2d0233a5b34c28a270754268781f5ab7011e688853070",
+        "audio_visual_reconstruction/downstream.py": "9d7b9f3a4616839a29e677c2eb466fbd4b6f1b69fb08a549ca1fe9de52340e89",
+        "audio_visual_reconstruction/downstream_data.py": "489af893539a08d3c6ef74ccac30d7bfc130ce3fa28207172d313f35cf6f442f"
+      },
+      "paired_train_difficulty": null,
+      "historical_smoke": {
+        "path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/smoke/m3net_IEMOCAP/smoke_receipt.json",
+        "sha256": "cb37f32da18d1045c43427fa2b8fe8c9548dd2484ef4dcb30c559757164e5c72",
+        "seed": 20261203,
+        "finite_backward": true,
+        "restored_adam": true,
+        "restored_rng": true,
+        "per_loss_gradient_norms_logged": false
+      },
+      "loss_reconstruction_max_abs_error": null
+    },
+    {
+      "dataset": "IEMOCAP",
+      "model": "cmerc",
+      "seed": 20261206,
+      "configuration": {
+        "optimizer": "Adam",
+        "lr": 0.0001,
+        "weight_decay": 3e-05,
+        "batch_size": 16,
+        "max_utterances": 952,
+        "precision": "float32",
+        "base_model": "GRU",
+        "norm": "BN",
+        "modalities": "avl",
+        "num_threads": 1,
+        "epochs": 80,
+        "dropout": 0.5,
+        "num_L": 3,
+        "num_K": 4,
+        "audio": 1582,
+        "visual": 342,
+        "course_ratio": 0.15,
+        "rank_weight": 0.005,
+        "mscl_weight": 0.05,
+        "cscl_weight": 0.05,
+        "epoch_reseed": true,
+        "batch_order": "published_order_stable_curriculum",
+        "validation_batch_order": "stable_published_order",
+        "label_policy": "cache",
+        "validation_selection_label_policy": "shared_raw_known",
+        "host": "user23",
+        "torch": "1.13.1+cu117",
+        "dataset": "IEMOCAP",
+        "model": "cmerc",
+        "seed": 20261206,
+        "logical_group": "iemocap_d",
+        "runtime_arm": "D",
+        "selected_epoch": 58,
+        "validation_selected_wf1": 69.21231335397741,
+        "validation_final_wf1": 66.63354785371355,
+        "optimizer_updates": 541,
+        "final_train_supervised": 5163,
+        "final_train_utterances": 5163,
+        "validation_known": 646,
+        "scheduler_present": false,
+        "cc_enabled": true,
+        "mscl_enabled": true,
+        "cscl_enabled": true,
+        "hscl_enabled": true,
+        "curriculum_enabled": true,
+        "independent_initialization": true,
+        "selection": "Validation Weighted-F1; earliest epoch on exact tie",
+        "config_path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/cmerc_IEMOCAP_20261206/effective.json",
+        "config_sha256": "c53e2355e79a352caa029940ba6e4a43e7c310cba5a4cf4103c7d5529fcd3cb0",
+        "selection_path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/cmerc_IEMOCAP_20261206/selection.json",
+        "selection_sha256": "54bb4a23443d51dff77f5d9a35e46abdcc9d9e456b48d7cbac38e03529519f70",
+        "epochs_path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/cmerc_IEMOCAP_20261206/epochs.jsonl",
+        "epochs_sha256": "4293ac8b02772ce9486667bfab951fdd31a8098f218fd8e6a09cdda491eb92a3",
+        "checkpoint_path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/cmerc_IEMOCAP_20261206/checkpoint_best.pt",
+        "checkpoint_sha256": "fbab88a0b9818fa5f871a8eab46cb27d61cecd0b32ee68571921ff1e2d906c3c",
+        "checked_runtime_source_files": 25,
+        "runtime_source_hash_match": true
+      },
+      "all_epoch_logs_finite": true,
+      "epoch_count": 80,
+      "selected_train_terms": {
+        "loss": 1.5169350249426705,
+        "classification": 0.3924170562199184,
+        "rank": 164.979740687779,
+        "modal_contrast": 3.7021426132747104,
+        "context_contrast": 2.2902436597006663
+      },
+      "final_train_terms": {
+        "loss": 0.79519122838974,
+        "classification": 0.2345230770962579,
+        "rank": 44.6787964957101,
+        "modal_contrast": 4.139193534851074,
+        "context_contrast": 2.606289863586426
+      },
+      "first_best_verified": true,
+      "curriculum_start": [
+        {
+          "epoch": 1,
+          "course_ratio": 0.15,
+          "train_dialogues": 16,
+          "train_batches": 1
+        },
+        {
+          "epoch": 2,
+          "course_ratio": 0.3,
+          "train_dialogues": 32,
+          "train_batches": 2
+        },
+        {
+          "epoch": 3,
+          "course_ratio": 0.45,
+          "train_dialogues": 48,
+          "train_batches": 3
+        },
+        {
+          "epoch": 4,
+          "course_ratio": 0.6,
+          "train_dialogues": 64,
+          "train_batches": 4
+        },
+        {
+          "epoch": 5,
+          "course_ratio": 0.75,
+          "train_dialogues": 81,
+          "train_batches": 6
+        },
+        {
+          "epoch": 6,
+          "course_ratio": 0.9,
+          "train_dialogues": 97,
+          "train_batches": 7
+        },
+        {
+          "epoch": 7,
+          "course_ratio": 1.0,
+          "train_dialogues": 108,
+          "train_batches": 7
+        }
+      ],
+      "current_runtime_source_sha256": {
+        "downstream_v2/cmerc_adapter.py": "7707cc8cef7a8afb937b59c19d97d23e70bc6177f25bc1dad7e4510fed7b59cf",
+        "downstream_v2/cmerc_graph.py": "22b8ba129db21e5f6d4c0238b64db9a3982fb7554bce9f5c6f4d3296cc61d7df",
+        "downstream_v2/data.py": "456e338e8c514f1576faf6d9fea09d6558319a60341c62f6bc7f9112311f30c4",
+        "downstream_v2/evaluate.py": "e904b8cb65445881cab56d23962f7fc16632c6041f8625b98a44d757aa0cd049",
+        "downstream_v2/m3net_adapter.py": "bcb498c01d021b4fcc89e17e89880bf0836fbb7febb266a64096551e83e75cf4",
+        "downstream_v2/metrics.py": "80174ec5be3c865e5e2bd4839b2f69d8833cb9fae66d8ac6fbf17646dbeb0830",
+        "downstream_v2/objectives.py": "1980dc8738b83b1b16aaa97e9f4d2a16effcf6b59a951bf55f0059c5f6946f63",
+        "downstream_v2/queue.py": "243d88847a1222a94f39c1eabe0c074d1f4b6f782825685ef6c9793d5973cf3d",
+        "downstream_v2/report.py": "f9413f920afff45941b41510742ea1ba98970699a3b4bb6ac087f38a9e38e891",
+        "downstream_v2/run.py": "855fdd02b91ec0c5f7e46f87d012df7fe4c4c11be5abc6a274931f425bb7d8c4",
+        "downstream_v2/smoke.py": "02ae7c099a8ae2b6394822eb25b0ab467c12dadf4eade46b6ff0bebc316974ed",
+        "downstream_v2/test_metrics.py": "3f7e9273951c011ced5b39bd56e420f4ac0a007b306598d11991678921402f64",
+        "downstream_v2/protocol.json": "08a44a0dd730f50dd7a8b771ce505dfdf67975f389db7e624f637ca7d0dce48b",
+        "model.py": "ee84329b800e37a8ac652b58aa6f0fc3dee47cb2cf38feda14f5c0de26ec9a82",
+        "model_cm.py": "94acf11e2e9edd1bcd98049eb12d85b3604f8d71d46f64f0c3b8b9837fa12625",
+        "model_hyper.py": "fb9ef2ee268afa697474c9199d2136a7519b5226adb4abeec4a9cf1aea678aba",
+        "high_fre_conv.py": "f4414c019ca7f656a662698bb9615bf15ac6325a73caa06ff487e158f58f39df",
+        "HypergraphConv.py": "9297a572e1763a74c7984eb75dfb15fa8143bf131a44cf50433c307ef7f3b5d2",
+        "clloss.py": "012c5d08f51eaaa99bdbd10d61e3d108275bf3dd44e42767b2e186e5be72ec3f",
+        "hybrid_feature_reproduction/train.py": "3106d1b9240bab57ac2bc1b5cf49d030caa17b78bba104c87b5643fa72ae5c4d",
+        "hybrid_feature_reproduction/data.py": "c2db7bb8b52e3afd8b6219869d8b032d9a3e48a119af4737b86b746fbe56b959",
+        "hybrid_feature_reproduction/adapters.py": "f4f70a011fce015df9cf816b3baf9253de06851f6d788a8124ad2ceadf25669b",
+        "official_iemocap_reproduction/adapters.py": "fa9d96b16e11c7498fb2d0233a5b34c28a270754268781f5ab7011e688853070",
+        "audio_visual_reconstruction/downstream.py": "9d7b9f3a4616839a29e677c2eb466fbd4b6f1b69fb08a549ca1fe9de52340e89",
+        "audio_visual_reconstruction/downstream_data.py": "489af893539a08d3c6ef74ccac30d7bfc130ce3fa28207172d313f35cf6f442f"
+      },
+      "paired_train_difficulty": {
+        "path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/difficulty/IEMOCAP_20261206.json",
+        "sha256": "0da30fc998fc40b6b195581aed2680cf104e53c2b36ea02bd83008625dbca1ad",
+        "teacher_sha256": "34f562f594e317e01d83fe4f7486fce0954def73ab50d6b8ec8b6afba25fbd35",
+        "dialogues": 108,
+        "role": "train"
+      },
+      "historical_smoke": {
+        "path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/smoke/cmerc_IEMOCAP/smoke_receipt.json",
+        "sha256": "db4cbd51385bcc98662be8307f5b2de4ae38d2bea75207579f33542df68901fb",
+        "seed": 20261203,
+        "finite_backward": true,
+        "restored_adam": true,
+        "restored_rng": true,
+        "per_loss_gradient_norms_logged": false
+      },
+      "loss_reconstruction_max_abs_error": 1.633167268089153e-07,
+      "auxiliary_to_classification_ratio_range": [
+        0.5425521888809755,
+        2.9815662638305347
+      ],
+      "weighted_terms_ranges": {
+        "rank": [
+          0.2221853801182338,
+          1.6737888227190292
+        ],
+        "modal_contrast": [
+          0.18510713066373552,
+          0.2943981170654297
+        ],
+        "context_contrast": [
+          0.11451218298503332,
+          0.19780548810958865
+        ]
+      }
+    },
+    {
+      "dataset": "IEMOCAP",
+      "model": "m3net",
+      "seed": 20261207,
+      "configuration": {
+        "optimizer": "Adam",
+        "lr": 0.0001,
+        "weight_decay": 3e-05,
+        "batch_size": 16,
+        "max_utterances": 952,
+        "precision": "float32",
+        "base_model": "GRU",
+        "norm": "BN",
+        "modalities": "avl",
+        "num_threads": 1,
+        "epochs": 80,
+        "dropout": 0.5,
+        "num_L": 3,
+        "num_K": 4,
+        "audio": 1582,
+        "visual": 342,
+        "course_ratio": 0.15,
+        "rank_weight": 0.005,
+        "mscl_weight": 0.05,
+        "cscl_weight": 0.05,
+        "epoch_reseed": true,
+        "batch_order": "published_order_stable_curriculum",
+        "validation_batch_order": "stable_published_order",
+        "label_policy": "cache",
+        "validation_selection_label_policy": "shared_raw_known",
+        "host": "user23",
+        "torch": "1.13.1+cu117",
+        "dataset": "IEMOCAP",
+        "model": "m3net",
+        "seed": 20261207,
+        "logical_group": "iemocap_d",
+        "runtime_arm": "D",
+        "selected_epoch": 20,
+        "validation_selected_wf1": 71.24258322406124,
+        "validation_final_wf1": 66.24271757889146,
+        "optimizer_updates": 560,
+        "final_train_supervised": 5163,
+        "final_train_utterances": 5163,
+        "validation_known": 646,
+        "scheduler_present": false,
+        "cc_enabled": false,
+        "mscl_enabled": false,
+        "cscl_enabled": false,
+        "hscl_enabled": false,
+        "curriculum_enabled": false,
+        "independent_initialization": true,
+        "selection": "Validation Weighted-F1; earliest epoch on exact tie",
+        "config_path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/m3net_IEMOCAP_20261207/effective.json",
+        "config_sha256": "52d2382d1d11e684455e31bf46b22c90426f751357009e9f717837a7947a57ac",
+        "selection_path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/m3net_IEMOCAP_20261207/selection.json",
+        "selection_sha256": "2448a46c1d07765512b76b0564ff803b632ae2846f0e96b363f59687b404d45a",
+        "epochs_path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/m3net_IEMOCAP_20261207/epochs.jsonl",
+        "epochs_sha256": "42f215822f2ba3475ecb90e68e49df5e65dad21097791cd08376161eec4a26c6",
+        "checkpoint_path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/m3net_IEMOCAP_20261207/checkpoint_best.pt",
+        "checkpoint_sha256": "9020f96242d31629c78c679461f467e93217b0643118edb35ab628029c809161",
+        "checked_runtime_source_files": 25,
+        "runtime_source_hash_match": true
+      },
+      "all_epoch_logs_finite": true,
+      "epoch_count": 80,
+      "selected_train_terms": {
+        "loss": 0.5732207936900002
+      },
+      "final_train_terms": {
+        "loss": 0.07367293270570892
+      },
+      "first_best_verified": true,
+      "curriculum_start": [
+        {
+          "epoch": 1,
+          "course_ratio": 1.0,
+          "train_dialogues": 108,
+          "train_batches": 7
+        },
+        {
+          "epoch": 2,
+          "course_ratio": 1.0,
+          "train_dialogues": 108,
+          "train_batches": 7
+        },
+        {
+          "epoch": 3,
+          "course_ratio": 1.0,
+          "train_dialogues": 108,
+          "train_batches": 7
+        },
+        {
+          "epoch": 4,
+          "course_ratio": 1.0,
+          "train_dialogues": 108,
+          "train_batches": 7
+        },
+        {
+          "epoch": 5,
+          "course_ratio": 1.0,
+          "train_dialogues": 108,
+          "train_batches": 7
+        },
+        {
+          "epoch": 6,
+          "course_ratio": 1.0,
+          "train_dialogues": 108,
+          "train_batches": 7
+        },
+        {
+          "epoch": 7,
+          "course_ratio": 1.0,
+          "train_dialogues": 108,
+          "train_batches": 7
+        }
+      ],
+      "current_runtime_source_sha256": {
+        "downstream_v2/cmerc_adapter.py": "7707cc8cef7a8afb937b59c19d97d23e70bc6177f25bc1dad7e4510fed7b59cf",
+        "downstream_v2/cmerc_graph.py": "22b8ba129db21e5f6d4c0238b64db9a3982fb7554bce9f5c6f4d3296cc61d7df",
+        "downstream_v2/data.py": "456e338e8c514f1576faf6d9fea09d6558319a60341c62f6bc7f9112311f30c4",
+        "downstream_v2/evaluate.py": "e904b8cb65445881cab56d23962f7fc16632c6041f8625b98a44d757aa0cd049",
+        "downstream_v2/m3net_adapter.py": "bcb498c01d021b4fcc89e17e89880bf0836fbb7febb266a64096551e83e75cf4",
+        "downstream_v2/metrics.py": "80174ec5be3c865e5e2bd4839b2f69d8833cb9fae66d8ac6fbf17646dbeb0830",
+        "downstream_v2/objectives.py": "1980dc8738b83b1b16aaa97e9f4d2a16effcf6b59a951bf55f0059c5f6946f63",
+        "downstream_v2/queue.py": "243d88847a1222a94f39c1eabe0c074d1f4b6f782825685ef6c9793d5973cf3d",
+        "downstream_v2/report.py": "f9413f920afff45941b41510742ea1ba98970699a3b4bb6ac087f38a9e38e891",
+        "downstream_v2/run.py": "855fdd02b91ec0c5f7e46f87d012df7fe4c4c11be5abc6a274931f425bb7d8c4",
+        "downstream_v2/smoke.py": "02ae7c099a8ae2b6394822eb25b0ab467c12dadf4eade46b6ff0bebc316974ed",
+        "downstream_v2/test_metrics.py": "3f7e9273951c011ced5b39bd56e420f4ac0a007b306598d11991678921402f64",
+        "downstream_v2/protocol.json": "08a44a0dd730f50dd7a8b771ce505dfdf67975f389db7e624f637ca7d0dce48b",
+        "model.py": "ee84329b800e37a8ac652b58aa6f0fc3dee47cb2cf38feda14f5c0de26ec9a82",
+        "model_cm.py": "94acf11e2e9edd1bcd98049eb12d85b3604f8d71d46f64f0c3b8b9837fa12625",
+        "model_hyper.py": "fb9ef2ee268afa697474c9199d2136a7519b5226adb4abeec4a9cf1aea678aba",
+        "high_fre_conv.py": "f4414c019ca7f656a662698bb9615bf15ac6325a73caa06ff487e158f58f39df",
+        "HypergraphConv.py": "9297a572e1763a74c7984eb75dfb15fa8143bf131a44cf50433c307ef7f3b5d2",
+        "clloss.py": "012c5d08f51eaaa99bdbd10d61e3d108275bf3dd44e42767b2e186e5be72ec3f",
+        "hybrid_feature_reproduction/train.py": "3106d1b9240bab57ac2bc1b5cf49d030caa17b78bba104c87b5643fa72ae5c4d",
+        "hybrid_feature_reproduction/data.py": "c2db7bb8b52e3afd8b6219869d8b032d9a3e48a119af4737b86b746fbe56b959",
+        "hybrid_feature_reproduction/adapters.py": "f4f70a011fce015df9cf816b3baf9253de06851f6d788a8124ad2ceadf25669b",
+        "official_iemocap_reproduction/adapters.py": "fa9d96b16e11c7498fb2d0233a5b34c28a270754268781f5ab7011e688853070",
+        "audio_visual_reconstruction/downstream.py": "9d7b9f3a4616839a29e677c2eb466fbd4b6f1b69fb08a549ca1fe9de52340e89",
+        "audio_visual_reconstruction/downstream_data.py": "489af893539a08d3c6ef74ccac30d7bfc130ce3fa28207172d313f35cf6f442f"
+      },
+      "paired_train_difficulty": null,
+      "historical_smoke": {
+        "path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/smoke/m3net_IEMOCAP/smoke_receipt.json",
+        "sha256": "cb37f32da18d1045c43427fa2b8fe8c9548dd2484ef4dcb30c559757164e5c72",
+        "seed": 20261203,
+        "finite_backward": true,
+        "restored_adam": true,
+        "restored_rng": true,
+        "per_loss_gradient_norms_logged": false
+      },
+      "loss_reconstruction_max_abs_error": null
+    },
+    {
+      "dataset": "IEMOCAP",
+      "model": "cmerc",
+      "seed": 20261207,
+      "configuration": {
+        "optimizer": "Adam",
+        "lr": 0.0001,
+        "weight_decay": 3e-05,
+        "batch_size": 16,
+        "max_utterances": 952,
+        "precision": "float32",
+        "base_model": "GRU",
+        "norm": "BN",
+        "modalities": "avl",
+        "num_threads": 1,
+        "epochs": 80,
+        "dropout": 0.5,
+        "num_L": 3,
+        "num_K": 4,
+        "audio": 1582,
+        "visual": 342,
+        "course_ratio": 0.15,
+        "rank_weight": 0.005,
+        "mscl_weight": 0.05,
+        "cscl_weight": 0.05,
+        "epoch_reseed": true,
+        "batch_order": "published_order_stable_curriculum",
+        "validation_batch_order": "stable_published_order",
+        "label_policy": "cache",
+        "validation_selection_label_policy": "shared_raw_known",
+        "host": "user23",
+        "torch": "1.13.1+cu117",
+        "dataset": "IEMOCAP",
+        "model": "cmerc",
+        "seed": 20261207,
+        "logical_group": "iemocap_d",
+        "runtime_arm": "D",
+        "selected_epoch": 71,
+        "validation_selected_wf1": 68.04910014580766,
+        "validation_final_wf1": 66.0801253440467,
+        "optimizer_updates": 541,
+        "final_train_supervised": 5163,
+        "final_train_utterances": 5163,
+        "validation_known": 646,
+        "scheduler_present": false,
+        "cc_enabled": true,
+        "mscl_enabled": true,
+        "cscl_enabled": true,
+        "hscl_enabled": true,
+        "curriculum_enabled": true,
+        "independent_initialization": true,
+        "selection": "Validation Weighted-F1; earliest epoch on exact tie",
+        "config_path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/cmerc_IEMOCAP_20261207/effective.json",
+        "config_sha256": "8637204017b9b57a71707fa53e8fa94e8fe3f9c5e1cd77bf9dad91541489e681",
+        "selection_path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/cmerc_IEMOCAP_20261207/selection.json",
+        "selection_sha256": "c2d075507ce54ad3cb6bfbddd0b2ee61ca681ccc3bc6c5dfb7140db22d0400d6",
+        "epochs_path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/cmerc_IEMOCAP_20261207/epochs.jsonl",
+        "epochs_sha256": "419f112f3b98cd3ce100af63a86059b89694f43a7bd43a0c5a85d3957b647c8c",
+        "checkpoint_path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/runs/cmerc_IEMOCAP_20261207/checkpoint_best.pt",
+        "checkpoint_sha256": "7edc28431b9dc4ddc86efad475d19c8521aa4bdbec4f30b86c5bde0bdb2d7129",
+        "checked_runtime_source_files": 25,
+        "runtime_source_hash_match": true
+      },
+      "all_epoch_logs_finite": true,
+      "epoch_count": 80,
+      "selected_train_terms": {
+        "loss": 0.9390122209276471,
+        "classification": 0.30675982790333883,
+        "rank": 61.20247541155134,
+        "modal_contrast": 4.010726588112967,
+        "context_contrast": 2.5140736443655833
+      },
+      "final_train_terms": {
+        "loss": 0.83387405531747,
+        "classification": 0.2594705266611917,
+        "rank": 48.28504834856306,
+        "modal_contrast": 4.095229080745152,
+        "context_contrast": 2.564336436135428
+      },
+      "first_best_verified": true,
+      "curriculum_start": [
+        {
+          "epoch": 1,
+          "course_ratio": 0.15,
+          "train_dialogues": 16,
+          "train_batches": 1
+        },
+        {
+          "epoch": 2,
+          "course_ratio": 0.3,
+          "train_dialogues": 32,
+          "train_batches": 2
+        },
+        {
+          "epoch": 3,
+          "course_ratio": 0.45,
+          "train_dialogues": 48,
+          "train_batches": 3
+        },
+        {
+          "epoch": 4,
+          "course_ratio": 0.6,
+          "train_dialogues": 64,
+          "train_batches": 4
+        },
+        {
+          "epoch": 5,
+          "course_ratio": 0.75,
+          "train_dialogues": 81,
+          "train_batches": 6
+        },
+        {
+          "epoch": 6,
+          "course_ratio": 0.9,
+          "train_dialogues": 97,
+          "train_batches": 7
+        },
+        {
+          "epoch": 7,
+          "course_ratio": 1.0,
+          "train_dialogues": 108,
+          "train_batches": 7
+        }
+      ],
+      "current_runtime_source_sha256": {
+        "downstream_v2/cmerc_adapter.py": "7707cc8cef7a8afb937b59c19d97d23e70bc6177f25bc1dad7e4510fed7b59cf",
+        "downstream_v2/cmerc_graph.py": "22b8ba129db21e5f6d4c0238b64db9a3982fb7554bce9f5c6f4d3296cc61d7df",
+        "downstream_v2/data.py": "456e338e8c514f1576faf6d9fea09d6558319a60341c62f6bc7f9112311f30c4",
+        "downstream_v2/evaluate.py": "e904b8cb65445881cab56d23962f7fc16632c6041f8625b98a44d757aa0cd049",
+        "downstream_v2/m3net_adapter.py": "bcb498c01d021b4fcc89e17e89880bf0836fbb7febb266a64096551e83e75cf4",
+        "downstream_v2/metrics.py": "80174ec5be3c865e5e2bd4839b2f69d8833cb9fae66d8ac6fbf17646dbeb0830",
+        "downstream_v2/objectives.py": "1980dc8738b83b1b16aaa97e9f4d2a16effcf6b59a951bf55f0059c5f6946f63",
+        "downstream_v2/queue.py": "243d88847a1222a94f39c1eabe0c074d1f4b6f782825685ef6c9793d5973cf3d",
+        "downstream_v2/report.py": "f9413f920afff45941b41510742ea1ba98970699a3b4bb6ac087f38a9e38e891",
+        "downstream_v2/run.py": "855fdd02b91ec0c5f7e46f87d012df7fe4c4c11be5abc6a274931f425bb7d8c4",
+        "downstream_v2/smoke.py": "02ae7c099a8ae2b6394822eb25b0ab467c12dadf4eade46b6ff0bebc316974ed",
+        "downstream_v2/test_metrics.py": "3f7e9273951c011ced5b39bd56e420f4ac0a007b306598d11991678921402f64",
+        "downstream_v2/protocol.json": "08a44a0dd730f50dd7a8b771ce505dfdf67975f389db7e624f637ca7d0dce48b",
+        "model.py": "ee84329b800e37a8ac652b58aa6f0fc3dee47cb2cf38feda14f5c0de26ec9a82",
+        "model_cm.py": "94acf11e2e9edd1bcd98049eb12d85b3604f8d71d46f64f0c3b8b9837fa12625",
+        "model_hyper.py": "fb9ef2ee268afa697474c9199d2136a7519b5226adb4abeec4a9cf1aea678aba",
+        "high_fre_conv.py": "f4414c019ca7f656a662698bb9615bf15ac6325a73caa06ff487e158f58f39df",
+        "HypergraphConv.py": "9297a572e1763a74c7984eb75dfb15fa8143bf131a44cf50433c307ef7f3b5d2",
+        "clloss.py": "012c5d08f51eaaa99bdbd10d61e3d108275bf3dd44e42767b2e186e5be72ec3f",
+        "hybrid_feature_reproduction/train.py": "3106d1b9240bab57ac2bc1b5cf49d030caa17b78bba104c87b5643fa72ae5c4d",
+        "hybrid_feature_reproduction/data.py": "c2db7bb8b52e3afd8b6219869d8b032d9a3e48a119af4737b86b746fbe56b959",
+        "hybrid_feature_reproduction/adapters.py": "f4f70a011fce015df9cf816b3baf9253de06851f6d788a8124ad2ceadf25669b",
+        "official_iemocap_reproduction/adapters.py": "fa9d96b16e11c7498fb2d0233a5b34c28a270754268781f5ab7011e688853070",
+        "audio_visual_reconstruction/downstream.py": "9d7b9f3a4616839a29e677c2eb466fbd4b6f1b69fb08a549ca1fe9de52340e89",
+        "audio_visual_reconstruction/downstream_data.py": "489af893539a08d3c6ef74ccac30d7bfc130ce3fa28207172d313f35cf6f442f"
+      },
+      "paired_train_difficulty": {
+        "path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/difficulty/IEMOCAP_20261207.json",
+        "sha256": "f7cf7840e8ae481ca6abe00d09eabaef2d87299ff4aecccb27a4eb44c588e20e",
+        "teacher_sha256": "9020f96242d31629c78c679461f467e93217b0643118edb35ab628029c809161",
+        "dialogues": 108,
+        "role": "train"
+      },
+      "historical_smoke": {
+        "path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/formal/D/smoke/cmerc_IEMOCAP/smoke_receipt.json",
+        "sha256": "db4cbd51385bcc98662be8307f5b2de4ae38d2bea75207579f33542df68901fb",
+        "seed": 20261203,
+        "finite_backward": true,
+        "restored_adam": true,
+        "restored_rng": true,
+        "per_loss_gradient_norms_logged": false
+      },
+      "loss_reconstruction_max_abs_error": 1.239776614703203e-07,
+      "auxiliary_to_classification_ratio_range": [
+        0.5685885747615058,
+        2.740259650000194
+      ],
+      "weighted_terms_ranges": {
+        "rank": [
+          0.24022564343043737,
+          1.9557495553152902
+        ],
+        "modal_contrast": [
+          0.1810513428279332,
+          0.25444841384887695
+        ],
+        "context_contrast": [
+          0.1175019076892308,
+          0.17177770137786866
+        ]
+      }
+    },
+    {
+      "dataset": "MELD",
+      "model": "m3net",
+      "seed": 20261203,
+      "configuration": {
+        "optimizer": "Adam",
+        "lr": 0.0001,
+        "weight_decay": 3e-05,
+        "batch_size": 16,
+        "max_utterances": 952,
+        "precision": "float32",
+        "base_model": "GRU",
+        "norm": "BN",
+        "modalities": "avl",
+        "num_threads": 1,
+        "epochs": 40,
+        "dropout": 0.4,
+        "num_L": 3,
+        "num_K": 3,
+        "audio": 300,
+        "visual": 342,
+        "course_ratio": 0.4,
+        "rank_weight": 0.002,
+        "mscl_weight": 0.15,
+        "cscl_weight": 0.15,
+        "epoch_reseed": true,
+        "batch_order": "published_members_then_released_subset_random_sampler",
+        "validation_batch_order": "stable_published_order",
+        "label_policy": "cache",
+        "validation_selection_label_policy": "cache",
+        "host": "user23",
+        "torch": "1.13.1+cu117",
+        "dataset": "MELD",
+        "model": "m3net",
+        "seed": 20261203,
+        "logical_group": "meld_minmax_b",
+        "runtime_arm": "D",
+        "selected_epoch": 9,
+        "validation_selected_wf1": 64.08875748335035,
+        "validation_final_wf1": 60.28425903072513,
+        "optimizer_updates": 2600,
+        "final_train_supervised": 9989,
+        "final_train_utterances": 9989,
+        "validation_known": 1109,
+        "scheduler_present": false,
+        "cc_enabled": false,
+        "mscl_enabled": false,
+        "cscl_enabled": false,
+        "hscl_enabled": false,
+        "curriculum_enabled": false,
+        "independent_initialization": true,
+        "selection": "Validation Weighted-F1; earliest epoch on exact tie",
+        "config_path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/m3net_MELD_20261203/effective.json",
+        "config_sha256": "4d466a0ab8291d7bd371a42fa5016a5fb63e0bcefe090f3706bf5b42dff9c523",
+        "selection_path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/m3net_MELD_20261203/selection.json",
+        "selection_sha256": "4a66e7a1bae3bdea6a6dbefb00fd6174576f581c2cee41f445a3ed93a126a1de",
+        "epochs_path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/m3net_MELD_20261203/epochs.jsonl",
+        "epochs_sha256": "223730e41a9ae23244ed1c3fa358ba12c1603e1ab6c981232aaf1c1b4f0de4e5",
+        "checkpoint_path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/m3net_MELD_20261203/checkpoint_best.pt",
+        "checkpoint_sha256": "b72f3035d555fd3cba44fb6cbb061faae8eb040da70b82442386cdc3722e0e8c",
+        "checked_runtime_source_files": 25,
+        "runtime_source_hash_match": true
+      },
+      "all_epoch_logs_finite": true,
+      "epoch_count": 40,
+      "selected_train_terms": {
+        "loss": 2.938721183630136
+      },
+      "final_train_terms": {
+        "loss": 2.5495007661672737
+      },
+      "first_best_verified": true,
+      "curriculum_start": [
+        {
+          "epoch": 1,
+          "course_ratio": 1.0,
+          "train_dialogues": 1038,
+          "train_batches": 65
+        },
+        {
+          "epoch": 2,
+          "course_ratio": 1.0,
+          "train_dialogues": 1038,
+          "train_batches": 65
+        },
+        {
+          "epoch": 3,
+          "course_ratio": 1.0,
+          "train_dialogues": 1038,
+          "train_batches": 65
+        },
+        {
+          "epoch": 4,
+          "course_ratio": 1.0,
+          "train_dialogues": 1038,
+          "train_batches": 65
+        },
+        {
+          "epoch": 5,
+          "course_ratio": 1.0,
+          "train_dialogues": 1038,
+          "train_batches": 65
+        },
+        {
+          "epoch": 6,
+          "course_ratio": 1.0,
+          "train_dialogues": 1038,
+          "train_batches": 65
+        },
+        {
+          "epoch": 7,
+          "course_ratio": 1.0,
+          "train_dialogues": 1038,
+          "train_batches": 65
+        }
+      ],
+      "current_runtime_source_sha256": {
+        "downstream_v2/cmerc_adapter.py": "7707cc8cef7a8afb937b59c19d97d23e70bc6177f25bc1dad7e4510fed7b59cf",
+        "downstream_v2/cmerc_graph.py": "22b8ba129db21e5f6d4c0238b64db9a3982fb7554bce9f5c6f4d3296cc61d7df",
+        "downstream_v2/data.py": "456e338e8c514f1576faf6d9fea09d6558319a60341c62f6bc7f9112311f30c4",
+        "downstream_v2/evaluate.py": "e904b8cb65445881cab56d23962f7fc16632c6041f8625b98a44d757aa0cd049",
+        "downstream_v2/m3net_adapter.py": "bcb498c01d021b4fcc89e17e89880bf0836fbb7febb266a64096551e83e75cf4",
+        "downstream_v2/metrics.py": "80174ec5be3c865e5e2bd4839b2f69d8833cb9fae66d8ac6fbf17646dbeb0830",
+        "downstream_v2/objectives.py": "1980dc8738b83b1b16aaa97e9f4d2a16effcf6b59a951bf55f0059c5f6946f63",
+        "downstream_v2/queue.py": "243d88847a1222a94f39c1eabe0c074d1f4b6f782825685ef6c9793d5973cf3d",
+        "downstream_v2/report.py": "f9413f920afff45941b41510742ea1ba98970699a3b4bb6ac087f38a9e38e891",
+        "downstream_v2/run.py": "855fdd02b91ec0c5f7e46f87d012df7fe4c4c11be5abc6a274931f425bb7d8c4",
+        "downstream_v2/smoke.py": "02ae7c099a8ae2b6394822eb25b0ab467c12dadf4eade46b6ff0bebc316974ed",
+        "downstream_v2/test_metrics.py": "3f7e9273951c011ced5b39bd56e420f4ac0a007b306598d11991678921402f64",
+        "downstream_v2/protocol.json": "08a44a0dd730f50dd7a8b771ce505dfdf67975f389db7e624f637ca7d0dce48b",
+        "model.py": "ee84329b800e37a8ac652b58aa6f0fc3dee47cb2cf38feda14f5c0de26ec9a82",
+        "model_cm.py": "94acf11e2e9edd1bcd98049eb12d85b3604f8d71d46f64f0c3b8b9837fa12625",
+        "model_hyper.py": "fb9ef2ee268afa697474c9199d2136a7519b5226adb4abeec4a9cf1aea678aba",
+        "high_fre_conv.py": "f4414c019ca7f656a662698bb9615bf15ac6325a73caa06ff487e158f58f39df",
+        "HypergraphConv.py": "9297a572e1763a74c7984eb75dfb15fa8143bf131a44cf50433c307ef7f3b5d2",
+        "clloss.py": "012c5d08f51eaaa99bdbd10d61e3d108275bf3dd44e42767b2e186e5be72ec3f",
+        "hybrid_feature_reproduction/train.py": "3106d1b9240bab57ac2bc1b5cf49d030caa17b78bba104c87b5643fa72ae5c4d",
+        "hybrid_feature_reproduction/data.py": "c2db7bb8b52e3afd8b6219869d8b032d9a3e48a119af4737b86b746fbe56b959",
+        "hybrid_feature_reproduction/adapters.py": "f4f70a011fce015df9cf816b3baf9253de06851f6d788a8124ad2ceadf25669b",
+        "official_iemocap_reproduction/adapters.py": "fa9d96b16e11c7498fb2d0233a5b34c28a270754268781f5ab7011e688853070",
+        "audio_visual_reconstruction/downstream.py": "9d7b9f3a4616839a29e677c2eb466fbd4b6f1b69fb08a549ca1fe9de52340e89",
+        "audio_visual_reconstruction/downstream_data.py": "489af893539a08d3c6ef74ccac30d7bfc130ce3fa28207172d313f35cf6f442f"
+      },
+      "paired_train_difficulty": null,
+      "historical_smoke": {
+        "path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/smoke/m3net_MELD/smoke_receipt.json",
+        "sha256": "9cc53b66d54ee60e40af8bea686384c8ba0cc39c43a3c61c7c40422eccdb9d2e",
+        "seed": 20261203,
+        "finite_backward": true,
+        "restored_adam": true,
+        "restored_rng": true,
+        "per_loss_gradient_norms_logged": false
+      },
+      "loss_reconstruction_max_abs_error": null
+    },
+    {
+      "dataset": "MELD",
+      "model": "cmerc",
+      "seed": 20261203,
+      "configuration": {
+        "optimizer": "Adam",
+        "lr": 0.0001,
+        "weight_decay": 3e-05,
+        "batch_size": 16,
+        "max_utterances": 952,
+        "precision": "float32",
+        "base_model": "GRU",
+        "norm": "BN",
+        "modalities": "avl",
+        "num_threads": 1,
+        "epochs": 40,
+        "dropout": 0.4,
+        "num_L": 3,
+        "num_K": 3,
+        "audio": 300,
+        "visual": 342,
+        "course_ratio": 0.4,
+        "rank_weight": 0.002,
+        "mscl_weight": 0.15,
+        "cscl_weight": 0.15,
+        "epoch_reseed": true,
+        "batch_order": "published_members_then_released_subset_random_sampler",
+        "validation_batch_order": "stable_published_order",
+        "label_policy": "cache",
+        "validation_selection_label_policy": "cache",
+        "host": "user23",
+        "torch": "1.13.1+cu117",
+        "dataset": "MELD",
+        "model": "cmerc",
+        "seed": 20261203,
+        "logical_group": "meld_minmax_b",
+        "runtime_arm": "D",
+        "selected_epoch": 11,
+        "validation_selected_wf1": 63.75057375937098,
+        "validation_final_wf1": 61.601164516099026,
+        "optimizer_updates": 2548,
+        "final_train_supervised": 9989,
+        "final_train_utterances": 9989,
+        "validation_known": 1109,
+        "scheduler_present": false,
+        "cc_enabled": true,
+        "mscl_enabled": true,
+        "cscl_enabled": true,
+        "hscl_enabled": true,
+        "curriculum_enabled": true,
+        "independent_initialization": true,
+        "selection": "Validation Weighted-F1; earliest epoch on exact tie",
+        "config_path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/cmerc_MELD_20261203/effective.json",
+        "config_sha256": "f4c3749018a61bb4bff196997e35dc5f55ba39d8a3afea7ee2bfa625c04d4f50",
+        "selection_path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/cmerc_MELD_20261203/selection.json",
+        "selection_sha256": "04cdeef18a0791d40eed2c1e86f33ef2351bf66af73a7e90a7622e7aeae91d90",
+        "epochs_path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/cmerc_MELD_20261203/epochs.jsonl",
+        "epochs_sha256": "093282ba7040697873ed204201c771cc859ae1936c11831ba7ed394d1d519982",
+        "checkpoint_path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/cmerc_MELD_20261203/checkpoint_best.pt",
+        "checkpoint_sha256": "62ba60a93d93602b4557f3691c1ab4c298156b16a9c89b18ba69833873082ff8",
+        "checked_runtime_source_files": 25,
+        "runtime_source_hash_match": true
+      },
+      "all_epoch_logs_finite": true,
+      "epoch_count": 40,
+      "selected_train_terms": {
+        "loss": 4.0882804577167215,
+        "classification": 2.9348951743199274,
+        "rank": 41.399023188077486,
+        "modal_contrast": 4.428731085703923,
+        "context_contrast": 2.7085170892568735
+      },
+      "final_train_terms": {
+        "loss": 3.8385603537926305,
+        "classification": 2.6239997753730187,
+        "rank": 32.26804291651799,
+        "modal_contrast": 5.029097780814538,
+        "context_contrast": 2.6377320546370284
+      },
+      "first_best_verified": true,
+      "curriculum_start": [
+        {
+          "epoch": 1,
+          "course_ratio": 0.4,
+          "train_dialogues": 415,
+          "train_batches": 26
+        },
+        {
+          "epoch": 2,
+          "course_ratio": 0.8,
+          "train_dialogues": 830,
+          "train_batches": 52
+        },
+        {
+          "epoch": 3,
+          "course_ratio": 1.0,
+          "train_dialogues": 1038,
+          "train_batches": 65
+        },
+        {
+          "epoch": 4,
+          "course_ratio": 1.0,
+          "train_dialogues": 1038,
+          "train_batches": 65
+        },
+        {
+          "epoch": 5,
+          "course_ratio": 1.0,
+          "train_dialogues": 1038,
+          "train_batches": 65
+        },
+        {
+          "epoch": 6,
+          "course_ratio": 1.0,
+          "train_dialogues": 1038,
+          "train_batches": 65
+        },
+        {
+          "epoch": 7,
+          "course_ratio": 1.0,
+          "train_dialogues": 1038,
+          "train_batches": 65
+        }
+      ],
+      "current_runtime_source_sha256": {
+        "downstream_v2/cmerc_adapter.py": "7707cc8cef7a8afb937b59c19d97d23e70bc6177f25bc1dad7e4510fed7b59cf",
+        "downstream_v2/cmerc_graph.py": "22b8ba129db21e5f6d4c0238b64db9a3982fb7554bce9f5c6f4d3296cc61d7df",
+        "downstream_v2/data.py": "456e338e8c514f1576faf6d9fea09d6558319a60341c62f6bc7f9112311f30c4",
+        "downstream_v2/evaluate.py": "e904b8cb65445881cab56d23962f7fc16632c6041f8625b98a44d757aa0cd049",
+        "downstream_v2/m3net_adapter.py": "bcb498c01d021b4fcc89e17e89880bf0836fbb7febb266a64096551e83e75cf4",
+        "downstream_v2/metrics.py": "80174ec5be3c865e5e2bd4839b2f69d8833cb9fae66d8ac6fbf17646dbeb0830",
+        "downstream_v2/objectives.py": "1980dc8738b83b1b16aaa97e9f4d2a16effcf6b59a951bf55f0059c5f6946f63",
+        "downstream_v2/queue.py": "243d88847a1222a94f39c1eabe0c074d1f4b6f782825685ef6c9793d5973cf3d",
+        "downstream_v2/report.py": "f9413f920afff45941b41510742ea1ba98970699a3b4bb6ac087f38a9e38e891",
+        "downstream_v2/run.py": "855fdd02b91ec0c5f7e46f87d012df7fe4c4c11be5abc6a274931f425bb7d8c4",
+        "downstream_v2/smoke.py": "02ae7c099a8ae2b6394822eb25b0ab467c12dadf4eade46b6ff0bebc316974ed",
+        "downstream_v2/test_metrics.py": "3f7e9273951c011ced5b39bd56e420f4ac0a007b306598d11991678921402f64",
+        "downstream_v2/protocol.json": "08a44a0dd730f50dd7a8b771ce505dfdf67975f389db7e624f637ca7d0dce48b",
+        "model.py": "ee84329b800e37a8ac652b58aa6f0fc3dee47cb2cf38feda14f5c0de26ec9a82",
+        "model_cm.py": "94acf11e2e9edd1bcd98049eb12d85b3604f8d71d46f64f0c3b8b9837fa12625",
+        "model_hyper.py": "fb9ef2ee268afa697474c9199d2136a7519b5226adb4abeec4a9cf1aea678aba",
+        "high_fre_conv.py": "f4414c019ca7f656a662698bb9615bf15ac6325a73caa06ff487e158f58f39df",
+        "HypergraphConv.py": "9297a572e1763a74c7984eb75dfb15fa8143bf131a44cf50433c307ef7f3b5d2",
+        "clloss.py": "012c5d08f51eaaa99bdbd10d61e3d108275bf3dd44e42767b2e186e5be72ec3f",
+        "hybrid_feature_reproduction/train.py": "3106d1b9240bab57ac2bc1b5cf49d030caa17b78bba104c87b5643fa72ae5c4d",
+        "hybrid_feature_reproduction/data.py": "c2db7bb8b52e3afd8b6219869d8b032d9a3e48a119af4737b86b746fbe56b959",
+        "hybrid_feature_reproduction/adapters.py": "f4f70a011fce015df9cf816b3baf9253de06851f6d788a8124ad2ceadf25669b",
+        "official_iemocap_reproduction/adapters.py": "fa9d96b16e11c7498fb2d0233a5b34c28a270754268781f5ab7011e688853070",
+        "audio_visual_reconstruction/downstream.py": "9d7b9f3a4616839a29e677c2eb466fbd4b6f1b69fb08a549ca1fe9de52340e89",
+        "audio_visual_reconstruction/downstream_data.py": "489af893539a08d3c6ef74ccac30d7bfc130ce3fa28207172d313f35cf6f442f"
+      },
+      "paired_train_difficulty": {
+        "path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/difficulty/MELD_20261203.json",
+        "sha256": "8669907da455501a66b86a608507ede69cbaefdcde42b41ea3f987b641bfa966",
+        "teacher_sha256": "b72f3035d555fd3cba44fb6cbb061faae8eb040da70b82442386cdc3722e0e8c",
+        "dialogues": 1038,
+        "role": "train"
+      },
+      "historical_smoke": {
+        "path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/smoke/cmerc_MELD/smoke_receipt.json",
+        "sha256": "2ed6cdadce39ddc4ebf9ac0a890b51451061846f4dc3b35dfaabb73ba857b6b3",
+        "seed": 20261203,
+        "finite_backward": true,
+        "restored_adam": true,
+        "restored_rng": true,
+        "per_loss_gradient_norms_logged": false
+      },
+      "loss_reconstruction_max_abs_error": 9.037164572234246e-08,
+      "auxiliary_to_classification_ratio_range": [
+        0.23879892642646594,
+        0.49928640945811203
+      ],
+      "weighted_terms_ranges": {
+        "rank": [
+          0.051017954973074105,
+          0.13844546033419095
+        ],
+        "modal_contrast": [
+          0.6366509952911964,
+          0.8504916847669162
+        ],
+        "context_contrast": [
+          0.37654041849649866,
+          0.4551883055613591
+        ]
+      }
+    },
+    {
+      "dataset": "MELD",
+      "model": "m3net",
+      "seed": 20261204,
+      "configuration": {
+        "optimizer": "Adam",
+        "lr": 0.0001,
+        "weight_decay": 3e-05,
+        "batch_size": 16,
+        "max_utterances": 952,
+        "precision": "float32",
+        "base_model": "GRU",
+        "norm": "BN",
+        "modalities": "avl",
+        "num_threads": 1,
+        "epochs": 40,
+        "dropout": 0.4,
+        "num_L": 3,
+        "num_K": 3,
+        "audio": 300,
+        "visual": 342,
+        "course_ratio": 0.4,
+        "rank_weight": 0.002,
+        "mscl_weight": 0.15,
+        "cscl_weight": 0.15,
+        "epoch_reseed": true,
+        "batch_order": "published_members_then_released_subset_random_sampler",
+        "validation_batch_order": "stable_published_order",
+        "label_policy": "cache",
+        "validation_selection_label_policy": "cache",
+        "host": "user23",
+        "torch": "1.13.1+cu117",
+        "dataset": "MELD",
+        "model": "m3net",
+        "seed": 20261204,
+        "logical_group": "meld_minmax_b",
+        "runtime_arm": "D",
+        "selected_epoch": 6,
+        "validation_selected_wf1": 64.06673570987826,
+        "validation_final_wf1": 61.175864840407044,
+        "optimizer_updates": 2600,
+        "final_train_supervised": 9989,
+        "final_train_utterances": 9989,
+        "validation_known": 1109,
+        "scheduler_present": false,
+        "cc_enabled": false,
+        "mscl_enabled": false,
+        "cscl_enabled": false,
+        "hscl_enabled": false,
+        "curriculum_enabled": false,
+        "independent_initialization": true,
+        "selection": "Validation Weighted-F1; earliest epoch on exact tie",
+        "config_path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/m3net_MELD_20261204/effective.json",
+        "config_sha256": "d617ef26f9fe840cc279510abcbbc02e97e48fd31203760b363d49487c233505",
+        "selection_path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/m3net_MELD_20261204/selection.json",
+        "selection_sha256": "aa5b62fe40d825018571f279bfe737fd444dfdd197ec9514dc51040813c4f2b1",
+        "epochs_path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/m3net_MELD_20261204/epochs.jsonl",
+        "epochs_sha256": "34e1ab58173c3be540fbe09b865a5ed0206d01a60645aaef61d19cc7bd164d13",
+        "checkpoint_path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/m3net_MELD_20261204/checkpoint_best.pt",
+        "checkpoint_sha256": "c3f8405546639245d6ace922ed9fa293a9b291bc0eb55a766cec2886e8c78bcc",
+        "checked_runtime_source_files": 25,
+        "runtime_source_hash_match": true
+      },
+      "all_epoch_logs_finite": true,
+      "epoch_count": 40,
+      "selected_train_terms": {
+        "loss": 3.155837495510395
+      },
+      "final_train_terms": {
+        "loss": 2.550316836283757
+      },
+      "first_best_verified": true,
+      "curriculum_start": [
+        {
+          "epoch": 1,
+          "course_ratio": 1.0,
+          "train_dialogues": 1038,
+          "train_batches": 65
+        },
+        {
+          "epoch": 2,
+          "course_ratio": 1.0,
+          "train_dialogues": 1038,
+          "train_batches": 65
+        },
+        {
+          "epoch": 3,
+          "course_ratio": 1.0,
+          "train_dialogues": 1038,
+          "train_batches": 65
+        },
+        {
+          "epoch": 4,
+          "course_ratio": 1.0,
+          "train_dialogues": 1038,
+          "train_batches": 65
+        },
+        {
+          "epoch": 5,
+          "course_ratio": 1.0,
+          "train_dialogues": 1038,
+          "train_batches": 65
+        },
+        {
+          "epoch": 6,
+          "course_ratio": 1.0,
+          "train_dialogues": 1038,
+          "train_batches": 65
+        },
+        {
+          "epoch": 7,
+          "course_ratio": 1.0,
+          "train_dialogues": 1038,
+          "train_batches": 65
+        }
+      ],
+      "current_runtime_source_sha256": {
+        "downstream_v2/cmerc_adapter.py": "7707cc8cef7a8afb937b59c19d97d23e70bc6177f25bc1dad7e4510fed7b59cf",
+        "downstream_v2/cmerc_graph.py": "22b8ba129db21e5f6d4c0238b64db9a3982fb7554bce9f5c6f4d3296cc61d7df",
+        "downstream_v2/data.py": "456e338e8c514f1576faf6d9fea09d6558319a60341c62f6bc7f9112311f30c4",
+        "downstream_v2/evaluate.py": "e904b8cb65445881cab56d23962f7fc16632c6041f8625b98a44d757aa0cd049",
+        "downstream_v2/m3net_adapter.py": "bcb498c01d021b4fcc89e17e89880bf0836fbb7febb266a64096551e83e75cf4",
+        "downstream_v2/metrics.py": "80174ec5be3c865e5e2bd4839b2f69d8833cb9fae66d8ac6fbf17646dbeb0830",
+        "downstream_v2/objectives.py": "1980dc8738b83b1b16aaa97e9f4d2a16effcf6b59a951bf55f0059c5f6946f63",
+        "downstream_v2/queue.py": "243d88847a1222a94f39c1eabe0c074d1f4b6f782825685ef6c9793d5973cf3d",
+        "downstream_v2/report.py": "f9413f920afff45941b41510742ea1ba98970699a3b4bb6ac087f38a9e38e891",
+        "downstream_v2/run.py": "855fdd02b91ec0c5f7e46f87d012df7fe4c4c11be5abc6a274931f425bb7d8c4",
+        "downstream_v2/smoke.py": "02ae7c099a8ae2b6394822eb25b0ab467c12dadf4eade46b6ff0bebc316974ed",
+        "downstream_v2/test_metrics.py": "3f7e9273951c011ced5b39bd56e420f4ac0a007b306598d11991678921402f64",
+        "downstream_v2/protocol.json": "08a44a0dd730f50dd7a8b771ce505dfdf67975f389db7e624f637ca7d0dce48b",
+        "model.py": "ee84329b800e37a8ac652b58aa6f0fc3dee47cb2cf38feda14f5c0de26ec9a82",
+        "model_cm.py": "94acf11e2e9edd1bcd98049eb12d85b3604f8d71d46f64f0c3b8b9837fa12625",
+        "model_hyper.py": "fb9ef2ee268afa697474c9199d2136a7519b5226adb4abeec4a9cf1aea678aba",
+        "high_fre_conv.py": "f4414c019ca7f656a662698bb9615bf15ac6325a73caa06ff487e158f58f39df",
+        "HypergraphConv.py": "9297a572e1763a74c7984eb75dfb15fa8143bf131a44cf50433c307ef7f3b5d2",
+        "clloss.py": "012c5d08f51eaaa99bdbd10d61e3d108275bf3dd44e42767b2e186e5be72ec3f",
+        "hybrid_feature_reproduction/train.py": "3106d1b9240bab57ac2bc1b5cf49d030caa17b78bba104c87b5643fa72ae5c4d",
+        "hybrid_feature_reproduction/data.py": "c2db7bb8b52e3afd8b6219869d8b032d9a3e48a119af4737b86b746fbe56b959",
+        "hybrid_feature_reproduction/adapters.py": "f4f70a011fce015df9cf816b3baf9253de06851f6d788a8124ad2ceadf25669b",
+        "official_iemocap_reproduction/adapters.py": "fa9d96b16e11c7498fb2d0233a5b34c28a270754268781f5ab7011e688853070",
+        "audio_visual_reconstruction/downstream.py": "9d7b9f3a4616839a29e677c2eb466fbd4b6f1b69fb08a549ca1fe9de52340e89",
+        "audio_visual_reconstruction/downstream_data.py": "489af893539a08d3c6ef74ccac30d7bfc130ce3fa28207172d313f35cf6f442f"
+      },
+      "paired_train_difficulty": null,
+      "historical_smoke": {
+        "path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/smoke/m3net_MELD/smoke_receipt.json",
+        "sha256": "9cc53b66d54ee60e40af8bea686384c8ba0cc39c43a3c61c7c40422eccdb9d2e",
+        "seed": 20261203,
+        "finite_backward": true,
+        "restored_adam": true,
+        "restored_rng": true,
+        "per_loss_gradient_norms_logged": false
+      },
+      "loss_reconstruction_max_abs_error": null
+    },
+    {
+      "dataset": "MELD",
+      "model": "cmerc",
+      "seed": 20261204,
+      "configuration": {
+        "optimizer": "Adam",
+        "lr": 0.0001,
+        "weight_decay": 3e-05,
+        "batch_size": 16,
+        "max_utterances": 952,
+        "precision": "float32",
+        "base_model": "GRU",
+        "norm": "BN",
+        "modalities": "avl",
+        "num_threads": 1,
+        "epochs": 40,
+        "dropout": 0.4,
+        "num_L": 3,
+        "num_K": 3,
+        "audio": 300,
+        "visual": 342,
+        "course_ratio": 0.4,
+        "rank_weight": 0.002,
+        "mscl_weight": 0.15,
+        "cscl_weight": 0.15,
+        "epoch_reseed": true,
+        "batch_order": "published_members_then_released_subset_random_sampler",
+        "validation_batch_order": "stable_published_order",
+        "label_policy": "cache",
+        "validation_selection_label_policy": "cache",
+        "host": "user23",
+        "torch": "1.13.1+cu117",
+        "dataset": "MELD",
+        "model": "cmerc",
+        "seed": 20261204,
+        "logical_group": "meld_minmax_b",
+        "runtime_arm": "D",
+        "selected_epoch": 19,
+        "validation_selected_wf1": 65.54578311873631,
+        "validation_final_wf1": 62.62684462441144,
+        "optimizer_updates": 2548,
+        "final_train_supervised": 9989,
+        "final_train_utterances": 9989,
+        "validation_known": 1109,
+        "scheduler_present": false,
+        "cc_enabled": true,
+        "mscl_enabled": true,
+        "cscl_enabled": true,
+        "hscl_enabled": true,
+        "curriculum_enabled": true,
+        "independent_initialization": true,
+        "selection": "Validation Weighted-F1; earliest epoch on exact tie",
+        "config_path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/cmerc_MELD_20261204/effective.json",
+        "config_sha256": "75fa39b57446cc2e37d550c17447d4a226f9cc1e2473dab597fb796885ad42ae",
+        "selection_path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/cmerc_MELD_20261204/selection.json",
+        "selection_sha256": "bdbe2a8d05edf96ec32ba7215f30628f815529416eb8bca183e0e12dc94deb02",
+        "epochs_path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/cmerc_MELD_20261204/epochs.jsonl",
+        "epochs_sha256": "cb3a2bc887ea33fda0e73136a49d7cc611ca07ca25c89d442ef37bcc7f2cc932",
+        "checkpoint_path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/cmerc_MELD_20261204/checkpoint_best.pt",
+        "checkpoint_sha256": "87fe7046508a200efa9771cf002d84db3d4204e4382854debf775210db027ad4",
+        "checked_runtime_source_files": 25,
+        "runtime_source_hash_match": true
+      },
+      "all_epoch_logs_finite": true,
+      "epoch_count": 40,
+      "selected_train_terms": {
+        "loss": 3.8878750067490797,
+        "classification": 2.7353206414442797,
+        "rank": 41.95940287663387,
+        "modal_contrast": 4.5901736883016735,
+        "context_contrast": 2.534063148498535
+      },
+      "final_train_terms": {
+        "loss": 3.814115788386418,
+        "classification": 2.6211584678063025,
+        "rank": 29.67788699223445,
+        "modal_contrast": 4.949555153113145,
+        "context_contrast": 2.6077881226172814
+      },
+      "first_best_verified": true,
+      "curriculum_start": [
+        {
+          "epoch": 1,
+          "course_ratio": 0.4,
+          "train_dialogues": 415,
+          "train_batches": 26
+        },
+        {
+          "epoch": 2,
+          "course_ratio": 0.8,
+          "train_dialogues": 830,
+          "train_batches": 52
+        },
+        {
+          "epoch": 3,
+          "course_ratio": 1.0,
+          "train_dialogues": 1038,
+          "train_batches": 65
+        },
+        {
+          "epoch": 4,
+          "course_ratio": 1.0,
+          "train_dialogues": 1038,
+          "train_batches": 65
+        },
+        {
+          "epoch": 5,
+          "course_ratio": 1.0,
+          "train_dialogues": 1038,
+          "train_batches": 65
+        },
+        {
+          "epoch": 6,
+          "course_ratio": 1.0,
+          "train_dialogues": 1038,
+          "train_batches": 65
+        },
+        {
+          "epoch": 7,
+          "course_ratio": 1.0,
+          "train_dialogues": 1038,
+          "train_batches": 65
+        }
+      ],
+      "current_runtime_source_sha256": {
+        "downstream_v2/cmerc_adapter.py": "7707cc8cef7a8afb937b59c19d97d23e70bc6177f25bc1dad7e4510fed7b59cf",
+        "downstream_v2/cmerc_graph.py": "22b8ba129db21e5f6d4c0238b64db9a3982fb7554bce9f5c6f4d3296cc61d7df",
+        "downstream_v2/data.py": "456e338e8c514f1576faf6d9fea09d6558319a60341c62f6bc7f9112311f30c4",
+        "downstream_v2/evaluate.py": "e904b8cb65445881cab56d23962f7fc16632c6041f8625b98a44d757aa0cd049",
+        "downstream_v2/m3net_adapter.py": "bcb498c01d021b4fcc89e17e89880bf0836fbb7febb266a64096551e83e75cf4",
+        "downstream_v2/metrics.py": "80174ec5be3c865e5e2bd4839b2f69d8833cb9fae66d8ac6fbf17646dbeb0830",
+        "downstream_v2/objectives.py": "1980dc8738b83b1b16aaa97e9f4d2a16effcf6b59a951bf55f0059c5f6946f63",
+        "downstream_v2/queue.py": "243d88847a1222a94f39c1eabe0c074d1f4b6f782825685ef6c9793d5973cf3d",
+        "downstream_v2/report.py": "f9413f920afff45941b41510742ea1ba98970699a3b4bb6ac087f38a9e38e891",
+        "downstream_v2/run.py": "855fdd02b91ec0c5f7e46f87d012df7fe4c4c11be5abc6a274931f425bb7d8c4",
+        "downstream_v2/smoke.py": "02ae7c099a8ae2b6394822eb25b0ab467c12dadf4eade46b6ff0bebc316974ed",
+        "downstream_v2/test_metrics.py": "3f7e9273951c011ced5b39bd56e420f4ac0a007b306598d11991678921402f64",
+        "downstream_v2/protocol.json": "08a44a0dd730f50dd7a8b771ce505dfdf67975f389db7e624f637ca7d0dce48b",
+        "model.py": "ee84329b800e37a8ac652b58aa6f0fc3dee47cb2cf38feda14f5c0de26ec9a82",
+        "model_cm.py": "94acf11e2e9edd1bcd98049eb12d85b3604f8d71d46f64f0c3b8b9837fa12625",
+        "model_hyper.py": "fb9ef2ee268afa697474c9199d2136a7519b5226adb4abeec4a9cf1aea678aba",
+        "high_fre_conv.py": "f4414c019ca7f656a662698bb9615bf15ac6325a73caa06ff487e158f58f39df",
+        "HypergraphConv.py": "9297a572e1763a74c7984eb75dfb15fa8143bf131a44cf50433c307ef7f3b5d2",
+        "clloss.py": "012c5d08f51eaaa99bdbd10d61e3d108275bf3dd44e42767b2e186e5be72ec3f",
+        "hybrid_feature_reproduction/train.py": "3106d1b9240bab57ac2bc1b5cf49d030caa17b78bba104c87b5643fa72ae5c4d",
+        "hybrid_feature_reproduction/data.py": "c2db7bb8b52e3afd8b6219869d8b032d9a3e48a119af4737b86b746fbe56b959",
+        "hybrid_feature_reproduction/adapters.py": "f4f70a011fce015df9cf816b3baf9253de06851f6d788a8124ad2ceadf25669b",
+        "official_iemocap_reproduction/adapters.py": "fa9d96b16e11c7498fb2d0233a5b34c28a270754268781f5ab7011e688853070",
+        "audio_visual_reconstruction/downstream.py": "9d7b9f3a4616839a29e677c2eb466fbd4b6f1b69fb08a549ca1fe9de52340e89",
+        "audio_visual_reconstruction/downstream_data.py": "489af893539a08d3c6ef74ccac30d7bfc130ce3fa28207172d313f35cf6f442f"
+      },
+      "paired_train_difficulty": {
+        "path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/difficulty/MELD_20261204.json",
+        "sha256": "df8bbb2e7f35202bc6cdd02292d47936fe2e6d33faf4a600f4e1774c002cafb0",
+        "teacher_sha256": "c3f8405546639245d6ace922ed9fa293a9b291bc0eb55a766cec2886e8c78bcc",
+        "dialogues": 1038,
+        "role": "train"
+      },
+      "historical_smoke": {
+        "path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/smoke/cmerc_MELD/smoke_receipt.json",
+        "sha256": "2ed6cdadce39ddc4ebf9ac0a890b51451061846f4dc3b35dfaabb73ba857b6b3",
+        "seed": 20261203,
+        "finite_backward": true,
+        "restored_adam": true,
+        "restored_rng": true,
+        "per_loss_gradient_norms_logged": false
+      },
+      "loss_reconstruction_max_abs_error": 8.150981001264768e-08,
+      "auxiliary_to_classification_ratio_range": [
+        0.24114366218026528,
+        0.5393693817500838
+      ],
+      "weighted_terms_ranges": {
+        "rank": [
+          0.057033407181959886,
+          0.12318044498150166
+        ],
+        "modal_contrast": [
+          0.6445738297242385,
+          0.971255681331341
+        ],
+        "context_contrast": [
+          0.36683630512310905,
+          0.44385582942229046
+        ]
+      }
+    },
+    {
+      "dataset": "MELD",
+      "model": "m3net",
+      "seed": 20261205,
+      "configuration": {
+        "optimizer": "Adam",
+        "lr": 0.0001,
+        "weight_decay": 3e-05,
+        "batch_size": 16,
+        "max_utterances": 952,
+        "precision": "float32",
+        "base_model": "GRU",
+        "norm": "BN",
+        "modalities": "avl",
+        "num_threads": 1,
+        "epochs": 40,
+        "dropout": 0.4,
+        "num_L": 3,
+        "num_K": 3,
+        "audio": 300,
+        "visual": 342,
+        "course_ratio": 0.4,
+        "rank_weight": 0.002,
+        "mscl_weight": 0.15,
+        "cscl_weight": 0.15,
+        "epoch_reseed": true,
+        "batch_order": "published_members_then_released_subset_random_sampler",
+        "validation_batch_order": "stable_published_order",
+        "label_policy": "cache",
+        "validation_selection_label_policy": "cache",
+        "host": "user23",
+        "torch": "1.13.1+cu117",
+        "dataset": "MELD",
+        "model": "m3net",
+        "seed": 20261205,
+        "logical_group": "meld_minmax_b",
+        "runtime_arm": "D",
+        "selected_epoch": 8,
+        "validation_selected_wf1": 64.49029324091372,
+        "validation_final_wf1": 61.231929222322435,
+        "optimizer_updates": 2600,
+        "final_train_supervised": 9989,
+        "final_train_utterances": 9989,
+        "validation_known": 1109,
+        "scheduler_present": false,
+        "cc_enabled": false,
+        "mscl_enabled": false,
+        "cscl_enabled": false,
+        "hscl_enabled": false,
+        "curriculum_enabled": false,
+        "independent_initialization": true,
+        "selection": "Validation Weighted-F1; earliest epoch on exact tie",
+        "config_path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/m3net_MELD_20261205/effective.json",
+        "config_sha256": "453e4ffbcc615dff0f4d0f100ded4aed8e5d7611845580f9f677f8469ccdfea0",
+        "selection_path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/m3net_MELD_20261205/selection.json",
+        "selection_sha256": "c77f5c89a168632f69a0705dcff7632fa2f1b7a3b75d0ef64e4dd956f6175403",
+        "epochs_path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/m3net_MELD_20261205/epochs.jsonl",
+        "epochs_sha256": "77d0b3a72b63dbd849e4ceadfa56874fffba44e494c521a4d5356a1d93d71054",
+        "checkpoint_path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/m3net_MELD_20261205/checkpoint_best.pt",
+        "checkpoint_sha256": "915652046941ac6e73bc88fe71b188b24158a497aebe4f9573c54e71e87a3a08",
+        "checked_runtime_source_files": 25,
+        "runtime_source_hash_match": true
+      },
+      "all_epoch_logs_finite": true,
+      "epoch_count": 40,
+      "selected_train_terms": {
+        "loss": 3.0084260060237002
+      },
+      "final_train_terms": {
+        "loss": 2.5496330004472
+      },
+      "first_best_verified": true,
+      "curriculum_start": [
+        {
+          "epoch": 1,
+          "course_ratio": 1.0,
+          "train_dialogues": 1038,
+          "train_batches": 65
+        },
+        {
+          "epoch": 2,
+          "course_ratio": 1.0,
+          "train_dialogues": 1038,
+          "train_batches": 65
+        },
+        {
+          "epoch": 3,
+          "course_ratio": 1.0,
+          "train_dialogues": 1038,
+          "train_batches": 65
+        },
+        {
+          "epoch": 4,
+          "course_ratio": 1.0,
+          "train_dialogues": 1038,
+          "train_batches": 65
+        },
+        {
+          "epoch": 5,
+          "course_ratio": 1.0,
+          "train_dialogues": 1038,
+          "train_batches": 65
+        },
+        {
+          "epoch": 6,
+          "course_ratio": 1.0,
+          "train_dialogues": 1038,
+          "train_batches": 65
+        },
+        {
+          "epoch": 7,
+          "course_ratio": 1.0,
+          "train_dialogues": 1038,
+          "train_batches": 65
+        }
+      ],
+      "current_runtime_source_sha256": {
+        "downstream_v2/cmerc_adapter.py": "7707cc8cef7a8afb937b59c19d97d23e70bc6177f25bc1dad7e4510fed7b59cf",
+        "downstream_v2/cmerc_graph.py": "22b8ba129db21e5f6d4c0238b64db9a3982fb7554bce9f5c6f4d3296cc61d7df",
+        "downstream_v2/data.py": "456e338e8c514f1576faf6d9fea09d6558319a60341c62f6bc7f9112311f30c4",
+        "downstream_v2/evaluate.py": "e904b8cb65445881cab56d23962f7fc16632c6041f8625b98a44d757aa0cd049",
+        "downstream_v2/m3net_adapter.py": "bcb498c01d021b4fcc89e17e89880bf0836fbb7febb266a64096551e83e75cf4",
+        "downstream_v2/metrics.py": "80174ec5be3c865e5e2bd4839b2f69d8833cb9fae66d8ac6fbf17646dbeb0830",
+        "downstream_v2/objectives.py": "1980dc8738b83b1b16aaa97e9f4d2a16effcf6b59a951bf55f0059c5f6946f63",
+        "downstream_v2/queue.py": "243d88847a1222a94f39c1eabe0c074d1f4b6f782825685ef6c9793d5973cf3d",
+        "downstream_v2/report.py": "f9413f920afff45941b41510742ea1ba98970699a3b4bb6ac087f38a9e38e891",
+        "downstream_v2/run.py": "855fdd02b91ec0c5f7e46f87d012df7fe4c4c11be5abc6a274931f425bb7d8c4",
+        "downstream_v2/smoke.py": "02ae7c099a8ae2b6394822eb25b0ab467c12dadf4eade46b6ff0bebc316974ed",
+        "downstream_v2/test_metrics.py": "3f7e9273951c011ced5b39bd56e420f4ac0a007b306598d11991678921402f64",
+        "downstream_v2/protocol.json": "08a44a0dd730f50dd7a8b771ce505dfdf67975f389db7e624f637ca7d0dce48b",
+        "model.py": "ee84329b800e37a8ac652b58aa6f0fc3dee47cb2cf38feda14f5c0de26ec9a82",
+        "model_cm.py": "94acf11e2e9edd1bcd98049eb12d85b3604f8d71d46f64f0c3b8b9837fa12625",
+        "model_hyper.py": "fb9ef2ee268afa697474c9199d2136a7519b5226adb4abeec4a9cf1aea678aba",
+        "high_fre_conv.py": "f4414c019ca7f656a662698bb9615bf15ac6325a73caa06ff487e158f58f39df",
+        "HypergraphConv.py": "9297a572e1763a74c7984eb75dfb15fa8143bf131a44cf50433c307ef7f3b5d2",
+        "clloss.py": "012c5d08f51eaaa99bdbd10d61e3d108275bf3dd44e42767b2e186e5be72ec3f",
+        "hybrid_feature_reproduction/train.py": "3106d1b9240bab57ac2bc1b5cf49d030caa17b78bba104c87b5643fa72ae5c4d",
+        "hybrid_feature_reproduction/data.py": "c2db7bb8b52e3afd8b6219869d8b032d9a3e48a119af4737b86b746fbe56b959",
+        "hybrid_feature_reproduction/adapters.py": "f4f70a011fce015df9cf816b3baf9253de06851f6d788a8124ad2ceadf25669b",
+        "official_iemocap_reproduction/adapters.py": "fa9d96b16e11c7498fb2d0233a5b34c28a270754268781f5ab7011e688853070",
+        "audio_visual_reconstruction/downstream.py": "9d7b9f3a4616839a29e677c2eb466fbd4b6f1b69fb08a549ca1fe9de52340e89",
+        "audio_visual_reconstruction/downstream_data.py": "489af893539a08d3c6ef74ccac30d7bfc130ce3fa28207172d313f35cf6f442f"
+      },
+      "paired_train_difficulty": null,
+      "historical_smoke": {
+        "path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/smoke/m3net_MELD/smoke_receipt.json",
+        "sha256": "9cc53b66d54ee60e40af8bea686384c8ba0cc39c43a3c61c7c40422eccdb9d2e",
+        "seed": 20261203,
+        "finite_backward": true,
+        "restored_adam": true,
+        "restored_rng": true,
+        "per_loss_gradient_norms_logged": false
+      },
+      "loss_reconstruction_max_abs_error": null
+    },
+    {
+      "dataset": "MELD",
+      "model": "cmerc",
+      "seed": 20261205,
+      "configuration": {
+        "optimizer": "Adam",
+        "lr": 0.0001,
+        "weight_decay": 3e-05,
+        "batch_size": 16,
+        "max_utterances": 952,
+        "precision": "float32",
+        "base_model": "GRU",
+        "norm": "BN",
+        "modalities": "avl",
+        "num_threads": 1,
+        "epochs": 40,
+        "dropout": 0.4,
+        "num_L": 3,
+        "num_K": 3,
+        "audio": 300,
+        "visual": 342,
+        "course_ratio": 0.4,
+        "rank_weight": 0.002,
+        "mscl_weight": 0.15,
+        "cscl_weight": 0.15,
+        "epoch_reseed": true,
+        "batch_order": "published_members_then_released_subset_random_sampler",
+        "validation_batch_order": "stable_published_order",
+        "label_policy": "cache",
+        "validation_selection_label_policy": "cache",
+        "host": "user23",
+        "torch": "1.13.1+cu117",
+        "dataset": "MELD",
+        "model": "cmerc",
+        "seed": 20261205,
+        "logical_group": "meld_minmax_b",
+        "runtime_arm": "D",
+        "selected_epoch": 11,
+        "validation_selected_wf1": 64.69717427263254,
+        "validation_final_wf1": 61.717848498303965,
+        "optimizer_updates": 2548,
+        "final_train_supervised": 9989,
+        "final_train_utterances": 9989,
+        "validation_known": 1109,
+        "scheduler_present": false,
+        "cc_enabled": true,
+        "mscl_enabled": true,
+        "cscl_enabled": true,
+        "hscl_enabled": true,
+        "curriculum_enabled": true,
+        "independent_initialization": true,
+        "selection": "Validation Weighted-F1; earliest epoch on exact tie",
+        "config_path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/cmerc_MELD_20261205/effective.json",
+        "config_sha256": "96dec710af95311a71188bac764dfacd356769274e892a9df0238b65329f410b",
+        "selection_path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/cmerc_MELD_20261205/selection.json",
+        "selection_sha256": "e4d6defbd977d566cfa2b6c7aca0df7189167e8162e0f026f67b06af15cbb94a",
+        "epochs_path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/cmerc_MELD_20261205/epochs.jsonl",
+        "epochs_sha256": "6bbba3f29e5cd76c51888900c81919c25b72fd4e5efdbc57f16a61386d02f6fd",
+        "checkpoint_path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/cmerc_MELD_20261205/checkpoint_best.pt",
+        "checkpoint_sha256": "eb9eb79602e15cdeec944b1c0f637c5bfb1da5be119cbfa92600a6784d68b985",
+        "checked_runtime_source_files": 25,
+        "runtime_source_hash_match": true
+      },
+      "all_epoch_logs_finite": true,
+      "epoch_count": 40,
+      "selected_train_terms": {
+        "loss": 4.184130910726694,
+        "classification": 2.945463694058932,
+        "rank": 64.53459364084097,
+        "modal_contrast": 4.424318607036884,
+        "context_contrast": 2.973001138980572
+      },
+      "final_train_terms": {
+        "loss": 3.608227458366981,
+        "classification": 2.6278736701378453,
+        "rank": 44.159783583420975,
+        "modal_contrast": 3.5829734838925873,
+        "context_contrast": 2.3639210921067457
+      },
+      "first_best_verified": true,
+      "curriculum_start": [
+        {
+          "epoch": 1,
+          "course_ratio": 0.4,
+          "train_dialogues": 415,
+          "train_batches": 26
+        },
+        {
+          "epoch": 2,
+          "course_ratio": 0.8,
+          "train_dialogues": 830,
+          "train_batches": 52
+        },
+        {
+          "epoch": 3,
+          "course_ratio": 1.0,
+          "train_dialogues": 1038,
+          "train_batches": 65
+        },
+        {
+          "epoch": 4,
+          "course_ratio": 1.0,
+          "train_dialogues": 1038,
+          "train_batches": 65
+        },
+        {
+          "epoch": 5,
+          "course_ratio": 1.0,
+          "train_dialogues": 1038,
+          "train_batches": 65
+        },
+        {
+          "epoch": 6,
+          "course_ratio": 1.0,
+          "train_dialogues": 1038,
+          "train_batches": 65
+        },
+        {
+          "epoch": 7,
+          "course_ratio": 1.0,
+          "train_dialogues": 1038,
+          "train_batches": 65
+        }
+      ],
+      "current_runtime_source_sha256": {
+        "downstream_v2/cmerc_adapter.py": "7707cc8cef7a8afb937b59c19d97d23e70bc6177f25bc1dad7e4510fed7b59cf",
+        "downstream_v2/cmerc_graph.py": "22b8ba129db21e5f6d4c0238b64db9a3982fb7554bce9f5c6f4d3296cc61d7df",
+        "downstream_v2/data.py": "456e338e8c514f1576faf6d9fea09d6558319a60341c62f6bc7f9112311f30c4",
+        "downstream_v2/evaluate.py": "e904b8cb65445881cab56d23962f7fc16632c6041f8625b98a44d757aa0cd049",
+        "downstream_v2/m3net_adapter.py": "bcb498c01d021b4fcc89e17e89880bf0836fbb7febb266a64096551e83e75cf4",
+        "downstream_v2/metrics.py": "80174ec5be3c865e5e2bd4839b2f69d8833cb9fae66d8ac6fbf17646dbeb0830",
+        "downstream_v2/objectives.py": "1980dc8738b83b1b16aaa97e9f4d2a16effcf6b59a951bf55f0059c5f6946f63",
+        "downstream_v2/queue.py": "243d88847a1222a94f39c1eabe0c074d1f4b6f782825685ef6c9793d5973cf3d",
+        "downstream_v2/report.py": "f9413f920afff45941b41510742ea1ba98970699a3b4bb6ac087f38a9e38e891",
+        "downstream_v2/run.py": "855fdd02b91ec0c5f7e46f87d012df7fe4c4c11be5abc6a274931f425bb7d8c4",
+        "downstream_v2/smoke.py": "02ae7c099a8ae2b6394822eb25b0ab467c12dadf4eade46b6ff0bebc316974ed",
+        "downstream_v2/test_metrics.py": "3f7e9273951c011ced5b39bd56e420f4ac0a007b306598d11991678921402f64",
+        "downstream_v2/protocol.json": "08a44a0dd730f50dd7a8b771ce505dfdf67975f389db7e624f637ca7d0dce48b",
+        "model.py": "ee84329b800e37a8ac652b58aa6f0fc3dee47cb2cf38feda14f5c0de26ec9a82",
+        "model_cm.py": "94acf11e2e9edd1bcd98049eb12d85b3604f8d71d46f64f0c3b8b9837fa12625",
+        "model_hyper.py": "fb9ef2ee268afa697474c9199d2136a7519b5226adb4abeec4a9cf1aea678aba",
+        "high_fre_conv.py": "f4414c019ca7f656a662698bb9615bf15ac6325a73caa06ff487e158f58f39df",
+        "HypergraphConv.py": "9297a572e1763a74c7984eb75dfb15fa8143bf131a44cf50433c307ef7f3b5d2",
+        "clloss.py": "012c5d08f51eaaa99bdbd10d61e3d108275bf3dd44e42767b2e186e5be72ec3f",
+        "hybrid_feature_reproduction/train.py": "3106d1b9240bab57ac2bc1b5cf49d030caa17b78bba104c87b5643fa72ae5c4d",
+        "hybrid_feature_reproduction/data.py": "c2db7bb8b52e3afd8b6219869d8b032d9a3e48a119af4737b86b746fbe56b959",
+        "hybrid_feature_reproduction/adapters.py": "f4f70a011fce015df9cf816b3baf9253de06851f6d788a8124ad2ceadf25669b",
+        "official_iemocap_reproduction/adapters.py": "fa9d96b16e11c7498fb2d0233a5b34c28a270754268781f5ab7011e688853070",
+        "audio_visual_reconstruction/downstream.py": "9d7b9f3a4616839a29e677c2eb466fbd4b6f1b69fb08a549ca1fe9de52340e89",
+        "audio_visual_reconstruction/downstream_data.py": "489af893539a08d3c6ef74ccac30d7bfc130ce3fa28207172d313f35cf6f442f"
+      },
+      "paired_train_difficulty": {
+        "path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/difficulty/MELD_20261205.json",
+        "sha256": "ae55a698fc61e4080bd1e9b9907eedad8a53b0152b15866efb7ac6cb2f908a01",
+        "teacher_sha256": "915652046941ac6e73bc88fe71b188b24158a497aebe4f9573c54e71e87a3a08",
+        "dialogues": 1038,
+        "role": "train"
+      },
+      "historical_smoke": {
+        "path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/smoke/cmerc_MELD/smoke_receipt.json",
+        "sha256": "2ed6cdadce39ddc4ebf9ac0a890b51451061846f4dc3b35dfaabb73ba857b6b3",
+        "seed": 20261203,
+        "finite_backward": true,
+        "restored_adam": true,
+        "restored_rng": true,
+        "per_loss_gradient_norms_logged": false
+      },
+      "loss_reconstruction_max_abs_error": 1.0527097238366423e-07,
+      "auxiliary_to_classification_ratio_range": [
+        0.24245284952225366,
+        0.4523235352942206
+      ],
+      "weighted_terms_ranges": {
+        "rank": [
+          0.05001290299342229,
+          0.1440254602285532
+        ],
+        "modal_contrast": [
+          0.5296971884140601,
+          0.7829980758520273
+        ],
+        "context_contrast": [
+          0.3407984942656297,
+          0.4486184048652649
+        ]
+      }
+    },
+    {
+      "dataset": "MELD",
+      "model": "m3net",
+      "seed": 20261206,
+      "configuration": {
+        "optimizer": "Adam",
+        "lr": 0.0001,
+        "weight_decay": 3e-05,
+        "batch_size": 16,
+        "max_utterances": 952,
+        "precision": "float32",
+        "base_model": "GRU",
+        "norm": "BN",
+        "modalities": "avl",
+        "num_threads": 1,
+        "epochs": 40,
+        "dropout": 0.4,
+        "num_L": 3,
+        "num_K": 3,
+        "audio": 300,
+        "visual": 342,
+        "course_ratio": 0.4,
+        "rank_weight": 0.002,
+        "mscl_weight": 0.15,
+        "cscl_weight": 0.15,
+        "epoch_reseed": true,
+        "batch_order": "published_members_then_released_subset_random_sampler",
+        "validation_batch_order": "stable_published_order",
+        "label_policy": "cache",
+        "validation_selection_label_policy": "cache",
+        "host": "user23",
+        "torch": "1.13.1+cu117",
+        "dataset": "MELD",
+        "model": "m3net",
+        "seed": 20261206,
+        "logical_group": "meld_minmax_b",
+        "runtime_arm": "D",
+        "selected_epoch": 15,
+        "validation_selected_wf1": 63.65950089471015,
+        "validation_final_wf1": 62.76298559991738,
+        "optimizer_updates": 2600,
+        "final_train_supervised": 9989,
+        "final_train_utterances": 9989,
+        "validation_known": 1109,
+        "scheduler_present": false,
+        "cc_enabled": false,
+        "mscl_enabled": false,
+        "cscl_enabled": false,
+        "hscl_enabled": false,
+        "curriculum_enabled": false,
+        "independent_initialization": true,
+        "selection": "Validation Weighted-F1; earliest epoch on exact tie",
+        "config_path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/m3net_MELD_20261206/effective.json",
+        "config_sha256": "6dc767d9f3fe2b8235789dc8ce1a73323b64913fe3c3d42292d24ddddf0545f7",
+        "selection_path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/m3net_MELD_20261206/selection.json",
+        "selection_sha256": "ad62b13049ad414e0586ad5f1e7749e1479a78f75488fa68a084458a981b17e1",
+        "epochs_path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/m3net_MELD_20261206/epochs.jsonl",
+        "epochs_sha256": "17cc826706cafeb19cd44386c6a32a2566ea547e09168948e06536d1636c71c5",
+        "checkpoint_path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/m3net_MELD_20261206/checkpoint_best.pt",
+        "checkpoint_sha256": "6e521db34e144e8073b8a0a92a3ba5817d2157e3a7395a70de4d0c3059648d32",
+        "checked_runtime_source_files": 25,
+        "runtime_source_hash_match": true
+      },
+      "all_epoch_logs_finite": true,
+      "epoch_count": 40,
+      "selected_train_terms": {
+        "loss": 2.721720688159649
+      },
+      "final_train_terms": {
+        "loss": 2.560875217731182
+      },
+      "first_best_verified": true,
+      "curriculum_start": [
+        {
+          "epoch": 1,
+          "course_ratio": 1.0,
+          "train_dialogues": 1038,
+          "train_batches": 65
+        },
+        {
+          "epoch": 2,
+          "course_ratio": 1.0,
+          "train_dialogues": 1038,
+          "train_batches": 65
+        },
+        {
+          "epoch": 3,
+          "course_ratio": 1.0,
+          "train_dialogues": 1038,
+          "train_batches": 65
+        },
+        {
+          "epoch": 4,
+          "course_ratio": 1.0,
+          "train_dialogues": 1038,
+          "train_batches": 65
+        },
+        {
+          "epoch": 5,
+          "course_ratio": 1.0,
+          "train_dialogues": 1038,
+          "train_batches": 65
+        },
+        {
+          "epoch": 6,
+          "course_ratio": 1.0,
+          "train_dialogues": 1038,
+          "train_batches": 65
+        },
+        {
+          "epoch": 7,
+          "course_ratio": 1.0,
+          "train_dialogues": 1038,
+          "train_batches": 65
+        }
+      ],
+      "current_runtime_source_sha256": {
+        "downstream_v2/cmerc_adapter.py": "7707cc8cef7a8afb937b59c19d97d23e70bc6177f25bc1dad7e4510fed7b59cf",
+        "downstream_v2/cmerc_graph.py": "22b8ba129db21e5f6d4c0238b64db9a3982fb7554bce9f5c6f4d3296cc61d7df",
+        "downstream_v2/data.py": "456e338e8c514f1576faf6d9fea09d6558319a60341c62f6bc7f9112311f30c4",
+        "downstream_v2/evaluate.py": "e904b8cb65445881cab56d23962f7fc16632c6041f8625b98a44d757aa0cd049",
+        "downstream_v2/m3net_adapter.py": "bcb498c01d021b4fcc89e17e89880bf0836fbb7febb266a64096551e83e75cf4",
+        "downstream_v2/metrics.py": "80174ec5be3c865e5e2bd4839b2f69d8833cb9fae66d8ac6fbf17646dbeb0830",
+        "downstream_v2/objectives.py": "1980dc8738b83b1b16aaa97e9f4d2a16effcf6b59a951bf55f0059c5f6946f63",
+        "downstream_v2/queue.py": "243d88847a1222a94f39c1eabe0c074d1f4b6f782825685ef6c9793d5973cf3d",
+        "downstream_v2/report.py": "f9413f920afff45941b41510742ea1ba98970699a3b4bb6ac087f38a9e38e891",
+        "downstream_v2/run.py": "855fdd02b91ec0c5f7e46f87d012df7fe4c4c11be5abc6a274931f425bb7d8c4",
+        "downstream_v2/smoke.py": "02ae7c099a8ae2b6394822eb25b0ab467c12dadf4eade46b6ff0bebc316974ed",
+        "downstream_v2/test_metrics.py": "3f7e9273951c011ced5b39bd56e420f4ac0a007b306598d11991678921402f64",
+        "downstream_v2/protocol.json": "08a44a0dd730f50dd7a8b771ce505dfdf67975f389db7e624f637ca7d0dce48b",
+        "model.py": "ee84329b800e37a8ac652b58aa6f0fc3dee47cb2cf38feda14f5c0de26ec9a82",
+        "model_cm.py": "94acf11e2e9edd1bcd98049eb12d85b3604f8d71d46f64f0c3b8b9837fa12625",
+        "model_hyper.py": "fb9ef2ee268afa697474c9199d2136a7519b5226adb4abeec4a9cf1aea678aba",
+        "high_fre_conv.py": "f4414c019ca7f656a662698bb9615bf15ac6325a73caa06ff487e158f58f39df",
+        "HypergraphConv.py": "9297a572e1763a74c7984eb75dfb15fa8143bf131a44cf50433c307ef7f3b5d2",
+        "clloss.py": "012c5d08f51eaaa99bdbd10d61e3d108275bf3dd44e42767b2e186e5be72ec3f",
+        "hybrid_feature_reproduction/train.py": "3106d1b9240bab57ac2bc1b5cf49d030caa17b78bba104c87b5643fa72ae5c4d",
+        "hybrid_feature_reproduction/data.py": "c2db7bb8b52e3afd8b6219869d8b032d9a3e48a119af4737b86b746fbe56b959",
+        "hybrid_feature_reproduction/adapters.py": "f4f70a011fce015df9cf816b3baf9253de06851f6d788a8124ad2ceadf25669b",
+        "official_iemocap_reproduction/adapters.py": "fa9d96b16e11c7498fb2d0233a5b34c28a270754268781f5ab7011e688853070",
+        "audio_visual_reconstruction/downstream.py": "9d7b9f3a4616839a29e677c2eb466fbd4b6f1b69fb08a549ca1fe9de52340e89",
+        "audio_visual_reconstruction/downstream_data.py": "489af893539a08d3c6ef74ccac30d7bfc130ce3fa28207172d313f35cf6f442f"
+      },
+      "paired_train_difficulty": null,
+      "historical_smoke": {
+        "path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/smoke/m3net_MELD/smoke_receipt.json",
+        "sha256": "9cc53b66d54ee60e40af8bea686384c8ba0cc39c43a3c61c7c40422eccdb9d2e",
+        "seed": 20261203,
+        "finite_backward": true,
+        "restored_adam": true,
+        "restored_rng": true,
+        "per_loss_gradient_norms_logged": false
+      },
+      "loss_reconstruction_max_abs_error": null
+    },
+    {
+      "dataset": "MELD",
+      "model": "cmerc",
+      "seed": 20261206,
+      "configuration": {
+        "optimizer": "Adam",
+        "lr": 0.0001,
+        "weight_decay": 3e-05,
+        "batch_size": 16,
+        "max_utterances": 952,
+        "precision": "float32",
+        "base_model": "GRU",
+        "norm": "BN",
+        "modalities": "avl",
+        "num_threads": 1,
+        "epochs": 40,
+        "dropout": 0.4,
+        "num_L": 3,
+        "num_K": 3,
+        "audio": 300,
+        "visual": 342,
+        "course_ratio": 0.4,
+        "rank_weight": 0.002,
+        "mscl_weight": 0.15,
+        "cscl_weight": 0.15,
+        "epoch_reseed": true,
+        "batch_order": "published_members_then_released_subset_random_sampler",
+        "validation_batch_order": "stable_published_order",
+        "label_policy": "cache",
+        "validation_selection_label_policy": "cache",
+        "host": "user23",
+        "torch": "1.13.1+cu117",
+        "dataset": "MELD",
+        "model": "cmerc",
+        "seed": 20261206,
+        "logical_group": "meld_minmax_b",
+        "runtime_arm": "D",
+        "selected_epoch": 15,
+        "validation_selected_wf1": 64.23259417926973,
+        "validation_final_wf1": 60.82488911604852,
+        "optimizer_updates": 2548,
+        "final_train_supervised": 9989,
+        "final_train_utterances": 9989,
+        "validation_known": 1109,
+        "scheduler_present": false,
+        "cc_enabled": true,
+        "mscl_enabled": true,
+        "cscl_enabled": true,
+        "hscl_enabled": true,
+        "curriculum_enabled": true,
+        "independent_initialization": true,
+        "selection": "Validation Weighted-F1; earliest epoch on exact tie",
+        "config_path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/cmerc_MELD_20261206/effective.json",
+        "config_sha256": "b77bba2c03992acdec4d4fdd35f800075c302acb3717ac3bdd10c78f0c31fb18",
+        "selection_path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/cmerc_MELD_20261206/selection.json",
+        "selection_sha256": "22985e26e000d64cb7ccdbc8543bcfbd991a83ae9fbbc6167e70ba2346591fc5",
+        "epochs_path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/cmerc_MELD_20261206/epochs.jsonl",
+        "epochs_sha256": "9dc8733edd0eb6ce1838c733945e9404086772ec3fb22f58d6ae8adba3a9b4bf",
+        "checkpoint_path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/cmerc_MELD_20261206/checkpoint_best.pt",
+        "checkpoint_sha256": "c6c2bd8fd8f1df103e7fd1dfb3d3484b85426e57b2df34bd14d8821e27d3ef93",
+        "checked_runtime_source_files": 25,
+        "runtime_source_hash_match": true
+      },
+      "all_epoch_logs_finite": true,
+      "epoch_count": 40,
+      "selected_train_terms": {
+        "loss": 3.957412976485032,
+        "classification": 2.8205914717454177,
+        "rank": 49.025026790912335,
+        "modal_contrast": 4.374185353059035,
+        "context_contrast": 2.5509572487611036
+      },
+      "final_train_terms": {
+        "loss": 3.950131658407358,
+        "classification": 2.634356484046349,
+        "rank": 32.65127798227164,
+        "modal_contrast": 5.725056461187509,
+        "context_contrast": 2.611427193421584
+      },
+      "first_best_verified": true,
+      "curriculum_start": [
+        {
+          "epoch": 1,
+          "course_ratio": 0.4,
+          "train_dialogues": 415,
+          "train_batches": 26
+        },
+        {
+          "epoch": 2,
+          "course_ratio": 0.8,
+          "train_dialogues": 830,
+          "train_batches": 52
+        },
+        {
+          "epoch": 3,
+          "course_ratio": 1.0,
+          "train_dialogues": 1038,
+          "train_batches": 65
+        },
+        {
+          "epoch": 4,
+          "course_ratio": 1.0,
+          "train_dialogues": 1038,
+          "train_batches": 65
+        },
+        {
+          "epoch": 5,
+          "course_ratio": 1.0,
+          "train_dialogues": 1038,
+          "train_batches": 65
+        },
+        {
+          "epoch": 6,
+          "course_ratio": 1.0,
+          "train_dialogues": 1038,
+          "train_batches": 65
+        },
+        {
+          "epoch": 7,
+          "course_ratio": 1.0,
+          "train_dialogues": 1038,
+          "train_batches": 65
+        }
+      ],
+      "current_runtime_source_sha256": {
+        "downstream_v2/cmerc_adapter.py": "7707cc8cef7a8afb937b59c19d97d23e70bc6177f25bc1dad7e4510fed7b59cf",
+        "downstream_v2/cmerc_graph.py": "22b8ba129db21e5f6d4c0238b64db9a3982fb7554bce9f5c6f4d3296cc61d7df",
+        "downstream_v2/data.py": "456e338e8c514f1576faf6d9fea09d6558319a60341c62f6bc7f9112311f30c4",
+        "downstream_v2/evaluate.py": "e904b8cb65445881cab56d23962f7fc16632c6041f8625b98a44d757aa0cd049",
+        "downstream_v2/m3net_adapter.py": "bcb498c01d021b4fcc89e17e89880bf0836fbb7febb266a64096551e83e75cf4",
+        "downstream_v2/metrics.py": "80174ec5be3c865e5e2bd4839b2f69d8833cb9fae66d8ac6fbf17646dbeb0830",
+        "downstream_v2/objectives.py": "1980dc8738b83b1b16aaa97e9f4d2a16effcf6b59a951bf55f0059c5f6946f63",
+        "downstream_v2/queue.py": "243d88847a1222a94f39c1eabe0c074d1f4b6f782825685ef6c9793d5973cf3d",
+        "downstream_v2/report.py": "f9413f920afff45941b41510742ea1ba98970699a3b4bb6ac087f38a9e38e891",
+        "downstream_v2/run.py": "855fdd02b91ec0c5f7e46f87d012df7fe4c4c11be5abc6a274931f425bb7d8c4",
+        "downstream_v2/smoke.py": "02ae7c099a8ae2b6394822eb25b0ab467c12dadf4eade46b6ff0bebc316974ed",
+        "downstream_v2/test_metrics.py": "3f7e9273951c011ced5b39bd56e420f4ac0a007b306598d11991678921402f64",
+        "downstream_v2/protocol.json": "08a44a0dd730f50dd7a8b771ce505dfdf67975f389db7e624f637ca7d0dce48b",
+        "model.py": "ee84329b800e37a8ac652b58aa6f0fc3dee47cb2cf38feda14f5c0de26ec9a82",
+        "model_cm.py": "94acf11e2e9edd1bcd98049eb12d85b3604f8d71d46f64f0c3b8b9837fa12625",
+        "model_hyper.py": "fb9ef2ee268afa697474c9199d2136a7519b5226adb4abeec4a9cf1aea678aba",
+        "high_fre_conv.py": "f4414c019ca7f656a662698bb9615bf15ac6325a73caa06ff487e158f58f39df",
+        "HypergraphConv.py": "9297a572e1763a74c7984eb75dfb15fa8143bf131a44cf50433c307ef7f3b5d2",
+        "clloss.py": "012c5d08f51eaaa99bdbd10d61e3d108275bf3dd44e42767b2e186e5be72ec3f",
+        "hybrid_feature_reproduction/train.py": "3106d1b9240bab57ac2bc1b5cf49d030caa17b78bba104c87b5643fa72ae5c4d",
+        "hybrid_feature_reproduction/data.py": "c2db7bb8b52e3afd8b6219869d8b032d9a3e48a119af4737b86b746fbe56b959",
+        "hybrid_feature_reproduction/adapters.py": "f4f70a011fce015df9cf816b3baf9253de06851f6d788a8124ad2ceadf25669b",
+        "official_iemocap_reproduction/adapters.py": "fa9d96b16e11c7498fb2d0233a5b34c28a270754268781f5ab7011e688853070",
+        "audio_visual_reconstruction/downstream.py": "9d7b9f3a4616839a29e677c2eb466fbd4b6f1b69fb08a549ca1fe9de52340e89",
+        "audio_visual_reconstruction/downstream_data.py": "489af893539a08d3c6ef74ccac30d7bfc130ce3fa28207172d313f35cf6f442f"
+      },
+      "paired_train_difficulty": {
+        "path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/difficulty/MELD_20261206.json",
+        "sha256": "3189fa13fe4ce9204c363ea169bf653db85d320623ddb9affbd3ac0e035e1b63",
+        "teacher_sha256": "6e521db34e144e8073b8a0a92a3ba5817d2157e3a7395a70de4d0c3059648d32",
+        "dialogues": 1038,
+        "role": "train"
+      },
+      "historical_smoke": {
+        "path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/smoke/cmerc_MELD/smoke_receipt.json",
+        "sha256": "2ed6cdadce39ddc4ebf9ac0a890b51451061846f4dc3b35dfaabb73ba857b6b3",
+        "seed": 20261203,
+        "finite_backward": true,
+        "restored_adam": true,
+        "restored_rng": true,
+        "per_loss_gradient_norms_logged": false
+      },
+      "loss_reconstruction_max_abs_error": 7.7497042116903e-08,
+      "auxiliary_to_classification_ratio_range": [
+        0.23497349646970572,
+        0.5739517916713786
+      ],
+      "weighted_terms_ranges": {
+        "rank": [
+          0.053090277635134187,
+          0.12555337407038764
+        ],
+        "modal_contrast": [
+          0.5706922344061044,
+          1.048964439538809
+        ],
+        "context_contrast": [
+          0.3381413406592149,
+          0.4834714029385493
+        ]
+      }
+    },
+    {
+      "dataset": "MELD",
+      "model": "m3net",
+      "seed": 20261207,
+      "configuration": {
+        "optimizer": "Adam",
+        "lr": 0.0001,
+        "weight_decay": 3e-05,
+        "batch_size": 16,
+        "max_utterances": 952,
+        "precision": "float32",
+        "base_model": "GRU",
+        "norm": "BN",
+        "modalities": "avl",
+        "num_threads": 1,
+        "epochs": 40,
+        "dropout": 0.4,
+        "num_L": 3,
+        "num_K": 3,
+        "audio": 300,
+        "visual": 342,
+        "course_ratio": 0.4,
+        "rank_weight": 0.002,
+        "mscl_weight": 0.15,
+        "cscl_weight": 0.15,
+        "epoch_reseed": true,
+        "batch_order": "published_members_then_released_subset_random_sampler",
+        "validation_batch_order": "stable_published_order",
+        "label_policy": "cache",
+        "validation_selection_label_policy": "cache",
+        "host": "user23",
+        "torch": "1.13.1+cu117",
+        "dataset": "MELD",
+        "model": "m3net",
+        "seed": 20261207,
+        "logical_group": "meld_minmax_b",
+        "runtime_arm": "D",
+        "selected_epoch": 20,
+        "validation_selected_wf1": 64.53026848280501,
+        "validation_final_wf1": 61.87869616113544,
+        "optimizer_updates": 2600,
+        "final_train_supervised": 9989,
+        "final_train_utterances": 9989,
+        "validation_known": 1109,
+        "scheduler_present": false,
+        "cc_enabled": false,
+        "mscl_enabled": false,
+        "cscl_enabled": false,
+        "hscl_enabled": false,
+        "curriculum_enabled": false,
+        "independent_initialization": true,
+        "selection": "Validation Weighted-F1; earliest epoch on exact tie",
+        "config_path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/m3net_MELD_20261207/effective.json",
+        "config_sha256": "28f5236a307a5631f828325fa9f67b277e0774bd5158d1223ef93e2b298774fc",
+        "selection_path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/m3net_MELD_20261207/selection.json",
+        "selection_sha256": "51761e7ed1c3d5361e7891305432992519285e6766c16a734ca9516950299ce9",
+        "epochs_path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/m3net_MELD_20261207/epochs.jsonl",
+        "epochs_sha256": "8fd5806bf3bc577397533e163f60b504ad59f167a0334d30de349e37a067320c",
+        "checkpoint_path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/m3net_MELD_20261207/checkpoint_best.pt",
+        "checkpoint_sha256": "6436524fca23ad2c15b4c88cbfabc2ce061218387dd49f1ff60225a4acdee511",
+        "checked_runtime_source_files": 25,
+        "runtime_source_hash_match": true
+      },
+      "all_epoch_logs_finite": true,
+      "epoch_count": 40,
+      "selected_train_terms": {
+        "loss": 2.6597960545466495
+      },
+      "final_train_terms": {
+        "loss": 2.556086100064791
+      },
+      "first_best_verified": true,
+      "curriculum_start": [
+        {
+          "epoch": 1,
+          "course_ratio": 1.0,
+          "train_dialogues": 1038,
+          "train_batches": 65
+        },
+        {
+          "epoch": 2,
+          "course_ratio": 1.0,
+          "train_dialogues": 1038,
+          "train_batches": 65
+        },
+        {
+          "epoch": 3,
+          "course_ratio": 1.0,
+          "train_dialogues": 1038,
+          "train_batches": 65
+        },
+        {
+          "epoch": 4,
+          "course_ratio": 1.0,
+          "train_dialogues": 1038,
+          "train_batches": 65
+        },
+        {
+          "epoch": 5,
+          "course_ratio": 1.0,
+          "train_dialogues": 1038,
+          "train_batches": 65
+        },
+        {
+          "epoch": 6,
+          "course_ratio": 1.0,
+          "train_dialogues": 1038,
+          "train_batches": 65
+        },
+        {
+          "epoch": 7,
+          "course_ratio": 1.0,
+          "train_dialogues": 1038,
+          "train_batches": 65
+        }
+      ],
+      "current_runtime_source_sha256": {
+        "downstream_v2/cmerc_adapter.py": "7707cc8cef7a8afb937b59c19d97d23e70bc6177f25bc1dad7e4510fed7b59cf",
+        "downstream_v2/cmerc_graph.py": "22b8ba129db21e5f6d4c0238b64db9a3982fb7554bce9f5c6f4d3296cc61d7df",
+        "downstream_v2/data.py": "456e338e8c514f1576faf6d9fea09d6558319a60341c62f6bc7f9112311f30c4",
+        "downstream_v2/evaluate.py": "e904b8cb65445881cab56d23962f7fc16632c6041f8625b98a44d757aa0cd049",
+        "downstream_v2/m3net_adapter.py": "bcb498c01d021b4fcc89e17e89880bf0836fbb7febb266a64096551e83e75cf4",
+        "downstream_v2/metrics.py": "80174ec5be3c865e5e2bd4839b2f69d8833cb9fae66d8ac6fbf17646dbeb0830",
+        "downstream_v2/objectives.py": "1980dc8738b83b1b16aaa97e9f4d2a16effcf6b59a951bf55f0059c5f6946f63",
+        "downstream_v2/queue.py": "243d88847a1222a94f39c1eabe0c074d1f4b6f782825685ef6c9793d5973cf3d",
+        "downstream_v2/report.py": "f9413f920afff45941b41510742ea1ba98970699a3b4bb6ac087f38a9e38e891",
+        "downstream_v2/run.py": "855fdd02b91ec0c5f7e46f87d012df7fe4c4c11be5abc6a274931f425bb7d8c4",
+        "downstream_v2/smoke.py": "02ae7c099a8ae2b6394822eb25b0ab467c12dadf4eade46b6ff0bebc316974ed",
+        "downstream_v2/test_metrics.py": "3f7e9273951c011ced5b39bd56e420f4ac0a007b306598d11991678921402f64",
+        "downstream_v2/protocol.json": "08a44a0dd730f50dd7a8b771ce505dfdf67975f389db7e624f637ca7d0dce48b",
+        "model.py": "ee84329b800e37a8ac652b58aa6f0fc3dee47cb2cf38feda14f5c0de26ec9a82",
+        "model_cm.py": "94acf11e2e9edd1bcd98049eb12d85b3604f8d71d46f64f0c3b8b9837fa12625",
+        "model_hyper.py": "fb9ef2ee268afa697474c9199d2136a7519b5226adb4abeec4a9cf1aea678aba",
+        "high_fre_conv.py": "f4414c019ca7f656a662698bb9615bf15ac6325a73caa06ff487e158f58f39df",
+        "HypergraphConv.py": "9297a572e1763a74c7984eb75dfb15fa8143bf131a44cf50433c307ef7f3b5d2",
+        "clloss.py": "012c5d08f51eaaa99bdbd10d61e3d108275bf3dd44e42767b2e186e5be72ec3f",
+        "hybrid_feature_reproduction/train.py": "3106d1b9240bab57ac2bc1b5cf49d030caa17b78bba104c87b5643fa72ae5c4d",
+        "hybrid_feature_reproduction/data.py": "c2db7bb8b52e3afd8b6219869d8b032d9a3e48a119af4737b86b746fbe56b959",
+        "hybrid_feature_reproduction/adapters.py": "f4f70a011fce015df9cf816b3baf9253de06851f6d788a8124ad2ceadf25669b",
+        "official_iemocap_reproduction/adapters.py": "fa9d96b16e11c7498fb2d0233a5b34c28a270754268781f5ab7011e688853070",
+        "audio_visual_reconstruction/downstream.py": "9d7b9f3a4616839a29e677c2eb466fbd4b6f1b69fb08a549ca1fe9de52340e89",
+        "audio_visual_reconstruction/downstream_data.py": "489af893539a08d3c6ef74ccac30d7bfc130ce3fa28207172d313f35cf6f442f"
+      },
+      "paired_train_difficulty": null,
+      "historical_smoke": {
+        "path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/smoke/m3net_MELD/smoke_receipt.json",
+        "sha256": "9cc53b66d54ee60e40af8bea686384c8ba0cc39c43a3c61c7c40422eccdb9d2e",
+        "seed": 20261203,
+        "finite_backward": true,
+        "restored_adam": true,
+        "restored_rng": true,
+        "per_loss_gradient_norms_logged": false
+      },
+      "loss_reconstruction_max_abs_error": null
+    },
+    {
+      "dataset": "MELD",
+      "model": "cmerc",
+      "seed": 20261207,
+      "configuration": {
+        "optimizer": "Adam",
+        "lr": 0.0001,
+        "weight_decay": 3e-05,
+        "batch_size": 16,
+        "max_utterances": 952,
+        "precision": "float32",
+        "base_model": "GRU",
+        "norm": "BN",
+        "modalities": "avl",
+        "num_threads": 1,
+        "epochs": 40,
+        "dropout": 0.4,
+        "num_L": 3,
+        "num_K": 3,
+        "audio": 300,
+        "visual": 342,
+        "course_ratio": 0.4,
+        "rank_weight": 0.002,
+        "mscl_weight": 0.15,
+        "cscl_weight": 0.15,
+        "epoch_reseed": true,
+        "batch_order": "published_members_then_released_subset_random_sampler",
+        "validation_batch_order": "stable_published_order",
+        "label_policy": "cache",
+        "validation_selection_label_policy": "cache",
+        "host": "user23",
+        "torch": "1.13.1+cu117",
+        "dataset": "MELD",
+        "model": "cmerc",
+        "seed": 20261207,
+        "logical_group": "meld_minmax_b",
+        "runtime_arm": "D",
+        "selected_epoch": 16,
+        "validation_selected_wf1": 64.50689161762604,
+        "validation_final_wf1": 59.65317662056194,
+        "optimizer_updates": 2548,
+        "final_train_supervised": 9989,
+        "final_train_utterances": 9989,
+        "validation_known": 1109,
+        "scheduler_present": false,
+        "cc_enabled": true,
+        "mscl_enabled": true,
+        "cscl_enabled": true,
+        "hscl_enabled": true,
+        "curriculum_enabled": true,
+        "independent_initialization": true,
+        "selection": "Validation Weighted-F1; earliest epoch on exact tie",
+        "config_path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/cmerc_MELD_20261207/effective.json",
+        "config_sha256": "c52ad881a7449618774cde3ee7c9f339a7196505ee4a6443f500607111ccd2d5",
+        "selection_path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/cmerc_MELD_20261207/selection.json",
+        "selection_sha256": "8731ba2096b372ece356417c41a334fa4f68b91ad54fcdaed143779327c11ea3",
+        "epochs_path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/cmerc_MELD_20261207/epochs.jsonl",
+        "epochs_sha256": "edaedc362c26c15cdc5818122657142e724d7f73fd76bd71be9cae959264505c",
+        "checkpoint_path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/runs/cmerc_MELD_20261207/checkpoint_best.pt",
+        "checkpoint_sha256": "d43491c4feda127c5b0d23087546fb4491e8d40b002df65ab509347d17d4b7b2",
+        "checked_runtime_source_files": 25,
+        "runtime_source_hash_match": true
+      },
+      "all_epoch_logs_finite": true,
+      "epoch_count": 40,
+      "selected_train_terms": {
+        "loss": 3.9166756299825813,
+        "classification": 2.787157022036039,
+        "rank": 49.867510927640474,
+        "modal_contrast": 4.359519107525165,
+        "context_contrast": 2.5057044597772453
+      },
+      "final_train_terms": {
+        "loss": 3.8695000611818755,
+        "classification": 2.641059075869047,
+        "rank": 40.73061532240648,
+        "modal_contrast": 5.150822745836698,
+        "context_contrast": 2.4957086599790133
+      },
+      "first_best_verified": true,
+      "curriculum_start": [
+        {
+          "epoch": 1,
+          "course_ratio": 0.4,
+          "train_dialogues": 415,
+          "train_batches": 26
+        },
+        {
+          "epoch": 2,
+          "course_ratio": 0.8,
+          "train_dialogues": 830,
+          "train_batches": 52
+        },
+        {
+          "epoch": 3,
+          "course_ratio": 1.0,
+          "train_dialogues": 1038,
+          "train_batches": 65
+        },
+        {
+          "epoch": 4,
+          "course_ratio": 1.0,
+          "train_dialogues": 1038,
+          "train_batches": 65
+        },
+        {
+          "epoch": 5,
+          "course_ratio": 1.0,
+          "train_dialogues": 1038,
+          "train_batches": 65
+        },
+        {
+          "epoch": 6,
+          "course_ratio": 1.0,
+          "train_dialogues": 1038,
+          "train_batches": 65
+        },
+        {
+          "epoch": 7,
+          "course_ratio": 1.0,
+          "train_dialogues": 1038,
+          "train_batches": 65
+        }
+      ],
+      "current_runtime_source_sha256": {
+        "downstream_v2/cmerc_adapter.py": "7707cc8cef7a8afb937b59c19d97d23e70bc6177f25bc1dad7e4510fed7b59cf",
+        "downstream_v2/cmerc_graph.py": "22b8ba129db21e5f6d4c0238b64db9a3982fb7554bce9f5c6f4d3296cc61d7df",
+        "downstream_v2/data.py": "456e338e8c514f1576faf6d9fea09d6558319a60341c62f6bc7f9112311f30c4",
+        "downstream_v2/evaluate.py": "e904b8cb65445881cab56d23962f7fc16632c6041f8625b98a44d757aa0cd049",
+        "downstream_v2/m3net_adapter.py": "bcb498c01d021b4fcc89e17e89880bf0836fbb7febb266a64096551e83e75cf4",
+        "downstream_v2/metrics.py": "80174ec5be3c865e5e2bd4839b2f69d8833cb9fae66d8ac6fbf17646dbeb0830",
+        "downstream_v2/objectives.py": "1980dc8738b83b1b16aaa97e9f4d2a16effcf6b59a951bf55f0059c5f6946f63",
+        "downstream_v2/queue.py": "243d88847a1222a94f39c1eabe0c074d1f4b6f782825685ef6c9793d5973cf3d",
+        "downstream_v2/report.py": "f9413f920afff45941b41510742ea1ba98970699a3b4bb6ac087f38a9e38e891",
+        "downstream_v2/run.py": "855fdd02b91ec0c5f7e46f87d012df7fe4c4c11be5abc6a274931f425bb7d8c4",
+        "downstream_v2/smoke.py": "02ae7c099a8ae2b6394822eb25b0ab467c12dadf4eade46b6ff0bebc316974ed",
+        "downstream_v2/test_metrics.py": "3f7e9273951c011ced5b39bd56e420f4ac0a007b306598d11991678921402f64",
+        "downstream_v2/protocol.json": "08a44a0dd730f50dd7a8b771ce505dfdf67975f389db7e624f637ca7d0dce48b",
+        "model.py": "ee84329b800e37a8ac652b58aa6f0fc3dee47cb2cf38feda14f5c0de26ec9a82",
+        "model_cm.py": "94acf11e2e9edd1bcd98049eb12d85b3604f8d71d46f64f0c3b8b9837fa12625",
+        "model_hyper.py": "fb9ef2ee268afa697474c9199d2136a7519b5226adb4abeec4a9cf1aea678aba",
+        "high_fre_conv.py": "f4414c019ca7f656a662698bb9615bf15ac6325a73caa06ff487e158f58f39df",
+        "HypergraphConv.py": "9297a572e1763a74c7984eb75dfb15fa8143bf131a44cf50433c307ef7f3b5d2",
+        "clloss.py": "012c5d08f51eaaa99bdbd10d61e3d108275bf3dd44e42767b2e186e5be72ec3f",
+        "hybrid_feature_reproduction/train.py": "3106d1b9240bab57ac2bc1b5cf49d030caa17b78bba104c87b5643fa72ae5c4d",
+        "hybrid_feature_reproduction/data.py": "c2db7bb8b52e3afd8b6219869d8b032d9a3e48a119af4737b86b746fbe56b959",
+        "hybrid_feature_reproduction/adapters.py": "f4f70a011fce015df9cf816b3baf9253de06851f6d788a8124ad2ceadf25669b",
+        "official_iemocap_reproduction/adapters.py": "fa9d96b16e11c7498fb2d0233a5b34c28a270754268781f5ab7011e688853070",
+        "audio_visual_reconstruction/downstream.py": "9d7b9f3a4616839a29e677c2eb466fbd4b6f1b69fb08a549ca1fe9de52340e89",
+        "audio_visual_reconstruction/downstream_data.py": "489af893539a08d3c6ef74ccac30d7bfc130ce3fa28207172d313f35cf6f442f"
+      },
+      "paired_train_difficulty": {
+        "path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/difficulty/MELD_20261207.json",
+        "sha256": "dfdf3b208c797e3accf6c3d7087399c3de5adf01c367fa6c48e0bb378b50b4dd",
+        "teacher_sha256": "6436524fca23ad2c15b4c88cbfabc2ce061218387dd49f1ff60225a4acdee511",
+        "dialogues": 1038,
+        "role": "train"
+      },
+      "historical_smoke": {
+        "path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/meld_scaler_ablation_20261204/arm_B/D/smoke/cmerc_MELD/smoke_receipt.json",
+        "sha256": "2ed6cdadce39ddc4ebf9ac0a890b51451061846f4dc3b35dfaabb73ba857b6b3",
+        "seed": 20261203,
+        "finite_backward": true,
+        "restored_adam": true,
+        "restored_rng": true,
+        "per_loss_gradient_norms_logged": false
+      },
+      "loss_reconstruction_max_abs_error": 1.0114449633391587e-07,
+      "auxiliary_to_classification_ratio_range": [
+        0.22683760230502772,
+        0.46513196033246895
+      ],
+      "weighted_terms_ranges": {
+        "rank": [
+          0.0612260951262254,
+          0.13497943279559796
+        ],
+        "modal_contrast": [
+          0.4996010231054746,
+          0.7726234118755047
+        ],
+        "context_contrast": [
+          0.3487638060863201,
+          0.425707102555495
+        ]
+      }
+    }
+  ],
+  "limitations": [
+    "Historical smoke validates global finite nonzero backward, not per-term gradients at each epoch.",
+    "No new Train/Validation model forward or optimizer step was run by this auditor.",
+    "No historical Test probabilities or labels were opened; Test scores remain historical references.",
+    "No checkpoint tensors were deserialized, so fixed LR is established from executed source + effective settings, not saved Adam param_groups replay."
+  ],
+  "historical_runtime_environment": {
+    "torch_versions": [
+      "1.13.1+cu117"
+    ],
+    "hosts": [
+      "user23"
+    ],
+    "pyg_extension_versions_in_effective_config": "not_recorded; do not infer from official requirements",
+    "current_source_audit_synthetic_probe_torch": "2.2.2+cu121; logic only, not historical numerical replay",
+    "new_dependencies_installed": false
+  }
+}

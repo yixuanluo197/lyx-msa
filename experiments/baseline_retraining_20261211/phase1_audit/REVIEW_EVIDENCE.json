@@ -1,0 +1,77 @@
+{
+  "status": "PASS_WITH_DOCUMENTED_RETRAINING_BLOCKERS",
+  "reviewed_at_utc": "2026-12-11T05:31:39.666881+00:00",
+  "review_scope": "Independent source/metadata/aggregate review; no new model or dataset execution",
+  "checks": {
+    "runtime_source_hashes_checked_independently": 500,
+    "official_Git_source_file_hashes_checked_independently": 19,
+    "actual_effective_configs_checked_independently": 20,
+    "actual_selection_records_checked_independently": 20,
+    "actual_epoch_records_checked_independently": 1200,
+    "actual_config_selection_epoch_file_hashes_checked_independently": 60,
+    "exact_first_max_Validation_WF1_selection": true,
+    "fixed_LR_1e4_all_twenty": true,
+    "optimizer_update_counts_recomputed": true,
+    "original_dirty_tracked_file_hashes_preserved": 13,
+    "original_HEAD_branch_and_porcelain_unchanged": true,
+    "source_probe_script_and_receipt_hash_binding": true,
+    "metric_probe_script_hash_binding": true,
+    "official_metadata_placeholder_independence_all_four_roles": true,
+    "IEMOCAP_unknown_train_labels_in_actual_supervision": 51,
+    "IEMOCAP_known_train_labels": 5112,
+    "IEMOCAP_historical_supervised_train_rows": 5163,
+    "report_causal_claims_are_bounded": true,
+    "historical_vs_current_probe_environment_distinguished": true,
+    "MinMax_B_runtime_D_namespace_distinguished": true,
+    "actual_five_seeds_and_342D_visual_override_verified": true,
+    "M3_teacher_frozen_before_CMERC_LR_comparison_in_plan": true
+  },
+  "bound_evidence_sha256": {
+    "SOURCE_EVIDENCE.json": "0e17c8c73d7a80f845a6954cc8fa611ca13f365d4c73dea071653adab58b624d",
+    "SOURCE_PROBES.json": "6afcf34fdc61d48dc9eb3622450eb04ae69ad2c91fe616e91fcd841f808dad1c",
+    "FEATURE_EVIDENCE.json": "9a4632263aef7bc5789d4115b960ef3f845c93f39561dc60b8d0cd3b0a56500b",
+    "TRAINING_EVIDENCE.json": "147cc41c50cf41bba6bc85317a2bc5d8ede70ab3484246d23c985aca3845c1ce",
+    "METRIC_EVIDENCE.json": "7768917575e2edcf8277918e91ca74ba3efdac4da1618f78445fcea715fc2cc4",
+    "ACTUAL_RUN_CONFIGS.csv": "d1b93e76c3e475fc541d342c2d78556c57ff2872241c4424ad12c5bdda930c12",
+    "source_probes.py": "dd1411673c0d1c318a37094bbadfeedf3bd1224f0f3c828e13fc3b38d4836739",
+    "audit_features.py": "e53aa5b6c0f79353df2ea241cdaf1f55a18af8c1b9704e5bc08e60a685ef09e9",
+    "audit_training.py": "f1ad9848d4b13fe1206ac3d5f50ba57b3373ad188fb225f9cb92a421cfe97260",
+    "metric_probes.py": "3f4f22f915f3c1b72e5125bc2ba1313ca98c92eb9cafd652e37723c1dfb01f68"
+  },
+  "historical_provenance_coverage_limit": {
+    "registered_source_files_per_run": 25,
+    "complete_transitive_dependency_closure_proven": false,
+    "executed_files_missing_from_run_code_hash_map": [
+      "official_iemocap_reproduction/train.py",
+      "meld_scaler_ablation/downstream.py"
+    ],
+    "whole_actual_run_git_commit_and_dirty_diff_snapshot_recorded": false,
+    "interpretation": "500 comparisons verify registered files only; the omissions are a provenance limitation, not evidence that current numbers are wrong.",
+    "future_action": "Freeze complete Git commit, dirty diff, entry/imported dependency hashes and installed environment before Phase2."
+  },
+  "reviewer_actions": {
+    "test_labels_read": false,
+    "test_probability_arrays_read": false,
+    "test_forwards": 0,
+    "official_feature_values_loaded": false,
+    "dataset_NPZ_arrays_opened": 0,
+    "checkpoint_tensors_loaded": 0,
+    "optimizer_steps": 0,
+    "formal_training_runs": 0,
+    "learning_rate_search_runs": 0,
+    "original_model_features_or_history_modified": false,
+    "large_binary_copies": 0
+  },
+  "limitations": [
+    "Feature-array facts were cross-checked through audited runtime-probe source and aggregate receipts, not by this reviewer reopening data arrays.",
+    "Source/gradient probes demonstrate current synthetic behavior; historical per-term gradients and complete dependency/environment closure are not reconstructed.",
+    "Historical Test aggregates remain references only; no Test bins or individual scores were recalculated."
+  ],
+  "reviewed_reports": [
+    "SOURCE_CODE_AUDIT.md",
+    "FEATURE_INPUT_AUDIT.md",
+    "TRAINING_PROTOCOL_AUDIT.md",
+    "METRIC_AUDIT.md",
+    "AUDIT_SUMMARY.md"
+  ]
+}
