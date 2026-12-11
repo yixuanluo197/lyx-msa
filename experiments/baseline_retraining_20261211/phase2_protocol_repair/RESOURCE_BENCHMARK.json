@@ -1,0 +1,95 @@
+{
+  "source_lock_sha256": "4f3d782e4ac65c19cbfeb5e83632f3ac4240e4b42c0d3f06b6790011672c968a",
+  "source_commit": "ee2640af020ef862f43ca5bc3755e840a5e1e333",
+  "gpu_uuid": "GPU-7ff18ebb-100e-98fe-038b-a98bd4f94248",
+  "one_worker": {
+    "workers": 1,
+    "wall_seconds": 10.605386976152658,
+    "receipts": [
+      {
+        "source_lock_sha256": "4f3d782e4ac65c19cbfeb5e83632f3ac4240e4b42c0d3f06b6790011672c968a",
+        "source_commit": "ee2640af020ef862f43ca5bc3755e840a5e1e333",
+        "input_sha256": "7b2c9d9416c10146733632c03c2bfa444ddd8dac9a1c3299e61a1e089037c9e8",
+        "config_sha256": "b13f5bb619178e2f034b4b61f436aaa372fc9d7f363442b213b163582d462fdc",
+        "test_labels_read": false,
+        "phase": "benchmark",
+        "status": "VALIDATION_PILOT_SINGLE_SEED_NOT_FINAL_CLAIM",
+        "measured_steps": 4,
+        "warmup_steps": 2,
+        "step_seconds": [
+          0.23476201388984919,
+          0.24352265428751707,
+          0.2389326272532344,
+          0.24151106411591172
+        ],
+        "mean_step_seconds": 0.2396820898866281,
+        "steps_per_second": 4.172193260134746,
+        "peak_gpu_bytes": 442470912,
+        "peak_gpu_reserved_bytes": 503316480,
+        "receipt_sha256": "55780f63773828eb9f41d2d4bb9344cd843256d8bd35d3be213974934b378820"
+      }
+    ],
+    "steady_steps_per_second": 4.172193260134746,
+    "max_worker_peak_gpu_bytes": 442470912
+  },
+  "two_workers": {
+    "workers": 2,
+    "wall_seconds": 11.237785485107452,
+    "receipts": [
+      {
+        "source_lock_sha256": "4f3d782e4ac65c19cbfeb5e83632f3ac4240e4b42c0d3f06b6790011672c968a",
+        "source_commit": "ee2640af020ef862f43ca5bc3755e840a5e1e333",
+        "input_sha256": "7b2c9d9416c10146733632c03c2bfa444ddd8dac9a1c3299e61a1e089037c9e8",
+        "config_sha256": "b13f5bb619178e2f034b4b61f436aaa372fc9d7f363442b213b163582d462fdc",
+        "test_labels_read": false,
+        "phase": "benchmark",
+        "status": "VALIDATION_PILOT_SINGLE_SEED_NOT_FINAL_CLAIM",
+        "measured_steps": 4,
+        "warmup_steps": 2,
+        "step_seconds": [
+          0.2959102871827781,
+          0.3023614031262696,
+          0.2575888088904321,
+          0.22255711210891604
+        ],
+        "mean_step_seconds": 0.26960440282709897,
+        "steps_per_second": 3.709138239264267,
+        "peak_gpu_bytes": 442470912,
+        "peak_gpu_reserved_bytes": 503316480,
+        "receipt_sha256": "71c29df6a7849c62803a28aa38e4c02b094a39910c161a5e8191c060d9d244ae"
+      },
+      {
+        "source_lock_sha256": "4f3d782e4ac65c19cbfeb5e83632f3ac4240e4b42c0d3f06b6790011672c968a",
+        "source_commit": "ee2640af020ef862f43ca5bc3755e840a5e1e333",
+        "input_sha256": "7b2c9d9416c10146733632c03c2bfa444ddd8dac9a1c3299e61a1e089037c9e8",
+        "config_sha256": "b13f5bb619178e2f034b4b61f436aaa372fc9d7f363442b213b163582d462fdc",
+        "test_labels_read": false,
+        "phase": "benchmark",
+        "status": "VALIDATION_PILOT_SINGLE_SEED_NOT_FINAL_CLAIM",
+        "measured_steps": 4,
+        "warmup_steps": 2,
+        "step_seconds": [
+          0.25572025403380394,
+          0.2620737492106855,
+          0.2588643589988351,
+          0.27259429078549147
+        ],
+        "mean_step_seconds": 0.262313163257204,
+        "steps_per_second": 3.8122372037406196,
+        "peak_gpu_bytes": 442470912,
+        "peak_gpu_reserved_bytes": 503316480,
+        "receipt_sha256": "912eeb67afacc70e3ea91b4288d6c6503f020f4be380643b95a789e6265f1518"
+      }
+    ],
+    "steady_steps_per_second": 7.418276478528534,
+    "max_worker_peak_gpu_bytes": 442470912
+  },
+  "steady_throughput_ratio": 1.7780280097305348,
+  "selected_workers_per_gpu": 2,
+  "selection": "two only if measured steady throughput improves at least 5%",
+  "test_accessed": false,
+  "probe_model": "MELD legacy CMERC",
+  "batch_size": 16,
+  "precision": "FP32",
+  "scope": "resource probe, not a performance result; six full-gradient steps per worker"
+}
