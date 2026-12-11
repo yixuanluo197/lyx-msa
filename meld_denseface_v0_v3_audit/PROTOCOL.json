@@ -1,0 +1,63 @@
+{
+  "schema": "meld_denseface_v0_v3_audit_v1",
+  "base_commit": "3a94eb112ae40c26fb183f85b199325e9dc98f52",
+  "allowed_splits": ["train", "validation"],
+  "canonical_counts": {"train": 9989, "validation": 1109},
+  "key_fields": ["dialogue_id", "utterance_id", "source_utterance_index"],
+  "v3_independent_policy": {
+    "base_protocol_sha256": "518256dfb9a8682915a4f3b2535bb0d6bee0236888c81361399c6f3c8f97dbb1",
+    "retain_v0_vectors_or_acceptance": false,
+    "reuse_authenticated_raw_track_features": true,
+    "improved_frontend_on_every_standard_consensus_rejection": true,
+    "supplement_only_missing_improved_runs": true,
+    "anonymous_donors": "Rebuild one fixed independent donor per qualifying utterance, then one leave-one-utterance-out rescue pass; no recursive bootstrap",
+    "all_base_acceptance_thresholds_unchanged": true
+  },
+  "same_crop_check": {
+    "sampling_seed": "MELD-V0-V3-same-crop-v1",
+    "utterances_per_split": 32,
+    "maximum_crops_per_utterance": 4,
+    "devices": ["cpu", "uuid_bound_local_gpu"],
+    "historical_batch_frames": 16,
+    "v3_batch_frames": 32,
+    "absolute_tolerance": 0.00001,
+    "relative_tolerance": 0.00001,
+    "pooling_roundoff_control": "Identical observed crops split into two artificial track groups; compare two-stage float32 means to single float64 mean"
+  },
+  "comparisons": {
+    "A": "V0 and independent V3 both valid, exactly paired Canonical rows; old-only and new-only availability reported separately",
+    "B": "Official and independent V3 both valid, exactly paired Canonical rows; additional V0 availability strata remain separate",
+    "C": "Independent V3-only full Canonical roster, with explicit missing reasons and no inherited V0 validity",
+    "official_is_dimensionwise_ground_truth": false,
+    "undefined_cosine_or_pearson": "Report denominator and undefined counts; never silently replace with zero",
+    "histogram_bins": 32,
+    "histogram_fit": "Train only, shared across the two compared representations; lower and upper overflow bins retained",
+    "covariance_ddof": 1,
+    "statistical_significance_claims": false
+  },
+  "geometry": {
+    "v0_metadata": "Frozen 8Hz frontend replay, no DenseFace encoding; use geometry only after full crop bytes and rejection reason match authenticated V0 archives",
+    "coordinates": "Normalize xywh by the actual 512x288 V0 and 768x432 V3 decoded canvases",
+    "frame_matching": "Greedy one-to-one by smallest absolute timestamp difference, stable index tie-breaks",
+    "maximum_time_difference_seconds": 0.125,
+    "overlap_proxy_threshold": 0.5,
+    "geometric_agreement_is_human_identity_accuracy": false
+  },
+  "linear_diagnostic": {
+    "estimator": "RidgeClassifier",
+    "alpha": 1.0,
+    "solver": "lsqr",
+    "standard_scaler": "Separate representation-specific scalers fit on identical paired Train rows only",
+    "normalization": "Scaled float32 features divided by sqrt(342), following the existing repository diagnostic",
+    "cohorts": ["A_v0_v3", "B_official_v3", "C_all_three"],
+    "hyperparameter_search": false,
+    "unchanged_linear_transfer_A": "Use the training representation scaler and classifier on the other representation without refitting",
+    "linear_transfer_is_cmerc_evaluation": false,
+    "missing_train_class": "Not estimable; do not change the protocol silently",
+    "metrics": ["accuracy", "weighted_f1", "macro_f1", "per_class_f1", "confusion_matrix"]
+  },
+  "cmerc_denseface_e1_e2_training": false,
+  "human_review_status": "PENDING_HUMAN_REVIEW",
+  "human_annotations_required_this_audit": false,
+  "public_data_policy": "Aggregate statistics, code, reports and hashes only; no per-utterance labels, vectors, media, identity embeddings or model weights"
+}

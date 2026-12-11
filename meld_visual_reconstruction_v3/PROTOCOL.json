@@ -1,0 +1,117 @@
+{
+  "schema": "meld_visual_reconstruction_v3_v2",
+  "base_commit": "0a910b3ccb4c1358e8f440e14aaedd1e7ed8decf",
+  "splits": [
+    "train",
+    "validation"
+  ],
+  "targets": {
+    "train": 7992,
+    "validation": 888
+  },
+  "group_seed": "LYX-MELD-visual-v3-dialogue-split-v1",
+  "development_rule": "sha256(seed/split/dialogue_id) modulo 5 equals zero; all other dialogues are independent confirmation",
+  "fps": 25,
+  "sample_rate": 16000,
+  "decode_size": [
+    768,
+    432
+  ],
+  "standard_frontend": {
+    "detector_size": [
+      512,
+      288
+    ],
+    "score": 0.6,
+    "stride": 5,
+    "minimum_face_pixels": 15,
+    "maximum_gap": 10,
+    "minimum_detections": 2,
+    "minimum_track_frames": 5,
+    "iou_threshold": 0.25,
+    "hungarian": false,
+    "asd_geometry": "ava_bbox"
+  },
+  "improved_frontend": {
+    "detector_size": [
+      768,
+      432
+    ],
+    "score": 0.6,
+    "stride": 3,
+    "minimum_face_pixels": 12,
+    "maximum_gap": 15,
+    "minimum_detections": 2,
+    "minimum_track_frames": 4,
+    "iou_threshold": 0.15,
+    "hungarian": true,
+    "asd_geometry": "ava_bbox"
+  },
+  "acceptance": {
+    "minimum_mean_speaking_logit": 0.0,
+    "minimum_active_fraction": 0.5,
+    "minimum_track_margin": 0.5,
+    "strong_competitor_identity": 0.52,
+    "strong_competitor_margin": 0.12,
+    "minimum_cross_shot_identity_cosine": 0.5
+  },
+  "combined": {
+    "minimum_active_fraction": 0.6,
+    "minimum_track_margin": 0.5,
+    "models_must_agree_on_track": true,
+    "retain_original_features": true
+  },
+  "anonymous_dialogue_link": {
+    "donor_minimum_mean_logit": 1.0,
+    "donor_minimum_active_fraction": 0.75,
+    "minimum_distinct_other_utterances": 2,
+    "minimum_cosine": 0.62,
+    "minimum_other_speaker_margin": 0.1,
+    "minimum_either_model_active_fraction": 0.3,
+    "same_utterance_donors_forbidden": true
+  },
+  "denseface": {
+    "dimension": 342,
+    "frozen": true,
+    "maximum_observed_frames_per_track": 32,
+    "interpolated_crops_may_not_be_encoded": true,
+    "mean_pool": "float64 across selected observed aligned crops then float32"
+  },
+  "blind_review": {
+    "seed": "LYX-MELD-visual-v3-independent-confirmation-review-v1",
+    "split": "confirmation_dialogues_only",
+    "strata": [
+      "newly_accepted",
+      "originally_accepted",
+      "still_rejected"
+    ],
+    "target_per_split_per_stratum": 30,
+    "maximum_one_case_per_dialogue_per_stratum": true,
+    "reviewers_required": 2,
+    "labels": [
+      "correct_target_and_speaking",
+      "wrong_identity",
+      "target_not_visible",
+      "non_speaking_reaction",
+      "track_switch",
+      "ambiguous",
+      "unscorable"
+    ],
+    "instructions": "Listen in real time, mark target face at three deterministic time anchors, review full selected tracks and shots; ignore method names and scores. Both reviewers work independently. Uncertain/disagreeing cases do not pass. Record all outcomes and Wilson 95% intervals only when nonzero independent human denominators exist.",
+    "promotion": "No new candidate is human-approved without two independent matching identity/speaking judgments. Model agreement and legacy acceptance are not human ground truth.",
+    "default": "PENDING_HUMAN_REVIEW"
+  },
+  "constraints": {
+    "cmerc_training": false,
+    "e1_e2_fitting": false,
+    "text_or_audio_feature_changes": false,
+    "test_media_or_evaluation": false,
+    "largest_face_fallback": false
+  },
+  "development_revision_before_confirmation": {
+    "original_protocol_sha256": "cec8e6bee6fc24e01403fd813a1acf81f805e5bc3531ad549c0fe345bc5fc74d",
+    "change": "Use official AVA bbox-to-gray112 spatial convention for both AVA checkpoints instead of demo TalkSet-context crop; no acceptance threshold or review/group rule change. Original 32 development-case results kept separately."
+  },
+  "frozen_before_final_candidate_scores": true,
+  "frozen_before_confirmation": true
+}
