@@ -1,0 +1,50 @@
+{
+  "schema": "phase2_2_train_validation_evidence_v1",
+  "parent_commit": "1382081727310ca3bdc1f9d9e6423a09c8c14846",
+  "execution_complete": true,
+  "visual_90_percent_target_met": false,
+  "ready_for_formal_meld_retraining": false,
+  "branch": "baseline-retraining/phase2-2-seed-meld-visual-20261211",
+  "iem_execution_implementation_commit": "1f4269ffb30e43b06de0a7f118f9ea0d51ee115c",
+  "iem_execution_source_lock_sha256": "88e0605a6e3d30f93fb20c97352befb21df1e2f26a5d9b536a100c43b7fd50db",
+  "iem_source_manifest": {
+    "path": "IEMOCAP_SOURCE_MANIFEST.json",
+    "sha256": "426d038dc5174121bf7ba63d58682451b78700a9b8fef97155bd44cfed3d792d"
+  },
+  "visual_execution_manifest": {
+    "path": "VISUAL_EXECUTION_MANIFEST.json",
+    "sha256": "831ea1d116b379a585591b0f97e86f75611817e1e6e749bde09d5a058b6d9ade"
+  },
+  "upstream_reuse_manifest": {
+    "path": "UPSTREAM_REUSE_MANIFEST.json",
+    "sha256": "12a6ba9bc4a56fee8b689bf5996325a6805e1187d2ae6850db672965d21780dd"
+  },
+  "frozen_configuration_sha256": "190dd2cb92bd3b3e14c9fa5179054c738367f29dbc7929e1344cd1fb2fae243c",
+  "allowed_splits": [
+    "train",
+    "validation"
+  ],
+  "official_features_as_model_inputs": false,
+  "iemocap_features": "D fully reconstructed; unchanged signed inputs across all six Seeds",
+  "meld_text_audio": "COSMIC rebuilt text and MinMax B audio remain unchanged; no downstream model run",
+  "historical_visual": "V0 retained; independent V4 stored separately, no V0 feature-vector backfill",
+  "new_seeds": [
+    20261205,
+    20261206,
+    20261207
+  ],
+  "reused_seeds": [
+    1475,
+    20261203,
+    20261204
+  ],
+  "test_labels_read": false,
+  "test_forward_run": false,
+  "learning_rate_search": false,
+  "human_review_status": "PENDING_HUMAN_REVIEW",
+  "new_human_approved_identity_templates": 0,
+  "publication_builder": {
+    "path": "experiments/baseline_retraining_20261211/phase2_2_seed_and_meld_visual/build_summary.py",
+    "sha256": "a7591f7375ce5cb05377396486abf4e90f679cb4f2640a741590d4398275a819"
+  }
+}

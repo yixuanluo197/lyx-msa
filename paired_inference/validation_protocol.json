@@ -1,0 +1,26 @@
+{
+  "schema": "lyx_pair_validation_v1",
+  "role": "validation",
+  "historical_sources": {
+    "iemocap_d": "82cc74aa8f7533fbb91e77319f9c1e9064a7e9af",
+    "meld_minmax_b_validation": "d38b868d3ac9d16fc3c52089da3bfe3f187d49e3",
+    "meld_minmax_b_test": "d0c3c401cb407eafdd64db2bfa8e70c9c76c0353"
+  },
+  "seeds": [20261203, 20261204, 20261205, 20261206, 20261207],
+  "cases": {
+    "IEMOCAP": {"group": "iemocap_d", "dialogue_id": "Ses02F_impro02", "target_source_index": 11, "rows": 24},
+    "MELD": {"group": "meld_minmax_b", "dialogue_id": 1134, "target_source_index": 4, "rows": 11}
+  },
+  "case_selection_criterion": "Signed Validation availability only, prefer complete IEMOCAP coverage and high MELD coverage with multiple utterances; pick an interior observed audio/visual row. Fixed before raw forward.",
+  "conditions": {"T": ["text"], "A": ["audio"], "V": ["visual"], "TAV": ["text", "audio", "visual"]},
+  "smoke_edits": {
+    "text": {"type": "remove_last_whitespace_token"},
+    "audio": {"type": "gain_scale", "linear_gain": 0.7},
+    "visual": {"type": "gaussian_blur", "sigma": 1.0}
+  },
+  "absolute_tolerance": {"text": 0.0001, "audio": 0.00002, "visual": 0.00001, "log_probabilities": 0.0005, "probabilities": 0.0001},
+  "tolerance_basis": "Frozen FP32 forward with identical dialogue and batch composition; allow small fixed CPU/GPU and float32 kernel variation. Clean predicted classes and all identities and masks must agree exactly.",
+  "model_mask_rule": "Use the historically signed released AND rebuilt mask on the unchanged utterance order. A corrupted availability change fails engineering acceptance.",
+  "visual_evaluation_rule": "V, TV, AV and TAV use the same Clean/Corrupted eligible rows, restricted to the frozen common visual validity.",
+  "model_batch_rule": "Replay the original stable Validation batch containing the selected dialogue, retaining all unchanged peer dialogues."
+}

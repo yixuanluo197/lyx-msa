@@ -6,7 +6,7 @@
 
 复用1475/20261203/20261204，新增20261205/06/07各自M³Net与CMERC。全部采用Phase2.1修复的Weighted NLL、D全重建输入及原训练配置；LR=1e-4、Adam、WD3e-5、Batch16、FP32、80轮，BN/未pack BiGRU/Dropout/课程比例/CC-MSCL-CSCL系数/Validation W-F1选模及最早同分均不变。每个CMERC绑定自身Seed新M³Net的Train-only Difficulty，独立初始化。
 
-新增6项先通过真实Smoke，再完成480轮训练；既有6模型480轮仅复用。六Seed报告每个模型W-F1、Macro-F1、Accuracy、ECE15、多类Brier、NLL的均值、样本SD(ddof=1)、中位数，逐SeedCMERC−M³Net差及留一Seed敏感性。Brier严格沿用仓库多类求和定义；从既有签名Validation预测及Canonical已知标签按样本键配对补算，不重前向。
+新增6项先通过真实Smoke，再完成480轮训练；既有6模型480轮仅复用。六Seed报告每个模型W-F1、Macro-F1、Accuracy、ECE15、多类Brier、NLL的均值、样本SD(ddof=1)、中位数，逐SeedCMERC−M³Net差及留一Seed敏感性。Brier严格沿用仓库多类求和定义；从既有Validation预测缓存及签名Canonical已知标签按样本键配对补算，不重前向。来源核验发现旧selection未单独签名预测缓存，因此本轮登记缓存首次使用SHA，要求Canonical样本键、known mask、分类指标和混淆矩阵完全重放，ECE/NLL绝对差≤1e−6；不能声称旧缓存已有独立历史签名。
 
 20261203不得因ECE差而排除。客观故障只包括可证实的来源/参数/数据mask错误、非有限优化、未完成预算、损坏或错误选模checkpoint等；性能尾部、过置信或不同选中轮次本身不是故障。留一Seed结果只描述敏感性，不据其事后重定义主均值。若无故障保留全部六Seed。Seed共享Dialogue，不宣称独立样本显著性。
 
