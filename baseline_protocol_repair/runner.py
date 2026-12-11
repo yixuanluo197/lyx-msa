@@ -127,6 +127,26 @@ def assert_batch(batch):
     return int(expected.sum())
 
 
+def validation_replay(first, second):
+    """Require identical decisions/schema, allowing measured GPU rounding only."""
+    approximate = {"ece", "nll", "classification_batch_mean"}
+    if first.keys() != second.keys() or not approximate.issubset(first):
+        raise ValueError("Validation replay schema changed")
+    deltas = {}
+    for name in first:
+        if name in approximate:
+            a, b = first[name], second[name]
+            if not (math.isfinite(a) and math.isfinite(b) and
+                    math.isclose(a, b, abs_tol=1e-6, rel_tol=0)):
+                raise ValueError(f"Validation replay numerical tolerance exceeded: {name}")
+            deltas[name] = abs(a-b)
+        elif first[name] != second[name]:
+            raise ValueError(f"Validation replay exact field changed: {name}")
+    return {"absolute_tolerance": 1e-6, "relative_tolerance": 0,
+            "metric_absolute_deltas": deltas, "max_absolute_metric_delta": max(deltas.values()),
+            "exact_fields": sorted(set(first)-approximate)}
+
+
 @torch.no_grad()
 def validate(adapter, model, items, config, location, export=None):
     model.eval()
@@ -231,7 +251,12 @@ def smoke(adapter, model, train, valid, config, location, output, binding):
     restored_optimizer.load_state_dict(saved["optimizer"])
     restore_rng(saved["rng"])
     replay = validate(adapter, restored, valid, config, location)
-    if result != replay or rng_probe() != expected_rng or saved["epoch"] != 1:
+    replay_check = validation_replay(result, replay)
+    original_state, restored_state = model.state_dict(), restored.state_dict()
+    if (original_state.keys() != restored_state.keys() or
+            any(not torch.equal(value, restored_state[name]) for name, value in original_state.items())):
+        raise ValueError("Smoke checkpoint model parameter/buffer restore failed")
+    if rng_probe() != expected_rng or saved["epoch"] != 1:
         raise ValueError("Smoke checkpoint/RNG/Validation replay failed")
     before = optimizer.state_dict(); after = restored_optimizer.state_dict()
     if before["param_groups"] != after["param_groups"] or before["state"].keys() != after["state"].keys():
@@ -244,7 +269,8 @@ def smoke(adapter, model, train, valid, config, location, output, binding):
             elif value != other:raise ValueError("Smoke Adam scalar state changed")
     receipt = {**binding, "status": STATUS, "phase": "smoke", "config": config,
         "finite_backward": True, "restored_adam": True, "restored_rng": True,
-        "restored_epoch": 1, "validation_replayed_exactly": True, "validation": result,
+        "restored_epoch": 1, "restored_model_exactly": True,
+        "validation_replay_verified": True, "validation_replay": replay_check, "validation": result,
         "checkpoint_sha256": sha256(path), "optimizer_steps": 2,
         "peak_gpu_bytes": torch.cuda.max_memory_allocated(),
         "peak_gpu_reserved_bytes": torch.cuda.max_memory_reserved(), "seconds": time.monotonic()-begin}
@@ -257,7 +283,8 @@ def require_smoke(case, model, binding):
     receipt = json.loads(path.read_bytes())
     if (any(receipt.get(k) != v for k, v in binding.items())
             or not all(receipt.get(k) is True for k in
-                       ("finite_backward", "restored_adam", "restored_rng", "validation_replayed_exactly"))
+                       ("finite_backward", "restored_adam", "restored_rng", "restored_model_exactly",
+                        "validation_replay_verified"))
             or sha256(path.parent/"checkpoint_last.pt") != receipt["checkpoint_sha256"]):
         raise ValueError("Pilot requires the exact source/input/config-bound real smoke")
     return sha256(path)
@@ -400,15 +427,16 @@ def train_pilot(adapter, model, train, valid, config, location, case, binding, *
     saved = torch.load(output/"checkpoint_best.pt", map_location="cpu")
     model.load_state_dict(saved["model"], strict=True);seed_everything(SEED)
     selected = validate(adapter,model,valid,config,location,output/"validation_predictions.npz")
-    if selected != history[selected_epoch-1]["validation"]:
-        raise ValueError("Selected checkpoint does not replay its Validation metrics")
+    replay_check = validation_replay(history[selected_epoch-1]["validation"], selected)
     record = {"dataset":config["dataset"],"objective":config["objective"],"model":config["model"],"seed":SEED,
         "status":STATUS,**binding,"selected_epoch":selected_epoch,"selected_validation_weighted_f1":best,
         "selected_validation":selected,"epochs_completed":len(history),"optimizer_updates":optimizer_updates,
         "checkpoint_sha256":sha256(output/"checkpoint_best.pt"),"last_checkpoint_sha256":sha256(output/"checkpoint_last.pt"),
         "effective_config_sha256":sha256(output/"effective.json"),"epochs_sha256":sha256(output/"epochs.jsonl"),
         "diagnostics_sha256":sha256(output/"gradient_diagnostics.jsonl"),"difficulty":lineage,
-        "test_labels_read":False,"criterion":"validation_weighted_f1","elapsed_seconds":elapsed_before+time.monotonic()-begin}
+        "test_labels_read":False,"criterion":"validation_weighted_f1",
+        "validation_replay_verified":True,"validation_replay":replay_check,
+        "elapsed_seconds":elapsed_before+time.monotonic()-begin}
     dump(output/"selection.json",record)
     return record
 
@@ -467,7 +495,7 @@ def main():
     elif args.phase=="train":result=train_pilot(adapter,model,train,valid,config,location,case,binding,resume=args.resume)
     elif args.phase=="difficulty":result=difficulty(adapter,model,train,config,location,case,binding)
     else:result=benchmark(adapter,model,train,config,location,private/"benchmark"/args.tag,binding)
-    imports=capture_runtime_modules(ROOT,forbidden_project_roots=(args.source_root,),lock=lock)
+    imports=capture_runtime_modules(ROOT,forbidden_project_roots=(args.source_root,),lock=lock,include_external=True)
     dump(invocation_path.with_name(invocation_path.stem+"_imports.json"),imports)
     invocation.update(finished_at_utc=datetime.now(timezone.utc).isoformat(),result_sha256=digest(result),success=True)
     dump(invocation_path,invocation)

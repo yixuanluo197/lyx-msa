@@ -93,7 +93,7 @@ def smoke_record(case, model, binding):
     folder = case/"smoke"/model; folder.mkdir(parents=True)
     (folder/"checkpoint_last.pt").write_bytes(b"synthetic checkpoint")
     record = {**binding, "finite_backward": True, "restored_adam": True,
-              "restored_rng": True, "validation_replayed_exactly": True,
+              "restored_rng": True, "restored_model_exactly": True, "validation_replay_verified": True,
               "checkpoint_sha256": runner.sha256(folder/"checkpoint_last.pt")}
     runner.dump(folder/"smoke_receipt.json", record)
 
@@ -135,3 +135,50 @@ def test_case_rejects_unplanned_objective_and_official_paths(tmp_path):
         runner.case_path(tmp_path, "IEMOCAP", "ce")
     with pytest.raises(ValueError, match="eight predeclared"):
         runner.case_path(tmp_path, "Test", "legacy")
+
+
+def replay_fixture():
+    return {"weighted_f1": .6, "accuracy": .7, "macro_f1": .5,
+            "ece": .05, "nll": 1.2, "classification_batch_mean": 3.1,
+            "known": 2, "confusion": [[1, 0], [0, 1]], "batches": 1,
+            "canonical_rows": 3, "unknown_context_rows": 1}
+
+
+def test_validation_replay_allows_only_bounded_continuous_metric_rounding():
+    first = replay_fixture()
+    second = {**first, "ece": first["ece"]+4.6327e-10,
+              "nll": first["nll"]+2.2144e-9,
+              "classification_batch_mean": first["classification_batch_mean"]+5.96046e-8}
+    proof = runner.validation_replay(first, second)
+    assert proof["absolute_tolerance"] == 1e-6 and proof["relative_tolerance"] == 0
+    assert proof["max_absolute_metric_delta"] == pytest.approx(5.96046e-8)
+    assert set(proof["metric_absolute_deltas"]) == {"ece", "nll", "classification_batch_mean"}
+    assert "weighted_f1" in proof["exact_fields"] and "confusion" in proof["exact_fields"]
+
+
+@pytest.mark.parametrize("name", ["ece", "nll", "classification_batch_mean"])
+@pytest.mark.parametrize("value", [float("nan"), float("inf"), 1e8])
+def test_validation_replay_rejects_nonfinite_or_large_continuous_change(name, value):
+    first = replay_fixture()
+    with pytest.raises(ValueError, match="numerical tolerance"):
+        runner.validation_replay(first, {**first, name: value})
+    with pytest.raises(ValueError, match="numerical tolerance"):
+        runner.validation_replay(first, {**first, name: first[name]+1.01e-6})
+
+
+@pytest.mark.parametrize("name,value", [("weighted_f1", .60000000001), ("accuracy", .70000000001),
+                                        ("macro_f1", .50000000001), ("known", 3),
+                                        ("confusion", [[0, 1], [0, 1]]), ("batches", 2),
+                                        ("canonical_rows", 4), ("unknown_context_rows", 2)])
+def test_validation_replay_keeps_decisions_counts_and_classification_metrics_exact(name, value):
+    first = replay_fixture()
+    with pytest.raises(ValueError, match="exact field"):
+        runner.validation_replay(first, {**first, name: value})
+
+
+def test_validation_replay_rejects_changed_schema():
+    first = replay_fixture()
+    with pytest.raises(ValueError, match="schema"):
+        runner.validation_replay(first, {**first, "extra": 1})
+    with pytest.raises(ValueError, match="schema"):
+        runner.validation_replay({}, {})

@@ -18,3 +18,7 @@
 - 不做 LR 搜索、五 Seed 正式训练或 Test；不修改原工作区和历史结果。完成八个 Pilot 和交付后停止。
 
 机器可读规则位于 `baseline_protocol_repair/protocol.json`。所有实际执行参数与源码锁再随每个 run 保存；输出为单 Seed Validation Pilot，不是最终性能声明。
+
+## Smoke 恢复数值验收补充（Pilot 开始前）
+
+首轮四个 Smoke 在逐字典浮点比较处被拒绝；四路 RNG、模型全部参数/buffers、分类决策及混淆矩阵严格一致，连续指标最大差为5.96e−8，详见 `SMOKE_REPLAY_DIAGNOSTIC.json`。仅 ECE、NLL 和 classification_batch_mean 使用绝对容差1e−6（相对容差0）；其他字段与状态继续严格相等。修复后创建新源码锁和独立私有目录，全部八组 Smoke 重新运行，首轮失败记录保留。本补充不更改目标、预算、特征、模型或选模规则。
