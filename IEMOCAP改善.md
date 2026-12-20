@@ -48,3 +48,7 @@ XP04 continuous RNG、ATen GRU、capacity-safe 随机 Batch、作者外部 Diffi
 在 Session 1–4 内做四折（留出一个 Session 作为 Validation，其他三个 Train），保持 Session 5 封存。目的为检测下游跨 Session 校准表现、Session 依赖性与 Seed 波动；与视觉替换机制实验分别研究。每折三固定 Seed 20261203/05/07，M³Net 和 CMERC 原 SUM 各80轮，固定1e-4，其余协议与 Phase2.2 对齐。所有 fold 内配对比较 W-F1/ECE15/NLL/Brier，按 Validation W-F1 选模。实验中重新生成对应 fold/Seed 的 Train-only Difficulty。
 
 **方法边界**：冻结 COSMIC 曾由原 Canonical Train 标签微调、原 Validation 选模，IS10 z-score 也在原 Train 拟合。重新划分时多数 held-out Session 话语曾参与上游拟合，故本次仅为冻结特征条件下的下游跨 Session 诊断，不能宣称全流程未见说话人。严格全流程独立验证须另外进行逐 fold 特征拟合。本轮不读取或评价 Session5。详见 [Phase 2.8 协议](experiments/baseline_retraining_20261220/phase2_8_iemocap_loso/PROTOCOL.md)。
+
+## Phase 2.8 实验完成
+
+四折×三 Seed×双模型共24个完整80轮运行全部完成。按 Session 与 Seed 等权平均，M³Net/CMERC W-F1 为62.64%/63.07%，ECE15 为13.83%/15.04%，NLL 为1.097/1.070，Brier 为0.535/0.534。CMERC 在12对中8对 W-F1 改善、6对 ECE15 改善，四折均值仅 Session 2 的 ECE15 改善。末十轮 CMERC 在三折的平均 ECE15 更低，需结合训练轨迹和选模规则进一步研究。当前冻结特征包含上游监督暴露，故仅从下游角度评价 Session 划分敏感性。[完整实验报告](experiments/baseline_retraining_20261220/phase2_8_iemocap_loso/FINAL_REPORT.md) · [逐 Seed 及 Fold](experiments/baseline_retraining_20261220/phase2_8_iemocap_loso/PER_SEED_METRICS.csv)。

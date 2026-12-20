@@ -1,0 +1,781 @@
+{
+  "schema": "IEMOCAP_frozen_feature_downstream_loso_v1",
+  "execution_lock": {
+    "status": "IEMOCAP_LOSO_FROZEN_FEATURE_DIAGNOSTIC",
+    "created_utc": "2026-12-20T06:04:56.473086+00:00",
+    "seeds": [
+      20261203,
+      20261205,
+      20261207
+    ],
+    "folds": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "models": [
+      "m3net",
+      "cmerc"
+    ],
+    "epochs": 80,
+    "gpu_by_fold": {
+      "1": "GPU-7ff18ebb-100e-98fe-038b-a98bd4f94248",
+      "2": "GPU-eed2f34f-b4c0-7b7a-498e-71a026e30c5a",
+      "3": "GPU-d17e4326-9d3b-2025-fbf8-c9b0d16623a0",
+      "4": "GPU-e53c5e2b-cabd-d4e7-ab11-b12f94557456"
+    },
+    "source": "/data2/yb/paper/.lyx-baseline-phase2_2-runs-20261211/iemocap/execution_source",
+    "source_lock_sha256": "88e0605a6e3d30f93fb20c97352befb21df1e2f26a5d9b536a100c43b7fd50db",
+    "source_commit": "1f4269ffb30e43b06de0a7f118f9ea0d51ee115c",
+    "files_sha256": {
+      "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/FOLD_MANIFEST.json": "ae429851de8fbce7302ac3276d9a63a57e98ec16d541c00ab0b92252788a6fc7",
+      "/data2/yb/paper/.lyx-iemocap-loso/experiments/baseline_retraining_20261220/phase2_8_iemocap_loso/runner.py": "8914260e167dd4581a2eb0b862954a2de24e24da902ddeff5ef7aa4744335e6a",
+      "/data2/yb/paper/.lyx-iemocap-loso/experiments/baseline_retraining_20261220/phase2_8_iemocap_loso/PROTOCOL.md": "0b262bbd3b9ab034a5f5089c5ad5b0fc5925cf4fe85550df8e92826b4b1a40a2",
+      "/data2/yb/paper/.lyx-iemocap-loso/experiments/baseline_retraining_20261220/phase2_8_iemocap_loso/test_runner.py": "d41cf07fdc3349c5f454b4ee98d60c0c9496052bff02d39a88b1e36ae714078a",
+      "/data2/yb/paper/.lyx-baseline-phase2_6-runs-20261220/EXECUTION_LOCK.json": "bca8e947ecfdc33daee430597b06b6d346b43ae5df98e85fccbb3d1de547f270",
+      "/data2/yb/paper/.lyx-baseline-phase2_2-runs-20261211/iemocap/seed20261205/cases/IEMOCAP/weighted_nll/INPUT_MANIFEST.json": "c38892e81702f73f908263db17bbb25b71ffba884034661df76f1b720920c347",
+      "/data2/yb/paper/.lyx-baseline-phase2_2-runs-20261211/iemocap/seed20261205/cases/IEMOCAP/weighted_nll/runs/m3net/effective.json": "046fdb531e9b4812cb2f2f866532a9858291fe3238596d93804c0c24d154d502",
+      "/data2/yb/paper/.lyx-baseline-phase2_2-runs-20261211/iemocap/seed20261205/cases/IEMOCAP/weighted_nll/runs/cmerc/effective.json": "59e66a4fc05ef602333a2d1ee774cd775e672ca60022bcbfaf8afa0455e4179d"
+    },
+    "reference_input_sha256": "d1c0b4402da0dea89a488dea6565a67e7883fdfeceb725ba64738254054061aa",
+    "reference_case": "/data2/yb/paper/.lyx-baseline-phase2_2-runs-20261211/iemocap/seed20261205/cases/IEMOCAP/weighted_nll",
+    "fold_inputs": {
+      "1": "e42d6d3813918b608e46d46263c9437c5bba0f427bd3be3df6f461806acc9469",
+      "2": "654ba5ce0de1a0d2021cb44fb7ad40c282023fad44ac78b33876ec51087198b3",
+      "3": "6d6c008325d2c4539423f4a9e2bf622aeb1470ebf2427b2baebd2ca74f9b0d7b",
+      "4": "ef0d744fb4861f341c08e57d538969f114a81f8c7593ed43627e4bdb98d8911b"
+    },
+    "test_prohibited": true
+  },
+  "execution_lock_sha256": "af1460b6705af7a0b467f226d3cc3139bcbed6460e678df2e3bcc6ea96120e53",
+  "smoke_gate_sha256": "557b177cc9671b9e46fc3b9c80b820061dc58bf048fcff27a9d03e8ad25ff419",
+  "private_receipts_sha256": {
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold1/seed20261203/cases/IEMOCAP/weighted_nll/runs/m3net/selection.json": "ba904b83a5ff4c33ec851864dc80cae3dbfcf0e856a8d359aba4b73efbcc63db",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold1/seed20261203/cases/IEMOCAP/weighted_nll/runs/m3net/effective.json": "9240de5365f5b7d96c766cbb67a9ae83d19766e2dc88905803980f0235171a9a",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold1/seed20261203/cases/IEMOCAP/weighted_nll/runs/m3net/epochs.jsonl": "e2da57cd8efd600717b3f80e911d24e1c16a0a106917320158bc1706257d29b7",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold1/seed20261203/cases/IEMOCAP/weighted_nll/runs/m3net/gradient_diagnostics.jsonl": "91e99a5523dacf55133996556eb3efc07c73f55e439a7460a67a2f8059b42f89",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold1/seed20261203/cases/IEMOCAP/weighted_nll/runs/m3net/training_orders.jsonl": "f4951a50ee0d0d8a225c3030795f57e4e5bbd3d717762925d3aaca1733c77204",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold1/seed20261203/cases/IEMOCAP/weighted_nll/runs/m3net/execution_receipt.json": "7b6ae6d92d4167d93e59cfe126af5a4828d78576edbad3c8f4a38b15551b9952",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold1/seed20261203/cases/IEMOCAP/weighted_nll/runs/m3net/validation_predictions.npz": "fb18254e384f4f26cbb42e09c7d843ce2bdb6cca4a67f55439fb4a56e82c3af0",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold1/seed20261203/cases/IEMOCAP/weighted_nll/smoke/m3net/smoke_receipt.json": "d58b9b0224d8775db28be213fcecddbd1e1943a64d5a8213f1de6cff2d894ffb",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold1/seed20261203/cases/IEMOCAP/weighted_nll/smoke/m3net/execution_receipt.json": "ad614a3887359b36c203c0b50a3d7dd0d65777d40b9b9ce4e9e988c52ee7454a",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold1/seed20261203/cases/IEMOCAP/weighted_nll/runs/cmerc/selection.json": "c0f911352f06099ba08df5847c493b367a10467882cf096673fc72b816337d9c",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold1/seed20261203/cases/IEMOCAP/weighted_nll/runs/cmerc/effective.json": "61811da7d1ff04e325893ddc282c0adfe445d67c0a1cf84df015aab79ad7c33c",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold1/seed20261203/cases/IEMOCAP/weighted_nll/runs/cmerc/epochs.jsonl": "094911bcf6dd0d77eeed3f2d5869253abbe6b295d62e3518db8db412c2d1ac39",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold1/seed20261203/cases/IEMOCAP/weighted_nll/runs/cmerc/gradient_diagnostics.jsonl": "e2ee9a8fa1499a82b9c9dbf5e3ff764f05e34f626108a7f440ff09b74a9a20a4",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold1/seed20261203/cases/IEMOCAP/weighted_nll/runs/cmerc/training_orders.jsonl": "0be26fccd2d76789fa4e715c1caee97e28f435005181a3a43f9303c35de6b538",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold1/seed20261203/cases/IEMOCAP/weighted_nll/runs/cmerc/execution_receipt.json": "13da3677ebba914e915bcf0edef5b5b9d5feebb9e17153fcff7442832c6fbd7c",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold1/seed20261203/cases/IEMOCAP/weighted_nll/runs/cmerc/validation_predictions.npz": "87d5b5c0f62b57fc0ecba289e7c6c8edc436bbee43cd631b52fff6010418eef2",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold1/seed20261203/cases/IEMOCAP/weighted_nll/smoke/cmerc/smoke_receipt.json": "245bfd10f20661eb804cb025ee78b5f122a99666a80eaa06cd688112fdd31693",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold1/seed20261203/cases/IEMOCAP/weighted_nll/smoke/cmerc/execution_receipt.json": "0d87f8888904c9235abb8ce4c30f0cdfcdb59fcc43fe05a6f4eb2d1bc296a331",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold1/seed20261203/cases/IEMOCAP/weighted_nll/INPUT_MANIFEST.json": "bf590848bb2523d3063ef3ff560ae8a46a520f891f7fbd4166b23193d496342f",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold1/seed20261203/cases/IEMOCAP/weighted_nll/difficulty.json": "8142e938637a233e8ac76e7453cca574fd6ee09c395b343f5f4fe3782ac3cdd9",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold1/seed20261203/cases/IEMOCAP/weighted_nll/difficulty_execution_receipt.json": "12b4b905d92794428984e3dd4932f381f0966381f0e33d1035c8e75fdf38e5b8",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold1/seed20261205/cases/IEMOCAP/weighted_nll/runs/m3net/selection.json": "1f7cbb0a186fffbac9f60e909dfe4e250acd48656e17d6ee025f37eb76903562",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold1/seed20261205/cases/IEMOCAP/weighted_nll/runs/m3net/effective.json": "2c1a1185bca9b27b4042aefdec78c3e14b9c1d09c31b9a3fc035afe6ae88268e",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold1/seed20261205/cases/IEMOCAP/weighted_nll/runs/m3net/epochs.jsonl": "0cd89bd25f6c17b1b46d33d4870ba54ef94eda5de2130e5860fcadc5a73a9ec8",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold1/seed20261205/cases/IEMOCAP/weighted_nll/runs/m3net/gradient_diagnostics.jsonl": "fd7fae5780bb839789f8571fe320ab70f38f38900ae09a7f9639778c728307e5",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold1/seed20261205/cases/IEMOCAP/weighted_nll/runs/m3net/training_orders.jsonl": "d94a8996ef90ff755dcfc89d20f884ca41a012c8a1dddf91d6513df169777fa4",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold1/seed20261205/cases/IEMOCAP/weighted_nll/runs/m3net/execution_receipt.json": "3614045d8cd4d26b8c794457a3b967fdb26e903f9cb23ee263f093fb60129007",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold1/seed20261205/cases/IEMOCAP/weighted_nll/runs/m3net/validation_predictions.npz": "a99c505634c1c7c8e7529beed1d2ec3b688b2465742831e45030f4f917c821dd",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold1/seed20261205/cases/IEMOCAP/weighted_nll/smoke/m3net/smoke_receipt.json": "64518199cc6723bb891aba12c8369e1c8870326704c9839e23af9d85e994b171",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold1/seed20261205/cases/IEMOCAP/weighted_nll/smoke/m3net/execution_receipt.json": "55bc4e0453a4148291e31c26dbda66d61df0f54a4e228ed2ae6162822a3d0e2e",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold1/seed20261205/cases/IEMOCAP/weighted_nll/runs/cmerc/selection.json": "8948f12ca0a62b8426d50a05cad22bedd0ab3205fa582b67b6846038f9b8a2a3",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold1/seed20261205/cases/IEMOCAP/weighted_nll/runs/cmerc/effective.json": "2955654c32043532ac965463472d3d8a9e0aec6f5eba93fd7bfd72230da045ca",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold1/seed20261205/cases/IEMOCAP/weighted_nll/runs/cmerc/epochs.jsonl": "010c31a5de04ca9577e79f58dcfffda6ee06e7a608d1f5e2b839e4bab80bbde1",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold1/seed20261205/cases/IEMOCAP/weighted_nll/runs/cmerc/gradient_diagnostics.jsonl": "33c681c14aea98902fd88c4413990467a34c45112d2d9a0cfb0a5602ceab2a9e",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold1/seed20261205/cases/IEMOCAP/weighted_nll/runs/cmerc/training_orders.jsonl": "8d130a28c226d325197f596a28e84c6f885fceaa5b8aafdb79d7eed531f8825a",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold1/seed20261205/cases/IEMOCAP/weighted_nll/runs/cmerc/execution_receipt.json": "736b2400f39d1d6b1a1b898b2b76482a817f720034ef99d33663da056461767b",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold1/seed20261205/cases/IEMOCAP/weighted_nll/runs/cmerc/validation_predictions.npz": "c6fc9c50dfa7387ab1c44e32ed959a2ba21413ac6711ce59d3b33a5a233a8ff2",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold1/seed20261205/cases/IEMOCAP/weighted_nll/smoke/cmerc/smoke_receipt.json": "d337ee0ba1ae36ff715222c04e04b554a3af66e5f7bc4ea4881224f5a3e73803",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold1/seed20261205/cases/IEMOCAP/weighted_nll/smoke/cmerc/execution_receipt.json": "e0d0768bb56a8c402548a1b5d0f5d17a5e1c0cd744c9c9ddfe748b489199296f",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold1/seed20261205/cases/IEMOCAP/weighted_nll/INPUT_MANIFEST.json": "bf590848bb2523d3063ef3ff560ae8a46a520f891f7fbd4166b23193d496342f",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold1/seed20261205/cases/IEMOCAP/weighted_nll/difficulty.json": "b50363fae09eb3ea1d0072afbb9870590cc50d775af0131f70a7a6b400fde0dc",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold1/seed20261205/cases/IEMOCAP/weighted_nll/difficulty_execution_receipt.json": "1fc77c9e6fa1ce83da5b9b5b6e19fceb75285788a2e97eb130cef20bdf25e249",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold1/seed20261207/cases/IEMOCAP/weighted_nll/runs/m3net/selection.json": "fe9fc91f5dbe17793a3d651ef89a2ff4b00d6eb30391d9ee9d4cf363cda4213c",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold1/seed20261207/cases/IEMOCAP/weighted_nll/runs/m3net/effective.json": "1ac21d6f5e783a13a2afd72e52212e2ea5b3e8eb09fb46d2023fce04a9092a63",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold1/seed20261207/cases/IEMOCAP/weighted_nll/runs/m3net/epochs.jsonl": "22ec0dbd1f2f5f72ac117dbdc627fdfd5214dd89e189b68aa38f740aa903c0e8",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold1/seed20261207/cases/IEMOCAP/weighted_nll/runs/m3net/gradient_diagnostics.jsonl": "d27cc85571911b6c6f54d1498f95166cc604a678f63845223071ced195ff8d2f",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold1/seed20261207/cases/IEMOCAP/weighted_nll/runs/m3net/training_orders.jsonl": "423e6ac3d2c6ea74525deff7967b5ee393a969c8da429f4aaed323194ad81917",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold1/seed20261207/cases/IEMOCAP/weighted_nll/runs/m3net/execution_receipt.json": "8678f1527378b37061b2da64da1d1ec812566c3024c0ba547c06265eaef27728",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold1/seed20261207/cases/IEMOCAP/weighted_nll/runs/m3net/validation_predictions.npz": "c71a270e909d58bf24c0e5cd0a7218a86a80445d20b3d4a70722ebfad1e5c6d7",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold1/seed20261207/cases/IEMOCAP/weighted_nll/smoke/m3net/smoke_receipt.json": "8e4b6c5157cba19b945b64e550c65f5709d13ade2eae63a2e9a06845395317de",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold1/seed20261207/cases/IEMOCAP/weighted_nll/smoke/m3net/execution_receipt.json": "71357ff1426ebe6e855c8f6c1a134063aedc6dc1567815bed3dc56c2a3aeff36",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold1/seed20261207/cases/IEMOCAP/weighted_nll/runs/cmerc/selection.json": "94a21bf31568b82fb3b56bfffc6b777f20d5b244532db26cb30cdb25c0ded8e8",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold1/seed20261207/cases/IEMOCAP/weighted_nll/runs/cmerc/effective.json": "353f6c365ef7eab322d0de0e96cbfdf67557c45a212c8102e9ee70f336e012fc",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold1/seed20261207/cases/IEMOCAP/weighted_nll/runs/cmerc/epochs.jsonl": "03824982a60b9819a594da659b31d64592c1960123573e461c8400f59bb9bbcc",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold1/seed20261207/cases/IEMOCAP/weighted_nll/runs/cmerc/gradient_diagnostics.jsonl": "ae3fe0f23d8dd407b28ce0a5c402f66e1d9a3afd9b0a63a9e753ea545967c6b6",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold1/seed20261207/cases/IEMOCAP/weighted_nll/runs/cmerc/training_orders.jsonl": "c776b8f8d8b2114665130d75fab291e8bdaf46dca164101e9e8f5fb4f6ab6f94",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold1/seed20261207/cases/IEMOCAP/weighted_nll/runs/cmerc/execution_receipt.json": "d0b79eba7a3832b2d2dcd8910fb9d558fa95c5dafed8d6a7200f8a7cbdb3e328",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold1/seed20261207/cases/IEMOCAP/weighted_nll/runs/cmerc/validation_predictions.npz": "7ff4c6251ce8f9998c21007828b624b1f2cb28b64918d0f80150db7e449e1f29",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold1/seed20261207/cases/IEMOCAP/weighted_nll/smoke/cmerc/smoke_receipt.json": "01389bf15535bb5bc40d0f642ead5238400f77b060d71d2cbc726e0f72bfc478",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold1/seed20261207/cases/IEMOCAP/weighted_nll/smoke/cmerc/execution_receipt.json": "023b927ff7708c9e13202cb219e3f42d4bdb87e281051f5216a942b8e8c44838",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold1/seed20261207/cases/IEMOCAP/weighted_nll/INPUT_MANIFEST.json": "bf590848bb2523d3063ef3ff560ae8a46a520f891f7fbd4166b23193d496342f",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold1/seed20261207/cases/IEMOCAP/weighted_nll/difficulty.json": "1c4dbf1927d787bebedd3aac0d44e18774ada8e66c1b4a67b1bf43acad024902",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold1/seed20261207/cases/IEMOCAP/weighted_nll/difficulty_execution_receipt.json": "0aeb6148514412a0afe8042a604b194e2caed55d826d03819fab40409b351212",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold2/seed20261203/cases/IEMOCAP/weighted_nll/runs/m3net/selection.json": "f770bad2a903b7dfa13f5dd319333c0d3f1308311d2457a0f13503244119ed5d",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold2/seed20261203/cases/IEMOCAP/weighted_nll/runs/m3net/effective.json": "5c5c3bc118effd09856eeacbbf083ec04825a4c59a7cc4e8dc64cdac0b263418",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold2/seed20261203/cases/IEMOCAP/weighted_nll/runs/m3net/epochs.jsonl": "48e1a5d65d8e989fa110d83710259db975997b1a67ae96e8a9bd05af589dd795",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold2/seed20261203/cases/IEMOCAP/weighted_nll/runs/m3net/gradient_diagnostics.jsonl": "32d537c59a46ccbd562263a79136b7af1e1f01a53108e0fec00236a9196cbc1b",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold2/seed20261203/cases/IEMOCAP/weighted_nll/runs/m3net/training_orders.jsonl": "49502a941d66a75d4bafd94d75c088b23548873bf75cfca155b4632add24cf51",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold2/seed20261203/cases/IEMOCAP/weighted_nll/runs/m3net/execution_receipt.json": "107c399b966208f3be0d8e71cc67c6e3b646417aeddbc49d1efa4c2f0b2ee479",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold2/seed20261203/cases/IEMOCAP/weighted_nll/runs/m3net/validation_predictions.npz": "467b309b87065b0d2797e683571bcb413b8045cfe23edc5b0ea117277bfdadc1",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold2/seed20261203/cases/IEMOCAP/weighted_nll/smoke/m3net/smoke_receipt.json": "36d6e51b9e074334a639d10521354549b2570f7124734472a72065935cca9ac1",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold2/seed20261203/cases/IEMOCAP/weighted_nll/smoke/m3net/execution_receipt.json": "e90c6b54b369e32076b4894a147070896bf7d598f43c5d19212466d51f8a522f",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold2/seed20261203/cases/IEMOCAP/weighted_nll/runs/cmerc/selection.json": "07164cb7c386e96db11b558f79f9974521487f2ef5b9b4bf2447e8765f22e837",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold2/seed20261203/cases/IEMOCAP/weighted_nll/runs/cmerc/effective.json": "d807af171d08747525b40b8e233cc3b4482cdfcd91e3023c1509eda5f7a95cac",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold2/seed20261203/cases/IEMOCAP/weighted_nll/runs/cmerc/epochs.jsonl": "295f5de5b5787e39c0f79c98a762137e52002fae3437c7b5f75fbf66b4df5744",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold2/seed20261203/cases/IEMOCAP/weighted_nll/runs/cmerc/gradient_diagnostics.jsonl": "3b4955afa3d89b68eed5c86ef6e272af44a6400e40857028ca2510db5a497db3",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold2/seed20261203/cases/IEMOCAP/weighted_nll/runs/cmerc/training_orders.jsonl": "1c85bd0a187c915a7991a58ecd71dd4dc1ac4ea677c198a1ee4b97637745052a",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold2/seed20261203/cases/IEMOCAP/weighted_nll/runs/cmerc/execution_receipt.json": "39ad3602ae7ccc2de2965d166773a8f3fd448b17639c0e391743b240481a784e",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold2/seed20261203/cases/IEMOCAP/weighted_nll/runs/cmerc/validation_predictions.npz": "ed5e34be1933200c71dfb1c1c99c61a26734327064b7fe5ecf1a64ce6b3b2ad9",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold2/seed20261203/cases/IEMOCAP/weighted_nll/smoke/cmerc/smoke_receipt.json": "97b8fe375450a52fede9ac74987c8395658be1fa999db12916796ecffa82b922",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold2/seed20261203/cases/IEMOCAP/weighted_nll/smoke/cmerc/execution_receipt.json": "f0ee73318562027e1660b4df29496c23e566403c8d08d8a292d3db2f45faa2ee",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold2/seed20261203/cases/IEMOCAP/weighted_nll/INPUT_MANIFEST.json": "2d29605be3c8558bdfb1273a7d6d5726d120c9d6492d8358f0706a13d1b967c2",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold2/seed20261203/cases/IEMOCAP/weighted_nll/difficulty.json": "019190b7489b872082bd4829c4b0942fae0370e0e1f82afea2c9e9f4c27bc3c5",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold2/seed20261203/cases/IEMOCAP/weighted_nll/difficulty_execution_receipt.json": "b2443fa8b79ce9b47d9d5142a20795afcb76891445c8cbeb53c28e959370ae1d",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold2/seed20261205/cases/IEMOCAP/weighted_nll/runs/m3net/selection.json": "ab81d4c53174614dafb7c0e71d4d21a49f03335f34d3efda1cc208ea89bfe944",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold2/seed20261205/cases/IEMOCAP/weighted_nll/runs/m3net/effective.json": "8b445ac57259b5187979bd37df589b5ddec8645ba594b7159b9a7ee80c138fd1",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold2/seed20261205/cases/IEMOCAP/weighted_nll/runs/m3net/epochs.jsonl": "a22bc3befaa3a503c7f0e6d8ba159d9866650fad5a45a4b6c4b9b283c208e423",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold2/seed20261205/cases/IEMOCAP/weighted_nll/runs/m3net/gradient_diagnostics.jsonl": "96a362325bc87380a46aa1a37e8f181d67cf44abafcbf560459af65c3d2e8105",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold2/seed20261205/cases/IEMOCAP/weighted_nll/runs/m3net/training_orders.jsonl": "97d42d84ae2ccbb7361c0d491b2f4ef492160a964dca0331b42062036da10d9f",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold2/seed20261205/cases/IEMOCAP/weighted_nll/runs/m3net/execution_receipt.json": "7604311e9dd8481a8554ba924e440309ce1a59ea4f774faf7c2afad48e88cf01",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold2/seed20261205/cases/IEMOCAP/weighted_nll/runs/m3net/validation_predictions.npz": "c4b93b2565554378028b145160ec708da1d5a4194916b4ab2e43a3c823e63dab",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold2/seed20261205/cases/IEMOCAP/weighted_nll/smoke/m3net/smoke_receipt.json": "183b17d76296fbb036c2e5b25fb8b419e946ae2dc5080a347d7484fbde059075",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold2/seed20261205/cases/IEMOCAP/weighted_nll/smoke/m3net/execution_receipt.json": "9d2639e48b8dccb537ba755f49728f1261471ea0417da072ac9f5d9880341d6b",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold2/seed20261205/cases/IEMOCAP/weighted_nll/runs/cmerc/selection.json": "492017898fc1761802893188dcd1d9ed495b053b51f61f6d84668ec323a211ea",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold2/seed20261205/cases/IEMOCAP/weighted_nll/runs/cmerc/effective.json": "3f581cbe3eff79f05e8464d97bcc496b1fffee9099cfd5a81fae0ef8571699ce",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold2/seed20261205/cases/IEMOCAP/weighted_nll/runs/cmerc/epochs.jsonl": "c1d0cd3c7d5b5a5071c735a647b1135fcc9156a3a68d7b15942e2c35367c7267",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold2/seed20261205/cases/IEMOCAP/weighted_nll/runs/cmerc/gradient_diagnostics.jsonl": "cf5411310adbc6ca9bcad38befbe6e4d029e375fc3453514267f333707619fcb",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold2/seed20261205/cases/IEMOCAP/weighted_nll/runs/cmerc/training_orders.jsonl": "be41e64ed01e4b0f10d4c071b7758c5eb43d65cfdeb392e57c0afc5d149801b9",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold2/seed20261205/cases/IEMOCAP/weighted_nll/runs/cmerc/execution_receipt.json": "23c79dbdd275e5e739b999629593d29976010f547060cfd089168958350acc46",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold2/seed20261205/cases/IEMOCAP/weighted_nll/runs/cmerc/validation_predictions.npz": "f9f4d7f4e8f97aae8652b5eb19fc5b68e13f1472f46d7254c29346c147cc6dad",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold2/seed20261205/cases/IEMOCAP/weighted_nll/smoke/cmerc/smoke_receipt.json": "1659f0701eb9ca48dc757834c57b8953976984146a7631db79c760c34a181342",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold2/seed20261205/cases/IEMOCAP/weighted_nll/smoke/cmerc/execution_receipt.json": "4c9a6af9a886a69066edcda95181bfd9aa51928938fb3c72766c2458853f716e",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold2/seed20261205/cases/IEMOCAP/weighted_nll/INPUT_MANIFEST.json": "2d29605be3c8558bdfb1273a7d6d5726d120c9d6492d8358f0706a13d1b967c2",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold2/seed20261205/cases/IEMOCAP/weighted_nll/difficulty.json": "5c0c0078a977e5d1ff4ccb363df409d0a0bc9764384a1bba406d0bb394a812ed",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold2/seed20261205/cases/IEMOCAP/weighted_nll/difficulty_execution_receipt.json": "6fdcafbce1d1ed575d56b6fc3dd8d4d686f5faf8edf0369885051ab8e19422d0",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold2/seed20261207/cases/IEMOCAP/weighted_nll/runs/m3net/selection.json": "380fe98f09445942cc426620b47b5a54e55e5aa8d146f9fe5e4b10ec6fbbb5b1",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold2/seed20261207/cases/IEMOCAP/weighted_nll/runs/m3net/effective.json": "175d9ce8ecf26ab4d233101a91c4129358ad947ae151c7945bab160d14113bc3",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold2/seed20261207/cases/IEMOCAP/weighted_nll/runs/m3net/epochs.jsonl": "7e2bf988b5198c1051f8c5097329b1ce06af46226d6186094fa47debb99376f2",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold2/seed20261207/cases/IEMOCAP/weighted_nll/runs/m3net/gradient_diagnostics.jsonl": "f1d5c64d002a4a25ccda4ba49db96acf2aa7514fac3b428a478dc3a049b8827a",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold2/seed20261207/cases/IEMOCAP/weighted_nll/runs/m3net/training_orders.jsonl": "ad7cc77d944c5fc7ffbf6ba8289aef192a695e20d0c2526efe4dbc9442f00982",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold2/seed20261207/cases/IEMOCAP/weighted_nll/runs/m3net/execution_receipt.json": "5bc4dcd4757c8bf868bcb20aa41f622d71359c77d7bcf18f6f2f61c78cac275f",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold2/seed20261207/cases/IEMOCAP/weighted_nll/runs/m3net/validation_predictions.npz": "e186b84f904306fc449c36e19ca6cf6a02f16fa1115e795d417e530601eeb598",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold2/seed20261207/cases/IEMOCAP/weighted_nll/smoke/m3net/smoke_receipt.json": "13d0e175632deba649d1cfe9a4a8d8ecd069cf0295d135cd14601b6a81c3cf01",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold2/seed20261207/cases/IEMOCAP/weighted_nll/smoke/m3net/execution_receipt.json": "bc0e20d630d37b503694b285eb54a906122696b72d775b07811efb81179827a7",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold2/seed20261207/cases/IEMOCAP/weighted_nll/runs/cmerc/selection.json": "7935b725a9ff53daf55db39d8af8c2d38ef0e6af1897cf419d2f203f29125464",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold2/seed20261207/cases/IEMOCAP/weighted_nll/runs/cmerc/effective.json": "69137d0c4cee21db990d18520fd5f5a8de561d52f5679d7327604e9758bbe791",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold2/seed20261207/cases/IEMOCAP/weighted_nll/runs/cmerc/epochs.jsonl": "081d66dd75055aa50ecf9926ed78c409b4a4bf5ea37ada92dd261aa6d9a8606c",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold2/seed20261207/cases/IEMOCAP/weighted_nll/runs/cmerc/gradient_diagnostics.jsonl": "d17f18557951bf6983a90546137e9c7b4d33b66aa44d38078e1f94364d3310ce",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold2/seed20261207/cases/IEMOCAP/weighted_nll/runs/cmerc/training_orders.jsonl": "b12d62b36468f5957de7fb6ccc9bc7637751a5d529ab9518c1eb356dbe8610a6",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold2/seed20261207/cases/IEMOCAP/weighted_nll/runs/cmerc/execution_receipt.json": "a74355bcca7bebcc128bfff7bc02365532dbc5d1384cbf6de323247d322f9c35",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold2/seed20261207/cases/IEMOCAP/weighted_nll/runs/cmerc/validation_predictions.npz": "a47f3ce97df0f091767345ea524bc9db4085e857b63de1316ee2addc31de694e",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold2/seed20261207/cases/IEMOCAP/weighted_nll/smoke/cmerc/smoke_receipt.json": "8226c0de01b79a292d1f502dad4a5ab2a956d69a05f827096c19197d18113442",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold2/seed20261207/cases/IEMOCAP/weighted_nll/smoke/cmerc/execution_receipt.json": "d0635ec409acc4391e2fea8256755db388ddf326e8970eb62a8e5a6809669b91",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold2/seed20261207/cases/IEMOCAP/weighted_nll/INPUT_MANIFEST.json": "2d29605be3c8558bdfb1273a7d6d5726d120c9d6492d8358f0706a13d1b967c2",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold2/seed20261207/cases/IEMOCAP/weighted_nll/difficulty.json": "96fd25e565a7d8efe98da49f188ca3a63de02606637d1341632426ae838281c5",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold2/seed20261207/cases/IEMOCAP/weighted_nll/difficulty_execution_receipt.json": "a09224b242e41eb3e66d5c151b640fc310887ba33e7d81da4adf20233bf4b6e7",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold3/seed20261203/cases/IEMOCAP/weighted_nll/runs/m3net/selection.json": "a5c1e89062dfdda4e56d78499b00204e78b5f12bbee8260116c0bc40bf87c7cd",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold3/seed20261203/cases/IEMOCAP/weighted_nll/runs/m3net/effective.json": "0547d95ab0e00a6508c39cdf0080967f3175134b5745f8a613fbfbfe1df35f03",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold3/seed20261203/cases/IEMOCAP/weighted_nll/runs/m3net/epochs.jsonl": "071281025919a7c3856f0492a9d3e5754e459b8d560826e936c0624b0038bda2",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold3/seed20261203/cases/IEMOCAP/weighted_nll/runs/m3net/gradient_diagnostics.jsonl": "907c95e8533e6dd1897ec7026739ecda148db87e6e6425880e0b3c2b620fdd06",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold3/seed20261203/cases/IEMOCAP/weighted_nll/runs/m3net/training_orders.jsonl": "fb34f93391537242c089012f2ba5d24a8c7a00adcdb26f73f8cd9d1c7044b28b",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold3/seed20261203/cases/IEMOCAP/weighted_nll/runs/m3net/execution_receipt.json": "51c1501b3019d609c327e9ca86c7e4d06a84383ccbaf0e04606d5abbd74f8011",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold3/seed20261203/cases/IEMOCAP/weighted_nll/runs/m3net/validation_predictions.npz": "cc44cdbfa1e784c62dea1f8f47dbfd4663bca69d7de36cfaa05ad4eea6e65bff",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold3/seed20261203/cases/IEMOCAP/weighted_nll/smoke/m3net/smoke_receipt.json": "55892fb1375a5abe560440097276e43e4db26687b0e518085eba2a382e78101a",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold3/seed20261203/cases/IEMOCAP/weighted_nll/smoke/m3net/execution_receipt.json": "c36e5d0c468c9748bc4e9f0db07fb1a275c83c5728ec2e256368a22aca3c21cc",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold3/seed20261203/cases/IEMOCAP/weighted_nll/runs/cmerc/selection.json": "45ef098269b2a70034b7b8b677f054f648975fcfbb7227bd7680fe13c7f0c18e",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold3/seed20261203/cases/IEMOCAP/weighted_nll/runs/cmerc/effective.json": "2984985c1d99d5e02f62451d5bf60d1f95f91ee1e6aa193241e477b7980c3a97",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold3/seed20261203/cases/IEMOCAP/weighted_nll/runs/cmerc/epochs.jsonl": "fc76778a9596cdfaedfacbf91a97d43f32e0a30440656ddc576770a5f3ffaa7e",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold3/seed20261203/cases/IEMOCAP/weighted_nll/runs/cmerc/gradient_diagnostics.jsonl": "239f95e7f1cb342f5f8c1830d91d3c4c2f94ea91303cf3f811e5811290b6b295",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold3/seed20261203/cases/IEMOCAP/weighted_nll/runs/cmerc/training_orders.jsonl": "8f7b757f0f77e8d618dca9685f6c2aaaff3e214a50c0c99bca9526dc84ae764c",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold3/seed20261203/cases/IEMOCAP/weighted_nll/runs/cmerc/execution_receipt.json": "596536bbdcdbb36e8489f33382ad0c04f2e333e4998712367e65c635eae3f51a",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold3/seed20261203/cases/IEMOCAP/weighted_nll/runs/cmerc/validation_predictions.npz": "6726ac853fde3a71b6eca135710dbdec9066dc63516cad87f6cec0564e0eb50a",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold3/seed20261203/cases/IEMOCAP/weighted_nll/smoke/cmerc/smoke_receipt.json": "9fb48b23052873f8c0c8613beebc5f252151a043dea3c95b667b78d8f25a2f9b",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold3/seed20261203/cases/IEMOCAP/weighted_nll/smoke/cmerc/execution_receipt.json": "d58935d6c472056cccbc03a62bf35eaba2d4f6b783d359cb1b88da20cc9661fc",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold3/seed20261203/cases/IEMOCAP/weighted_nll/INPUT_MANIFEST.json": "79d6eb5be1cf72276a093fe5380033eddddf86fb0e4439c21be0cafb7389478c",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold3/seed20261203/cases/IEMOCAP/weighted_nll/difficulty.json": "ac97bf9999684a7394bf268f78c8d4923bbd99cf07c96866cd7dbdd4dae8319a",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold3/seed20261203/cases/IEMOCAP/weighted_nll/difficulty_execution_receipt.json": "5f6f27f165530194fdbccd9ff2bfd9028ebda7255ce7139f72a3aa1c24976d21",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold3/seed20261205/cases/IEMOCAP/weighted_nll/runs/m3net/selection.json": "10da3907ec95ee3bdb8ab14b320bd7dce12d4e80de925ac365d8b66db192069f",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold3/seed20261205/cases/IEMOCAP/weighted_nll/runs/m3net/effective.json": "03d46f4404243b06e995c22a21f3d8b010464089f4310acc84cb48359d93a8e4",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold3/seed20261205/cases/IEMOCAP/weighted_nll/runs/m3net/epochs.jsonl": "78d1d79486b01a9e8b04c59a8073f621b13e7b0004baf1ce8f8ed578479c1a57",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold3/seed20261205/cases/IEMOCAP/weighted_nll/runs/m3net/gradient_diagnostics.jsonl": "690099e4a1f98c44f339b32e51139a017a4f5c73ffa79298d5ca4e9ffe202217",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold3/seed20261205/cases/IEMOCAP/weighted_nll/runs/m3net/training_orders.jsonl": "0615056f615111a69cbad0c71c53bf85f98a62d18cdc38c44a21b96267f5c815",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold3/seed20261205/cases/IEMOCAP/weighted_nll/runs/m3net/execution_receipt.json": "c9ac0cda79433fd912de0cddd106089ed8435e4bf3b28d5391ff15f43194ad8f",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold3/seed20261205/cases/IEMOCAP/weighted_nll/runs/m3net/validation_predictions.npz": "82a66dbda16c7c9c64f1f3b1b247ff27ae5989cb5cc6258bde3f785a9747f214",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold3/seed20261205/cases/IEMOCAP/weighted_nll/smoke/m3net/smoke_receipt.json": "f38ce052c45265f752c90edbf99d4caaea8f4c5a5fafbb69b8a9d15bc087fb8b",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold3/seed20261205/cases/IEMOCAP/weighted_nll/smoke/m3net/execution_receipt.json": "d84420705d3daaf2619519bb69807bc7e19fad02dfbc9c6cef193d576bf9d2a2",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold3/seed20261205/cases/IEMOCAP/weighted_nll/runs/cmerc/selection.json": "2abb0d8a53406cb79c6e9f20d3f81ebb14c80e2ee05d83407ed6620ddd88664b",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold3/seed20261205/cases/IEMOCAP/weighted_nll/runs/cmerc/effective.json": "1385450eb5e72012f32be0e74833b50eb9116de1e0132444b305792f6918ae23",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold3/seed20261205/cases/IEMOCAP/weighted_nll/runs/cmerc/epochs.jsonl": "4407f1b2b3a8d9f5fd8f72f7aa48451fc6d8788acca0acbcae293eddf1004457",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold3/seed20261205/cases/IEMOCAP/weighted_nll/runs/cmerc/gradient_diagnostics.jsonl": "d3b2b799fb8e227316b604cdbcd7bc768ac534a5b3666fdc00c026c4e72eeafc",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold3/seed20261205/cases/IEMOCAP/weighted_nll/runs/cmerc/training_orders.jsonl": "c6a9905b3d78c07c0e978b7caf5008c7085b2384a26194234e50dc41c58baeda",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold3/seed20261205/cases/IEMOCAP/weighted_nll/runs/cmerc/execution_receipt.json": "f925e5788e818ec6af3ab3e427f5cc87cd51f837ed16da1b9e34dd60cead93b0",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold3/seed20261205/cases/IEMOCAP/weighted_nll/runs/cmerc/validation_predictions.npz": "c68beef55d5816c12d7e454a6706b8ab19aedd8d0cc304c09feecab6a161a845",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold3/seed20261205/cases/IEMOCAP/weighted_nll/smoke/cmerc/smoke_receipt.json": "9d80bc8e7313e2138da8140fed12e411f6c2af014162a97fdbf0eb4cd1472413",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold3/seed20261205/cases/IEMOCAP/weighted_nll/smoke/cmerc/execution_receipt.json": "4a4fe18398f25c1655eef7ce03760a7c972634bcadd6f9258799ff74a2481713",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold3/seed20261205/cases/IEMOCAP/weighted_nll/INPUT_MANIFEST.json": "79d6eb5be1cf72276a093fe5380033eddddf86fb0e4439c21be0cafb7389478c",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold3/seed20261205/cases/IEMOCAP/weighted_nll/difficulty.json": "1cb64f1dd4a55f352f770cd92c0420d67c91800cffa4e098a0bdca79c83886ed",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold3/seed20261205/cases/IEMOCAP/weighted_nll/difficulty_execution_receipt.json": "b60a39be8d38566d8d691dd6a9a3ee8f19fee34950efcb5099df33aed4d419df",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold3/seed20261207/cases/IEMOCAP/weighted_nll/runs/m3net/selection.json": "2bc4331d051da01f51ca283df47c1c1bcfbca31637fecdb7c004a28e299c7c77",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold3/seed20261207/cases/IEMOCAP/weighted_nll/runs/m3net/effective.json": "d2b206c73ba4b164bc515bc9118fc2f93c0e37c4abcbd99120314591bc4c83aa",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold3/seed20261207/cases/IEMOCAP/weighted_nll/runs/m3net/epochs.jsonl": "1c67612f0eec3df29f144d77eae9ae52675849237fcf20a0f9fc64ef7d6bcbbb",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold3/seed20261207/cases/IEMOCAP/weighted_nll/runs/m3net/gradient_diagnostics.jsonl": "3ab547d2aef6547b9ec82cd46f1b572686cd216d34cdf78f0d5da137632acd4e",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold3/seed20261207/cases/IEMOCAP/weighted_nll/runs/m3net/training_orders.jsonl": "1f41a34a72154a48c6ef2b9a8b896000ffab84457adf07ab3fc879153ae3289c",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold3/seed20261207/cases/IEMOCAP/weighted_nll/runs/m3net/execution_receipt.json": "75892437ad3a93a573314813358b0a8b6f0f47c1f993be2d47196ae537eff08b",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold3/seed20261207/cases/IEMOCAP/weighted_nll/runs/m3net/validation_predictions.npz": "8de1783ac1e1046fce68a06e7239f37b7c49ac8c608b811eeffdb30318b64d3b",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold3/seed20261207/cases/IEMOCAP/weighted_nll/smoke/m3net/smoke_receipt.json": "772d77c674a4be36a9f1cf315c7641789b1d2fadcd0f1dcf72ef2d24850bfe3a",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold3/seed20261207/cases/IEMOCAP/weighted_nll/smoke/m3net/execution_receipt.json": "bd112e595469b90d57f6aa1e5fdc1effaa18e2971b9c579c973ca2b6df78ed94",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold3/seed20261207/cases/IEMOCAP/weighted_nll/runs/cmerc/selection.json": "2106e52dc74fd2defd8d1be2b30d2d44617c0f8fd705bac0bb772ca8d9fd4525",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold3/seed20261207/cases/IEMOCAP/weighted_nll/runs/cmerc/effective.json": "31153adc25ea74431356f08c20191ff308b69c072c8fff5a95d058b9775c4e64",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold3/seed20261207/cases/IEMOCAP/weighted_nll/runs/cmerc/epochs.jsonl": "dde923f4855c2ef73d909bc3d9495f9bcb68536d9412d69eb42d7388ff13b5a1",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold3/seed20261207/cases/IEMOCAP/weighted_nll/runs/cmerc/gradient_diagnostics.jsonl": "6637e73ffdc5e272ab0238c5d10a2e24935c4faf9e80c696821d5d7182780b94",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold3/seed20261207/cases/IEMOCAP/weighted_nll/runs/cmerc/training_orders.jsonl": "e621ee220212cbe8568839990bf1dd2584bedca6f583d68d353fa8cc53eb6c01",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold3/seed20261207/cases/IEMOCAP/weighted_nll/runs/cmerc/execution_receipt.json": "9dbf48bea76cc9d1ddeb4767f5636da97163957ab9d0e6b8b657cb294e9f6513",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold3/seed20261207/cases/IEMOCAP/weighted_nll/runs/cmerc/validation_predictions.npz": "9e64058480f35f42b777d2c0486418cdaf935b6c2738156743366e720bf0b6b1",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold3/seed20261207/cases/IEMOCAP/weighted_nll/smoke/cmerc/smoke_receipt.json": "d98d5be3e96d78eff84433049c79bac201a2d82214a943914dc2196306491c82",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold3/seed20261207/cases/IEMOCAP/weighted_nll/smoke/cmerc/execution_receipt.json": "f47230aa968d09c9be23a4421bbbd8d309c9d0535a1906d6a8d96d0cbe9b9361",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold3/seed20261207/cases/IEMOCAP/weighted_nll/INPUT_MANIFEST.json": "79d6eb5be1cf72276a093fe5380033eddddf86fb0e4439c21be0cafb7389478c",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold3/seed20261207/cases/IEMOCAP/weighted_nll/difficulty.json": "9c6baab99384780b2dbacf2d7d8c0bbf68aafc4bb3205d71756fff04b3d9c2d9",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold3/seed20261207/cases/IEMOCAP/weighted_nll/difficulty_execution_receipt.json": "1c418fbf9ab276fe9ead20a374f34c6caa5cef373d5d27b2468710b2ed28b6fb",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold4/seed20261203/cases/IEMOCAP/weighted_nll/runs/m3net/selection.json": "aba984ddbedcadc56d6aecf155f057492b9e63574ab444941eda65fa6e5a02c3",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold4/seed20261203/cases/IEMOCAP/weighted_nll/runs/m3net/effective.json": "22344cda84b03871f28585f8b2d84dd5529668089ee51aca7b48fe23fd45a008",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold4/seed20261203/cases/IEMOCAP/weighted_nll/runs/m3net/epochs.jsonl": "eafc6e99a5756d4918b308bbe1d629331834d3a6c16e388d767f8b71ceff255c",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold4/seed20261203/cases/IEMOCAP/weighted_nll/runs/m3net/gradient_diagnostics.jsonl": "37081e3f269ca7aa1961fd738c3c1617aec0a6c1cf6c28885d976b27a07e95ed",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold4/seed20261203/cases/IEMOCAP/weighted_nll/runs/m3net/training_orders.jsonl": "d7116cedfe890d7a34587948db76a06b9b7eace7371dcef09d985ed669c9ab71",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold4/seed20261203/cases/IEMOCAP/weighted_nll/runs/m3net/execution_receipt.json": "84e99624436e3c201647010271c70d18502744a9c647d4a85b4eba429a8b0f32",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold4/seed20261203/cases/IEMOCAP/weighted_nll/runs/m3net/validation_predictions.npz": "a463f60ae0efebc7df234a1994c934da70e5cd2a8315e2363c890d94b94b6eed",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold4/seed20261203/cases/IEMOCAP/weighted_nll/smoke/m3net/smoke_receipt.json": "3442e79667eb1aac66d9ed1ee42898381e1528e089a39a4503d27fdbbf16a1dc",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold4/seed20261203/cases/IEMOCAP/weighted_nll/smoke/m3net/execution_receipt.json": "e9983b9311ca43daa976d6056b4ae48d7e6e9c2f0b6200fec662958570221914",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold4/seed20261203/cases/IEMOCAP/weighted_nll/runs/cmerc/selection.json": "44df38214d72e6ef33defbdfa46c5c0a5f8f85ab1b88665133dbebc698feb849",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold4/seed20261203/cases/IEMOCAP/weighted_nll/runs/cmerc/effective.json": "f7df0ab18f76c2a976937d52349b4276ffc167e7762ff2a98766848733aa9ee7",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold4/seed20261203/cases/IEMOCAP/weighted_nll/runs/cmerc/epochs.jsonl": "5f550281b5b29639090fc587dff38152ad3fd23c4621a6b839ba9764a4d1a4d6",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold4/seed20261203/cases/IEMOCAP/weighted_nll/runs/cmerc/gradient_diagnostics.jsonl": "953fde52a0cf9a4ae8aa65fcc94cda347d278ee5a642036d44c3850627ef3255",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold4/seed20261203/cases/IEMOCAP/weighted_nll/runs/cmerc/training_orders.jsonl": "7200d7ec34adac4f04eb02441689948e3cee6052fead3ad7bdb56e2943acf11c",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold4/seed20261203/cases/IEMOCAP/weighted_nll/runs/cmerc/execution_receipt.json": "2c895965d4cfbd29764c0aeb646fdc0bac9ddc097c23b7a1290f7b5737f51661",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold4/seed20261203/cases/IEMOCAP/weighted_nll/runs/cmerc/validation_predictions.npz": "4668a241f38c7684e45c4eba7c7b0e99613c12fd3b76ad45ac36f6a6581b5d6e",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold4/seed20261203/cases/IEMOCAP/weighted_nll/smoke/cmerc/smoke_receipt.json": "ffe756969dfecbd95982f131998841664fccbf2338ac758ad63cb100998b347f",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold4/seed20261203/cases/IEMOCAP/weighted_nll/smoke/cmerc/execution_receipt.json": "a7fbe6fac3c1839a256d21466e857faba6ed2257659212a82e8879a0a36a5d47",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold4/seed20261203/cases/IEMOCAP/weighted_nll/INPUT_MANIFEST.json": "d1184e71d812f12f076e48a9cc7cc91d8223558e9747210f3c50608624f3e304",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold4/seed20261203/cases/IEMOCAP/weighted_nll/difficulty.json": "3fb6dad36b7e8f08ea706794dab7b51acb7f8f85086d65a8d928f04d14dcf4e1",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold4/seed20261203/cases/IEMOCAP/weighted_nll/difficulty_execution_receipt.json": "da349b9a96a4a3e8ad4e81cef753cb94ea2e8b5ac5a982aed3172f24671e2f1e",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold4/seed20261205/cases/IEMOCAP/weighted_nll/runs/m3net/selection.json": "f2ebfa0e13a6d5b87b039a03fa8e42bad166f9f1ccbf3da2fdb2eee8dee3f55d",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold4/seed20261205/cases/IEMOCAP/weighted_nll/runs/m3net/effective.json": "52d606e456b0e5a52680adfe99cf9835491a7f1d3ef4a4faf669d5a1abb03c33",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold4/seed20261205/cases/IEMOCAP/weighted_nll/runs/m3net/epochs.jsonl": "16b3139ce24d0a6b611959f95b3ac6109b322db268fa6ee34e32d1748658fa2a",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold4/seed20261205/cases/IEMOCAP/weighted_nll/runs/m3net/gradient_diagnostics.jsonl": "e8b75364d1272d68811589a4ad62a1eb6b6ecc00b98c1bd145867e77b50da111",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold4/seed20261205/cases/IEMOCAP/weighted_nll/runs/m3net/training_orders.jsonl": "a90c4cec4834252f5c21f8a38278bbb51e5ae924921364ae9b109fc0fb4b1b36",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold4/seed20261205/cases/IEMOCAP/weighted_nll/runs/m3net/execution_receipt.json": "830d69a6420cc110e3c31e054ea4e00521c4d464c662285256652068c5a8ee90",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold4/seed20261205/cases/IEMOCAP/weighted_nll/runs/m3net/validation_predictions.npz": "491dd9e58e5fcc94f8d3451f19b4eac5044067cc81516592040a6eb8f1c525be",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold4/seed20261205/cases/IEMOCAP/weighted_nll/smoke/m3net/smoke_receipt.json": "1fe90b4fdaf6b0dbf9a50273ca08e8845794f7078456eeafc1b83a0b170391c2",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold4/seed20261205/cases/IEMOCAP/weighted_nll/smoke/m3net/execution_receipt.json": "88c5e468c5874605cf6c995fbe47528f91657ce4ed2b9955b6f5bf359aa609e6",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold4/seed20261205/cases/IEMOCAP/weighted_nll/runs/cmerc/selection.json": "f26f5b2f19fc038ff522e5a5a8617efbf2bad071a86ddf130211d0e2f412d680",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold4/seed20261205/cases/IEMOCAP/weighted_nll/runs/cmerc/effective.json": "39f81379d72e4bebd9a4637624b63af4de886abcec308d1eb332201f6bab1152",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold4/seed20261205/cases/IEMOCAP/weighted_nll/runs/cmerc/epochs.jsonl": "8e24fb7cb16047095e88cbd8dd7b866d70d29f60bbc602f954e7c1aa883d8a1d",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold4/seed20261205/cases/IEMOCAP/weighted_nll/runs/cmerc/gradient_diagnostics.jsonl": "4588b25ffba8c30d0cddfe37e759fd71cb09b79869ef2f8bdc95dce815fe217c",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold4/seed20261205/cases/IEMOCAP/weighted_nll/runs/cmerc/training_orders.jsonl": "453acf2cfe29fff26f5839e3100343fa95b6ce9d0a6a8fd4976ea36d56e1f775",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold4/seed20261205/cases/IEMOCAP/weighted_nll/runs/cmerc/execution_receipt.json": "1cacca955953cc27012838a09b5b34ae284d690d6887094b8b67b5c346ae7c8a",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold4/seed20261205/cases/IEMOCAP/weighted_nll/runs/cmerc/validation_predictions.npz": "35c2efd33d899ba51171cbac654cada7005c1e1e53c643e90e3df82462588caa",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold4/seed20261205/cases/IEMOCAP/weighted_nll/smoke/cmerc/smoke_receipt.json": "3ac8487823a9d6e29a0ae726d0dda73a2356791d262b236bb2690ba1f8a6366a",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold4/seed20261205/cases/IEMOCAP/weighted_nll/smoke/cmerc/execution_receipt.json": "9f91403ee37b448f89e6595afe8ce348d4e6f2cafe7dbc53c72b158717dd1e6f",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold4/seed20261205/cases/IEMOCAP/weighted_nll/INPUT_MANIFEST.json": "d1184e71d812f12f076e48a9cc7cc91d8223558e9747210f3c50608624f3e304",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold4/seed20261205/cases/IEMOCAP/weighted_nll/difficulty.json": "6651969f5f9c64a4f0afe052a9480673049cc77f6ce24016793c84d470cf66f4",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold4/seed20261205/cases/IEMOCAP/weighted_nll/difficulty_execution_receipt.json": "37ed6fa1d51c0fa7e19386464cf34678e78b3a68c064fc6ffcb8d6681f6a3d30",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold4/seed20261207/cases/IEMOCAP/weighted_nll/runs/m3net/selection.json": "b8df49642469ea24ea503336288afe4cf4f943f3bcdd57d75b6ca927e0b64cbc",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold4/seed20261207/cases/IEMOCAP/weighted_nll/runs/m3net/effective.json": "cfb2a3d2b3159a16eb46788558d12bfca0d6d8a8ff6cf52a5485ab7e7cd89ad0",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold4/seed20261207/cases/IEMOCAP/weighted_nll/runs/m3net/epochs.jsonl": "c7b24074a28dc2df09b8a01c2810a740c77b01ae9df4299720655156656ee36d",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold4/seed20261207/cases/IEMOCAP/weighted_nll/runs/m3net/gradient_diagnostics.jsonl": "5e33f616bdaec02835e1b2e0cd925c0290426a96a9f7c3166f8135ab9114aec4",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold4/seed20261207/cases/IEMOCAP/weighted_nll/runs/m3net/training_orders.jsonl": "3d58a6c7dbad09f49af3a101f9b8f879d720fe030ff62db283871d750dea873e",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold4/seed20261207/cases/IEMOCAP/weighted_nll/runs/m3net/execution_receipt.json": "f441abec50f1f5e3ac9fac98b99fe6e149a457a73d44ce3b4b05647f87218545",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold4/seed20261207/cases/IEMOCAP/weighted_nll/runs/m3net/validation_predictions.npz": "6d15b17962c56bd9972c6406d9e0c8324be856ead1614692e0a7fc253c784e79",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold4/seed20261207/cases/IEMOCAP/weighted_nll/smoke/m3net/smoke_receipt.json": "914feea4e70f9a832d58ee743d7c9a5dfe18e0db0b49da2d9bd4959607255399",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold4/seed20261207/cases/IEMOCAP/weighted_nll/smoke/m3net/execution_receipt.json": "ee59bdfa6cad807a480a28ebb3c1a06e5c6eba2c3766556c4def3691aa30171e",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold4/seed20261207/cases/IEMOCAP/weighted_nll/runs/cmerc/selection.json": "681ab836f9cc3592c192cc8eacc7f22efde2ad5ef5860dc9d8f928bfb8439a12",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold4/seed20261207/cases/IEMOCAP/weighted_nll/runs/cmerc/effective.json": "836f5ea3131f3cce6f3c64d46fd3c540d939537ced97634b34d203cd2bb00f0e",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold4/seed20261207/cases/IEMOCAP/weighted_nll/runs/cmerc/epochs.jsonl": "a682dc41bdc59cb01ae348065e877826319254612b22600486b1d3d98cfcc830",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold4/seed20261207/cases/IEMOCAP/weighted_nll/runs/cmerc/gradient_diagnostics.jsonl": "96a3f8f2b5c63d18256c89281514d0fb71148483d40bfc61545f57ba1058bff2",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold4/seed20261207/cases/IEMOCAP/weighted_nll/runs/cmerc/training_orders.jsonl": "ff6115823735f7c1cde29006830541c3527b639f56bf75a1b2a15275707f03ea",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold4/seed20261207/cases/IEMOCAP/weighted_nll/runs/cmerc/execution_receipt.json": "ca10a38a8cddbd4af8622fe866495bdede16d7b028a997ca8e467dcc6bf01a80",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold4/seed20261207/cases/IEMOCAP/weighted_nll/runs/cmerc/validation_predictions.npz": "8bf25c00bf221c512e89eff07abe1ae97358dea854afa0b0a5c6e4b7d1fb7e8d",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold4/seed20261207/cases/IEMOCAP/weighted_nll/smoke/cmerc/smoke_receipt.json": "3a7a26ae06591ced27a69c4ea9ea86c3d5dac13c01257bdc0e0296e3fa373bda",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold4/seed20261207/cases/IEMOCAP/weighted_nll/smoke/cmerc/execution_receipt.json": "ec9289270d959630eb495141432d267926ca16282d7740848e4d3ec84791940a",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold4/seed20261207/cases/IEMOCAP/weighted_nll/INPUT_MANIFEST.json": "d1184e71d812f12f076e48a9cc7cc91d8223558e9747210f3c50608624f3e304",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold4/seed20261207/cases/IEMOCAP/weighted_nll/difficulty.json": "46fc4a5ce4c0f54bcfa719311ec0625e8696209688b95f0a492d1812a12f3027",
+    "/data2/yb/paper/.lyx-baseline-phase2_8-loso-runs-20261220/fold4/seed20261207/cases/IEMOCAP/weighted_nll/difficulty_execution_receipt.json": "f3aa54a03fcabff663ed46fd27800bfb3ea65eebd92d4ff2f806a3d5b2f4a394"
+  },
+  "original_canonical_metadata": {
+    "train": {
+      "path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/hybrid_text_20261204/aligned/IEMOCAP/train.npz",
+      "sha256": "d8c528c55bd5fcef7b7089c59f1e1f2f38808fdcf975f7b80ea0220bd21ae9d8",
+      "role": "train",
+      "decoded_members": [
+        "dialogue_id",
+        "utterance_id",
+        "source_utterance_index",
+        "masked_labels"
+      ],
+      "rows": 5163,
+      "known_rows": 5112,
+      "unknown_context_rows": 51
+    },
+    "validation": {
+      "path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/hybrid_text_20261204/aligned/IEMOCAP/validation.npz",
+      "sha256": "1229ba4294260280bc2407171e9e1cac0ac38960867cf837b6163440da57907d",
+      "role": "validation",
+      "decoded_members": [
+        "dialogue_id",
+        "utterance_id",
+        "source_utterance_index",
+        "masked_labels"
+      ],
+      "rows": 647,
+      "known_rows": 646,
+      "unknown_context_rows": 1
+    }
+  },
+  "original_input_manifest": {
+    "train": {
+      "dataset": "IEMOCAP",
+      "role": "train",
+      "group": "D",
+      "runtime_av_arm": "D",
+      "visual": "V0",
+      "phase1_evidence_sha256": "9a4632263aef7bc5789d4115b960ef3f845c93f39561dc60b8d0cd3b0a56500b",
+      "metadata": {
+        "path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/hybrid_text_20261204/aligned/IEMOCAP/train.npz",
+        "sha256": "d8c528c55bd5fcef7b7089c59f1e1f2f38808fdcf975f7b80ea0220bd21ae9d8",
+        "decoded_members": [
+          "dialogue_id",
+          "utterance_id",
+          "source_utterance_index",
+          "canonical_utterance_index",
+          "timestamps",
+          "speakers",
+          "masked_labels",
+          "lyx_text_valid",
+          "audio_valid",
+          "visual_valid"
+        ]
+      },
+      "sources": {
+        "text": {
+          "path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/hybrid_text_20261204/text/IEMOCAP/train.npz",
+          "sha256": "b605751024d0e0246f3f7006681bc4c9500e38a9f905bd6e7a1d268278a76e5e",
+          "effective_values_sha256": "38799f4cda30936a799ab46fdbe607148f1728b3a4f6d263a4c91567487c76c5",
+          "shape": [
+            5163,
+            4,
+            1024
+          ],
+          "valid_rows": 5163
+        },
+        "audio": {
+          "path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/iemocap_audio/normalization/zscore/train.npz",
+          "sha256": "32359f76a36726945b5c2dd3324d2e9413a5605e9657f6cc38d0b31923e24c1d",
+          "effective_values_sha256": "b2339638596b9f12fc9c14c861c827a7562fa806693b682dcdbec16e71dd8640",
+          "shape": [
+            5163,
+            1582
+          ],
+          "valid_rows": 5163
+        },
+        "visual": {
+          "path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/iemocap_visual/train.npz",
+          "sha256": "08b300f068492215c9cd99dd2d002f2be19cb0046d766a0c289e299651d2cdf1",
+          "effective_values_sha256": "200a1b23bfc1331e64130b6b1db230e705dd5773f043f2d846593dc12c0408b6",
+          "shape": [
+            5163,
+            342
+          ],
+          "valid_rows": 4878
+        }
+      },
+      "rows": 5163,
+      "dialogues": 108,
+      "known_supervised_rows": 5112,
+      "unknown_context_rows": 51,
+      "unknown_supervised_rows": 0,
+      "supervised_label_counts": [
+        400,
+        771,
+        1221,
+        831,
+        593,
+        1296
+      ],
+      "published_order_preserved": true,
+      "timestamps_resorted": false,
+      "all_real_context_positions_retained": true,
+      "official_and_rebuilt_validity_preserved": true,
+      "official_feature_values_decoded": false,
+      "official_feature_values_as_inputs": false,
+      "test_archives_opened": false,
+      "feature_files_modified": false
+    },
+    "validation": {
+      "dataset": "IEMOCAP",
+      "role": "validation",
+      "group": "D",
+      "runtime_av_arm": "D",
+      "visual": "V0",
+      "phase1_evidence_sha256": "9a4632263aef7bc5789d4115b960ef3f845c93f39561dc60b8d0cd3b0a56500b",
+      "metadata": {
+        "path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/hybrid_text_20261204/aligned/IEMOCAP/validation.npz",
+        "sha256": "1229ba4294260280bc2407171e9e1cac0ac38960867cf837b6163440da57907d",
+        "decoded_members": [
+          "dialogue_id",
+          "utterance_id",
+          "source_utterance_index",
+          "canonical_utterance_index",
+          "timestamps",
+          "speakers",
+          "masked_labels",
+          "lyx_text_valid",
+          "audio_valid",
+          "visual_valid"
+        ]
+      },
+      "sources": {
+        "text": {
+          "path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/hybrid_text_20261204/text/IEMOCAP/validation.npz",
+          "sha256": "31578a9d2f61f1a5b3214ebde9c9c2580f82f4f8ec78a2f0940705d317730225",
+          "effective_values_sha256": "1e36d4f29df45a875e7ab038d74b53df5e61a5efafd35f494b1d0134765f5f84",
+          "shape": [
+            647,
+            4,
+            1024
+          ],
+          "valid_rows": 647
+        },
+        "audio": {
+          "path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/iemocap_audio/normalization/zscore/validation.npz",
+          "sha256": "d3040c1412d147e53e374c8e5e62717cfa0cddf706a61250deda516f79ecd249",
+          "effective_values_sha256": "9e27373633741e60c1bf6d2ea63e4aeca084ad63aa098849cf2bca62f763068d",
+          "shape": [
+            647,
+            1582
+          ],
+          "valid_rows": 647
+        },
+        "visual": {
+          "path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/iemocap_visual/validation.npz",
+          "sha256": "76cc794f5ceb8cfa715120a69669af48a06839099bd0dd31505809d86562e5f4",
+          "effective_values_sha256": "f5fce3efc4dad57c1b2f49c59d5202e9f4ac7855b704c628f586a61086c408be",
+          "shape": [
+            647,
+            342
+          ],
+          "valid_rows": 600
+        }
+      },
+      "rows": 647,
+      "dialogues": 12,
+      "known_supervised_rows": 646,
+      "unknown_context_rows": 1,
+      "unknown_supervised_rows": 0,
+      "supervised_label_counts": [
+        52,
+        68,
+        103,
+        102,
+        149,
+        172
+      ],
+      "published_order_preserved": true,
+      "timestamps_resorted": false,
+      "all_real_context_positions_retained": true,
+      "official_and_rebuilt_validity_preserved": true,
+      "official_feature_values_decoded": false,
+      "official_feature_values_as_inputs": false,
+      "test_archives_opened": false,
+      "feature_files_modified": false
+    }
+  },
+  "fold_manifests": {
+    "1": {
+      "sha256": "e42d6d3813918b608e46d46263c9437c5bba0f427bd3be3df6f461806acc9469",
+      "order_policy": "canonical_train_then_validation_preserving_dialogue_and_utterance_order",
+      "feature_fit_overlap": {
+        "heldout_original_canonical_train_rows": 1286,
+        "heldout_original_canonical_train_known_rows": 1278,
+        "scope": "frozen_feature_downstream_only_not_full_session_independent"
+      },
+      "base_train_batch_evidence": {
+        "batch_count": 6,
+        "max_batch_utterances": 816,
+        "oversized_blocks_split": 0,
+        "batch_groups_sha256": "69a8aeda9655093a6d7de6f3732e8ac7a738b743de8d1f532749f770050db765"
+      },
+      "validation_batch_evidence": {
+        "batch_count": 2,
+        "max_batch_utterances": 808,
+        "oversized_blocks_split": 0,
+        "batch_groups_sha256": "b49ca8c9a4d0f2becbfe4f8e99c1fba04edbb9ba45a0f4a4e105f7b345ed2b1d"
+      }
+    },
+    "2": {
+      "sha256": "654ba5ce0de1a0d2021cb44fb7ad40c282023fad44ac78b33876ec51087198b3",
+      "order_policy": "canonical_train_then_validation_preserving_dialogue_and_utterance_order",
+      "feature_fit_overlap": {
+        "heldout_original_canonical_train_rows": 1242,
+        "heldout_original_canonical_train_known_rows": 1234,
+        "scope": "frozen_feature_downstream_only_not_full_session_independent"
+      },
+      "base_train_batch_evidence": {
+        "batch_count": 6,
+        "max_batch_utterances": 849,
+        "oversized_blocks_split": 0,
+        "batch_groups_sha256": "642a88cf24e8feb0999c1eef380671120cbfa9bb7aaf6b6d9d042176d7f2ba3d"
+      },
+      "validation_batch_evidence": {
+        "batch_count": 2,
+        "max_batch_utterances": 762,
+        "oversized_blocks_split": 0,
+        "batch_groups_sha256": "dd83dc07c8a403d46331d3bcb996ee592a5408761dbef538059da18e25de03b0"
+      }
+    },
+    "3": {
+      "sha256": "6d6c008325d2c4539423f4a9e2bf622aeb1470ebf2427b2baebd2ca74f9b0d7b",
+      "order_policy": "canonical_train_then_validation_preserving_dialogue_and_utterance_order",
+      "feature_fit_overlap": {
+        "heldout_original_canonical_train_rows": 1283,
+        "heldout_original_canonical_train_known_rows": 1248,
+        "scope": "frozen_feature_downstream_only_not_full_session_independent"
+      },
+      "base_train_batch_evidence": {
+        "batch_count": 6,
+        "max_batch_utterances": 817,
+        "oversized_blocks_split": 0,
+        "batch_groups_sha256": "a91cdb876f394730c318e4d904c509c7bc6237348da882bd20e951dadc7f398d"
+      },
+      "validation_batch_evidence": {
+        "batch_count": 2,
+        "max_batch_utterances": 833,
+        "oversized_blocks_split": 0,
+        "batch_groups_sha256": "97e88a17905003918f9adf2a4a4b65613bfbac113ab1cb2c04295776fee88c0e"
+      }
+    },
+    "4": {
+      "sha256": "ef0d744fb4861f341c08e57d538969f114a81f8c7593ed43627e4bdb98d8911b",
+      "order_policy": "canonical_train_then_validation_preserving_dialogue_and_utterance_order",
+      "feature_fit_overlap": {
+        "heldout_original_canonical_train_rows": 1352,
+        "heldout_original_canonical_train_known_rows": 1352,
+        "scope": "frozen_feature_downstream_only_not_full_session_independent"
+      },
+      "base_train_batch_evidence": {
+        "batch_count": 6,
+        "max_batch_utterances": 802,
+        "oversized_blocks_split": 0,
+        "batch_groups_sha256": "642a88cf24e8feb0999c1eef380671120cbfa9bb7aaf6b6d9d042176d7f2ba3d"
+      },
+      "validation_batch_evidence": {
+        "batch_count": 2,
+        "max_batch_utterances": 778,
+        "oversized_blocks_split": 0,
+        "batch_groups_sha256": "dd83dc07c8a403d46331d3bcb996ee592a5408761dbef538059da18e25de03b0"
+      }
+    }
+  },
+  "historical_canonical_publication_sha256": "40b973879b1896019f43cec0b8fa17e46d758dfbdd3698bd300ebddade639ca2",
+  "feature_fit_overlap": "Existing COSMIC fine-tuned and audio scaler fit on original Canonical Train, downstream holdout only",
+  "batch_totals": [
+    {
+      "fold": 1,
+      "seed": 20261203,
+      "model": "m3net",
+      "oversized_blocks_split": 0,
+      "batch_count": 480,
+      "max_batch_utterances": 816
+    },
+    {
+      "fold": 1,
+      "seed": 20261203,
+      "model": "cmerc",
+      "oversized_blocks_split": 0,
+      "batch_count": 465,
+      "max_batch_utterances": 876
+    },
+    {
+      "fold": 1,
+      "seed": 20261205,
+      "model": "m3net",
+      "oversized_blocks_split": 0,
+      "batch_count": 480,
+      "max_batch_utterances": 816
+    },
+    {
+      "fold": 1,
+      "seed": 20261205,
+      "model": "cmerc",
+      "oversized_blocks_split": 0,
+      "batch_count": 465,
+      "max_batch_utterances": 884
+    },
+    {
+      "fold": 1,
+      "seed": 20261207,
+      "model": "m3net",
+      "oversized_blocks_split": 0,
+      "batch_count": 480,
+      "max_batch_utterances": 816
+    },
+    {
+      "fold": 1,
+      "seed": 20261207,
+      "model": "cmerc",
+      "oversized_blocks_split": 0,
+      "batch_count": 465,
+      "max_batch_utterances": 818
+    },
+    {
+      "fold": 2,
+      "seed": 20261203,
+      "model": "m3net",
+      "oversized_blocks_split": 0,
+      "batch_count": 480,
+      "max_batch_utterances": 849
+    },
+    {
+      "fold": 2,
+      "seed": 20261203,
+      "model": "cmerc",
+      "oversized_blocks_split": 0,
+      "batch_count": 465,
+      "max_batch_utterances": 913
+    },
+    {
+      "fold": 2,
+      "seed": 20261205,
+      "model": "m3net",
+      "oversized_blocks_split": 0,
+      "batch_count": 480,
+      "max_batch_utterances": 849
+    },
+    {
+      "fold": 2,
+      "seed": 20261205,
+      "model": "cmerc",
+      "oversized_blocks_split": 0,
+      "batch_count": 465,
+      "max_batch_utterances": 858
+    },
+    {
+      "fold": 2,
+      "seed": 20261207,
+      "model": "m3net",
+      "oversized_blocks_split": 0,
+      "batch_count": 480,
+      "max_batch_utterances": 849
+    },
+    {
+      "fold": 2,
+      "seed": 20261207,
+      "model": "cmerc",
+      "oversized_blocks_split": 0,
+      "batch_count": 465,
+      "max_batch_utterances": 884
+    },
+    {
+      "fold": 3,
+      "seed": 20261203,
+      "model": "m3net",
+      "oversized_blocks_split": 0,
+      "batch_count": 480,
+      "max_batch_utterances": 817
+    },
+    {
+      "fold": 3,
+      "seed": 20261203,
+      "model": "cmerc",
+      "oversized_blocks_split": 0,
+      "batch_count": 464,
+      "max_batch_utterances": 845
+    },
+    {
+      "fold": 3,
+      "seed": 20261205,
+      "model": "m3net",
+      "oversized_blocks_split": 0,
+      "batch_count": 480,
+      "max_batch_utterances": 817
+    },
+    {
+      "fold": 3,
+      "seed": 20261205,
+      "model": "cmerc",
+      "oversized_blocks_split": 0,
+      "batch_count": 464,
+      "max_batch_utterances": 825
+    },
+    {
+      "fold": 3,
+      "seed": 20261207,
+      "model": "m3net",
+      "oversized_blocks_split": 0,
+      "batch_count": 480,
+      "max_batch_utterances": 817
+    },
+    {
+      "fold": 3,
+      "seed": 20261207,
+      "model": "cmerc",
+      "oversized_blocks_split": 0,
+      "batch_count": 464,
+      "max_batch_utterances": 862
+    },
+    {
+      "fold": 4,
+      "seed": 20261203,
+      "model": "m3net",
+      "oversized_blocks_split": 0,
+      "batch_count": 480,
+      "max_batch_utterances": 802
+    },
+    {
+      "fold": 4,
+      "seed": 20261203,
+      "model": "cmerc",
+      "oversized_blocks_split": 0,
+      "batch_count": 465,
+      "max_batch_utterances": 802
+    },
+    {
+      "fold": 4,
+      "seed": 20261205,
+      "model": "m3net",
+      "oversized_blocks_split": 0,
+      "batch_count": 480,
+      "max_batch_utterances": 802
+    },
+    {
+      "fold": 4,
+      "seed": 20261205,
+      "model": "cmerc",
+      "oversized_blocks_split": 0,
+      "batch_count": 465,
+      "max_batch_utterances": 872
+    },
+    {
+      "fold": 4,
+      "seed": 20261207,
+      "model": "m3net",
+      "oversized_blocks_split": 0,
+      "batch_count": 480,
+      "max_batch_utterances": 802
+    },
+    {
+      "fold": 4,
+      "seed": 20261207,
+      "model": "cmerc",
+      "oversized_blocks_split": 0,
+      "batch_count": 465,
+      "max_batch_utterances": 864
+    }
+  ],
+  "new_runs": 24,
+  "new_train_epochs": 1920,
+  "test_labels_read": false,
+  "test_forward_runs": 0
+}
