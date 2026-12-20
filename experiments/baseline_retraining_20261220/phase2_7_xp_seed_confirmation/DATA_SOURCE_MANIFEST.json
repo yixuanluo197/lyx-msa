@@ -1,0 +1,384 @@
+{
+  "schema": "xp04_seed_confirmation_validation_v1",
+  "seeds": [
+    42,
+    1475,
+    2024,
+    3407,
+    67137
+  ],
+  "new_runs": 8,
+  "reused_runs": 2,
+  "new_train_epochs": 640,
+  "reused_train_epochs": 160,
+  "historical_phase22_sha256": "40b973879b1896019f43cec0b8fa17e46d758dfbdd3698bd300ebddade639ca2",
+  "historical_xp04_public_aggregate": {
+    "role": "historical_public_test_aggregate_only",
+    "models": {
+      "m3net": {
+        "weighted_f1_percent_mean": 68.3001,
+        "weighted_f1_percent_sd_ddof1": 1.0238,
+        "ece_percent_mean": 14.7691,
+        "ece_percent_sd_ddof1": 1.9976
+      },
+      "cmerc": {
+        "weighted_f1_percent_mean": 68.3715,
+        "weighted_f1_percent_sd_ddof1": 1.592,
+        "ece_percent_mean": 6.7169,
+        "ece_percent_sd_ddof1": 2.4055
+      }
+    },
+    "sha256": "33a3db687b164f65e7a25f3aad5ebce6de433f88db3234e00b04af848756cfc9"
+  },
+  "canonical_metadata": {
+    "train": {
+      "path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/hybrid_text_20261204/aligned/IEMOCAP/train.npz",
+      "sha256": "d8c528c55bd5fcef7b7089c59f1e1f2f38808fdcf975f7b80ea0220bd21ae9d8",
+      "role": "train",
+      "decoded_members": [
+        "dialogue_id",
+        "utterance_id",
+        "source_utterance_index",
+        "masked_labels"
+      ],
+      "rows": 5163,
+      "known_rows": 5112,
+      "unknown_context_rows": 51
+    },
+    "validation": {
+      "path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/hybrid_text_20261204/aligned/IEMOCAP/validation.npz",
+      "sha256": "1229ba4294260280bc2407171e9e1cac0ac38960867cf837b6163440da57907d",
+      "role": "validation",
+      "decoded_members": [
+        "dialogue_id",
+        "utterance_id",
+        "source_utterance_index",
+        "masked_labels"
+      ],
+      "rows": 647,
+      "known_rows": 646,
+      "unknown_context_rows": 1
+    }
+  },
+  "aggregate_input_manifest": {
+    "train": {
+      "dataset": "IEMOCAP",
+      "role": "train",
+      "group": "D",
+      "runtime_av_arm": "D",
+      "visual": "V0",
+      "phase1_evidence_sha256": "9a4632263aef7bc5789d4115b960ef3f845c93f39561dc60b8d0cd3b0a56500b",
+      "metadata": {
+        "path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/hybrid_text_20261204/aligned/IEMOCAP/train.npz",
+        "sha256": "d8c528c55bd5fcef7b7089c59f1e1f2f38808fdcf975f7b80ea0220bd21ae9d8",
+        "decoded_members": [
+          "dialogue_id",
+          "utterance_id",
+          "source_utterance_index",
+          "canonical_utterance_index",
+          "timestamps",
+          "speakers",
+          "masked_labels",
+          "lyx_text_valid",
+          "audio_valid",
+          "visual_valid"
+        ]
+      },
+      "sources": {
+        "text": {
+          "path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/hybrid_text_20261204/text/IEMOCAP/train.npz",
+          "sha256": "b605751024d0e0246f3f7006681bc4c9500e38a9f905bd6e7a1d268278a76e5e",
+          "effective_values_sha256": "38799f4cda30936a799ab46fdbe607148f1728b3a4f6d263a4c91567487c76c5",
+          "shape": [
+            5163,
+            4,
+            1024
+          ],
+          "valid_rows": 5163
+        },
+        "audio": {
+          "path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/iemocap_audio/normalization/zscore/train.npz",
+          "sha256": "32359f76a36726945b5c2dd3324d2e9413a5605e9657f6cc38d0b31923e24c1d",
+          "effective_values_sha256": "b2339638596b9f12fc9c14c861c827a7562fa806693b682dcdbec16e71dd8640",
+          "shape": [
+            5163,
+            1582
+          ],
+          "valid_rows": 5163
+        },
+        "visual": {
+          "path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/iemocap_visual/train.npz",
+          "sha256": "08b300f068492215c9cd99dd2d002f2be19cb0046d766a0c289e299651d2cdf1",
+          "effective_values_sha256": "200a1b23bfc1331e64130b6b1db230e705dd5773f043f2d846593dc12c0408b6",
+          "shape": [
+            5163,
+            342
+          ],
+          "valid_rows": 4878
+        }
+      },
+      "rows": 5163,
+      "dialogues": 108,
+      "known_supervised_rows": 5112,
+      "unknown_context_rows": 51,
+      "unknown_supervised_rows": 0,
+      "supervised_label_counts": [
+        400,
+        771,
+        1221,
+        831,
+        593,
+        1296
+      ],
+      "published_order_preserved": true,
+      "timestamps_resorted": false,
+      "all_real_context_positions_retained": true,
+      "official_and_rebuilt_validity_preserved": true,
+      "official_feature_values_decoded": false,
+      "official_feature_values_as_inputs": false,
+      "test_archives_opened": false,
+      "feature_files_modified": false
+    },
+    "validation": {
+      "dataset": "IEMOCAP",
+      "role": "validation",
+      "group": "D",
+      "runtime_av_arm": "D",
+      "visual": "V0",
+      "phase1_evidence_sha256": "9a4632263aef7bc5789d4115b960ef3f845c93f39561dc60b8d0cd3b0a56500b",
+      "metadata": {
+        "path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/hybrid_text_20261204/aligned/IEMOCAP/validation.npz",
+        "sha256": "1229ba4294260280bc2407171e9e1cac0ac38960867cf837b6163440da57907d",
+        "decoded_members": [
+          "dialogue_id",
+          "utterance_id",
+          "source_utterance_index",
+          "canonical_utterance_index",
+          "timestamps",
+          "speakers",
+          "masked_labels",
+          "lyx_text_valid",
+          "audio_valid",
+          "visual_valid"
+        ]
+      },
+      "sources": {
+        "text": {
+          "path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/hybrid_text_20261204/text/IEMOCAP/validation.npz",
+          "sha256": "31578a9d2f61f1a5b3214ebde9c9c2580f82f4f8ec78a2f0940705d317730225",
+          "effective_values_sha256": "1e36d4f29df45a875e7ab038d74b53df5e61a5efafd35f494b1d0134765f5f84",
+          "shape": [
+            647,
+            4,
+            1024
+          ],
+          "valid_rows": 647
+        },
+        "audio": {
+          "path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/iemocap_audio/normalization/zscore/validation.npz",
+          "sha256": "d3040c1412d147e53e374c8e5e62717cfa0cddf706a61250deda516f79ecd249",
+          "effective_values_sha256": "9e27373633741e60c1bf6d2ea63e4aeca084ad63aa098849cf2bca62f763068d",
+          "shape": [
+            647,
+            1582
+          ],
+          "valid_rows": 647
+        },
+        "visual": {
+          "path": "/data2/yb/paper/lyx-msa/CMERC/features_reconstructed_v2/av_rebuild_20261204/iemocap_visual/validation.npz",
+          "sha256": "76cc794f5ceb8cfa715120a69669af48a06839099bd0dd31505809d86562e5f4",
+          "effective_values_sha256": "f5fce3efc4dad57c1b2f49c59d5202e9f4ac7855b704c628f586a61086c408be",
+          "shape": [
+            647,
+            342
+          ],
+          "valid_rows": 600
+        }
+      },
+      "rows": 647,
+      "dialogues": 12,
+      "known_supervised_rows": 646,
+      "unknown_context_rows": 1,
+      "unknown_supervised_rows": 0,
+      "supervised_label_counts": [
+        52,
+        68,
+        103,
+        102,
+        149,
+        172
+      ],
+      "published_order_preserved": true,
+      "timestamps_resorted": false,
+      "all_real_context_positions_retained": true,
+      "official_and_rebuilt_validity_preserved": true,
+      "official_feature_values_decoded": false,
+      "official_feature_values_as_inputs": false,
+      "test_archives_opened": false,
+      "feature_files_modified": false
+    }
+  },
+  "historical_1475": {
+    "published_proof": {
+      "manifest_path": "/data2/yb/paper/.lyx-xpseed-confirmation/experiments/baseline_retraining_20261211/phase2_1_seed_confirmation/SHA256_MANIFEST.json",
+      "manifest_sha256": "a067437c71243108d3b0dc5efd036c660214aca203808bc8961279705c970def",
+      "published_results_path": "/data2/yb/paper/.lyx-xpseed-confirmation/experiments/baseline_retraining_20261211/phase2_1_seed_confirmation/PER_SEED_RESULTS.csv",
+      "published_results_sha256": "b49223e514dfbb02a3a8e47b9b8f23d161c3aa9d10cee8fe27216303f637982e",
+      "all_original_metrics_identical": true,
+      "private_receipt_hashes_identical": true
+    },
+    "source_lock_sha256": "7354614a4f5f58c515060cdc3dfee46bd9bd3b6e64290c2e98dfb193045c89eb",
+    "private_receipts_sha256": {
+      "cases/IEMOCAP/weighted_nll/runs/m3net/selection.json": "930314e59d973cf9a404e1d62b72454c925563af202b4d2f4d98f9200c9209df",
+      "cases/IEMOCAP/weighted_nll/runs/m3net/effective.json": "e925c130f2969df1d28cdf7756ce7c99efe70a8eacb974fda70282242269d8c6",
+      "cases/IEMOCAP/weighted_nll/runs/m3net/epochs.jsonl": "30c2dcd81e31f97646db3d6e86db075c1394155fad7f0c068e8ad74c6181e1a2",
+      "cases/IEMOCAP/weighted_nll/runs/m3net/gradient_diagnostics.jsonl": "fb443f46805f11928d01e65e795c6115417dba54041469422112f24b1e062f85",
+      "cases/IEMOCAP/weighted_nll/smoke/m3net/smoke_receipt.json": "6f1c4a0bcb213fd07a573ee72bf4ef52e545e0336183133975d7f86f38afd0da",
+      "cases/IEMOCAP/weighted_nll/INPUT_MANIFEST.json": "c38892e81702f73f908263db17bbb25b71ffba884034661df76f1b720920c347",
+      "cases/IEMOCAP/weighted_nll/runs/cmerc/selection.json": "8b5402917497ae7b0ac14a03d099644525c72a6ae98a93139390a3935c2f0ef5",
+      "cases/IEMOCAP/weighted_nll/runs/cmerc/effective.json": "2855fdc9eb1c19ebcb2cd3c1eda7a700ee5bf4777caed3198f322bdcba24eac4",
+      "cases/IEMOCAP/weighted_nll/runs/cmerc/epochs.jsonl": "0d3b95b0f9a4826166284a91f617aeb5f96af9effe2d6413ccc0421f94b2c738",
+      "cases/IEMOCAP/weighted_nll/runs/cmerc/gradient_diagnostics.jsonl": "c81e3655c20e63e8468fa79e53826d959ba01e182070f0da93eee81bca8f80a9",
+      "cases/IEMOCAP/weighted_nll/smoke/cmerc/smoke_receipt.json": "826fb10b939abad777b3bc73c86f2c9bc73e03714bf62e35620d4e855654b3c9",
+      "cases/IEMOCAP/weighted_nll/difficulty.json": "a837768f6b6a28ab3d0406f04593fb0599ed467a3520fdbc6e5c69190b6f848f",
+      "invocations/difficulty_IEMOCAP_weighted_nll_m3net_default_2147922.json": "04563f8a2ba6e86639b334f64f56ae885975d77526a29a3b8cdf8e7a364bc1b9",
+      "invocations/difficulty_IEMOCAP_weighted_nll_m3net_default_2147922_imports.json": "64d430413e86c4fe9770a23485b9e81669c0c0a7075016eb9a63fe758287b935",
+      "invocations/smoke_IEMOCAP_weighted_nll_cmerc_default_2144359.json": "a1cb42904d8d3824d28ad3ce1ec311b759c5466e3728e1b5bbcc8bbf516fbe41",
+      "invocations/smoke_IEMOCAP_weighted_nll_cmerc_default_2144359_imports.json": "918ae39e040afd63062f725cdb50f6b403fee8a957ff3b204205663581018e75",
+      "invocations/smoke_IEMOCAP_weighted_nll_m3net_default_2144356.json": "a3fd4ecefc4c038b379023762c0b985bd10594ff2b3ffc9b64ca8e0e8a96e473",
+      "invocations/smoke_IEMOCAP_weighted_nll_m3net_default_2144356_imports.json": "918ae39e040afd63062f725cdb50f6b403fee8a957ff3b204205663581018e75",
+      "invocations/train_IEMOCAP_weighted_nll_cmerc_default_2148157.json": "1fbed439755e06b35159a682915ffe8d66fb0d07559e0c45969a8de02892bf9e",
+      "invocations/train_IEMOCAP_weighted_nll_cmerc_default_2148157_imports.json": "64d430413e86c4fe9770a23485b9e81669c0c0a7075016eb9a63fe758287b935",
+      "invocations/train_IEMOCAP_weighted_nll_m3net_default_2145825.json": "dc6d81ccfe9e3628f3ec4679ba046689846c20ab00d4fa495d70006778d3cc3b",
+      "invocations/train_IEMOCAP_weighted_nll_m3net_default_2145825_imports.json": "64d430413e86c4fe9770a23485b9e81669c0c0a7075016eb9a63fe758287b935"
+    }
+  },
+  "new_runs_proof": {
+    "execution_lock": {
+      "status": "XP04_SEED_CONFIRMATION_VALIDATION_ONLY",
+      "created_utc": "2026-12-20T05:37:11.903116+00:00",
+      "seeds": [
+        42,
+        2024,
+        3407,
+        67137
+      ],
+      "models": [
+        "m3net",
+        "cmerc"
+      ],
+      "epochs": 80,
+      "gpu_by_seed": {
+        "42": "GPU-7ff18ebb-100e-98fe-038b-a98bd4f94248",
+        "2024": "GPU-eed2f34f-b4c0-7b7a-498e-71a026e30c5a",
+        "3407": "GPU-d17e4326-9d3b-2025-fbf8-c9b0d16623a0",
+        "67137": "GPU-e53c5e2b-cabd-d4e7-ab11-b12f94557456"
+      },
+      "source": "/data2/yb/paper/.lyx-baseline-phase2_2-runs-20261211/iemocap/execution_source",
+      "source_lock_sha256": "88e0605a6e3d30f93fb20c97352befb21df1e2f26a5d9b536a100c43b7fd50db",
+      "source_commit": "1f4269ffb30e43b06de0a7f118f9ea0d51ee115c",
+      "files_sha256": {
+        "/data2/yb/paper/.lyx-xpseed-confirmation/experiments/baseline_retraining_20261220/phase2_7_xp_seed_confirmation/runner.py": "2bc50c023504777f47f327a7c8967f7a858fa6dc2a82ca181b3418a6c324f7ee",
+        "/data2/yb/paper/.lyx-xpseed-confirmation/experiments/baseline_retraining_20261220/phase2_7_xp_seed_confirmation/PROTOCOL.md": "fa5424dc6ff801278ca8873861d63a1a9a242652a7585bebe363ea4ce9da17c4",
+        "/data2/yb/paper/.lyx-xpseed-confirmation/experiments/baseline_retraining_20261220/phase2_7_xp_seed_confirmation/test_runner.py": "ce130eb329e65c887ed6cc3eadb345a20a742f69f4fbd8b7de5d992a53812803",
+        "/data2/yb/paper/.lyx-baseline-phase2_6-runs-20261220/EXECUTION_LOCK.json": "bca8e947ecfdc33daee430597b06b6d346b43ae5df98e85fccbb3d1de547f270",
+        "/data2/yb/paper/.lyx-baseline-phase2_2-runs-20261211/iemocap/seed20261205/cases/IEMOCAP/weighted_nll/INPUT_MANIFEST.json": "c38892e81702f73f908263db17bbb25b71ffba884034661df76f1b720920c347",
+        "/data2/yb/paper/.lyx-baseline-phase2_2-runs-20261211/iemocap/seed20261205/cases/IEMOCAP/weighted_nll/runs/m3net/effective.json": "046fdb531e9b4812cb2f2f866532a9858291fe3238596d93804c0c24d154d502",
+        "/data2/yb/paper/.lyx-baseline-phase2_2-runs-20261211/iemocap/seed20261205/cases/IEMOCAP/weighted_nll/runs/cmerc/effective.json": "59e66a4fc05ef602333a2d1ee774cd775e672ca60022bcbfaf8afa0455e4179d"
+      },
+      "reference_input_sha256": "d1c0b4402da0dea89a488dea6565a67e7883fdfeceb725ba64738254054061aa",
+      "reference_case": "/data2/yb/paper/.lyx-baseline-phase2_2-runs-20261211/iemocap/seed20261205/cases/IEMOCAP/weighted_nll",
+      "test_prohibited": true
+    },
+    "execution_lock_sha256": "9d13e13b26f8967b45aaa0b28d3842c24937044955f5ba9e5a4b1eb5ce98a3dc",
+    "smoke_gate_sha256": "71b2e1eb58fcff75673f4b25c5d845d138529f4742f784e497ea90beed25881d",
+    "private_receipts_sha256": {
+      "/data2/yb/paper/.lyx-baseline-phase2_7-xp-seeds-20261220/seed42/cases/IEMOCAP/weighted_nll/runs/m3net/selection.json": "e0be8301f6789bff63faedf87b2f80ab9d73ec3616ef950d51ef2e4af4f6d575",
+      "/data2/yb/paper/.lyx-baseline-phase2_7-xp-seeds-20261220/seed42/cases/IEMOCAP/weighted_nll/runs/m3net/effective.json": "46df09eeee915d343799e92671cbdb5f31e531c525d557154bd70a6ce0206c74",
+      "/data2/yb/paper/.lyx-baseline-phase2_7-xp-seeds-20261220/seed42/cases/IEMOCAP/weighted_nll/runs/m3net/epochs.jsonl": "aa6bca54cec21814a3b80af06fd3b2f4e27fc3791647bb884c43456269f9de78",
+      "/data2/yb/paper/.lyx-baseline-phase2_7-xp-seeds-20261220/seed42/cases/IEMOCAP/weighted_nll/runs/m3net/gradient_diagnostics.jsonl": "91c9bb256f114759db86878bfff6b626faae97c3a8becad997a2f96c9b98f829",
+      "/data2/yb/paper/.lyx-baseline-phase2_7-xp-seeds-20261220/seed42/cases/IEMOCAP/weighted_nll/runs/m3net/training_orders.jsonl": "628b3957cfa52ccf98b6d07b3adb9cf8fd10830fa61f0c01e6ea18288c888d30",
+      "/data2/yb/paper/.lyx-baseline-phase2_7-xp-seeds-20261220/seed42/cases/IEMOCAP/weighted_nll/runs/m3net/execution_receipt.json": "77ba13000cbbe56266e079af03300fc89252f0295bee217eca9991986cb10b18",
+      "/data2/yb/paper/.lyx-baseline-phase2_7-xp-seeds-20261220/seed42/cases/IEMOCAP/weighted_nll/runs/m3net/validation_predictions.npz": "929e3c094fb1270e013e7892cf368143ab23c5a8e1df86def030f2c0d6e5b0c2",
+      "/data2/yb/paper/.lyx-baseline-phase2_7-xp-seeds-20261220/seed42/cases/IEMOCAP/weighted_nll/smoke/m3net/smoke_receipt.json": "fdca027079236cf068d3e738fa5c29814d957292e2e5e30827d2ccd513c0fd69",
+      "/data2/yb/paper/.lyx-baseline-phase2_7-xp-seeds-20261220/seed42/cases/IEMOCAP/weighted_nll/smoke/m3net/execution_receipt.json": "60f0c761b5902289c952b402e47fbd03e60c667d4ac0ecb7e13f8a4b8a19b549",
+      "/data2/yb/paper/.lyx-baseline-phase2_7-xp-seeds-20261220/seed42/cases/IEMOCAP/weighted_nll/runs/cmerc/selection.json": "6480ad155c22fe70f2032e4a104e8ac84d69258069eb67a78796762ccb5326f6",
+      "/data2/yb/paper/.lyx-baseline-phase2_7-xp-seeds-20261220/seed42/cases/IEMOCAP/weighted_nll/runs/cmerc/effective.json": "0614568d947e1ea9751b3db3b9fab0f4d3d9168ea172a25add7c18535c586ce7",
+      "/data2/yb/paper/.lyx-baseline-phase2_7-xp-seeds-20261220/seed42/cases/IEMOCAP/weighted_nll/runs/cmerc/epochs.jsonl": "d017c66d4aef116acbd2dd70540b6cbda98bece8c931d3f4c0c5679b5cb0fbac",
+      "/data2/yb/paper/.lyx-baseline-phase2_7-xp-seeds-20261220/seed42/cases/IEMOCAP/weighted_nll/runs/cmerc/gradient_diagnostics.jsonl": "4a022989397dfeed574d929d5b83a67b14f7c3ab6e73fdd9ceea7c63f7b06a1f",
+      "/data2/yb/paper/.lyx-baseline-phase2_7-xp-seeds-20261220/seed42/cases/IEMOCAP/weighted_nll/runs/cmerc/training_orders.jsonl": "73ffd246b227304295b19b9c2b811610f5bdeb85b53da2698a87f975592e15b4",
+      "/data2/yb/paper/.lyx-baseline-phase2_7-xp-seeds-20261220/seed42/cases/IEMOCAP/weighted_nll/runs/cmerc/execution_receipt.json": "8dd135b92c054402f3289df5bbc9399cc5977e285e2f25617104fb1722ad7ee4",
+      "/data2/yb/paper/.lyx-baseline-phase2_7-xp-seeds-20261220/seed42/cases/IEMOCAP/weighted_nll/runs/cmerc/validation_predictions.npz": "e827af183f8bb48f62ccccc897043cd6b68114db186f4bc9b767a8fae35f4e42",
+      "/data2/yb/paper/.lyx-baseline-phase2_7-xp-seeds-20261220/seed42/cases/IEMOCAP/weighted_nll/smoke/cmerc/smoke_receipt.json": "0599950e4c603b08e053f6043421e5912839ffa52534d22d1063ca2d8fae0b13",
+      "/data2/yb/paper/.lyx-baseline-phase2_7-xp-seeds-20261220/seed42/cases/IEMOCAP/weighted_nll/smoke/cmerc/execution_receipt.json": "a7e5ec13dfea32b0f1a83166d9af3bca5a1be07f24341b05356654724dae3223",
+      "/data2/yb/paper/.lyx-baseline-phase2_7-xp-seeds-20261220/seed42/cases/IEMOCAP/weighted_nll/INPUT_MANIFEST.json": "c38892e81702f73f908263db17bbb25b71ffba884034661df76f1b720920c347",
+      "/data2/yb/paper/.lyx-baseline-phase2_7-xp-seeds-20261220/seed42/cases/IEMOCAP/weighted_nll/difficulty.json": "018a1f61b3a55be4ddff03197079e879537fbaa3ab4a9427a5e09cec504786ab",
+      "/data2/yb/paper/.lyx-baseline-phase2_7-xp-seeds-20261220/seed42/cases/IEMOCAP/weighted_nll/difficulty_execution_receipt.json": "7ec4a585e287568147771d86a50a902b3404cafb32e5326d66320a1e9e313cfc",
+      "/data2/yb/paper/.lyx-baseline-phase2_7-xp-seeds-20261220/seed2024/cases/IEMOCAP/weighted_nll/runs/m3net/selection.json": "651366e951933fc17e7282a138a4e3068fefd96fb6804f058b092eea4418dd72",
+      "/data2/yb/paper/.lyx-baseline-phase2_7-xp-seeds-20261220/seed2024/cases/IEMOCAP/weighted_nll/runs/m3net/effective.json": "cf56b7eeca202459ea2b7f38278858708bb06bbfedec21ddfefd2b3f622cf0a7",
+      "/data2/yb/paper/.lyx-baseline-phase2_7-xp-seeds-20261220/seed2024/cases/IEMOCAP/weighted_nll/runs/m3net/epochs.jsonl": "449511e638ed879d3fe6dbe0434f9357bad9f21c4c200ac6e09ea3712372224b",
+      "/data2/yb/paper/.lyx-baseline-phase2_7-xp-seeds-20261220/seed2024/cases/IEMOCAP/weighted_nll/runs/m3net/gradient_diagnostics.jsonl": "81c0002b5afeb765d4e4d75a0851cc23d05d105471fca61e3f7941b2d2ddc9bc",
+      "/data2/yb/paper/.lyx-baseline-phase2_7-xp-seeds-20261220/seed2024/cases/IEMOCAP/weighted_nll/runs/m3net/training_orders.jsonl": "7ff57a4f42adbe4f1afbe9434489e0326e49417f6af6d62f103f3ac893371608",
+      "/data2/yb/paper/.lyx-baseline-phase2_7-xp-seeds-20261220/seed2024/cases/IEMOCAP/weighted_nll/runs/m3net/execution_receipt.json": "66c79c089115eb09a4fe95554bd722d9997eaa78dce92b10476569cc7e5ba091",
+      "/data2/yb/paper/.lyx-baseline-phase2_7-xp-seeds-20261220/seed2024/cases/IEMOCAP/weighted_nll/runs/m3net/validation_predictions.npz": "b009959d037078dd2b8082fd7f36048a87854a095ab92a85b179619e2fec0b53",
+      "/data2/yb/paper/.lyx-baseline-phase2_7-xp-seeds-20261220/seed2024/cases/IEMOCAP/weighted_nll/smoke/m3net/smoke_receipt.json": "73c96be38ad7f6edf0e661d9532b3ef8f3506a3e044f2d610be9f113313c6087",
+      "/data2/yb/paper/.lyx-baseline-phase2_7-xp-seeds-20261220/seed2024/cases/IEMOCAP/weighted_nll/smoke/m3net/execution_receipt.json": "82a2db7fd9f3d8191c16195256b18c2274f489c3e90c05222eaffe7a2f1f3686",
+      "/data2/yb/paper/.lyx-baseline-phase2_7-xp-seeds-20261220/seed2024/cases/IEMOCAP/weighted_nll/runs/cmerc/selection.json": "209943346f90b6c5e12117cb88ea8781947b921ffd10b49b71352a2495c0d92c",
+      "/data2/yb/paper/.lyx-baseline-phase2_7-xp-seeds-20261220/seed2024/cases/IEMOCAP/weighted_nll/runs/cmerc/effective.json": "07d5a171bbfe3148afe216da620ba029ddae1509f6b9a147e85dc375b7e46749",
+      "/data2/yb/paper/.lyx-baseline-phase2_7-xp-seeds-20261220/seed2024/cases/IEMOCAP/weighted_nll/runs/cmerc/epochs.jsonl": "c823d61285030caed3f895645e32f8c7b769344bc46200457aeb4dd0c4f73d6b",
+      "/data2/yb/paper/.lyx-baseline-phase2_7-xp-seeds-20261220/seed2024/cases/IEMOCAP/weighted_nll/runs/cmerc/gradient_diagnostics.jsonl": "5b0bdd6b7d62fe349f36d4c1e5e5b7f249df612a8b91d9ea51d1201ccaa41257",
+      "/data2/yb/paper/.lyx-baseline-phase2_7-xp-seeds-20261220/seed2024/cases/IEMOCAP/weighted_nll/runs/cmerc/training_orders.jsonl": "a6f2d37eeba24a5ef06f4051603284b73c8631561a07e1babc3a4c5e662a2bde",
+      "/data2/yb/paper/.lyx-baseline-phase2_7-xp-seeds-20261220/seed2024/cases/IEMOCAP/weighted_nll/runs/cmerc/execution_receipt.json": "a5363bddafbd3bea336d6b4a9c543b25f79714d90cc420d4e33617bcc9a15179",
+      "/data2/yb/paper/.lyx-baseline-phase2_7-xp-seeds-20261220/seed2024/cases/IEMOCAP/weighted_nll/runs/cmerc/validation_predictions.npz": "d63789e25ca4098f9a5a4e948345f3a8b048ece26485fe85c003862995da9e02",
+      "/data2/yb/paper/.lyx-baseline-phase2_7-xp-seeds-20261220/seed2024/cases/IEMOCAP/weighted_nll/smoke/cmerc/smoke_receipt.json": "4990710440830a362973a1ec513bf1507ab30ea6059bd8c8b68b68b07f6c1532",
+      "/data2/yb/paper/.lyx-baseline-phase2_7-xp-seeds-20261220/seed2024/cases/IEMOCAP/weighted_nll/smoke/cmerc/execution_receipt.json": "afa250c2085f329aba631be78793e36613620bd9518ca7e070d4f85b6ff9bb48",
+      "/data2/yb/paper/.lyx-baseline-phase2_7-xp-seeds-20261220/seed2024/cases/IEMOCAP/weighted_nll/INPUT_MANIFEST.json": "c38892e81702f73f908263db17bbb25b71ffba884034661df76f1b720920c347",
+      "/data2/yb/paper/.lyx-baseline-phase2_7-xp-seeds-20261220/seed2024/cases/IEMOCAP/weighted_nll/difficulty.json": "c6258daa1e4d4063b4d1a66c4a128eeee2fc84c06b012e9d36e9ec1238a6f408",
+      "/data2/yb/paper/.lyx-baseline-phase2_7-xp-seeds-20261220/seed2024/cases/IEMOCAP/weighted_nll/difficulty_execution_receipt.json": "0006eb9720b2e6d5cb0f627db0d9ec9e3b74897f618a5614dca575ef57683482",
+      "/data2/yb/paper/.lyx-baseline-phase2_7-xp-seeds-20261220/seed3407/cases/IEMOCAP/weighted_nll/runs/m3net/selection.json": "06292b2396b7c1c357076ebc29a7423c6eea5b272bcd6e77ba9d9a7b74a26fec",
+      "/data2/yb/paper/.lyx-baseline-phase2_7-xp-seeds-20261220/seed3407/cases/IEMOCAP/weighted_nll/runs/m3net/effective.json": "42c68c81138093b7813609c4936fd396166602518392b9ae8726bc0d7c9755d5",
+      "/data2/yb/paper/.lyx-baseline-phase2_7-xp-seeds-20261220/seed3407/cases/IEMOCAP/weighted_nll/runs/m3net/epochs.jsonl": "be9ab917188b967b7b7958ed5c2015716e32d5a7f9cf4899f668c5db34a7aa46",
+      "/data2/yb/paper/.lyx-baseline-phase2_7-xp-seeds-20261220/seed3407/cases/IEMOCAP/weighted_nll/runs/m3net/gradient_diagnostics.jsonl": "acb86155f0d04de0e46398647ea01785732349bc06aa2825c47a211e805c2b64",
+      "/data2/yb/paper/.lyx-baseline-phase2_7-xp-seeds-20261220/seed3407/cases/IEMOCAP/weighted_nll/runs/m3net/training_orders.jsonl": "6d2146adb29fa4e75b66d43f7b7fc8e6050ec75f85edbaa2bc85714ae7ef5e7a",
+      "/data2/yb/paper/.lyx-baseline-phase2_7-xp-seeds-20261220/seed3407/cases/IEMOCAP/weighted_nll/runs/m3net/execution_receipt.json": "30617cd554f00973ac41c102f3ad69033df915d927e10bfce8ff8b8a208c8528",
+      "/data2/yb/paper/.lyx-baseline-phase2_7-xp-seeds-20261220/seed3407/cases/IEMOCAP/weighted_nll/runs/m3net/validation_predictions.npz": "8919cb5a4602bd406e745fd9cdc11cb8a14fab48147f329403a2d8c87163d702",
+      "/data2/yb/paper/.lyx-baseline-phase2_7-xp-seeds-20261220/seed3407/cases/IEMOCAP/weighted_nll/smoke/m3net/smoke_receipt.json": "aaf6f111ee2b54e110c735d4b5092f727a5b23dd3ee6f562d11401da5e5591d5",
+      "/data2/yb/paper/.lyx-baseline-phase2_7-xp-seeds-20261220/seed3407/cases/IEMOCAP/weighted_nll/smoke/m3net/execution_receipt.json": "a80e96978bb8c3d0ee22b949da9586f95b2cda7768837973c61aef3325e34e11",
+      "/data2/yb/paper/.lyx-baseline-phase2_7-xp-seeds-20261220/seed3407/cases/IEMOCAP/weighted_nll/runs/cmerc/selection.json": "fd9e87d6898dd9ae5fcb27623091722ad19ae8ad6191f43f7e8665d1452add9c",
+      "/data2/yb/paper/.lyx-baseline-phase2_7-xp-seeds-20261220/seed3407/cases/IEMOCAP/weighted_nll/runs/cmerc/effective.json": "8a7df54f8b9a059c8f6317da2fab8a15f4ab7ffa7cfca976175c1836ce4d5f12",
+      "/data2/yb/paper/.lyx-baseline-phase2_7-xp-seeds-20261220/seed3407/cases/IEMOCAP/weighted_nll/runs/cmerc/epochs.jsonl": "f9cc3f8734fe2282732d47ab4920996fb53d74d9af98fa37d26bfeeeb70e8fa3",
+      "/data2/yb/paper/.lyx-baseline-phase2_7-xp-seeds-20261220/seed3407/cases/IEMOCAP/weighted_nll/runs/cmerc/gradient_diagnostics.jsonl": "785a13708299d273918a7a7d61a7ebb3306ccbb762fa6d9a5fd1e19e0d3f4d2d",
+      "/data2/yb/paper/.lyx-baseline-phase2_7-xp-seeds-20261220/seed3407/cases/IEMOCAP/weighted_nll/runs/cmerc/training_orders.jsonl": "c6e669dbc48a7155d755bcff2dd8ddc3f08cb6f1157db067766e6d81c24dfea2",
+      "/data2/yb/paper/.lyx-baseline-phase2_7-xp-seeds-20261220/seed3407/cases/IEMOCAP/weighted_nll/runs/cmerc/execution_receipt.json": "72770eb63e593d5d1b1a0a5a5501026294863f6b8fb8d7ee8fe9da73424e8f5d",
+      "/data2/yb/paper/.lyx-baseline-phase2_7-xp-seeds-20261220/seed3407/cases/IEMOCAP/weighted_nll/runs/cmerc/validation_predictions.npz": "71a3f3aa6056d738287c0c182fcd0ac9a75b125664422b2facf49caaa1739d90",
+      "/data2/yb/paper/.lyx-baseline-phase2_7-xp-seeds-20261220/seed3407/cases/IEMOCAP/weighted_nll/smoke/cmerc/smoke_receipt.json": "331ac0714d0b1dabc0cced0e1803adb3f874d9b928087f56f3b85098e6a83eb6",
+      "/data2/yb/paper/.lyx-baseline-phase2_7-xp-seeds-20261220/seed3407/cases/IEMOCAP/weighted_nll/smoke/cmerc/execution_receipt.json": "4d518e1d82b441b4132627e002a04fda7de58ce154658d1b2aa9769d441bd21c",
+      "/data2/yb/paper/.lyx-baseline-phase2_7-xp-seeds-20261220/seed3407/cases/IEMOCAP/weighted_nll/INPUT_MANIFEST.json": "c38892e81702f73f908263db17bbb25b71ffba884034661df76f1b720920c347",
+      "/data2/yb/paper/.lyx-baseline-phase2_7-xp-seeds-20261220/seed3407/cases/IEMOCAP/weighted_nll/difficulty.json": "ffee12929f7bb48fafc07798f223d504440770dda508e6a8f89ea6655e2947ce",
+      "/data2/yb/paper/.lyx-baseline-phase2_7-xp-seeds-20261220/seed3407/cases/IEMOCAP/weighted_nll/difficulty_execution_receipt.json": "ece38d848d1f7ef60a0867ca2234a26d16a65b82f32ae2d8852dbdd47f57c68f",
+      "/data2/yb/paper/.lyx-baseline-phase2_7-xp-seeds-20261220/seed67137/cases/IEMOCAP/weighted_nll/runs/m3net/selection.json": "ea5c6dc3cceb30b5a2a0b15f24e6b517fa51536f59714fb0c1c1331257afb9cb",
+      "/data2/yb/paper/.lyx-baseline-phase2_7-xp-seeds-20261220/seed67137/cases/IEMOCAP/weighted_nll/runs/m3net/effective.json": "1acf52621f5ed1efef550ce6ca57758b09aaf860abc87ba2f17d519dbc9ded34",
+      "/data2/yb/paper/.lyx-baseline-phase2_7-xp-seeds-20261220/seed67137/cases/IEMOCAP/weighted_nll/runs/m3net/epochs.jsonl": "562d5870bd6e69ccff43a66efc626a7490eb127f6efff3731d30c3faa110c13a",
+      "/data2/yb/paper/.lyx-baseline-phase2_7-xp-seeds-20261220/seed67137/cases/IEMOCAP/weighted_nll/runs/m3net/gradient_diagnostics.jsonl": "6f61d346d3a9a7d8b02f2781794a3cbb53155969b072694f54302961ba8ce5db",
+      "/data2/yb/paper/.lyx-baseline-phase2_7-xp-seeds-20261220/seed67137/cases/IEMOCAP/weighted_nll/runs/m3net/training_orders.jsonl": "e31f7ec28e763bc6b66ab6cd9e378616bbd9bedae25fb6c86e9f754e32ee520c",
+      "/data2/yb/paper/.lyx-baseline-phase2_7-xp-seeds-20261220/seed67137/cases/IEMOCAP/weighted_nll/runs/m3net/execution_receipt.json": "f6b5d8a5f98fe9244884d1f1036df9c212e48dc334a3dbc926f5e4ab7e12a070",
+      "/data2/yb/paper/.lyx-baseline-phase2_7-xp-seeds-20261220/seed67137/cases/IEMOCAP/weighted_nll/runs/m3net/validation_predictions.npz": "d4aff4f780c9978e8e851b9736813410635306e14284997195a8fecf799e8208",
+      "/data2/yb/paper/.lyx-baseline-phase2_7-xp-seeds-20261220/seed67137/cases/IEMOCAP/weighted_nll/smoke/m3net/smoke_receipt.json": "7612bad556d18880569597589966e66cc278da25ba8d65d458af3c0d20436f79",
+      "/data2/yb/paper/.lyx-baseline-phase2_7-xp-seeds-20261220/seed67137/cases/IEMOCAP/weighted_nll/smoke/m3net/execution_receipt.json": "8606d70e16a325586dba29864a1a6baebafa4b7584aab18240b7e07732c5e1c7",
+      "/data2/yb/paper/.lyx-baseline-phase2_7-xp-seeds-20261220/seed67137/cases/IEMOCAP/weighted_nll/runs/cmerc/selection.json": "980edbbfc67fc0580c6ffca92ca17aa5b027355e49cd458a809b4cadbb0eb5dd",
+      "/data2/yb/paper/.lyx-baseline-phase2_7-xp-seeds-20261220/seed67137/cases/IEMOCAP/weighted_nll/runs/cmerc/effective.json": "560e10ec47d3d9c3b21d2f3973d3e576f7a4de7676caffde6bd8126ec5cfe1ba",
+      "/data2/yb/paper/.lyx-baseline-phase2_7-xp-seeds-20261220/seed67137/cases/IEMOCAP/weighted_nll/runs/cmerc/epochs.jsonl": "48248356ace19737d90f8b12f8e7d74920d53ad429c81f7404a60122983aada0",
+      "/data2/yb/paper/.lyx-baseline-phase2_7-xp-seeds-20261220/seed67137/cases/IEMOCAP/weighted_nll/runs/cmerc/gradient_diagnostics.jsonl": "544149de99d724b518fbbbb20b91284513c85ccbe440187c194706d0c989c099",
+      "/data2/yb/paper/.lyx-baseline-phase2_7-xp-seeds-20261220/seed67137/cases/IEMOCAP/weighted_nll/runs/cmerc/training_orders.jsonl": "e09b25109ba0aa30f08ea38052a1d79c793b940bc598f7670dc3b123ba5cd457",
+      "/data2/yb/paper/.lyx-baseline-phase2_7-xp-seeds-20261220/seed67137/cases/IEMOCAP/weighted_nll/runs/cmerc/execution_receipt.json": "78f2eb191d1d4cacab85986e0a4aad69c47adf2990bfcf32e59233f9f1ef89dd",
+      "/data2/yb/paper/.lyx-baseline-phase2_7-xp-seeds-20261220/seed67137/cases/IEMOCAP/weighted_nll/runs/cmerc/validation_predictions.npz": "36830b223ea11457c8e94d4166ac7168f1700ae6805343cee127ad55e5c45bb2",
+      "/data2/yb/paper/.lyx-baseline-phase2_7-xp-seeds-20261220/seed67137/cases/IEMOCAP/weighted_nll/smoke/cmerc/smoke_receipt.json": "945b5b962fc520eeb4c32e3a92006c43057f537a06fda8b914045ed2fb0b29c1",
+      "/data2/yb/paper/.lyx-baseline-phase2_7-xp-seeds-20261220/seed67137/cases/IEMOCAP/weighted_nll/smoke/cmerc/execution_receipt.json": "8cc2b8a09097525cb84e64627d78277b08a62492eed5ff36d3228b5074408a2f",
+      "/data2/yb/paper/.lyx-baseline-phase2_7-xp-seeds-20261220/seed67137/cases/IEMOCAP/weighted_nll/INPUT_MANIFEST.json": "c38892e81702f73f908263db17bbb25b71ffba884034661df76f1b720920c347",
+      "/data2/yb/paper/.lyx-baseline-phase2_7-xp-seeds-20261220/seed67137/cases/IEMOCAP/weighted_nll/difficulty.json": "628a1c3df74054e550638a29e9f6d76fad4d2d4c143d1a0e95a9a704aa89c7c3",
+      "/data2/yb/paper/.lyx-baseline-phase2_7-xp-seeds-20261220/seed67137/cases/IEMOCAP/weighted_nll/difficulty_execution_receipt.json": "3f7be24ff7afd58c1ec6172a450b03e39bbe329c004f49c8adb3d79749ea5dd4"
+    }
+  },
+  "test_labels_read": false,
+  "test_forward_runs": 0
+}
